@@ -1,0 +1,26 @@
+PASS  lockout room: both players reach the battle after the countdown  (room 7BXS5Y)
+PASS  L filled its Soulfire to 100 by casting cheap spells  (100)
+PASS  L broke its own ward with real wrong keys (2 Spirit each), W typed no spell  (50 wrong keys; L Spirit 0)
+PASS  L ward is broken with a full Soulfire (the lockout precondition)
+PASS  L sees "Your ward is broken. Defend and wait." instead of an empty panel
+PASS  L has a full Soulfire but the Soulfire button is disabled
+PASS  L: 1280x720 ward-broken view has no overlap, clipping or covered text  ({"docW":1280,"vw":1280,"innerW":1280,"wide":["img._img_u01dk_5 1158..1335 w177 ws=normal \"\""],"docH":720,"vh":720,"overlaps":[],"clipped":[],"covered":[]})
+PASS  no curse is left on L before the lockout keys are tried
+PASS  L pressing 1 2 3, letters, Enter and Shift+Enter changes nothing: still waiting, Soulfire kept, no cut-in  ({"stage":"done","charge":100,"phase":"playing"})
+PASS  L launched nothing: no packet from L is in the lane on either screen
+PASS  lockout: W sees the winner finale (kind duel-won, data-outcome won) after the real seal  ({"kind":"duel-won","id":"duel-won","beat":"seal","paused":false,"ended":false,"media":"video","mediaStatus":"delivered","elapsed":0,"outcome":"won","outcomeFrom":"data-outcome","caption":"Your seal breaks East Wayfarer's ward. East Wayfarer staggers inside the ring.","title":null,"actions":["finale-pause","finale-skip"]})
+PASS  lockout: L sees the loser finale (kind duel-lost, data-outcome lost) after the real seal  ({"kind":"duel-lost","id":"duel-lost","beat":"falter","paused":false,"ended":false,"media":"video","mediaStatus":"delivered","elapsed":0,"outcome":"lost","outcomeFrom":"data-outcome","caption":"Your rival's seal breaks your ward. You stagger inside the ring.","title":null,"actions":["finale-pause","finale-skip"]})
+PASS  lockout: Skip on W leads to the plain duel result panel  ({"seen":true,"kind":"duel-won","id":"duel-won","outcome":"won","outcomeFrom":"data-outcome","how":"click-skip","gone":true,"after":"duel"})
+PASS  lockout: Skip on L leads to the plain duel result panel  ({"seen":true,"kind":"duel-lost","id":"duel-lost","outcome":"lost","outcomeFrom":"data-outcome","how":"click-skip","gone":true,"after":"duel"})
+PASS  the final seal resolved: W won, L lost, reason is the seal
+PASS  the clients sent only create, join, ready, intent and leave  (create,ready,intent,join)
+PASS  create and join carry only name and appearance enums
+PASS  intents carry only seq, kind and key/choice (no side, damage, Spirit or time)  (275 intents; other keys: none)
+PASS  enough real play went over the wire to make that payload check meaningful  (275 intents)
+PASS  pronouns and bio never appear in any frame sent or received
+PASS  all sockets were same-origin /ws  (ws://127.0.0.1:4182/ws ws://127.0.0.1:4182/ws)
+PASS  no request left the app origin
+PASS  L: no page errors
+PASS  W: no page errors
+PASS  the whole run finished inside the lockout budget (120 s)  (24 s)
+duel-lockout: 25 passed, 0 failed

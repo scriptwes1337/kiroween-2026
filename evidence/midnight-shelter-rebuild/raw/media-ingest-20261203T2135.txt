@@ -1,0 +1,79 @@
+ember stress=1024,1536,rgba normal=1024,1536 sha=2ebc175583d570f3 alpha: YMIN=0 YAVG=155.138 YMAX=254  corners: 0 0 0 0 229
+rowan stress=1024,1536,rgba normal=1024,1536 sha=b3c2cefa05c5d9a2 alpha: YMIN=0 YAVG=159.759 YMAX=254  corners: 0 0 0 15 198
+ash stress=1108,1420,rgba normal=1108,1420 sha=5cd91f0eb12b8df7 alpha: YMIN=0 YAVG=170.356 YMAX=255  corners: 0 0 59 0 237
+morrow stress=1024,1536,rgba normal=1024,1536 sha=b709f08e7911cb4b alpha: YMIN=0 YAVG=175.874 YMAX=254  corners: 0 0 0 0 245
+ember silhouette alpha mean |diff| (0-255)=2.00147 bbox normal= stress=
+rowan silhouette alpha mean |diff| (0-255)=1.96788 bbox normal= stress=
+ash silhouette alpha mean |diff| (0-255)=3.42602 bbox normal= stress=
+morrow silhouette alpha mean |diff| (0-255)=2.78538 bbox normal= stress=
+ember-stress.webp 682,1024 normal 682,1024 bytes   192614 cornerAlpha 0
+rowan-stress.webp 682,1024 normal 682,1024 bytes   156592 cornerAlpha 0
+ash-stress.webp 800,1024 normal 800,1024 bytes   223726 cornerAlpha 0
+morrow-stress.webp 682,1024 normal 682,1024 bytes   195024 cornerAlpha 0
+101 originals OK
+player-attack mp3,48000,2 3.024000  sha=4546db2563e0 frame:125  pts:144000  pts_time:3 RMS_level=-22.665273  | silence_start: 2.084333 silence_end: 3.024 
+player-hit mp3,48000,2 3.024000  sha=94b0c233fd17 frame:125  pts:144000  pts_time:3 RMS_level=-32.186252  | silence_start: 0.992167 silence_end: 3.024 
+clown-attack mp3,48000,2 3.024000  sha=37a4eaa1f937 frame:125  pts:144000  pts_time:3 RMS_level=-25.767218  | silence_start: 1.583396 silence_end: 3.024 
+clown-hit mp3,48000,2 3.024000  sha=8eac12fa2de1 frame:125  pts:144000  pts_time:3 RMS_level=-24.253539  | silence_start: 2.078583 silence_end: 3.024 
+undertaker-attack mp3,48000,2 3.024000  sha=e99c784c8dce frame:125  pts:144000  pts_time:3 RMS_level=-23.422330  | silence_start: 1.899417 silence_end: 3.024 
+undertaker-hit mp3,48000,2 3.024000  sha=edc7633fc797 frame:125  pts:144000  pts_time:3 RMS_level=-22.520243  | silence_start: 1.454208 silence_end: 3.024 
+revenant-attack mp3,48000,2 3.024000  sha=490daca91f54 frame:125  pts:144000  pts_time:3 RMS_level=-32.527282  | silence_start: 1.593583 silence_end: 3.024 
+revenant-hit mp3,48000,2 3.024000  sha=948843c2d0ae frame:125  pts:144000  pts_time:3 RMS_level=-33.698227  | silence_start: 1.626458 silence_end: 3.024 
+devil-attack mp3,48000,2 3.024000  sha=ba5b380681c8 frame:125  pts:144000  pts_time:3 RMS_level=-13.732279  | silence_start: 2.344708 silence_end: 3.024 
+devil-hit mp3,48000,2 3.024000  sha=61b3b7e30b35 frame:125  pts:144000  pts_time:3 RMS_level=-18.005951  | silence_start: 1.804396 silence_end: 3.024 
+player-attack env20ms(dB): -120 -68 -56 -47 -41 -35 -31 -29 -28 -26 -24 -22 -20 -19 -18 -17 -17 -18 -16 -15 -16 -16 -16 -15 -16 -17 -17 -18 -19 -20 -20 -20 -20 -22 -21 -22 -23 -23 -23 -23 -25 -25 -25 -26 -26 -26 -28 -30 -29 -31 -32 -33 -34 -33 -34 -35 -35 -36 -37 -37 -39 -39 -40 -40 -42 -41 -41 -42 -42 -42 -42 -43 -44 -43 -43 -44 -43 -44 -45 -46
+player-hit env20ms(dB): -120 -120 -120 -120 -120 -76 -46 -16 -16 -17 -18 -24 -26 -35 -32 -36 -33 -36 -32 -38 -41 -45 -44 -38 -41 -49 -42 -46 -44 -43 -51 -53 -47 -46 -58 -55 -50 -53 -52 -52 -50 -51 -55 -56 -57 -53 -51 -64 -72 -47 -52 -56 -55 -55 -60 -60 -60 -53 -60 -57 -56 -58 -55 -61 -57 -58 -69 -59 -64 -59 -59 -62 -60 -59 -58 -59 -58 -61 -60 -61
+clown-attack env20ms(dB): -95 -33 -14 -12 -12 -13 -12 -14 -16 -18 -19 -22 -23 -23 -22 -23 -27 -28 -28 -31 -37 -38 -38 -38 -35 -37 -40 -40 -39 -38 -43 -38 -39 -40 -42 -42 -43 -48 -49 -47 -47 -43 -43 -49 -51 -50 -50 -52 -49 -50 -51 -51 -49 -51 -57 -53 -51 -55 -54 -51 -51 -53 -57 -57 -58 -58 -55 -53 -55 -55 -60 -57 -61 -61 -62 -55 -59 -62 -61 -62
+clown-hit env20ms(dB): -120 -120 -120 -120 -120 -93 -77 -54 -44 -21 -14 -13 -13 -16 -13 -11 -12 -14 -17 -21 -20 -15 -16 -21 -20 -23 -20 -23 -28 -34 -29 -32 -31 -32 -32 -35 -32 -40 -34 -36 -38 -39 -41 -47 -41 -42 -42 -44 -39 -41 -42 -45 -46 -48 -47 -47 -46 -46 -47 -47 -49 -47 -46 -50 -48 -53 -49 -52 -49 -49 -54 -51 -51 -53 -38 -41 -53 -54 -52 -54
+undertaker-attack env20ms(dB): -120 -120 -96 -71 -63 -55 -35 -36 -33 -35 -38 -13 -12 -14 -14 -13 -14 -13 -13 -14 -15 -16 -18 -22 -21 -23 -25 -23 -18 -14 -20 -25 -22 -26 -27 -26 -26 -29 -33 -33 -35 -34 -34 -34 -35 -32 -41 -43 -41 -43 -42 -41 -40 -43 -45 -42 -42 -41 -42 -47 -43 -41 -42 -42 -44 -44 -43 -44 -48 -48 -48 -49 -47 -47 -49 -51 -49 -51 -50 -50
+undertaker-hit env20ms(dB): -83 -12 -6 -9 -10 -8 -10 -13 -17 -24 -27 -29 -32 -35 -35 -33 -34 -32 -32 -30 -29 -29 -35 -34 -34 -32 -32 -32 -35 -36 -35 -38 -34 -36 -39 -41 -40 -38 -36 -35 -36 -36 -41 -45 -42 -44 -45 -47 -41 -42 -46 -48 -46 -49 -54 -51 -52 -51 -53 -50 -50 -49 -48 -50 -51 -48 -48 -50 -51 -53 -54 -54 -51 -54 -54 -58 -57 -57 -57 -62
+revenant-attack env20ms(dB): -120 -120 -120 -100 -81 -65 -61 -57 -54 -52 -50 -48 -47 -45 -44 -43 -42 -42 -41 -38 -35 -36 -34 -34 -34 -33 -29 -27 -25 -24 -24 -25 -21 -23 -31 -33 -37 -43 -43 -43 -44 -45 -45 -45 -45 -47 -47 -46 -47 -48 -48 -48 -48 -49 -49 -49 -51 -50 -50 -53 -52 -52 -52 -52 -54 -54 -55 -54 -56 -56 -56 -56 -57 -56 -57 -58 -58 -59 -59 -59
+revenant-hit env20ms(dB): -120 -79 -58 -55 -54 -46 -44 -34 -47 -42 -42 -45 -39 -31 -31 -23 -35 -38 -26 -20 -23 -25 -27 -25 -26 -27 -25 -27 -26 -28 -28 -34 -37 -38 -41 -44 -45 -46 -46 -47 -47 -47 -47 -47 -48 -48 -49 -48 -48 -49 -50 -50 -51 -51 -51 -52 -52 -52 -53 -52 -53 -54 -54 -54 -54 -54 -55 -55 -57 -56 -57 -57 -57 -57 -59 -58 -59 -60 -59 -60
+devil-attack env20ms(dB): -96 -30 -18 -12 -7 -5 -6 -7 -10 -7 -9 -11 -8 -10 -9 -8 -10 -9 -9 -8 -11 -8 -11 -9 -8 -11 -8 -12 -9 -11 -9 -9 -12 -8 -13 -11 -10 -12 -9 -12 -12 -10 -11 -10 -12 -13 -13 -12 -13 -12 -10 -14 -11 -11 -13 -10 -13 -8 -13 -9 -14 -9 -13 -13 -9 -16 -10 -15 -13 -14 -16 -18 -18 -26 -29 -41 -40 -41 -41 -40
+devil-hit env20ms(dB): -89 -26 -10 -11 -10 -11 -11 -11 -10 -12 -12 -11 -13 -12 -12 -16 -15 -17 -11 -9 -13 -10 -12 -14 -17 -16 -15 -9 -12 -12 -12 -13 -11 -15 -13 -19 -23 -19 -15 -16 -19 -17 -19 -18 -25 -25 -19 -22 -21 -21 -28 -29 -26 -29 -27 -30 -31 -33 -27 -31 -26 -30 -28 -30 -29 -34 -37 -33 -37 -32 -36 -38 -34 -36 -39 -40 -40 -41 -40 -45
+ref cast 0.900000s  I: -20.3 LUFS  Peak: -4.3 dBFS 
+ref hit 0.750000s  I: -23.0 LUFS  Peak: -2.7 dBFS 
+ref counter 1.200000s  I: -20.8 LUFS  Peak: -6.0 dBFS 
+player-attack src=ver_e3493adec635 trim=0.05s+1.20s fadeout=0.25s pre I= peak= gain=0.00dB -> final I= LUFS peak= dBFS
+player-hit src=ver_415a3fd9ebd6 trim=0.11s+0.70s fadeout=0.15s pre I= peak= gain=0.00dB -> final I= LUFS peak= dBFS
+clown-attack src=ver_7b918da7afa2 trim=0.01s+1.00s fadeout=0.20s pre I= peak= gain=0.00dB -> final I= LUFS peak= dBFS
+clown-hit src=ver_18cdb0589a0e trim=0.15s+1.00s fadeout=0.20s pre I= peak= gain=0.00dB -> final I= LUFS peak= dBFS
+undertaker-attack src=ver_ce1b9f8a70c7 trim=0.10s+1.30s fadeout=0.25s pre I=-11.3 peak=-0.1 gain=-9.70dB -> final I=-21.1 LUFS peak=-9.7 dBFS
+undertaker-hit src=ver_9eac24bdfe51 trim=0.01s+0.90s fadeout=0.20s pre I= peak= gain=0.00dB -> final I= LUFS peak= dBFS
+revenant-attack src=ver_abfbf2d59b3c trim=0.16s+1.10s fadeout=0.20s pre I= peak= gain=0.00dB -> final I= LUFS peak= dBFS
+revenant-hit src=ver_a289da2f3145 trim=0.22s+0.90s fadeout=0.20s pre I= peak= gain=0.00dB -> final I= LUFS peak= dBFS
+devil-attack src=ver_cec25ed806ca trim=0.01s+1.50s fadeout=0.20s pre I=-10.8 peak=-1.4 gain=-10.20dB -> final I=-21.0 LUFS peak=-11.9 dBFS
+devil-hit src=ver_9775aac882ba trim=0.01s+1.20s fadeout=0.25s pre I= peak= gain=0.00dB -> final I= LUFS peak= dBFS
+--- attempt 2 (attempt 1 failed: bc printed '.95' without a leading zero, rejected by afade)
+player-attack src=ver_e3493adec635 trim=0.05s+1.20s fadeout=0.25s pre I=-12.5 peak=-1.5 gain=-8.50dB -> final I=-21.2 LUFS peak=-10.3 dBFS
+player-hit src=ver_415a3fd9ebd6 trim=0.11s+0.70s fadeout=0.15s pre I=-25.7 peak=-0.9 gain=-2.10dB -> final I=-27.8 LUFS peak=-3.0 dBFS
+clown-attack src=ver_7b918da7afa2 trim=0.01s+1.00s fadeout=0.20s pre I=-14.7 peak=-1.5 gain=-6.30dB -> final I=-21.2 LUFS peak=-8.1 dBFS
+clown-hit src=ver_18cdb0589a0e trim=0.15s+1.00s fadeout=0.20s pre I=-17.3 peak=-0.7 gain=-4.70dB -> final I=-22.1 LUFS peak=-5.5 dBFS
+undertaker-attack src=ver_ce1b9f8a70c7 trim=0.10s+1.30s fadeout=0.25s pre I=-11.3 peak=-0.1 gain=-9.70dB -> final I=-21.1 LUFS peak=-9.7 dBFS
+undertaker-hit src=ver_9eac24bdfe51 trim=0.01s+0.90s fadeout=0.20s pre I=-17.2 peak=-1.2 gain=-4.80dB -> final I=-22.0 LUFS peak=-6.0 dBFS
+revenant-attack src=ver_abfbf2d59b3c trim=0.16s+1.10s fadeout=0.20s pre I=-19.4 peak=-4.6 gain=-1.60dB -> final I=-21.2 LUFS peak=-6.1 dBFS
+revenant-hit src=ver_a289da2f3145 trim=0.22s+0.90s fadeout=0.20s pre I=-20.7 peak=-4.4 gain=-1.30dB -> final I=-22.4 LUFS peak=-5.8 dBFS
+devil-attack src=ver_cec25ed806ca trim=0.01s+1.50s fadeout=0.20s pre I=-10.8 peak=-1.4 gain=-10.20dB -> final I=-21.0 LUFS peak=-11.9 dBFS
+devil-hit src=ver_9775aac882ba trim=0.01s+1.20s fadeout=0.25s pre I=-13.5 peak=-1.1 gain=-8.50dB -> final I=-22.1 LUFS peak=-9.8 dBFS
+player-hit re-encoded with volume +2.0 dB and alimiter (limit -3 dBFS, 1 ms attack, 40 ms release): final I=-25.9 LUFS peak=-3.0 dBFS
+--- final verification
+clown-attack: aac,44100,2 1.000000  decodeErrors=0 Number_of_samples=44032.000000 Peak_level=-8.149764 RMS_level=-27.455678 Number_of_samples=44100.000000  onset(>-50dB,10ms)=20ms last10ms=-87dB sha256=5f51a986735d23ab2d26e8e7f70410c2c4a21b78bd2724c763e5d1a862f889e2
+clown-hit: aac,44100,2 1.000000  decodeErrors=0 Number_of_samples=44032.000000 Peak_level=-5.455969 RMS_level=-24.238060 Number_of_samples=44100.000000  onset(>-50dB,10ms)=20ms last10ms=-79dB sha256=d91ec802c3a82f6921c8ec32262f79a9a3624944f7547e9420b1a00e1496fe94
+devil-attack: aac,44100,2 1.500000  decodeErrors=0 Number_of_samples=65536.000000 Peak_level=-11.854432 RMS_level=-21.004197 Number_of_samples=66150.000000  onset(>-50dB,10ms)=20ms last10ms=-79dB sha256=5ab257245b2d1372bc4beafef74d675e60d0f555b8c29427fcc6ab4d8d27a75b
+devil-hit: aac,44100,2 1.200000  decodeErrors=0 Number_of_samples=52224.000000 Peak_level=-9.825549 RMS_level=-22.610403 Number_of_samples=52920.000000  onset(>-50dB,10ms)=20ms last10ms=-64dB sha256=bd0db4dc19f77d9aff26f9450fe50d142324b551d8ca2ff7dcf542532a2426f3
+player-attack: aac,44100,2 1.200000  decodeErrors=0 Number_of_samples=52224.000000 Peak_level=-10.266284 RMS_level=-27.340108 Number_of_samples=52920.000000  onset(>-50dB,10ms)=40ms last10ms=-80dB sha256=0fc2f2bef478146470abd4edb80bd4f6a7743bba23f8792522376adf1f48b25b
+player-hit: aac,44100,2 0.700000  decodeErrors=0 Number_of_samples=30720.000000 Peak_level=-3.020079 RMS_level=-25.012244 Number_of_samples=30870.000000  onset(>-50dB,10ms)=20ms last10ms=-81dB sha256=df0022447d19534a7625d99f614de78449b5f2848a7881c37a8af5b3a13c6926
+revenant-attack: aac,44100,2 1.100000  decodeErrors=0 Number_of_samples=48128.000000 Peak_level=-6.099972 RMS_level=-29.921129 Number_of_samples=48510.000000  onset(>-50dB,10ms)=70ms last10ms=-84dB sha256=8f9bee1bf434e411af01f383e0cd05821388e106b54d11930f781f54dd31c789
+revenant-hit: aac,44100,2 0.900000  decodeErrors=0 Number_of_samples=38912.000000 Peak_level=-5.809304 RMS_level=-30.215447 Number_of_samples=39690.000000  onset(>-50dB,10ms)=0ms last10ms=-83dB sha256=ce37e89a434e5b95851d864c5f8889aad34f0debfc487bc2d35f3bdfd89e70e6
+undertaker-attack: aac,44100,2 1.300000  decodeErrors=0 Number_of_samples=56320.000000 Peak_level=-9.705373 RMS_level=-29.584797 Number_of_samples=57330.000000  onset(>-50dB,10ms)=30ms last10ms=-88dB sha256=9f8b6d9746cac60d5d8bb0d7884de0fc94ff25854368c6dddb9763a87e2b46bb
+undertaker-hit: aac,44100,2 0.900000  decodeErrors=0 Number_of_samples=38912.000000 Peak_level=-6.028357 RMS_level=-22.075426 Number_of_samples=39690.000000  onset(>-50dB,10ms)=10ms last10ms=-79dB sha256=21b2a6ad692a5285b572e288cc24160311dec741539be4fd1646106c267a8663
+distinct final hashes: 10 of 10
+distinct source hashes: 10 of 10
+101 originals byte-identical
+wrote 22 entries; distinct hashes 22
+22 additions verify OK
+typecheck exit 0
+ℹ tests 73
+ℹ pass 73
+ℹ fail 0
+ℹ skipped 0

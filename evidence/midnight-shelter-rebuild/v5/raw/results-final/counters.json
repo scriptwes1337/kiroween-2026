@@ -1,0 +1,158 @@
+{
+  "name": "counters",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T16:43:05.317Z",
+  "passed": 20,
+  "failed": 0,
+  "items": [
+    {
+      "label": "A: a rival damage packet was in flight when my spell launched",
+      "pass": true,
+      "detail": "{\"from\":\"b\",\"kind\":\"damage\",\"pos\":0.749,\"dmg\":8,\"label\":\"Grinwick: 8 dmg · 2.1s\"}"
+    },
+    {
+      "label": "A: my 6-damage spell and the rival's 8 met in mid-air (CLASH marker shown in the lane)",
+      "pass": true,
+      "detail": "clash id 6"
+    },
+    {
+      "label": "A: the first counter opened its one-time hint with every clock frozen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: the rival spell carries on weakened to 2 (label changes in flight)",
+      "pass": true,
+      "detail": "Grinwick: 2 dmg · 0.2s | Grinwick: 2 dmg · 0.1s | Grinwick: 2 dmg · 0.1s"
+    },
+    {
+      "label": "A: on arrival I lose exactly 2 Spirit, not 8; the rival loses none",
+      "pass": true,
+      "detail": "{\"before\":{\"me\":100,\"foe\":60},\"after\":{\"me\":98,\"foe\":60}}"
+    },
+    {
+      "label": "A: no Spirit changes while any packet is still in flight (impact only on arrival)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: the event strip names the mid-air collision",
+      "pass": true,
+      "detail": "Wayfarer's spell and Grinwick's spell collide in mid-air. Wayfarer's spell carries on with 12."
+    },
+    {
+      "label": "B: my 20-damage spell counters the rival's 8 and carries on as 12",
+      "pass": true,
+      "detail": "12 dmg | 12 dmg | 12 dmg"
+    },
+    {
+      "label": "B: the rival loses exactly 12 Spirit on arrival and I lose none",
+      "pass": true,
+      "detail": "{\"before\":{\"me\":98,\"foe\":60},\"after\":{\"me\":98,\"foe\":48}}"
+    },
+    {
+      "label": "B: the rival packet vanished at the clash and never arrived",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: no Spirit changes while packets are in flight",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: the bot brings the rival to zero Spirit and the final seal opens",
+      "pass": true,
+      "detail": "ended=stopWhen"
+    },
+    {
+      "label": "C: the HUD says the ward is broken and the seal must be cast",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C (premise of the solo limit): no rival packet is in flight once the ward is broken",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "label": "C: the seal visibly travels the lane",
+      "pass": true,
+      "detail": "54 samples, 0.034 -> 0.989"
+    },
+    {
+      "label": "C: the battle is still on while the seal is in flight (no win before arrival)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: the rival launches nothing after its ward breaks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: the seal arrives and the practice is won",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "notReached": [
+    "Final seal countered then recast: not reachable by real input in Story/Practice (see header). Covered only by tests/engine-final.test.ts and, for real play, by a duel."
+  ],
+  "A": {
+    "card": {
+      "slot": 2,
+      "effect": "damage",
+      "text": "dirge",
+      "dmg": 6
+    },
+    "incoming": {
+      "from": "b",
+      "kind": "damage",
+      "pos": 0.749,
+      "dmg": 8,
+      "label": "Grinwick: 8 dmg · 2.1s"
+    },
+    "before": {
+      "me": 100,
+      "foe": 60
+    },
+    "after": {
+      "me": 98,
+      "foe": 60
+    }
+  },
+  "B": {
+    "card": {
+      "slot": 2,
+      "effect": "damage",
+      "text": "Rise, Phantom of the Crypt.",
+      "dmg": 20
+    },
+    "incoming": {
+      "from": "b",
+      "kind": "damage",
+      "pos": 0.64,
+      "dmg": 8,
+      "label": "Grinwick: 8 dmg · 1.8s"
+    },
+    "before": {
+      "me": 98,
+      "foe": 60
+    },
+    "after": {
+      "me": 98,
+      "foe": 48
+    }
+  }
+}

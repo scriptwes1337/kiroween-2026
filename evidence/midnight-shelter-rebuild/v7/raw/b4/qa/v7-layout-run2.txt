@@ -1,0 +1,16 @@
+PASS  T 1366x768: all 14 lesson briefs and tasks are fully visible in their own column, clear of the controls; no scroll
+PASS  B 1280x720: cast labels sit in their reserved row, clear of both figures, two lines, figures stay visible  (32 samples; )
+PASS  B 1280x720: no document or nested scroll in battle  ({"docH":720,"vh":720,"docW":1280,"vw":1280,"nested":[]})
+PASS  B 1366x768: cast labels sit in their reserved row, clear of both figures, two lines, figures stay visible  (32 samples; )
+PASS  B 1366x768: no document or nested scroll in battle  ({"docH":768,"vh":768,"docW":1366,"vw":1366,"nested":[]})
+PASS  B 390x844: cast labels sit in their reserved row, clear of both figures, two lines, figures stay visible  (32 samples; )
+PASS  B 390x844: no horizontal overflow in battle  ({"docH":1112,"vh":844,"docW":390,"vw":390,"nested":[]})
+PASS  B 390x844: every battle touch target is at least 44 px
+PASS  A: all four live battles stand in their empty arenas  (miso:ok | rattle:ok | moth:ok | devil:ok)
+PASS  S 1280x720: title, opening, map, gallery (v7 thumbnails), cinematic, practice and duel menu: no scroll, visible keyboard focus
+PASS  S 1280x720: no page errors
+PASS  S 1366x768: title, opening, map, gallery (v7 thumbnails), cinematic, practice and duel menu: no scroll, visible keyboard focus
+PASS  S 1366x768: no page errors
+PASS  S 390x844: title, opening, map, gallery (v7 thumbnails), cinematic, practice and duel menu: no horizontal overflow, 44 px targets
+PASS  S 390x844: no page errors
+v7-layout: 15 passed, 0 failed

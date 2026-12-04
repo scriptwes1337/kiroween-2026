@@ -1,0 +1,38 @@
+Preserved 37 earlier result file(s) in /Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/results/previous/2026-12-03T22-58-39-626Z
+QA against http://127.0.0.1:4182, 2 scripts, sequential.
+
+=== practice (watchdog 180 s, hard kill 185 s) ===
+PASS  four rivals can be chosen
+PASS  pace presets include 10, 120 and 150  (10,32,60,90,120,150)
+PASS  choosing the Devil sets the pace to 120
+PASS  the pace slider tops out at 150
+PASS  the pace slider bottoms out at 10
+PASS  the setup states no accuracy requirement and that story progress is not affected
+PASS  at 150 WPM the rival launches after about 0.96 s (its 12-character windup at 12.5 characters/s)  (1.01 s)
+PASS  at 120 WPM the rival launches after about 1.20 s  (1.21 s)
+PASS  the battle HUD and stats show no overall countdown and no accuracy requirement  (Accuracy -- Pace 0 WPM (last 1s))
+PASS  at 10 WPM the rival launches after about 14.4 s  (14.47 s)
+PASS  practice is untimed: after 3 idle minutes the battle is still on (only Spirit can end it)  (battle, spirit 34)
+PASS  the Peek control says it is free in practice
+PASS  Peek (Enter) re-shows the word and costs no Spirit in practice  (locked, 90 -> 90 stage=memory-study dialog=null hold=null strip=The word is hidden. Type it from memory. focus=INPUT:null)
+PASS  a practice win is possible below 90% accuracy, and the result shows accuracy as a score only (no "needed N%")  (outcome=won, accuracy=78.8, keys=303, wrong=52)
+PASS  a practice battle can really be lost
+PASS  Retry in practice starts the same practice battle again (no briefing, no cinematic)
+PASS  story progress is unchanged by practice (no chapter completed, no scene seen)  ({"completed":[],"trainingDone":false,"wizardSaved":false,"seenScenes":[],"seenHints":["curse:bones","curse:ink","memory","counter","final"]})
+PASS  no external requests
+PASS  no page errors
+practice: 19 passed, 0 failed
+=== practice: passed (17.4 s)
+
+=== v7-ult-counter (watchdog 240 s, hard kill 245 s) ===
+PASS  counter: a real spell met Curtain Call in the lane and countered it (the event is shown)  (ended=stopWhen last=Grinwick's spell lands on The Wayfarer: -8 Spirit. || Grinwick casts Curtain Call (ultimate, 14 damage) at The Wayfarer. It lands in 2.8 seconds. || The Wayfarer casts Sepulchral Apparition: 20 damage at Grinwick. It lands in 2.8 seconds. || The Wayfarer counters Curtain Call. It does nothing. || The Wayfarer's spell lands on Grinwick: -6 Spirit.)
+PASS  counter: no hit film, no -14 Spirit and no ink curse from it  ({"phase2":true,"armed":false,"released":true,"hits":0,"spiritAtLaunch":92,"after":{"me":92,"foe":0,"soul":70,"cursed":false,"jinx":false,"strip":"The Wayfarer's spell lands on Grinwick: -6 Spirit."},"seen":["Grinwick prepares Custard Pie.","The Wayfarer chooses Whispering Bone (2 stars).","The Wayfarer casts Whispering Bone: 12 damage at Grinwick. It lands in 2.8 seconds.","The Wayfarer chooses Ghoul Nip (1 star).","New: Memory ward.","The word is hidden. Type it from memory.","The Wayfarer's spell lands on Grinwick: -12 Spirit.","The Wayfarer's spell lands on Grinwick: -6 Spirit.","Grinwick powers up: Encore. Read the changes, then press Enter.","The Wayfarer casts Ashen Candle: 12 damage at Grinwick. It lands in 2.8 seconds.","The Wayfarer's spell lands on Grinwick: -12 Spirit.","The Wayfarer chooses Sepulchral Apparition (3 stars).","The Wayfarer's spell lands on Grinwick: -12 Spirit.","Grinwick casts Custard Pie (8 damage) at The Wayfarer. It lands in 2.8 seconds.","Grinwick begins Curtain Call! 14 damage and an ink curse (unless you are already cursed or defending), in about 26 s. Counter it with a spell of 14 or more, or clear it with Soulfire.","Grinwick's spell lands on The Wayfarer: -8 Spirit.","Grinwick casts Curtain Call (ultimate, 14 damage) at The Wayfarer. It lands in 2.8 seconds.","The Wayfarer casts Sepulchral Apparition: 20 damage at Grinwick. It lands in 2.8 seconds.","The Wayfarer counters Curtain Call. It does nothing.","The Wayfarer's spell lands on Grinwick: -6 Spirit."],"chosenDmg":20,"heldDmg":20})
+PASS  counter: no page errors
+v7-ult-counter: 3 passed, 0 failed
+=== v7-ult-counter: passed (50.8 s)
+
+Summary
+passed         practice          19 pass   0 fail  17.4 s
+passed         v7-ult-counter     3 pass   0 fail  50.8 s
+2/2 scripts passed.
+exit 0

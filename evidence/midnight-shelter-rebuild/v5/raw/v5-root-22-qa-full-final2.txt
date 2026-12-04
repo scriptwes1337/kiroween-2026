@@ -1,0 +1,414 @@
+
+> midnight-shelter-kiro@0.1.0 qa
+> node qa/run-all.mjs
+
+Preserved 25 earlier result file(s) in /Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/results/previous/2026-12-03T16-59-52-863Z
+QA against http://127.0.0.1:4182, 24 scripts, sequential.
+
+=== media (watchdog 180 s, hard kill 185 s) ===
+PASS  manifest lists 54 audio, 10 video and 10 poster files  (54/10/10)
+PASS  all 54 audio files decode natively (status 200, duration over 0.2 s)
+PASS  audio is served as audio/mp4  (audio/mp4)
+PASS  music loops and ambience are longer than short cues (sanity of the files)
+PASS  39 voice files all decode  (39)
+PASS  video video/clown-intro.mp4 decodes, plays muted and advances  ({"src":"video/clown-intro.mp4","w":1280,"h":732,"dur":6.583333,"muted":true,"currentTime":0.5123,"frames":15,"audioTracks":null})
+PASS  video video/clown-release.mp4 decodes, plays muted and advances  ({"src":"video/clown-release.mp4","w":1280,"h":732,"dur":5.166667,"muted":true,"currentTime":0.512,"frames":15,"audioTracks":null})
+PASS  video video/devil-intro.mp4 decodes, plays muted and advances  ({"src":"video/devil-intro.mp4","w":1280,"h":732,"dur":6.583333,"muted":true,"currentTime":0.5126,"frames":15,"audioTracks":null})
+PASS  video video/revenant-intro.mp4 decodes, plays muted and advances  ({"src":"video/revenant-intro.mp4","w":1280,"h":732,"dur":6.583333,"muted":true,"currentTime":0.5086,"frames":15,"audioTracks":null})
+PASS  video video/revenant-release.mp4 decodes, plays muted and advances  ({"src":"video/revenant-release.mp4","w":1280,"h":732,"dur":5.166667,"muted":true,"currentTime":0.5125,"frames":15,"audioTracks":null})
+PASS  video video/soul-taken.mp4 decodes, plays muted and advances  ({"src":"video/soul-taken.mp4","w":1280,"h":732,"dur":10.125,"muted":true,"currentTime":0.5147,"frames":15,"audioTracks":null})
+PASS  video video/town-dawn.mp4 decodes, plays muted and advances  ({"src":"video/town-dawn.mp4","w":1280,"h":732,"dur":8,"muted":true,"currentTime":0.5132,"frames":15,"audioTracks":null})
+PASS  video video/town-night.mp4 decodes, plays muted and advances  ({"src":"video/town-night.mp4","w":1280,"h":732,"dur":8,"muted":true,"currentTime":0.5133,"frames":15,"audioTracks":null})
+PASS  video video/undertaker-intro.mp4 decodes, plays muted and advances  ({"src":"video/undertaker-intro.mp4","w":1280,"h":732,"dur":6.583333,"muted":true,"currentTime":0.5124,"frames":15,"audioTracks":null})
+PASS  video video/undertaker-release.mp4 decodes, plays muted and advances  ({"src":"video/undertaker-release.mp4","w":1280,"h":732,"dur":5.166667,"muted":true,"currentTime":0.5132,"frames":15,"audioTracks":null})
+PASS  all 10 videos decode natively
+PASS  the videos are silent files (no audio track)  (,,,,,,,,,)
+PASS  all 10 video posters decode
+PASS  no external requests
+PASS  no page errors
+media: 20 passed, 0 failed
+=== media: passed (8.7 s)
+
+=== wizard (watchdog 180 s, hard kill 185 s) ===
+PASS  a fresh wizard starts in painted mode with the Ember portrait selected (v3 default)  (mode painted, ember checked 1)
+PASS  painted mode hides the custom appearance options
+PASS  the drawn (custom) wizard is chosen explicitly before testing appearance options  (clicked button[data-mode=custom]: Custom is checked and the appearance options are shown)
+PASS  the wizard fits one screen at 1280x720 (no scroll)  ({"dh":720,"vh":720,"dw":1280,"vw":1280})
+PASS  option counts: skin 6, hair style 5, hair colour 6, height 3, build 3, robe 4, staff 3, gear 4, voice 2  ({"skin":6,"hairColor":6,"hairStyle":5,"robe":4,"height":3,"build":3,"staff":3,"gear":4,"voice":2})
+PASS  picking a skin changes the live preview
+PASS  choosing a voice does not change the look
+PASS  Preview voice plays the chosen voice (player-ash-promise)
+PASS  the name stops at 20 characters  (20: <img src=x onerror=1)
+PASS  the preview still shows the chosen look after text edits
+PASS  localStorage holds exactly one key, the versioned profile  (["midnightShelterKiro.profile.v1"])
+PASS  the profile saves the look, voice, name, pronouns and bio locally  ({"name":"<img src=x onerror=1","pronouns":"zed/zir-QA","bio":"Secret bio sentinel 7731 lamp-keeper of nowhere","skin":"ebony","hairStyle":"braids","hairColor":"silver","height":"tall","build":"broad","robe":"forest","staff":"moon","gear":"circlet","voice":"ash","avatarMode":"custom","portrait":"ember"})
+PASS  after Continue and a reload the profile is intact and the wizard is marked saved
+PASS  the wizard reopens with every saved choice selected  (build=broad,gear=circlet,hairColor=silver,hairStyle=braids,height=tall,robe=forest,skin=ebony,staff=moon,voice=ash)
+PASS  name, pronouns and bio are restored
+PASS  the preview after reload matches the one before
+PASS  the HTML-looking name appears as literal text in the HUD, and nothing was injected  ({"t":"<img src=x onerror=1\nSpirit 100/100\nWINDUP · Custard Pie 0/12\nSoulfire 0%\nSoulfi","i":0})
+PASS  no alert or page error from the name
+PASS  every request is a plain GET of an app file with no body  (29 requests, 0 suspicious)
+PASS  no request URL carries the pronouns, the bio or the name
+PASS  solo play opens no WebSocket  ([])
+PASS  no external requests
+PASS  a corrupt saved profile falls back to defaults without a crash  ({"skin":"sand","voice":"ember","name":"Wayfarer"})
+PASS  the create frame is exactly {t, name, look}  ({"t":"create","name":"Wayfarer","look":{"skin":"sand","hairStyle":"short","hairColor":"brown","height":"average","build":"average","robe":"oxblood","staff":"ember","gear":"none","avatarMode":"custom","portrait":"ember"}})
+PASS  look holds only the 10 whitelisted appearance enums (no voice, pronouns, bio, URLs)  ({"skin":"sand","hairStyle":"short","hairColor":"brown","height":"average","build":"average","robe":"oxblood","staff":"ember","gear":"none","avatarMode":"custom","portrait":"ember"})
+PASS  no WebSocket frame contains the pronouns or the bio
+PASS  only same-origin /ws sockets  (ws://127.0.0.1:4182/ws)
+PASS  no external requests (whole run)
+PASS  no page errors (whole run)
+wizard: 29 passed, 0 failed
+=== wizard: passed (5.1 s)
+
+=== cinematic (watchdog 180 s, hard kill 185 s) ===
+PASS  story has 10 scenes  (story-intro,miso-intro,miso-release,rattle-intro,rattle-release,moth-intro,moth-release,devil-intro,victory,defeat)
+PASS  sound is off on first load
+PASS  the gallery lists all 10 scenes
+PASS  with sound off no AudioContext is created  (contexts=0)
+PASS  with sound off no audio file is requested
+PASS  the dialogue text is complete without sound
+PASS  Sound on creates exactly one context wired buses -> master -> limiter  ({"ctx":1,"lim":true,"buses":true})
+PASS  menu music loops on the music bus and ambience loops on the effects bus  ([["effects",true],["music",true]])
+PASS  music bus is at the saved level (35%) when no voice plays  (0.35)
+PASS  story-intro: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)  ({"v":{"playing":true,"muted":true,"loop":true,"w":1280},"d":{"bottom":720,"h":168,"vh":720,"left":0,"right":1280,"vw":1280}})
+PASS  story-intro: line 1 voice "warden-warning" plays and music ducks to 35% of its level  ({"v":true,"d":true,"l":0.12249999999999998})
+PASS  story-intro: Space pauses video (no drift) and cancels voice; Space resumes the video  ({"p":{"videoPaused":true,"drift":0,"voice":"","ducked":"false","tag":1},"r":{"playing":true}})
+PASS  story-intro: Next shows line 2 and replaces the voice with "warden-curse"  ({"line":1,"v":true})
+PASS  story-intro: Esc leaves at once, no video element remains, voice cancelled, music restored  ({"after":{"gallery":true,"videos":0,"voice":"","ducked":"false"},"music":0.35})
+PASS  miso-intro: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)  ({"v":{"playing":true,"muted":true,"loop":true,"w":1280},"d":{"bottom":720,"h":168,"vh":720,"left":0,"right":1280,"vw":1280}})
+PASS  miso-intro: line 1 voice "clown-taunt" plays and music ducks to 35% of its level  ({"v":true,"d":true,"l":0.12249999999999998})
+PASS  miso-intro: Space pauses video (no drift) and cancels voice; Space resumes the video  ({"p":{"videoPaused":true,"drift":0,"voice":"","ducked":"false","tag":1},"r":{"playing":true}})
+PASS  miso-intro: Next shows line 2 and replaces the voice with "clown-memory"  ({"line":1,"v":true})
+PASS  miso-intro: Esc leaves at once, no video element remains, voice cancelled, music restored  ({"after":{"gallery":true,"videos":0,"voice":"","ducked":"false"},"music":0.35})
+PASS  miso-release: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)  ({"v":{"playing":true,"muted":true,"loop":true,"w":1280},"d":{"bottom":720,"h":168,"vh":720,"left":0,"right":1280,"vw":1280}})
+PASS  miso-release: line 1 voice "clown-release" plays and music ducks to 35% of its level  ({"v":true,"d":true,"l":0.12249999999999998})
+PASS  miso-release: Space pauses video (no drift) and cancels voice; Space resumes the video  ({"p":{"videoPaused":true,"drift":0,"voice":"","ducked":"false","tag":1},"r":{"playing":true}})
+PASS  miso-release: Next shows line 2 and replaces the voice with silence  ({"line":1,"v":true})
+PASS  miso-release: Esc leaves at once, no video element remains, voice cancelled, music restored  ({"after":{"gallery":true,"videos":0,"voice":"","ducked":"false"},"music":0.35})
+PASS  rattle-intro: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)  ({"v":{"playing":true,"muted":true,"loop":true,"w":1280},"d":{"bottom":720,"h":168,"vh":720,"left":0,"right":1280,"vw":1280}})
+PASS  rattle-intro: line 1 voice "undertaker-taunt" plays and music ducks to 35% of its level  ({"v":true,"d":true,"l":0.12249999999999998})
+PASS  rattle-intro: Space pauses video (no drift) and cancels voice; Space resumes the video  ({"p":{"videoPaused":true,"drift":0,"voice":"","ducked":"false","tag":1},"r":{"playing":true}})
+PASS  rattle-intro: Next shows line 2 and replaces the voice with "undertaker-memory"  ({"line":1,"v":true})
+PASS  rattle-intro: Esc leaves at once, no video element remains, voice cancelled, music restored  ({"after":{"gallery":true,"videos":0,"voice":"","ducked":"false"},"music":0.35})
+PASS  rattle-release: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)  ({"v":{"playing":true,"muted":true,"loop":true,"w":1280},"d":{"bottom":720,"h":168,"vh":720,"left":0,"right":1280,"vw":1280}})
+PASS  rattle-release: line 1 voice "undertaker-release" plays and music ducks to 35% of its level  ({"v":true,"d":true,"l":0.12249999999999998})
+PASS  rattle-release: Space pauses video (no drift) and cancels voice; Space resumes the video  ({"p":{"videoPaused":true,"drift":0,"voice":"","ducked":"false","tag":1},"r":{"playing":true}})
+PASS  rattle-release: Next shows line 2 and replaces the voice with silence  ({"line":1,"v":true})
+PASS  rattle-release: Esc leaves at once, no video element remains, voice cancelled, music restored  ({"after":{"gallery":true,"videos":0,"voice":"","ducked":"false"},"music":0.35})
+PASS  moth-intro: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)  ({"v":{"playing":true,"muted":true,"loop":true,"w":1280},"d":{"bottom":720,"h":168,"vh":720,"left":0,"right":1280,"vw":1280}})
+PASS  moth-intro: line 1 voice "revenant-taunt" plays and music ducks to 35% of its level  ({"v":true,"d":true,"l":0.12249999999999998})
+PASS  moth-intro: Space pauses video (no drift) and cancels voice; Space resumes the video  ({"p":{"videoPaused":true,"drift":0,"voice":"","ducked":"false","tag":1},"r":{"playing":true}})
+PASS  moth-intro: Next shows line 2 and replaces the voice with "revenant-memory"  ({"line":1,"v":true})
+PASS  moth-intro: Esc leaves at once, no video element remains, voice cancelled, music restored  ({"after":{"gallery":true,"videos":0,"voice":"","ducked":"false"},"music":0.35})
+PASS  moth-release: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)  ({"v":{"playing":true,"muted":true,"loop":true,"w":1280},"d":{"bottom":720,"h":168,"vh":720,"left":0,"right":1280,"vw":1280}})
+PASS  moth-release: line 1 voice "revenant-release" plays and music ducks to 35% of its level  ({"v":true,"d":true,"l":0.12249999999999998})
+PASS  moth-release: Space pauses video (no drift) and cancels voice; Space resumes the video  ({"p":{"videoPaused":true,"drift":0,"voice":"","ducked":"false","tag":1},"r":{"playing":true}})
+PASS  moth-release: Next shows line 2 and replaces the voice with silence  ({"line":1,"v":true})
+PASS  moth-release: Esc leaves at once, no video element remains, voice cancelled, music restored  ({"after":{"gallery":true,"videos":0,"voice":"","ducked":"false"},"music":0.35})
+PASS  devil-intro: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)  ({"v":{"playing":true,"muted":true,"loop":true,"w":1280},"d":{"bottom":720,"h":168,"vh":720,"left":0,"right":1280,"vw":1280}})
+PASS  devil-intro: line 1 voice "devil-taunt" plays and music ducks to 35% of its level  ({"v":true,"d":true,"l":0.12249999999999998})
+PASS  devil-intro: Space pauses video (no drift) and cancels voice; Space resumes the video  ({"p":{"videoPaused":true,"drift":0,"voice":"","ducked":"false","tag":1},"r":{"playing":true}})
+PASS  devil-intro: Next shows line 2 and replaces the voice with silence  ({"line":1,"v":true})
+PASS  devil-intro: Esc leaves at once, no video element remains, voice cancelled, music restored  ({"after":{"gallery":true,"videos":0,"voice":"","ducked":"false"},"music":0.35})
+PASS  victory: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)  ({"v":{"playing":true,"muted":true,"loop":true,"w":1280},"d":{"bottom":720,"h":168,"vh":720,"left":0,"right":1280,"vw":1280}})
+PASS  victory: line 1 voice "devil-break" plays and music ducks to 35% of its level  ({"v":true,"d":true,"l":0.12249999999999998})
+PASS  victory: Space pauses video (no drift) and cancels voice; Space resumes the video  ({"p":{"videoPaused":true,"drift":0,"voice":"","ducked":"false","tag":1},"r":{"playing":true}})
+PASS  victory: Next shows line 2 and replaces the voice with silence  ({"line":1,"v":true})
+PASS  victory: Esc leaves at once, no video element remains, voice cancelled, music restored  ({"after":{"gallery":true,"videos":0,"voice":"","ducked":"false"},"music":0.35})
+PASS  defeat: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)  ({"v":{"playing":true,"muted":true,"loop":true,"w":1280},"d":{"bottom":720,"h":168,"vh":720,"left":0,"right":1280,"vw":1280}})
+PASS  defeat: line 1 voice "player-ember-death" plays and music ducks to 35% of its level  ({"v":true,"d":true,"l":0.12249999999999998})
+PASS  defeat: Space pauses video (no drift) and cancels voice; Space resumes the video  ({"p":{"videoPaused":true,"drift":0,"voice":"","ducked":"false","tag":1},"r":{"playing":true}})
+PASS  defeat: Next shows line 2 and replaces the voice with "devil-soul"  ({"line":1,"v":true})
+PASS  defeat: Esc leaves at once, no video element remains, voice cancelled, music restored  ({"after":{"gallery":true,"videos":0,"voice":"","ducked":"false"},"music":0.35})
+PASS  all 10 scene videos were exercised through the app
+PASS  rapid Enter on the last line ends the scene and does not also leave the Gallery  (gallery)
+OBSERVATION  two Enter presses 50 ms apart inside a scene moved from line 0 to line 1
+PASS  two rapid Enter presses inside a scene never leave the scene early (3-line prologue)  (line 1)
+PASS  a voice line that finishes by itself releases the duck and the music returns to its level
+PASS  Mute: the warden voice is cancelled, master gain is 0  (voice= master=0)
+PASS  Mute: the cancelled voice source was stopped
+PASS  Unmute restores the master gain (70%)  (0.7)
+PASS  Master slider to 0: master gain 0 while music, effects and voice buses keep their own levels  ({"m":0,"mu":0.35,"e":0.65,"v":0.75})
+PASS  Master slider to 100: master gain 1  (1)
+PASS  Voice slider to 0 silences only the voice bus  ({"v":0,"m":1})
+PASS  Sound off: voice cancelled, music and ambience stopped, context closed  ({"at":{"screen":"cinematic","sound":"off","music":"","voice":"","ducked":"false","motion":"full"},"closed":1})
+PASS  no page errors during audio lifecycle
+PASS  no external requests
+PASS  reduced motion: poster still only, no video element, text complete  ({"videos":0,"still":true,"motion":"reduce","text":107})
+PASS  reduced motion: Space still toggles the paused state
+PASS  a video that fails to load falls back to the poster with the subtitle intact  ({"videos":0,"still":true,"note":true,"text":29})
+cinematic: 75 passed, 0 failed
+=== cinematic: passed (34.1 s)
+
+=== first-use (watchdog 180 s, hard kill 185 s) ===
+PASS  title shows "Begin the story" focused
+PASS  held Enter from the title reaches the wizard and stops there  (wizard)
+PASS  Back: wizard -> title  (title)
+PASS  Back: still on the app origin  (http://127.0.0.1:4182/)
+PASS  a click straight after a keyboard transition works
+PASS  held Enter advances one prologue line, not all three  (0 -> 1)
+PASS  Back: cinematic goes to the previous line  (line 0)
+PASS  prologue leads to the Training Hall (not straight to a battle)
+PASS  training screen has no scroll at 1280x720  ({"docH":720,"vh":720,"docW":1280,"vw":1280,"nested":[]})
+PASS  Back: training opens the pause dialog and stays in the lesson  (pause training)
+PASS  Resume returns to the same lesson  (cast)
+PASS  lesson 1 completes by casting a real spell  (25 keys)
+PASS  Enter continues to lesson 2
+PASS  skip training goes to the chapter 1 intro cinematic
+PASS  briefing shows at most three lines and a Begin button
+PASS  Back: briefing -> chapter map  (map)
+PASS  the map reopens the chapter 1 briefing without replaying the intro
+PASS  battle starts at the card choice  (choose)
+PASS  Back: battle opens the pause dialog (still in the battle)  (pause battle)
+PASS  the battle clocks are stopped while paused by Back  (|WINDUP · Custard Pie 2/12 vs |WINDUP · Custard Pie 2/12)
+PASS  Leave battle asks for confirmation
+PASS  Back: the quit confirmation stays open (no leave, no result)  (quit quit)
+PASS  Stay and fight returns to the same battle, nothing recorded  (battle dialog=null)
+PASS  no external requests
+PASS  no page errors
+first-use: 25 passed, 0 failed
+=== first-use: passed (17.4 s)
+
+=== tutorial (watchdog 180 s, hard kill 185 s) ===
+PASS  step 1 is "cast" with one sentence and a Skip step control  (Lesson 1 of 5 · Cast a spell. Press 1, 2 or 3 to choose a card, then type its text exactly)
+PASS  step 1: one highlighted target (hand)
+PASS  step 1 (cast) completes through real play  (40 keys, ended=stopWhen)
+PASS  step 1: a held Enter moves to exactly the next step  (typo)
+PASS  step 2 is "typo" with one sentence and a Skip step control  (Lesson 2 of 5 · Typos hurt. Press a wrong key on purpose, then Backspace and finish. A typ)
+PASS  step 2: one highlighted target (typing)
+PASS  step 2 (typo) completes through real play  (26 keys, ended=stopWhen)
+PASS  lesson 2: the typo cost Spirit and training did not end  (100 -> 98)
+PASS  step 2: clicking Continue moves to the next step at once
+PASS  step 3 is "heal" with one sentence and a Skip step control  (Lesson 3 of 5 · Attack or heal. Choose the card marked Ward and finish it. A ward heals on)
+PASS  step 3: one highlighted target (ward)
+PASS  step 3 (heal) completes through real play  (13 keys, ended=stopWhen)
+PASS  lesson 3: the ward healed (Spirit went up from 60)  (spirit 68)
+PASS  step 3: a held Enter moves to exactly the next step  (curse)
+PASS  step 4 is "curse" with one sentence and a Skip step control  (Lesson 4 of 5 · Break a curse. A curse is coming. Type the cleansing word before its timer)
+PASS  step 4: one highlighted target (curse)
+PASS  step 4 (curse) completes through real play  (17 keys, ended=stopWhen)
+PASS  lesson 4: breaking the curse is confirmed in the strip  (Wayfarer breaks the ink curse.)
+PASS  step 4: clicking Continue moves to the next step at once
+PASS  step 5 is "memory" with one sentence and a Skip step control  (Lesson 5 of 5 · Memory ward (part 1 of 2). Press Enter, memorise the word while it shows, )
+PASS  step 5: one highlighted target (memory)
+PASS  step 5 (memory) completes through real play  (7 keys, ended=stopWhen)
+PASS  step 5: a held Enter moves to exactly the next step  (ultimate)
+PASS  step 6 is "ultimate" with one sentence and a Skip step control  (Lesson 5 of 5 · Soulfire (part 2 of 2). Your Soulfire is full. Press Shift+Enter or tap So)
+PASS  step 6: one highlighted target (ultimate)
+PASS  step 6 (ultimate) completes through real play  (0 keys, ended=stopWhen)
+PASS  the last step offers "Finish training"
+PASS  after a held Enter the chapter 1 intro is on line 1 of 3 (the key did not run on)
+PASS  Enter pressed 100 ms after a keyboard transition is ignored (still on the briefing)  (briefing)
+PASS  Enter after the 400 ms window starts the battle  (battle)
+PASS  the profile records training as done and seen scenes, and nothing typed  ({"completed":[],"trainingDone":true,"wizardSaved":true,"seenScenes":["story-intro","miso-intro"],"seenHints":[]})
+PASS  no spell text (what the player typed) is anywhere in localStorage  (528 chars checked against 30 spell texts)
+PASS  Skip step moves through every step without playing it  (cast>typo>heal>curse>memory>ultimate)
+PASS  the last step has no Skip step, only Skip training / Finish
+PASS  Esc in training opens "Training paused" and says nothing can be lost
+PASS  Skip training goes to the chapter 1 intro
+PASS  no external requests
+PASS  no page errors
+tutorial: 38 passed, 0 failed
+=== tutorial: passed (40.4 s)
+
+=== battle-cards (watchdog 180 s, hard kill 185 s) ===
+PASS  three cards are drawn  (Hallowed Lantern Ward! | dirge | Cursed Candle, Burn Black!)
+PASS  a card shows name, stars, exact text, length, damage and risk  (SPIRIT FULL / 1 / Hallowed Ward / ★★★☆☆ 3/5 / Hallowed Lantern Ward! / Damage / 12 / . / Heal / 8 / . / 22 letters, 3 words · Risk medium · typo −1 / Ward: Spirit is full, so the heal would be wasted.)
+PASS  the ward card says Spirit is full at 100 Spirit (tactical label)
+PASS  tapping a card chooses it (SELECTED label, incantation shown)
+PASS  typos show in red and cost Spirit  (100 -> 94)
+PASS  a correct letter typed on top of pending wrong ones is not accepted as progress  (typed="" wrong=7)
+PASS  Backspace repairs the wrong characters without refunding Spirit  (93 -> 93)
+PASS  a packet visibly travels along the lane  (52 samples)
+PASS  the rival loses no Spirit while the packet is in flight
+PASS  the rival loses Spirit on arrival  (60 -> 54)
+PASS  the next hand is drawn without repeating cards
+PASS  when hurt, the ward card states a concrete heal (not "full")
+PASS  no healing before the ward is finished  (85 -> 85)
+PASS  Spirit rises once on completion and never above 100  (85 -> 93)
+PASS  no page errors
+PASS  no external requests
+battle-cards: 16 passed, 0 failed
+=== battle-cards: passed (8.6 s)
+
+=== feedback (watchdog 180 s, hard kill 185 s) ===
+PASS  P: a spell is chosen and its text is shown  (omen)
+PASS  P: before the typo neither portrait shows panic (wizard stage/HUD data-panic=false, boss image has no -stress)  (false/false /assets/revenant.webp)
+PASS  P: right after the typo the wizard shows the panic portrait (stage and HUD data-panic=true)  (true/true)
+PASS  P: a player typo does not put the boss in panic
+PASS  P: Black Veil typo costs 2 Spirit (REQ-BAT-02)  (100 -> 98)
+PASS  P: the Rival casting meter jumps by 0.4 words at the typo (read with no time passing, so the baseline slope adds 0)  (+0.400 words of 3.6)
+PASS  P: a wrong key shows a cue in the typing strip and red pending text  (cue="FIX THE WORD: Backspace" wrong="#")
+PASS  C: event strip: computed font-size >= 14px  (min 22px over 1 elements)
+PASS  C: event strip: contrast >= 4.5:1 (computed colour with opacity composited, worst case over gradient samples)  (min 9.1:1 over 1 measured)
+PASS  C: card name and text: computed font-size >= 14px  (min 14px over 31 elements)
+PASS  C: card name and text: contrast >= 4.5:1 (computed colour with opacity composited, worst case over gradient samples)  (min 7.71:1 over 31 measured)
+INFO  disabled Soulfire button: DISABLED control text "Soulfire" 14px 9.1:1 (rgb(191, 179, 154) on rgb(19,17,13)); WCAG 1.4.3 exempts inactive components, so this is information, not a verdict. REQ-FDB-08 wording has no such exception: the spec owner should decide.
+INFO  disabled Soulfire button: DISABLED control text "Shift+Enter" 14px 9.1:1 (rgb(191, 179, 154) on rgb(19,17,13)); WCAG 1.4.3 exempts inactive components, so this is information, not a verdict. REQ-FDB-08 wording has no such exception: the spec owner should decide.
+PASS  C: the Soulfire button measured is the disabled one  (true)
+PASS  C: HUD labels (names, meters): computed font-size >= 14px  (min 14px over 8 elements)
+PASS  C: HUD labels (names, meters): contrast >= 4.5:1 (computed colour with opacity composited, worst case over gradient samples)  (min 9.1:1 over 8 measured)
+PASS  P: panic is still shown at 0.9 s of engine time  (true/true)
+PASS  P: panic is gone at 1.1 s (stage and HUD)  (false/false)
+PASS  P: baseline slope of the rival meter is positive when no typo happens (rival at 10 WPM)  (0.169 words/s)
+C: typing text measurements [["span._typed_16utu_5","Ne",26,6.76],["span._wrong_16utu_6","#",26,8.07],["span._next_16utu_7","c",26,12.12],["span._rest_16utu_9","romantic Transubstantiation: Rise!",26,9.18],["span._good_1abbq_10","Ne",22,12.33],["span._bad_1abbq_11","#",22,5.93],["span._caret_1abbq_12","▍",22,9.63]]
+PASS  C: typing text (spell and echo, including the red wrong text): computed font-size >= 22px  (min 22px over 7 elements)
+PASS  C: typing text (spell and echo, including the red wrong text): contrast >= 4.5:1 (computed colour with opacity composited, worst case over gradient samples)  (min 5.93:1 over 7 measured)
+PASS  P: Backspace removes the red pending text  (wrong="")
+PASS  P: Backspace does not refund Spirit  (98 -> 98)
+PASS  P: Backspace does not recover accuracy (history is not erased)  ("Accuracy 66.6% Pace 15 WPM (last 2s)" -> "Accuracy 66.6% Pace 15 WPM (last 2s)")
+PASS  P: panic at 0.95 s is still on (exact one-second window)  (true)
+PASS  P: panic at 1.05 s is off  (false)
+PASS  C: event strip (after a typo): computed font-size >= 14px  (min 22px over 1 elements)
+PASS  C: event strip (after a typo): contrast >= 4.5:1 (computed colour with opacity composited, worst case over gradient samples)  (min 9.1:1 over 1 measured)
+PASS  C: sweep: no visible text in the battle below 14 px  (66 distinct text elements)
+PASS  C: sweep: no visible enabled text in the battle below 4.5:1 contrast (opacity composited, worst case over gradient samples)  (none below, 64 measured, 0 unverified (image backgrounds, listed in the result file))
+C: all measured text [["span._name_34gvx_5","Wayfarer",18,14.65],["span._text_1ng8f_10","Spirit 100/100",14,15.38],["span._text_1ng8f_10","WINDUP · Veil Lash 0/18",14,15.38],["span._text_1ng8f_10","Soulfire 0%",14,15.38],["span._ultText_34gvx_19","Soulfire",14,9.1],["small.","Shift+Enter",14,9.1],["span._name_34gvx_5","The Black Veil",18,14.65],["span._pace_34gvx_20","· Phase 1/2",14,9.1],["span._pace_34gvx_20","· 10 WPM",14,9.1],["span._text_1ng8f_10","Spirit 130/130",14,15.38],["span._chip_amr3d_10","YOU",14,15.38],["p._route_amr3d_15","Choose a spell: press 1, 2 or 3 · target",18,9.63],["span._end_fkz4s_5","YOU",14,15.92],["span._end_fkz4s_5","FOE",14,15.92],["span._chip_amr3d_10","TARGET: The Black Veil",14,14.11],["p.sr-only","Choose a spell: press 1, 2 or 3, or tap ",18,15.38],["kbd._key_1nxzg_34","1",16,9.18],["span._name_1nxzg_36","Necromantic Rise",20,12.43],["span.mono","★★★★ 4 /5",14,7.78],["span.","☆",14,7.71],["span._text_1nxzg_40","Necromantic Transubstantiation: Rise!",18,12.12],["span.","32",18,12.99],["span.sr-only","Damage",18,12.99],["span.sr-only",".",18,12.99],["span._facts_1nxzg_50","37 letters , 3 words · Risk long · typo ",14,7.71],["span._ribbon_1nxzg_25","SPIRIT FULL",14,13.75],["kbd._key_1nxzg_34","2",16,9.18],["span._name_1nxzg_36","Sanctum Light",20,12.43],["span.mono","★★★ 3 /5",14,7.78],["span.","☆☆",14,7.71],["span._text_1nxzg_40","Sanctum of Quiet Light.",18,12.12],["span.","12",18,12.99],["span.","8",18,13.13],["span.sr-only","Heal",18,13.13],["span.sr-only",".",18,13.13],["span._facts_1nxzg_50","23 letters , 4 words · Risk medium · typ",14,7.71],["kbd._key_1nxzg_34","3",16,9.18],["span._name_1nxzg_36","Omen Flash",20,12.43],["span.mono","★ 1 /5",14,7.78],["span.","☆☆☆☆",14,7.71],["span._text_1nxzg_40","omen",18,12.12],["span.","6",18,12.99],["span._facts_1nxzg_50","4 letters , 1 word · Risk short · typo −",14,7.71],["p._event_1abbq_2","Wayfarer against The Black Veil. Choose ",22,9.1],["span._idle_1abbq_13","Press 1, 2 or 3 to choose a spell.",22,9.55],["p._stats_1abbq_15","Accuracy -- Pace 0 WPM (last 0 s)",14,9.1],["span.","1 2 3 choose a spell · Shift+Enter Soulf",18,9.1],["span._text_1ng8f_10","Spirit 98/100",14,15.38],["span._delta_1ng8f_14","− 2",18,8.66],["span._text_1ng8f_10","WINDUP · Veil Lash 2/18",14,15.38],["p._route_amr3d_15","Necromantic Rise TARGET: The Black Veil",18,9.63],["span.","→",18,9.63],["span._selected_1r8de_11","SELECTED",14,9.18],["span._name_1r8de_12","Necromantic Rise",24,15.38],["span._facts_1r8de_13","37 letters, 3 words · hits on arrival",14,9.55],["span._typed_16utu_5","Ne",26,6.76],["span._wrong_16utu_6","#",26,8.07],["span._next_16utu_7","c",26,12.12],["span._rest_16utu_9","romantic Transubstantiation: Rise!",26,9.18],["p._event_1abbq_2","Wrong key \"#\". Backspace to fix it.",22,9.1],["span._good_1abbq_10","Ne",22,12.33],["span._bad_1abbq_11","#",22,5.93],["span._caret_1abbq_12","▍",22,9.63],["span._cue_1abbq_16","FIX THE WORD: Backspace",14,5.93],["p._stats_1abbq_15","Accuracy 66.6% Pace 0 WPM (last 1 s)",14,9.1],["span.","Type the spell · Space links words · Bac",18,9.1]]
+PASS  C: no page errors
+PASS  P: Esc opens the Paused dialog  (pause)
+PASS  R: an incoming rival packet appeared  ( Grinwick: 8 dmg · 2.8s)
+R: first incoming packet label: " Grinwick: 8 dmg · 2.8s" (damage)
+R: first incoming damage packet label: " Grinwick: 8 dmg · 2.8s"
+PASS  R: incoming label shows source, damage and an arrival countdown (REQ-FDB-02): "<source>: N dmg · N.Ns" (v3: the arrow is an SVG chevron, so no ◀ glyph)  (" Grinwick: 8 dmg · 2.8s")
+PASS  R: arrival on the player: strip names sender, target and "-N Spirit"  ("Grinwick's spell lands on Wayfarer: -8 Spirit.")
+PASS  R: arrival on the player: Spirit meter drops by the N in the strip  (strip -8, meter 100->92)
+PASS  R: the hit wizard shows the panic portrait on arrival  (true/true)
+PASS  P: while paused the panic portrait stays frozen on after 2 s of clock  (true -> true)
+PASS  P: while paused the Rival casting meter does not move  (1.6998336 -> 1.6998336)
+PASS  P: while paused Spirit does not change  (94 -> 94)
+PASS  P: Escape in the Paused dialog resumes the battle  (null/playing)
+PASS  P: after resume panic is still on (only about 0.2 s have run since the typo)  (true)
+PASS  P: after resume panic ends once its remaining time has run  (false)
+PASS  P: after resume the rival meter moves again  (1.718 -> 1.868)
+PASS  P: failed word (typo in a cast): the typing area shows a cue within 100 ms (REQ-FDB-06)  (cue="FIX THE WORD: Backspace")
+PASS  P: failed word: the typing text shakes (a CSS animation is running on [data-echo]) and lasts <= 400 ms  ({"name":"_shake_1abbq_9","duration":"0.4s","translate":"0px","transform":"none","fontSize":22,"text":"om#▍","visible":true,"anims":[{"name":"_shake_1abbq_9","current":0,"duration":400,"state":"running"}]})
+PASS  P: failed word: the typing field gets the red edge (data-error and a red outline)  ({"error":"true","outlineStyle":"solid","outlineWidth":3,"outlineColor":"rgb(168, 58, 44)","red":true,"translate":"none","animation":"none"})
+PASS  P: failed word: the cue says FIX THE WORD and names Backspace (ordinary word typos are repaired, not restarted)  (cue="FIX THE WORD: Backspace" spirit 94->92)
+PASS  P: failed word: the word typed so far is retained for repair (typed text unchanged, the wrong key is pending text), nothing was reset  (before typed="om" wrong=""; after typed="om" wrong="#")
+PASS  P: failed word: the cue does NOT say START AGAIN (that title is reserved for bones and storm restarts)  (cue="FIX THE WORD: Backspace")
+PASS  P: the spell was typed to the end with real keys  (choose)
+PASS  P: launch text names the caster, the damage, the target and "lands in 2.8 seconds"  ("Wayfarer casts Omen Flash: 6 damage at The Black Veil. It lands in 2.8 seconds.")
+PASS  P: launch text damage matches the card  (strip 6 vs card 6)
+PASS  P: my packet is in the lane after launch  ([{"kind":"damage","from":"a","pos":"0.006","text":" 6 dmg"}])
+PASS  R: the hit wizard panic ends about 1.1 s after the hit
+PASS  R: no page errors
+PASS  P: pause mid-flight: lane packet positions (data-pos) are frozen over 2 s of clock  (0.166 -> 0.166)
+PASS  P: pause mid-flight: the rival meter and rival Spirit are frozen  (2.3664996 -> 2.3664996)
+PASS  P: resume restores flight: the packet moves again  (0.166 -> 0.200)
+PASS  M: hint dialog text is player-facing prose (no raw id)  (Bone curse Press J, K, L in the order shown; a wrong key sends you back to the first one. TIME IS FROZEN AND TYPING IS PAUSED WHILE YOU READ. NOTHING YOU PRESS )
+PASS  M: event strip while the hint is open has no raw id (no "curse:", "memory.", lowercase id after "New:")  ("New: Bone curse.")
+PASS  B: hint dialog text is player-facing prose (no raw id)  (Bone curse Press J, K, L in the order shown; a wrong key sends you back to the first one. TIME IS FROZEN AND TYPING IS PAUSED WHILE YOU READ. NOTHING YOU PRESS )
+PASS  B: event strip while the hint is open has no raw id (no "curse:", "memory.", lowercase id after "New:")  ("New: Bone curse.")
+PASS  S: hint dialog text is player-facing prose (no raw id)  (Storm curse Press the arrow keys in the order shown; a wrong key starts again. TIME IS FROZEN AND TYPING IS PAUSED WHILE YOU READ. NOTHING YOU PRESS HERE COUNTS)
+PASS  S: event strip while the hint is open has no raw id (no "curse:", "memory.", lowercase id after "New:")  ("New: Storm curse.")
+PASS  M: event strip after the hint closes has no raw id  ("New: Bone curse." dialog=null)
+PASS  B: event strip after the hint closes has no raw id  ("New: Bone curse." dialog=null)
+PASS  S: event strip after the hint closes has no raw id  ("New: Storm curse." dialog=null)
+PASS  P: the rival Spirit meter does not change while my packet is in flight  (53 samples at foe 130)
+PASS  P: the rival loses Spirit when the packet arrives  (130 -> 124)
+PASS  P: arrival text names sender, target and the Spirit lost ("-N Spirit")  ("Wayfarer's spell lands on The Black Veil: -6 Spirit.")
+PASS  P: arrival text N equals the actual rival meter drop  (strip -6 vs meter 130->124)
+PASS  P: bot panic: the boss portrait switches to the stress image on impact (stage and HUD)  (/assets/revenant-stress.webp / /assets/revenant-stress.webp)
+PASS  M: an ordered bones curse is active with its key order shown  (j,j,k,k,j,l)
+PASS  M: motion mode matches the context  (reduce)
+PASS  M: a correct first key moves the index to 1  (index 1)
+PASS  B: an ordered bones curse is active with its key order shown  (j,j,k,k,j,l)
+PASS  B: motion mode matches the context  (full)
+PASS  M: a wrong key returns the index to the first key  (index 0)
+PASS  M: a wrong key costs 1 Spirit in a defence  (88->87)
+PASS  M: the BIG warning "START AGAIN" is visible  ({"name":"none","duration":"0s","translate":"none","transform":"none","fontSize":24,"text":"START AGAIN","visible":true,"anims":[]})
+PASS  M: the START AGAIN warning is >= 22 px computed  (24px)
+PASS  M: the typing strip cue also says START AGAIN  (cue="START AGAIN" 14px)
+PASS  M: the typing field has the red edge (data-error=true, solid red outline >= 2 px)  ({"error":"true","outlineStyle":"solid","outlineWidth":3,"outlineColor":"rgb(168, 58, 44)","red":true,"translate":"none","animation":"none"})
+PASS  M: the pending wrong-input panic portrait swaps (data-panic=true)  (true/true)
+PASS  M: reduced motion: no shake animation on the typing text (animationName none, no running animation)  ({"name":"none","duration":"0s","translate":"none","transform":"none","fontSize":22,"text":"0 of 6 keys▍","visible":true,"anims":[]})
+PASS  M: reduced motion: no animation on START AGAIN  ({"name":"none","duration":"0s","translate":"none","transform":"none","fontSize":24,"text":"START AGAIN","visible":true,"anims":[]})
+PASS  M: reduced motion: no translate/transform on the typing text, badge, or field  (echo none/none, again none/none, field none)
+PASS  M: reduced motion: the field animation is none  (none)
+PASS  B: a correct first key moves the index to 1  (index 1)
+PASS  B: a wrong key returns the index to the first key  (index 0)
+PASS  B: a wrong key costs 1 Spirit in a defence  (88->87)
+PASS  B: the BIG warning "START AGAIN" is visible  ({"name":"_shake_1jm4f_29","duration":"0.4s","translate":"0px","transform":"none","fontSize":24,"text":"START AGAIN","visible":true,"anims":[{"name":"_shake_1jm4f_29","current":0,"duration":400,"state":"running"}]})
+PASS  B: the START AGAIN warning is >= 22 px computed  (24px)
+PASS  B: the typing strip cue also says START AGAIN  (cue="START AGAIN" 14px)
+PASS  B: the typing field has the red edge (data-error=true, solid red outline >= 2 px)  ({"error":"true","outlineStyle":"solid","outlineWidth":3,"outlineColor":"rgb(168, 58, 44)","red":true,"translate":"none","animation":"none"})
+PASS  B: the pending wrong-input panic portrait swaps (data-panic=true)  (true/true)
+PASS  B: the typing text has a shake animation within ~100 ms (computed animationName)  (animationName=_shake_1abbq_9 anims=[{"name":"_shake_1abbq_9","current":0,"duration":400,"state":"running"}])
+PASS  B: the shake lasts <= 400 ms (computed animationDuration)  (0.4s)
+PASS  B: the START AGAIN badge shakes too and also lasts <= 400 ms  (_shake_1jm4f_29 0.4s)
+PASS  S: an ordered storm curse is active with its key order shown  (ArrowLeft,ArrowRight,ArrowRight,ArrowLeft,ArrowRight)
+PASS  S: motion mode matches the context  (full)
+PASS  S: a correct first key moves the index to 1  (index 1)
+PASS  S: a wrong key returns the index to the first key  (index 0)
+PASS  S: a wrong key costs 1 Spirit in a defence  (88->87)
+PASS  S: the BIG warning "START AGAIN" is visible  ({"name":"_shake_1jm4f_29","duration":"0.4s","translate":"0px","transform":"none","fontSize":24,"text":"START AGAIN","visible":true,"anims":[{"name":"_shake_1jm4f_29","current":0,"duration":400,"state":"running"}]})
+PASS  S: the START AGAIN warning is >= 22 px computed  (24px)
+PASS  S: the typing strip cue also says START AGAIN  (cue="START AGAIN" 14px)
+PASS  S: the typing field has the red edge (data-error=true, solid red outline >= 2 px)  ({"error":"true","outlineStyle":"solid","outlineWidth":3,"outlineColor":"rgb(168, 58, 44)","red":true,"translate":"none","animation":"none"})
+PASS  S: the pending wrong-input panic portrait swaps (data-panic=true)  (true/true)
+PASS  S: the typing text has a shake animation within ~100 ms (computed animationName)  (animationName=_shake_1abbq_9 anims=[{"name":"_shake_1abbq_9","current":0,"duration":400,"state":"running"}])
+PASS  S: the shake lasts <= 400 ms (computed animationDuration)  (0.4s)
+PASS  S: the START AGAIN badge shakes too and also lasts <= 400 ms  (_shake_1jm4f_29 0.4s)
+PASS  P: bot panic still on at ~0.9 s after impact  (/assets/revenant-stress.webp)
+PASS  P: bot panic is off at ~1.1 s after impact  (/assets/revenant.webp / /assets/revenant.webp)
+PASS  P: no page errors
+PASS  M: reduced motion: a second wrong key still shows START AGAIN and the static outline  ({"name":"none","duration":"0s","translate":"none","transform":"none","fontSize":24,"text":"START AGAIN","visible":true,"anims":[]})
+PASS  M: no page errors
+PASS  B: a SECOND wrong key restarts the shake (new animation starts again near 0 ms, not continuing)  (first at 0 ms; before the 2nd key the running one was at 266.7359999987111; after the 2nd key currentTime=16.7459999957571 ms)
+PASS  B: the second wrong key re-shows START AGAIN as a new restart (index back to 0)  (index 0 START AGAIN)
+PASS  B: the START AGAIN badge animation also restarted (currentTime < 100 ms)  (16.7459999957571 ms)
+PASS  B: no page errors
+PASS  S: a SECOND wrong key restarts the shake (new animation starts again near 0 ms, not continuing)  (first at 0 ms; before the 2nd key the running one was at 233.41899999285863; after the 2nd key currentTime=0 ms)
+PASS  S: the second wrong key re-shows START AGAIN as a new restart (index back to 0)  (index 0 START AGAIN)
+PASS  S: the START AGAIN badge animation also restarted (currentTime < 100 ms)  (0 ms)
+PASS  S: no page errors
+U: ultimate charged after 82 real key presses, 0 wrong, hints 2
+PASS  U: Shift+Enter shows the cut-in (data-region=cutin visible) at once  ({"shown":true,"title":"SOULFIRE CONVERGENCE","titleSize":56,"sub":"Soulfire clears every incoming spell and curse, then sends a 25-damage wave that can still be countered.","subSize":24,"portrait":false,"portraitBox":null,"overlapsTyping":false,"size":56})
+PASS  U: cut-in title is SOULFIRE CONVERGENCE at >= 18 px  (SOULFIRE CONVERGENCE 56px)
+PASS  U: cut-in effect text is >= 14 px  (24px)
+PASS  U: cut-in effect text is ONE sentence (REQ-FDB-07)  (1 sentences: "Soulfire clears every incoming spell and curse, then sends a 25-damage wave that can still be countered.")
+PASS  U: the cut-in shows the wizard: the painted preset's own film, or a large framed portrait for a custom wizard  ({"film":"wizard-ember-ultimate","src":"/v5/video/ember-ultimate.mp4","box":null})
+PASS  U: the cut-in does not cover the typing strip
+PASS  U: cut-in still shown at 0.3 s
+PASS  U: typing is ignored during the cut-in (Spirit, typed text, stage unchanged after keys 1, # and the next letter)  (spirit 100->100, stage choose->choose, inc null -> null)
+PASS  U: cut-in still shown at 2.70 s
+PASS  U: cut-in still shown at 2.95 s (readable for the whole 3 s of engine time)
+PASS  U: lane packets and the rival meter are frozen during the cut-in  (lane ["0.040"] -> ["0.040"], cast 0.7526679999999999 -> 0.7526679999999999)
+PASS  U: cut-in is gone by about 3.2 s  (null)
+PASS  U: afterwards a 25-damage wave packet is in the lane  ( SOULFIRE 25 dmg)
+PASS  U: play resumes after the cut-in (phase playing)  (playing/playing)
+PASS  U: the Soulfire meter is spent  (0%)
+PASS  U: no page errors
+wall time 9s
+feedback: 140 passed, 0 failed
+=== feedback: passed (9.3 s)
+
+=== memory-curses (watchdog 180 s, hard kill 185 s) ===
+PASS  B swarm: seed 1 brings the swarm curse  (swarm)
+PASS  B swarm: the panel shows DEFEND, a title, an instruction and a running timer  (DEFEND / GHOST SWARM / 8.0s left /  / Type any ghost name. It clears on its last letter. /  /  moon /  shadow /  coffin )
+PASS  B swarm: the curse timer runs (a curse is gameplay, not a frozen dialog)  (8.0s left -> 7.6s left)
+PASS  B swarm: a key that starts no ghost name costs Spirit and shows WRONG KEY  (88->87)
+PASS  B swarm: nothing clipped at 1280x720
+PASS  B swarm: the curse is broken through the keyboard (event shown, Soulfire +20)  (Wayfarer breaks the swarm curse. charge 0->20)
+PASS  B swarm: each ghost name cleared on its last letter (no Space needed)
+PASS  A: the story reaches the memory ward  (stopWhen)
+PASS  A: an Enter within 400 ms of the hint opening does not dismiss it; letters are not charged
+PASS  A: the event strip names the hint in words, not an internal id  (New: Memory ward.)
+PASS  A: the first-occurrence hint freezes lane and rival while open  ({"lane":"0.000","cast":"9"})
+PASS  A: memory is ready with an explicit ready control
+PASS  A: study state shows LOCKED and the word  (jester)
+PASS  A: typing while locked changes nothing and costs nothing  (state=locked 100->100)
+PASS  A: nothing is clipped in the locked memory panel at 1280x720
+PASS  A: an Enter right as the word hides does not trigger a paid peek  (100->100)
+PASS  A: UNLOCKED. Type it from memory. is shown
+PASS  A: Enter peeks on purpose: costs 4 Spirit and shows the word again  (100 -> 96)
+PASS  B ink: seed 2 brings the ink curse  (ink)
+PASS  B ink: the panel shows DEFEND, a title, an instruction and a running timer  (DEFEND / INK CURSE / 8.0s left /  / Type the cleansing word. /  / claw /  / Typed:)
+PASS  B ink: the curse timer runs (a curse is gameplay, not a frozen dialog)  (8.0s left -> 7.6s left)
+PASS  B ink: a wrong character shows in red and costs Spirit  (88->87)
+PASS  B ink: nothing clipped at 1280x720
+PASS  B ink: the curse is broken through the keyboard (event shown, Soulfire +20)  (Wayfarer breaks the ink curse. charge 0->20)
+PASS  A: typing the word from memory completes the ward (hints mid-word are dismissed and typing resumes)  (stage=choose)
+PASS  A: no page errors

@@ -1,0 +1,74 @@
+{
+  "name": "first-use",
+  "base": "http://127.0.0.1:4192",
+  "at": "2026-12-03T11:16:05.890Z",
+  "passed": 13,
+  "failed": 0,
+  "items": [
+    {
+      "label": "title shows \"Begin the story\" focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "held Enter from the title reaches the wizard and stops there",
+      "pass": true,
+      "detail": "wizard"
+    },
+    {
+      "label": "a click straight after a keyboard transition works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "held Enter advances one prologue line, not all three",
+      "pass": true,
+      "detail": "0 -> 1"
+    },
+    {
+      "label": "prologue leads to the Training Hall (not straight to a battle)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "training screen has no scroll at 1280x720",
+      "pass": true,
+      "detail": "{\"docH\":720,\"vh\":720,\"docW\":1280,\"vw\":1280,\"nested\":[]}"
+    },
+    {
+      "label": "lesson 1 completes by casting a real spell",
+      "pass": true,
+      "detail": "25 keys"
+    },
+    {
+      "label": "Enter continues to lesson 2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "skip training goes to the chapter 1 intro cinematic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "briefing shows at most three lines and a Begin button",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "battle starts at the card choice",
+      "pass": true,
+      "detail": "choose"
+    },
+    {
+      "label": "no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

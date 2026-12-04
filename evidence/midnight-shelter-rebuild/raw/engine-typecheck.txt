@@ -1,0 +1,2 @@
+$ npx tsc --noEmit (whole tree, includes other sessions' in-progress files)
+exit=0

@@ -1,0 +1,13 @@
+.btn {
+  min-height: var(--target); min-width: var(--target); padding: 8px 18px; border-radius: var(--radius); cursor: pointer;
+  font-family: var(--font-mono); font-weight: 700; font-size: 16px; letter-spacing: 0.03em; line-height: 1.1;
+  border: 2px solid var(--line); background: var(--panel-2); color: var(--ink);
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-align: center;
+}
+.btn:hover:not(:disabled) { border-color: var(--gold); }
+.btn:disabled { cursor: not-allowed; color: var(--muted); border-style: dashed; background: var(--bg-2); }
+.primary:disabled { background: var(--bg-2); color: var(--muted); border-color: var(--line); }
+.primary { background: var(--gold); color: var(--gold-ink); border-color: var(--gold); }
+.primary:hover:not(:disabled) { background: #f2c968; }
+.danger { background: #5a1b1b; border-color: var(--blood); color: #ffe3dd; }
+.ghost { background: transparent; }

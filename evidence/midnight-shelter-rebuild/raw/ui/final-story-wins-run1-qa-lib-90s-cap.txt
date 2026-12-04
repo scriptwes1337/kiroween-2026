@@ -1,0 +1,8 @@
+{"chapter":1,"bot":{"wpm":110,"err":0.02},"outcome":"won","seconds":31,"keys":177,"wrongKeys":2,"hints":3,"curses":[],"ults":0,"memories":1}
+PASS  chapter 1 won by the bot  ({"chapter":1,"bot":{"wpm":110,"err":0.02},"outcome":"won","seconds":31,"keys":177,"wrongKeys":2,"hints":3,"curses":[],"ults":0,"memories":1})
+PASS  after chapter 1 the player lands on the map  (map)
+{"chapter":2,"bot":{"wpm":120,"err":0.015},"outcome":"won","seconds":38,"keys":250,"wrongKeys":2,"hints":0,"curses":[],"ults":0,"memories":1}
+PASS  chapter 2 won by the bot  ({"chapter":2,"bot":{"wpm":120,"err":0.015},"outcome":"won","seconds":38,"keys":250,"wrongKeys":2,"hints":0,"curses":[],"ults":0,"memories":1})
+PASS  after chapter 2 the player lands on the map  (map)
+FAIL  finished within 90 s wall clock  (timeout)
+story-wins: 4 passed, 1 failed

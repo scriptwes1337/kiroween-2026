@@ -1,0 +1,16 @@
+# copied the Dockerfile runtime file set (server, src/shared, src/content, content, ws, dist) to a temp folder without the rest of the app and ran it on 127.0.0.1:4194
+Midnight Shelter (rebuild) on http://127.0.0.1:4194/  duel hosts: localhost, 127.0.0.1, [::1]
+PASS  http://127.0.0.1:4194 GET /healthz 200 ok
+PASS  http://127.0.0.1:4194 HEAD / 200 with CSP and nosniff  (ws://127.0.0.1:4194 wss://127.0.0.1:4194; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none')
+PASS  http://127.0.0.1:4194 Range on an MP4 gives 206 and 1024 bytes  (bytes 0-1023/1583203)
+PASS  http://127.0.0.1:4194 POST / is 405
+PASS  http://127.0.0.1:4194 encoded traversal refused  (404)
+PASS  host creates a room with a 6-character code  (PMTKGS)
+PASS  guest joins as side b
+PASS  both receive start (countdown)
+PASS  after the 3 s countdown the server sends snapshots with a 3-card hand
+PASS  guest leaving ends the match with a clear result for the host
+PASS  foreign Origin refused with 403  (403)
+PASS  DNS-rebinding Host refused with 403  (403)
+PASS  a client X-Forwarded-For is just ignored (connection still accepted)
+smoke: all passed

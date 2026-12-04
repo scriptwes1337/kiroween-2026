@@ -1,0 +1,17 @@
+PASS  three cards are drawn  (Hallowed Lantern Ward! | dirge | Cursed Candle, Burn Black!)
+PASS  a card shows name, stars, exact text, length, damage and risk  (1 / Hallowed Ward / ★★★☆☆ 3/5 / Hallowed Lantern Ward! / Damage 12 · Heal 8 · 22 letters, 3 words / Ward: Spirit is full, so the heal is wasted. Risk: medium, each typo costs 1.)
+PASS  the ward card says Spirit is full at 100 Spirit (tactical label)
+PASS  tapping a card chooses it (SELECTED label, incantation shown)
+PASS  typos show in red and cost Spirit  (100 -> 94)
+PASS  a correct letter typed on top of pending wrong ones is not accepted as progress  (typed="" wrong=7)
+PASS  Backspace repairs the wrong characters without refunding Spirit  (93 -> 93)
+PASS  a packet visibly travels along the lane  (50 samples)
+PASS  the rival loses no Spirit while the packet is in flight
+PASS  the rival loses Spirit on arrival  (60 -> 54)
+PASS  the next hand is drawn without repeating cards
+PASS  when hurt, the ward card states a concrete heal (not "full")
+PASS  no healing before the ward is finished  (93 -> 93)
+PASS  Spirit rises once on completion and never above 100  (93 -> 100)
+PASS  no page errors
+PASS  no external requests
+battle-cards: 16 passed, 0 failed

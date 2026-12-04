@@ -1,0 +1,45 @@
+{
+  "name": "v7-ult-soulfire",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T22:52:46.855Z",
+  "passed": 7,
+  "failed": 0,
+  "items": [
+    {
+      "label": "soulfire: Soulfire fired with Contract Eclipse in the lane clears it (the event is shown)",
+      "pass": true,
+      "detail": "ended=stopWhen step=wait last=The Devil powers up: Inferno. Read the changes, then press Enter. || The Devil begins Contract Eclipse! 18 damage and it drains 50 of your Soulfire charge, in about 48 s. Counter it with a spell of 18 or more, or clear it with Soulfire. || The Devil's spell lands on The Wayfarer: -12 Spirit. || The Devil casts Contract Eclipse (ultimate, 18 damage) at The Wayfarer. It lands in 2.8 seconds. || Soulfire clears Contract Eclipse. It does nothing."
+    },
+    {
+      "label": "soulfire: no hit film, no -18 Spirit, no Soulfire drain (Soulfire spent itself; nothing more is taken)",
+      "pass": true,
+      "detail": "{\"me\":88,\"foe\":115,\"soul\":100,\"cursed\":false,\"jinx\":false} -> {\"me\":88,\"foe\":115,\"soul\":0,\"cursed\":false,\"jinx\":false,\"strip\":\"Soulfire clears Contract Eclipse. It does nothing.\"}"
+    },
+    {
+      "label": "soulfire pause: Esc during the Soulfire cut-in opens the pause; the engine clock (data-cutin-left) and the native Ember clip hold still for 1.4 s",
+      "pass": true,
+      "detail": "{\"running\":{\"left\":2.6,\"paused\":\"false\",\"media\":\"video\",\"film\":\"wizard-ember-ultimate\",\"video\":{\"t\":0.3149,\"paused\":false,\"err\":null},\"dialog\":null,\"stillButton\":0,\"at\":76800.60000002384},\"p1\":{\"left\":2.6,\"paused\":\"true\",\"media\":\"video\",\"film\":\"wizard-ember-ultimate\",\"video\":{\"t\":0.3167,\"paused\":true,\"err\":null},\"dialog\":\"pause\",\"stillButton\":0,\"at\":77056.40000003576},\"p2\":{\"left\":2.6,\"paused\":\"true\",\"media\":\"video\",\"film\":\"wizard-ember-ultimate\",\"video\":{\"t\":0.3167,\"paused\":true,\"err\":null},\"dialog\":\"pause\",\"stillButton\":0,\"at\":78460.20000004768}}"
+    },
+    {
+      "label": "soulfire pause: Resume plays the remainder (clock and clip advance again), the cut-in then ends; its unpaused time is the full 3.0 s (2.6-3.6 s measured), not cut short by the pause",
+      "pass": true,
+      "detail": "{\"r1\":{\"left\":2.2,\"paused\":\"false\",\"media\":\"video\",\"film\":\"wizard-ember-ultimate\",\"video\":{\"t\":0.7234,\"paused\":false,\"err\":null},\"dialog\":null,\"stillButton\":0,\"at\":78905.60000002384},\"last\":{\"left\":0,\"paused\":\"false\",\"media\":\"video\",\"film\":\"wizard-ember-ultimate\",\"video\":{\"t\":2.8963,\"paused\":false,\"err\":null},\"dialog\":null,\"stillButton\":0,\"at\":81078.60000002384},\"unpausedSeconds\":3.006,\"pausedMs\":1701,\"wallSeconds\":4.707}"
+    },
+    {
+      "label": "soulfire pause: the cut-in never offers a \"Show still image\" control",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "soulfire: the lane names the incoming packet CONTRACT ECLIPSE (not SOULFIRE)",
+      "pass": true,
+      "detail": "The Devil:\nCONTRACT ECLIPSE 18 dmg · 2.8s"
+    },
+    {
+      "label": "soulfire: no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "wallSeconds": 83
+}

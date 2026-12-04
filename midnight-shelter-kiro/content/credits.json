@@ -1,0 +1,41 @@
+{
+  "title": "The Midnight Shelter",
+  "tagline": "Their souls are lost. Yours is next.",
+  "sections": [
+    {
+      "id": "minimax",
+      "heading": "MiniMax Design",
+      "text": "Audio and video generated in MiniMax Design: the music, ambience and effects; stock-voice story lines (no cloning), including the v7 opening and final-seal lines; villain laughs, crowds and nonverbal battle reactions; and the silent films, from the original story videos to the Wayfarer story films, the rival ultimates, the boss finishers and the neutral defeat film, with their poster frames. Warden Rowan’s tutorial narration uses his opening performance as the voice reference. Voices were checked by machine only, not by human listening."
+    },
+    {
+      "id": "imagegen",
+      "heading": "Original stills (built-in image generation)",
+      "text": "Stills made with the built-in image generation tool: the boss portraits and panic variants, the painted Wayfarer portrait and its stress image, the 10 casting poses (the hero and four rivals, prepare and release), the 4 empty battle arenas, Warden Rowan, the freed Elias, Tomas and Mara, the journey map and the dawn reunion painting. Earlier stills and unused wizard presets are kept but not shown."
+    },
+    {
+      "id": "code-art",
+      "heading": "Deterministic code art",
+      "text": "Drawn in SVG/CSS by this project: portrait frames, icons, card frames, lane, curse and impact effects. The drawn wizard and the drawn Warden Rowan remain only as fallbacks if an image cannot load."
+    },
+    {
+      "id": "text",
+      "heading": "Text",
+      "text": "Literary excerpts are public domain: Edgar Allan Poe, The Raven (1845); Mary Shelley, Frankenstein (1818); Bram Stoker, Dracula (1897). The Devil's passage, the story dialogue, spell incantations and character backstories are original game writing. Sources and normalization notes are in the baseline TEXT-SOURCES.md."
+    },
+    {
+      "id": "fonts",
+      "heading": "Fonts",
+      "text": "Courier Prime and IM Fell English, shipped with their OFL licence texts."
+    },
+    {
+      "id": "code",
+      "heading": "Code",
+      "text": "Game code written by Kiro CLI; the legacy engine, UI, CSS, audio and network code are not used. The primary Codex agent did orchestration, evidence and documentation updates. Software and docs: MIT licence (2026, Midnight Shelter contributors). Fonts (OFL) and generated or retained media are not covered by MIT: see THIRD_PARTY_NOTICES.md. No accounts, analytics, external requests or runtime AI."
+    },
+    {
+      "id": "limits",
+      "heading": "Honest limits",
+      "text": "You play one fixed hero, The Wayfarer; there is no character customization. No human playtest, listening review, legal clearance of the generated media, Safari/Firefox, screen-reader or physical-device test is claimed. Rival speeds are game settings, not measured human thresholds."
+    }
+  ]
+}

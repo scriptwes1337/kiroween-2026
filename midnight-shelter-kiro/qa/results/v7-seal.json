@@ -1,0 +1,60 @@
+{
+  "name": "v7-seal",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T23:27:10.391Z",
+  "passed": 10,
+  "failed": 0,
+  "items": [
+    {
+      "label": "S: the story seal wins at low accuracy (no gate)",
+      "pass": true,
+      "detail": "ended=stopWhen accuracy=88"
+    },
+    {
+      "label": "S: the recitation file is requested once (preloaded at the seal start), decoded and started once per real launch",
+      "pass": true,
+      "detail": "{\"net\":[\"/v7/audio/seal-miso.m4a\"],\"starts\":[{\"id\":121,\"loop\":false,\"dur\":5,\"at\":40511.60000002384,\"bus\":\"voice\",\"stopped\":false}],\"countered\":false}"
+    },
+    {
+      "label": "S: the recitation carries into the finisher; Skip stops it at once and nothing speaks late; impact did not replay it",
+      "pass": true,
+      "detail": "{\"launches\":0,\"seen\":[],\"atFinale\":\"seal-miso\",\"afterSkip\":\"\",\"starts\":[{\"id\":121,\"loop\":false,\"dur\":5,\"at\":40511.60000002384,\"bus\":\"voice\",\"stopped\":false}],\"countered\":false,\"late\":1}"
+    },
+    {
+      "label": "S: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "S: Esc (pause) after the seal launch cancels the recitation; resume never restarts it (no late speech)",
+      "pass": true,
+      "detail": "{\"at\":\"seal-miso\",\"during\":\"\",\"afterResume\":\"\"}"
+    },
+    {
+      "label": "F: a Practice battle with no typing is really lost and goes straight to the Result (no finale)",
+      "pass": true,
+      "detail": "ended=stopWhen outcome=lost"
+    },
+    {
+      "label": "F: Space pauses the real finale: timeline (data-elapsed) and native video hold still for 1.4 s",
+      "pass": true,
+      "detail": "{\"f0\":{\"kind\":\"death\",\"paused\":\"false\",\"elapsed\":0.7,\"ended\":\"false\",\"focus\":\"BODY\",\"video\":{\"src\":\"/v7/video/defeat-neutral.mp4\",\"t\":0.6392,\"paused\":false,\"err\":null}},\"f1\":{\"kind\":\"death\",\"paused\":\"true\",\"elapsed\":0.7,\"ended\":\"false\",\"focus\":\"BODY\",\"video\":{\"src\":\"/v7/video/defeat-neutral.mp4\",\"t\":0.6404,\"paused\":true,\"err\":null}},\"f2\":{\"kind\":\"death\",\"paused\":\"true\",\"elapsed\":0.7,\"ended\":\"false\",\"focus\":\"BODY\",\"video\":{\"src\":\"/v7/video/defeat-neutral.mp4\",\"t\":0.6404,\"paused\":true,\"err\":null}}}"
+    },
+    {
+      "label": "F: Space again resumes: timeline and native video both advance from where they stopped",
+      "pass": true,
+      "detail": "{\"f2\":{\"kind\":\"death\",\"paused\":\"true\",\"elapsed\":0.7,\"ended\":\"false\",\"focus\":\"BODY\",\"video\":{\"src\":\"/v7/video/defeat-neutral.mp4\",\"t\":0.6404,\"paused\":true,\"err\":null}},\"f3\":{\"kind\":\"death\",\"paused\":\"false\",\"elapsed\":1.5,\"ended\":\"false\",\"focus\":\"BODY\",\"video\":{\"src\":\"/v7/video/defeat-neutral.mp4\",\"t\":1.4442,\"paused\":false,\"err\":null}}}"
+    },
+    {
+      "label": "F: Skip still works after the pause: the finale closes and the Result is back",
+      "pass": true,
+      "detail": "{\"screen\":\"result\",\"finale\":false}"
+    },
+    {
+      "label": "F: no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "wallSeconds": 127
+}

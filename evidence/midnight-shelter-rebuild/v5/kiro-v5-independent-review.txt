@@ -1,0 +1,92 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Read wizard film selection and its consumers
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Failed: Read wizard film selection and its consumers
+[tool] Find film consumers and avatar resolution
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read Cutin and its call sites
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check duel look mapping and cut-in side
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Inspect toBattle side mapping
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check names mapping in duel battle
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check duel look payload keeps avatar choice
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read finale screen and prefix handling
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check flow routing into finisher
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check duel finale triggers on seal only
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Locate NPC art and consumers
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Scan cinematic for NPC selection
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read NPC mapping and face component
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Verify release scene ids and speakers
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Confirm current map journey wiring
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Confirm reduced-motion handling in duel cut-in
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+I found one high-confidence bug, in the duel ultimate cut-in. Everything else I checked holds up in the current code. I only read files; nothing was written, tested or run in a browser.
+
+**Bug: a duel's ultimate ignores reduced motion (confidence: high).**
+- **Where:** `/Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/src/screens/DuelSlot.tsx:509`. It renders `<Cutin look=… name=… />` without `reduced`, `left` or `paused`.
+- **Trigger:** a player with reduced motion on (setting or system) is in a duel, and either side fires the ultimate.
+- **What goes wrong:**
+  - `Cutin` defaults to `reduced = false` (`src/battle/Cutin.tsx:27`), so `wantsVideo()` (`src/cinematics/manifest.ts:176-177`) plays the full film.
+  - Without `left`, the video always starts at 0 instead of following the server's cut-in clock.
+  - The status text stays fixed at "Resolves in 3.0 s", and `data-cutin-left` is missing.
+  - Story and Training pass all three props (`src/battle/BattleView.tsx:73`), so only duels are affected.
+- **Minimal fix:** in `DuelBattle` (where `app` is already in scope at line 375), pass `reduced={app.reduced} left={b.cutin?.left}`. Leave `paused` out, since a duel has no pause.
+
+**Checked with no bug found:**
+- **Player film identity:** `filmFor` goes through `resolveAvatar` (`src/cinematics/wizardFilms.ts:35-38`), so a painted preset gets its own film and a custom wizard gets the neutral clip with its own drawn avatar framed beside it. The story seal film comes from `app.wizard` (`src/cinematics/FinaleScreen.tsx:23`).
+- **Rival ultimate in PvP:** `toBattle` flips the cut-in side to the viewer (`DuelSlot.tsx:166`), and `start.looks[other(v)]` gives the rival's look. `cleanLook` keeps `avatarMode` and `portrait` (`src/shared/protocol.ts:41`), so the rival's own painted preset or drawn look is used, not the local player's.
+- **Finisher timing:** the finisher opens only from the flow's `battle-won` (`src/app/flow.ts:128-136`). Duel finales need `reason === 'seal'` and a winner (`src/cinematics/duel.ts:6`, `DuelSlot.tsx:325-334`), so forfeit, network loss, opponent leaving and idle get no fatality. I did not re-check how BattleScreen decides a win (the 650 ms seal hold), which was settled in v4.
+- **Warden Rowan vs the player's Rowan preset:** `npcFor` (`src/ui/npc.ts:36-40`) gives the Warden portrait only to speaker `warden`. The player's lines use `WizardFace(app.wizard)` (`src/screens/Cinematic.tsx:37`), so the player's preset is never shown as the Warden.
+- **Rescued humans:** `miso-release`, `rattle-release` and `moth-release` match the release scene ids in `content/chapters.json` and their speakers (clown, undertaker, revenant). Release scenes show Elias, Tomas and Mara; intro scenes keep the boss art.
+- **Dawn reunion:** I looked at `public/v5/scenes/dawn-reunion.webp`. It shows a crowd that fits the label (an elder with a lantern and keys, a jester-like young man, a father hugging a girl, a hooded woman with a book). I can't confirm which figure is meant to be which character.
+- **Map journey:** source is unchanged since my freeze. `peekShown` and `rememberShown` are used only inside `src/screens/map/`. A trip needs the completed set to grow, or a story-win summary for the newest won chapter on the first mount. Reduced motion and widths of 1279px or less never animate. Nothing writes progress (`app.setSummary` is called only in `BattleScreen.tsx:53`).
+
+**Limits:** I didn't check audio mixing, the Memory or no-accuracy-gate work, the server, or what the clips actually show beyond the dawn still. I didn't trace every flow edge case.

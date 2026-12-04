@@ -1,0 +1,1199 @@
+{
+ "devil-death-01": {
+  "floor": -96.7,
+  "threshold": -58.2,
+  "peak": -13.2,
+  "first10ms": -33.5,
+  "last10ms": -38.7,
+  "edgeArtefacts": [
+   [
+    1.42,
+    1.5,
+    -13.2
+   ]
+  ],
+  "onset": 0.0,
+  "release": 1.11,
+  "activeMedian": -43.7,
+  "bodyPeak": -23.8,
+  "status": "flag",
+  "reason": "voice already sounding at the file start (first 10 ms -33.5 dB, threshold -58.2)"
+ },
+ "devil-ultimate-01": {
+  "floor": -93.9,
+  "threshold": -53.3,
+  "peak": -8.3,
+  "first10ms": -93.3,
+  "last10ms": -25.3,
+  "edgeArtefacts": [],
+  "onset": 0.35,
+  "release": 1.78,
+  "activeMedian": -19.0,
+  "bodyPeak": -8.3,
+  "status": "flag",
+  "reason": "voice still sounding at the file end (last 10 ms -25.3 dB, threshold -53.3)"
+ },
+ "devil-hurt-01": {
+  "floor": -95.1,
+  "threshold": -59.7,
+  "peak": -14.7,
+  "first10ms": -93.5,
+  "last10ms": -73.8,
+  "edgeArtefacts": [
+   [
+    2.63,
+    2.76,
+    -14.7
+   ]
+  ],
+  "onset": 0.3,
+  "release": 2.23,
+  "activeMedian": -34.3,
+  "bodyPeak": -29.1,
+  "status": "accepted",
+  "how": "whole performance",
+  "keep": [
+   0.25,
+   2.38
+  ],
+  "vocal": [
+   0.3,
+   2.23
+  ],
+  "lead": 0.05,
+  "tail": 0.15,
+  "vocalSeconds": 1.93,
+  "aboveReportBound": false,
+  "gainDb": 13.3,
+  "lufs": -22.1,
+  "samplePeakDbfs": -6.1,
+  "probe": [
+   "aac,44100,1",
+   "2.130000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 2.13,
+  "finalMaxRms": -15.8,
+  "endRms10ms": -120.0,
+  "sha256": "8c3702989504b128393f4c79f6c6c0301e7d4c3c784da1e41eaf13279af47906",
+  "output": "public/audio/reactions-v4/devil-hurt-01.m4a"
+ },
+ "devil-hurt-02": {
+  "floor": -95.4,
+  "threshold": -48.2,
+  "peak": -3.2,
+  "first10ms": -47.0,
+  "last10ms": -27.0,
+  "edgeArtefacts": [
+   [
+    0.0,
+    0.01,
+    -47.0
+   ]
+  ],
+  "onset": 0.75,
+  "release": 1.5,
+  "activeMedian": -11.8,
+  "bodyPeak": -3.2,
+  "status": "flag",
+  "reason": "voice still sounding at the file end (last 10 ms -27.0 dB, threshold -48.2)"
+ },
+ "devil-laugh-01": {
+  "floor": -29.3,
+  "threshold": -45,
+  "peak": -8.7,
+  "first10ms": -29.9,
+  "last10ms": -33.8,
+  "edgeArtefacts": [],
+  "onset": 0.0,
+  "release": 3.08,
+  "activeMedian": -20.2,
+  "bodyPeak": -8.7,
+  "status": "flag",
+  "reason": "voice already sounding at the file start (first 10 ms -29.9 dB, threshold -45)"
+ },
+ "devil-laugh-02": {
+  "floor": -94.5,
+  "threshold": -54.3,
+  "peak": -9.3,
+  "first10ms": -50.3,
+  "last10ms": -61.4,
+  "edgeArtefacts": [
+   [
+    2.56,
+    2.68,
+    -9.3
+   ]
+  ],
+  "onset": 0.0,
+  "release": 1.58,
+  "activeMedian": -38.5,
+  "bodyPeak": -30.9,
+  "status": "accepted",
+  "how": "whole performance",
+  "keep": [
+   0.0,
+   1.73
+  ],
+  "vocal": [
+   0.0,
+   1.58
+  ],
+  "lead": 0.0,
+  "tail": 0.15,
+  "vocalSeconds": 1.58,
+  "aboveReportBound": false,
+  "gainDb": 20.4,
+  "lufs": -22.0,
+  "samplePeakDbfs": -3.2,
+  "probe": [
+   "aac,44100,1",
+   "1.780000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 1.78,
+  "finalMaxRms": -10.6,
+  "endRms10ms": -120.0,
+  "sha256": "af0e30e917b957d1e6cea06987fa354d0aec55c3fbea5d0e87f50d77257de54b",
+  "output": "public/audio/reactions-v4/devil-laugh-02.m4a"
+ },
+ "devil-cast-02": {
+  "floor": -95.2,
+  "threshold": -62,
+  "peak": -25.8,
+  "first10ms": -36.6,
+  "last10ms": -37.8,
+  "edgeArtefacts": [
+   [
+    0.0,
+    0.06,
+    -36.6
+   ]
+  ],
+  "onset": 0.9,
+  "release": 1.28,
+  "activeMedian": -33.0,
+  "bodyPeak": -25.8,
+  "status": "flag",
+  "reason": "voice still sounding at the file end (last 10 ms -37.8 dB, threshold -62)"
+ },
+ "devil-cast-03": {
+  "floor": -94.0,
+  "threshold": -50.2,
+  "peak": -5.2,
+  "first10ms": -93.4,
+  "last10ms": -21.0,
+  "edgeArtefacts": [],
+  "onset": 0.44,
+  "release": 1.5,
+  "activeMedian": -13.1,
+  "bodyPeak": -5.2,
+  "status": "flag",
+  "reason": "voice still sounding at the file end (last 10 ms -21.0 dB, threshold -50.2)"
+ },
+ "revenant-ultimate-01": {
+  "floor": -63.4,
+  "threshold": -51.4,
+  "peak": -15.7,
+  "first10ms": -42.1,
+  "last10ms": -73.0,
+  "edgeArtefacts": [
+   [
+    0.0,
+    0.18,
+    -38.8
+   ]
+  ],
+  "onset": 0.83,
+  "release": 1.77,
+  "activeMedian": -24.6,
+  "bodyPeak": -15.7,
+  "status": "accepted",
+  "how": "whole performance",
+  "keep": [
+   0.78,
+   1.78
+  ],
+  "vocal": [
+   0.83,
+   1.77
+  ],
+  "lead": 0.05,
+  "tail": 0.01,
+  "vocalSeconds": 0.94,
+  "aboveReportBound": false,
+  "gainDb": 1.9,
+  "lufs": -22.0,
+  "samplePeakDbfs": -4.8,
+  "probe": [
+   "aac,44100,1",
+   "1.140000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 1.14,
+  "finalMaxRms": -13.8,
+  "endRms10ms": -120.0,
+  "sha256": "2fa81f3a9d7a560e8c822804e29998077c050df77a36ac59a6e4077f0212eb1f",
+  "output": "public/audio/reactions-v4/revenant-ultimate-01.m4a"
+ },
+ "revenant-hurt-02": {
+  "floor": -66.0,
+  "threshold": -54.0,
+  "peak": -17.7,
+  "first10ms": -45.6,
+  "last10ms": -90.7,
+  "edgeArtefacts": [
+   [
+    0.0,
+    0.02,
+    -44.8
+   ],
+   [
+    2.73,
+    2.75,
+    -17.7
+   ]
+  ],
+  "onset": 0.82,
+  "release": 1.48,
+  "activeMedian": -34.0,
+  "bodyPeak": -24.3,
+  "status": "accepted",
+  "how": "whole performance",
+  "keep": [
+   0.77,
+   1.63
+  ],
+  "vocal": [
+   0.82,
+   1.48
+  ],
+  "lead": 0.05,
+  "tail": 0.15,
+  "vocalSeconds": 0.66,
+  "aboveReportBound": false,
+  "gainDb": 8.8,
+  "lufs": -22.1,
+  "samplePeakDbfs": -6.3,
+  "probe": [
+   "aac,44100,1",
+   "0.860000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 0.86,
+  "finalMaxRms": -15.6,
+  "endRms10ms": -82.8,
+  "sha256": "9cce872f2f7a5e796e87b73ea3c7e7993bf0abff66c310124c7a8621d8683e05",
+  "output": "public/audio/reactions-v4/revenant-hurt-02.m4a"
+ },
+ "revenant-laugh-01": {
+  "floor": -66.1,
+  "threshold": -54.1,
+  "peak": -19.8,
+  "first10ms": -39.2,
+  "last10ms": -84.0,
+  "edgeArtefacts": [
+   [
+    2.35,
+    2.37,
+    -19.8
+   ]
+  ],
+  "onset": 0.0,
+  "release": 0.6,
+  "activeMedian": -42.2,
+  "bodyPeak": -32.3,
+  "status": "flag",
+  "reason": "voice already sounding at the file start (first 10 ms -39.2 dB, threshold -54.1)"
+ },
+ "undertaker-death-01": {
+  "floor": -61.8,
+  "threshold": -49.8,
+  "peak": -20.6,
+  "first10ms": -37.8,
+  "last10ms": -82.7,
+  "edgeArtefacts": [
+   [
+    0.0,
+    0.11,
+    -35.9
+   ],
+   [
+    1.71,
+    1.87,
+    -20.6
+   ]
+  ],
+  "onset": 0.96,
+  "release": 1.07,
+  "activeMedian": -48.3,
+  "bodyPeak": -46.1,
+  "status": "flag",
+  "reason": "whole performance 0.11 s is outside 0.2-3.0 s and no single complete event fits"
+ },
+ "undertaker-laugh-01": {
+  "floor": -67.2,
+  "threshold": -55.2,
+  "peak": -30.4,
+  "first10ms": -62.4,
+  "last10ms": -37.2,
+  "edgeArtefacts": [
+   [
+    0.01,
+    0.05,
+    -43.1
+   ]
+  ],
+  "onset": 1.68,
+  "release": 2.5,
+  "activeMedian": -46.9,
+  "bodyPeak": -30.4,
+  "status": "flag",
+  "reason": "voice still sounding at the file end (last 10 ms -37.2 dB, threshold -55.2)"
+ },
+ "undertaker-laugh-02": {
+  "floor": -94.2,
+  "threshold": -53.2,
+  "peak": -8.2,
+  "first10ms": -92.9,
+  "last10ms": -72.8,
+  "edgeArtefacts": [],
+  "onset": 0.13,
+  "release": 2.39,
+  "activeMedian": -43.0,
+  "bodyPeak": -8.2,
+  "status": "flag",
+  "reason": "isolated spike 34.8 dB over the active median (1 x 10 ms), beyond gentle cleanup"
+ },
+ "revenant-cast-02": {
+  "floor": -65.4,
+  "threshold": -53.4,
+  "peak": -17.4,
+  "first10ms": -38.2,
+  "last10ms": -55.2,
+  "edgeArtefacts": [],
+  "onset": 0.0,
+  "release": 2.99,
+  "activeMedian": -40.8,
+  "bodyPeak": -17.4,
+  "status": "flag",
+  "reason": "voice already sounding at the file start (first 10 ms -38.2 dB, threshold -53.4)"
+ },
+ "undertaker-ultimate-01": {
+  "floor": -58.5,
+  "threshold": -46.5,
+  "peak": -20.1,
+  "first10ms": -63.9,
+  "last10ms": -81.3,
+  "edgeArtefacts": [],
+  "onset": 0.05,
+  "release": 3.68,
+  "activeMedian": -25.5,
+  "bodyPeak": -20.1,
+  "status": "flag",
+  "reason": "whole performance 3.63 s is outside 0.2-3.0 s and no single complete event fits"
+ },
+ "undertaker-hurt-01": {
+  "floor": -94.4,
+  "threshold": -62,
+  "peak": -27.8,
+  "first10ms": -62.1,
+  "last10ms": -94.0,
+  "edgeArtefacts": [],
+  "onset": 0.01,
+  "release": 2.99,
+  "activeMedian": -54.6,
+  "bodyPeak": -27.8,
+  "status": "accepted",
+  "how": "whole performance",
+  "keep": [
+   0.0,
+   3.14
+  ],
+  "vocal": [
+   0.01,
+   2.99
+  ],
+  "lead": 0.01,
+  "tail": 0.15,
+  "vocalSeconds": 2.98,
+  "aboveReportBound": true,
+  "gainDb": 13.2,
+  "lufs": -22.0,
+  "samplePeakDbfs": -7.5,
+  "probe": [
+   "aac,44100,1",
+   "3.180000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 3.18,
+  "finalMaxRms": -14.5,
+  "endRms10ms": -120.0,
+  "sha256": "6c29397b7b2c095808587e525f6744f14ecf436ce17c40fc4ee83ec12e72e77f",
+  "output": "public/audio/reactions-v4/undertaker-hurt-01.m4a"
+ },
+ "undertaker-hurt-02": {
+  "floor": -56.1,
+  "threshold": -45,
+  "peak": -18.5,
+  "first10ms": -59.8,
+  "last10ms": -32.2,
+  "edgeArtefacts": [
+   [
+    1.66,
+    1.78,
+    -18.5
+   ]
+  ],
+  "onset": 0.04,
+  "release": 0.72,
+  "activeMedian": -33.0,
+  "bodyPeak": -25.0,
+  "status": "accepted",
+  "how": "whole performance",
+  "keep": [
+   0.0,
+   0.87
+  ],
+  "vocal": [
+   0.04,
+   0.72
+  ],
+  "lead": 0.04,
+  "tail": 0.15,
+  "vocalSeconds": 0.68,
+  "aboveReportBound": false,
+  "gainDb": 9.2,
+  "lufs": -22.0,
+  "samplePeakDbfs": -6.7,
+  "probe": [
+   "aac,44100,1",
+   "0.880000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 0.88,
+  "finalMaxRms": -15.9,
+  "endRms10ms": -72.7,
+  "sha256": "d4c55386e98e7e0a8bb7de5d4d7fb270fc0d0596fdad4e7ca50389adb3d1af4c",
+  "output": "public/audio/reactions-v4/undertaker-hurt-02.m4a"
+ },
+ "undertaker-cast-01": {
+  "floor": -47.0,
+  "threshold": -45,
+  "peak": -7.7,
+  "first10ms": -45.3,
+  "last10ms": -30.3,
+  "edgeArtefacts": [],
+  "onset": 0.13,
+  "release": 2.0,
+  "activeMedian": -25.7,
+  "bodyPeak": -7.7,
+  "status": "flag",
+  "reason": "voice still sounding at the file end (last 10 ms -30.3 dB, threshold -45)"
+ },
+ "undertaker-cast-02": {
+  "floor": -58.0,
+  "threshold": -46.0,
+  "peak": -21.9,
+  "first10ms": -41.7,
+  "last10ms": -94.7,
+  "edgeArtefacts": [
+   [
+    0.0,
+    0.02,
+    -41.7
+   ]
+  ],
+  "onset": 1.29,
+  "release": 2.57,
+  "activeMedian": -32.0,
+  "bodyPeak": -21.9,
+  "status": "accepted",
+  "how": "whole performance",
+  "keep": [
+   1.24,
+   2.72
+  ],
+  "vocal": [
+   1.29,
+   2.57
+  ],
+  "lead": 0.05,
+  "tail": 0.15,
+  "vocalSeconds": 1.28,
+  "aboveReportBound": false,
+  "gainDb": 5.8,
+  "lufs": -22.1,
+  "samplePeakDbfs": -6.4,
+  "probe": [
+   "aac,44100,1",
+   "1.480000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 1.48,
+  "finalMaxRms": -16.1,
+  "endRms10ms": -73.7,
+  "sha256": "1886fc1a832e805ab2fb21e3477c4b9262b75d1715faac71648b5eac8873c508",
+  "output": "public/audio/reactions-v4/undertaker-cast-02.m4a"
+ },
+ "undertaker-cast-03": {
+  "floor": -94.3,
+  "threshold": -62,
+  "peak": -20.1,
+  "first10ms": -60.6,
+  "last10ms": -85.0,
+  "edgeArtefacts": [
+   [
+    3.45,
+    3.47,
+    -20.1
+   ]
+  ],
+  "onset": 0.0,
+  "release": 2.92,
+  "activeMedian": -51.3,
+  "bodyPeak": -30.5,
+  "status": "accepted",
+  "how": "whole performance",
+  "keep": [
+   0.0,
+   3.07
+  ],
+  "vocal": [
+   0.0,
+   2.92
+  ],
+  "lead": 0.0,
+  "tail": 0.15,
+  "vocalSeconds": 2.92,
+  "aboveReportBound": true,
+  "gainDb": 12.0,
+  "lufs": -22.0,
+  "samplePeakDbfs": -10.0,
+  "probe": [
+   "aac,44100,1",
+   "3.120000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 3.12,
+  "finalMaxRms": -18.5,
+  "endRms10ms": -120.0,
+  "sha256": "5015e2d1903aa1634c3d22231c88a924a63a1bbcc28ae7e415e487bfce095677",
+  "output": "public/audio/reactions-v4/undertaker-cast-03.m4a"
+ },
+ "clown-death-01": {
+  "floor": -94.6,
+  "threshold": -62,
+  "peak": -26.2,
+  "first10ms": -35.1,
+  "last10ms": -94.1,
+  "edgeArtefacts": [],
+  "onset": 0.0,
+  "release": 1.31,
+  "activeMedian": -58.3,
+  "bodyPeak": -26.2,
+  "status": "flag",
+  "reason": "voice already sounding at the file start (first 10 ms -35.1 dB, threshold -62)"
+ },
+ "clown-laugh-01": {
+  "floor": -62.3,
+  "threshold": -50.3,
+  "peak": -22.4,
+  "first10ms": -64.2,
+  "last10ms": -94.3,
+  "edgeArtefacts": [],
+  "onset": 0.09,
+  "release": 3.73,
+  "activeMedian": -41.0,
+  "bodyPeak": -22.4,
+  "status": "accepted",
+  "how": "whole performance",
+  "keep": [
+   0.04,
+   3.88
+  ],
+  "vocal": [
+   0.09,
+   3.73
+  ],
+  "lead": 0.05,
+  "tail": 0.15,
+  "vocalSeconds": 3.64,
+  "aboveReportBound": false,
+  "gainDb": 10.9,
+  "lufs": -24.1,
+  "samplePeakDbfs": -2.5,
+  "probe": [
+   "aac,44100,1",
+   "3.840000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 3.84,
+  "finalMaxRms": -11.5,
+  "endRms10ms": -75.6,
+  "sha256": "36d0e7366598d51b2c7d2a0ae9e0c6ce5b940961f22e619e6e78adcb22be4bcd",
+  "output": "public/audio/reactions-v4/clown-laugh-01.m4a"
+ },
+ "player-ash-ultimate-01": {
+  "floor": -64.7,
+  "threshold": -52.7,
+  "peak": -11.2,
+  "first10ms": -71.9,
+  "last10ms": -35.0,
+  "edgeArtefacts": [
+   [
+    2.66,
+    2.7,
+    -11.2
+   ]
+  ],
+  "onset": 0.87,
+  "release": 2.06,
+  "activeMedian": -32.0,
+  "bodyPeak": -13.0,
+  "status": "accepted",
+  "how": "whole performance",
+  "keep": [
+   0.82,
+   2.21
+  ],
+  "vocal": [
+   0.87,
+   2.06
+  ],
+  "lead": 0.05,
+  "tail": 0.15,
+  "vocalSeconds": 1.19,
+  "aboveReportBound": false,
+  "gainDb": -4.5,
+  "lufs": -22.0,
+  "samplePeakDbfs": -9.4,
+  "probe": [
+   "aac,44100,1",
+   "1.390000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 1.39,
+  "finalMaxRms": -17.5,
+  "endRms10ms": -97.4,
+  "sha256": "66486057baecf47fe9b72d87a83d57c1d296f402f0721533d6eed0693a6ba6ef",
+  "output": "public/audio/reactions-v4/player-ash-ultimate-01.m4a"
+ },
+ "player-ash-hurt-01": {
+  "floor": -63.7,
+  "threshold": -50.3,
+  "peak": -5.3,
+  "first10ms": -93.0,
+  "last10ms": -52.8,
+  "edgeArtefacts": [
+   [
+    3.73,
+    3.77,
+    -5.3
+   ]
+  ],
+  "onset": 1.25,
+  "release": 3.09,
+  "activeMedian": -37.5,
+  "bodyPeak": -22.3,
+  "status": "accepted",
+  "how": "whole performance",
+  "keep": [
+   1.2,
+   3.24
+  ],
+  "vocal": [
+   1.25,
+   3.09
+  ],
+  "lead": 0.05,
+  "tail": 0.15,
+  "vocalSeconds": 1.84,
+  "aboveReportBound": false,
+  "gainDb": 10.4,
+  "lufs": -22.1,
+  "samplePeakDbfs": -3.9,
+  "probe": [
+   "aac,44100,1",
+   "2.040000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 2.04,
+  "finalMaxRms": -11.9,
+  "endRms10ms": -84.3,
+  "sha256": "a5ed38921340d3cd9f82ff524bee3de3e2ef5265661b371eae5b0777d1847fb9",
+  "output": "public/audio/reactions-v4/player-ash-hurt-01.m4a"
+ },
+ "player-ash-hurt-02": {
+  "floor": -66.0,
+  "threshold": -54.0,
+  "peak": -21.9,
+  "first10ms": -93.0,
+  "last10ms": -31.3,
+  "edgeArtefacts": [
+   [
+    2.39,
+    2.5,
+    -23.9
+   ]
+  ],
+  "onset": 0.48,
+  "release": 1.49,
+  "activeMedian": -34.6,
+  "bodyPeak": -21.9,
+  "status": "accepted",
+  "how": "whole performance",
+  "keep": [
+   0.43,
+   1.64
+  ],
+  "vocal": [
+   0.48,
+   1.49
+  ],
+  "lead": 0.05,
+  "tail": 0.15,
+  "vocalSeconds": 1.01,
+  "aboveReportBound": false,
+  "gainDb": 9.6,
+  "lufs": -22.9,
+  "samplePeakDbfs": -2.6,
+  "probe": [
+   "aac,44100,1",
+   "1.210000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 1.21,
+  "finalMaxRms": -12.2,
+  "endRms10ms": -77.8,
+  "sha256": "4995a21dd797478800bcd8673c1942220431ef238c6c3e484b954fc4cbe48585",
+  "output": "public/audio/reactions-v4/player-ash-hurt-02.m4a"
+ },
+ "player-ash-laugh-02": {
+  "floor": -62.6,
+  "threshold": -50.6,
+  "peak": -24.7,
+  "first10ms": -64.4,
+  "last10ms": -32.1,
+  "edgeArtefacts": [],
+  "onset": 0.05,
+  "release": 2.4,
+  "activeMedian": -31.3,
+  "bodyPeak": -24.7,
+  "status": "accepted",
+  "how": "one complete event out of 2 (voice still sounding at the file end (last 10 ms -32.1 dB, threshold -50.6))",
+  "keep": [
+   0.0,
+   1.07
+  ],
+  "vocal": [
+   0.05,
+   0.92
+  ],
+  "lead": 0.05,
+  "tail": 0.15,
+  "vocalSeconds": 0.87,
+  "aboveReportBound": false,
+  "gainDb": 7.9,
+  "lufs": -22.0,
+  "samplePeakDbfs": -8.0,
+  "probe": [
+   "aac,44100,1",
+   "1.070000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 1.07,
+  "finalMaxRms": -16.8,
+  "endRms10ms": -82.0,
+  "sha256": "557bcc494ca6fb028ef6193a8ffe69f871f6fd9824d77c38fe19e9a6b3fef879",
+  "output": "public/audio/reactions-v4/player-ash-laugh-02.m4a"
+ },
+ "clown-hurt-01": {
+  "floor": -94.8,
+  "threshold": -62,
+  "peak": -24.1,
+  "first10ms": -38.3,
+  "last10ms": -96.6,
+  "edgeArtefacts": [],
+  "onset": 0.0,
+  "release": 2.24,
+  "activeMedian": -58.6,
+  "bodyPeak": -24.1,
+  "status": "flag",
+  "reason": "voice already sounding at the file start (first 10 ms -38.3 dB, threshold -62)"
+ },
+ "clown-cast-02": {
+  "floor": -66.5,
+  "threshold": -54.5,
+  "peak": -17.3,
+  "first10ms": -93.2,
+  "last10ms": -41.6,
+  "edgeArtefacts": [],
+  "onset": 0.8,
+  "release": 1.2,
+  "activeMedian": -21.1,
+  "bodyPeak": -17.3,
+  "status": "flag",
+  "reason": "voice still sounding at the file end (last 10 ms -41.6 dB, threshold -54.5)"
+ },
+ "clown-cast-03": {
+  "floor": -71.6,
+  "threshold": -59.6,
+  "peak": -14.9,
+  "first10ms": -49.5,
+  "last10ms": -78.0,
+  "edgeArtefacts": [
+   [
+    0.0,
+    0.14,
+    -49.5
+   ],
+   [
+    3.4,
+    3.48,
+    -14.9
+   ]
+  ],
+  "onset": 0.46,
+  "release": 3.09,
+  "activeMedian": -26.4,
+  "bodyPeak": -20.2,
+  "status": "accepted",
+  "how": "whole performance",
+  "keep": [
+   0.41,
+   3.24
+  ],
+  "vocal": [
+   0.46,
+   3.09
+  ],
+  "lead": 0.05,
+  "tail": 0.15,
+  "vocalSeconds": 2.63,
+  "aboveReportBound": true,
+  "gainDb": 2.8,
+  "lufs": -22.0,
+  "samplePeakDbfs": -10.7,
+  "probe": [
+   "aac,44100,1",
+   "2.830000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 2.83,
+  "finalMaxRms": -17.4,
+  "endRms10ms": -120.0,
+  "sha256": "0c96fc0b66cb55c5b7acb258dff0902104fcbd565fa55bfdd5a49c9eb2624fd5",
+  "output": "public/audio/reactions-v4/clown-cast-03.m4a"
+ },
+ "player-ash-death-01": {
+  "floor": -63.3,
+  "threshold": -51.3,
+  "peak": -26.6,
+  "first10ms": -93.0,
+  "last10ms": -35.5,
+  "edgeArtefacts": [],
+  "onset": 0.22,
+  "release": 1.7,
+  "activeMedian": -33.5,
+  "bodyPeak": -26.6,
+  "status": "accepted",
+  "how": "one complete event out of 2 (voice still sounding at the file end (last 10 ms -35.5 dB, threshold -51.3))",
+  "keep": [
+   0.17,
+   0.75
+  ],
+  "vocal": [
+   0.22,
+   0.6
+  ],
+  "lead": 0.05,
+  "tail": 0.15,
+  "vocalSeconds": 0.38,
+  "aboveReportBound": false,
+  "gainDb": 9.3,
+  "lufs": -22.1,
+  "samplePeakDbfs": -6.1,
+  "probe": [
+   "aac,44100,1",
+   "0.580000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 0.58,
+  "finalMaxRms": -17.3,
+  "endRms10ms": -75.5,
+  "sha256": "7ea854420d1e75ea860874b65e02897906b8bde693dd3c5123564f7aa96e07ca",
+  "output": "public/audio/reactions-v4/player-ash-death-01.m4a"
+ },
+ "player-ash-cast-01": {
+  "floor": -61.1,
+  "threshold": -49.1,
+  "peak": -13.9,
+  "first10ms": -62.9,
+  "last10ms": -32.3,
+  "edgeArtefacts": [],
+  "onset": 0.55,
+  "release": 2.9,
+  "activeMedian": -34.1,
+  "bodyPeak": -13.9,
+  "status": "flag",
+  "reason": "voice still sounding at the file end (last 10 ms -32.3 dB, threshold -49.1)"
+ },
+ "player-ash-cast-02": {
+  "floor": -94.1,
+  "threshold": -62,
+  "peak": -17.4,
+  "first10ms": -93.0,
+  "last10ms": -42.3,
+  "edgeArtefacts": [],
+  "onset": 0.46,
+  "release": 2.9,
+  "activeMedian": -59.2,
+  "bodyPeak": -17.4,
+  "status": "flag",
+  "reason": "voice still sounding at the file end (last 10 ms -42.3 dB, threshold -62)"
+ },
+ "player-ember-death-01": {
+  "floor": -58.1,
+  "threshold": -46.1,
+  "peak": -23.8,
+  "first10ms": -47.0,
+  "last10ms": -57.2,
+  "edgeArtefacts": [],
+  "onset": 0.8,
+  "release": 2.87,
+  "activeMedian": -37.9,
+  "bodyPeak": -23.8,
+  "status": "accepted",
+  "how": "whole performance",
+  "keep": [
+   0.75,
+   3.0
+  ],
+  "vocal": [
+   0.8,
+   2.87
+  ],
+  "lead": 0.05,
+  "tail": 0.13,
+  "vocalSeconds": 2.07,
+  "aboveReportBound": false,
+  "gainDb": 9.5,
+  "lufs": -23.0,
+  "samplePeakDbfs": -2.5,
+  "probe": [
+   "aac,44100,1",
+   "2.270000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 2.27,
+  "finalMaxRms": -14.3,
+  "endRms10ms": -106.9,
+  "sha256": "e1d81a94808a490f803943210b323b2e939f840e7454953e41f8f262be74f638",
+  "output": "public/audio/reactions-v4/player-ember-death-01.m4a"
+ },
+ "player-ember-hurt-02": {
+  "floor": -62.5,
+  "threshold": -50.5,
+  "peak": -15.0,
+  "first10ms": -93.1,
+  "last10ms": -24.9,
+  "edgeArtefacts": [],
+  "onset": 0.46,
+  "release": 5.0,
+  "activeMedian": -36.8,
+  "bodyPeak": -15.0,
+  "status": "accepted",
+  "how": "one complete event out of 4 (voice still sounding at the file end (last 10 ms -24.9 dB, threshold -50.5))",
+  "keep": [
+   0.41,
+   1.47
+  ],
+  "vocal": [
+   0.46,
+   1.32
+  ],
+  "lead": 0.05,
+  "tail": 0.15,
+  "vocalSeconds": 0.86,
+  "aboveReportBound": false,
+  "gainDb": 9.5,
+  "lufs": -22.1,
+  "samplePeakDbfs": -3.4,
+  "probe": [
+   "aac,44100,1",
+   "1.060000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 1.06,
+  "finalMaxRms": -11.2,
+  "endRms10ms": -82.9,
+  "sha256": "23ef6270d3c3eb5be1106b66a5271b7d4d65d3175beabd80367680f59b940bdd",
+  "output": "public/audio/reactions-v4/player-ember-hurt-02.m4a"
+ },
+ "player-ember-ultimate-01": {
+  "floor": -55.6,
+  "threshold": -45,
+  "peak": -20.7,
+  "first10ms": -55.7,
+  "last10ms": -59.5,
+  "edgeArtefacts": [],
+  "onset": 0.5,
+  "release": 2.61,
+  "activeMedian": -27.3,
+  "bodyPeak": -20.7,
+  "status": "accepted",
+  "how": "whole performance",
+  "keep": [
+   0.45,
+   2.76
+  ],
+  "vocal": [
+   0.5,
+   2.61
+  ],
+  "lead": 0.05,
+  "tail": 0.15,
+  "vocalSeconds": 2.11,
+  "aboveReportBound": false,
+  "gainDb": 3.4,
+  "lufs": -22.0,
+  "samplePeakDbfs": -6.0,
+  "probe": [
+   "aac,44100,1",
+   "2.310000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 2.31,
+  "finalMaxRms": -17.3,
+  "endRms10ms": -79.3,
+  "sha256": "fa7b6ff4eac5cfbe35c9d46b3b66a1974eaa22740f6c977ec775f9d7b4515755",
+  "output": "public/audio/reactions-v4/player-ember-ultimate-01.m4a"
+ },
+ "player-ember-laugh-01": {
+  "floor": -58.0,
+  "threshold": -46.0,
+  "peak": -14.7,
+  "first10ms": -57.1,
+  "last10ms": -48.0,
+  "edgeArtefacts": [],
+  "onset": 0.13,
+  "release": 2.64,
+  "activeMedian": -34.5,
+  "bodyPeak": -14.7,
+  "status": "accepted",
+  "how": "whole performance",
+  "keep": [
+   0.08,
+   2.79
+  ],
+  "vocal": [
+   0.13,
+   2.64
+  ],
+  "lead": 0.05,
+  "tail": 0.15,
+  "vocalSeconds": 2.51,
+  "aboveReportBound": false,
+  "gainDb": 6.2,
+  "lufs": -22.0,
+  "samplePeakDbfs": -3.2,
+  "probe": [
+   "aac,44100,1",
+   "2.710000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 2.71,
+  "finalMaxRms": -8.4,
+  "endRms10ms": -75.7,
+  "sha256": "917eecbed9bb95cf2bce66ecb9b1c684302cfde7c2bf8e7af235c728d97eda13",
+  "output": "public/audio/reactions-v4/player-ember-laugh-01.m4a"
+ },
+ "player-ember-laugh-02": {
+  "floor": -55.1,
+  "threshold": -45,
+  "peak": -17.6,
+  "first10ms": -33.4,
+  "last10ms": -31.3,
+  "edgeArtefacts": [],
+  "onset": 0.0,
+  "release": 2.4,
+  "activeMedian": -34.9,
+  "bodyPeak": -17.6,
+  "status": "flag",
+  "reason": "voice already sounding at the file start (first 10 ms -33.4 dB, threshold -45)"
+ },
+ "player-ember-cast-01": {
+  "floor": -57.3,
+  "threshold": -45.3,
+  "peak": -11.8,
+  "first10ms": -49.0,
+  "last10ms": -37.6,
+  "edgeArtefacts": [],
+  "onset": 0.52,
+  "release": 1.6,
+  "activeMedian": -34.3,
+  "bodyPeak": -11.8,
+  "status": "flag",
+  "reason": "voice still sounding at the file end (last 10 ms -37.6 dB, threshold -45.3)"
+ },
+ "player-ember-cast-02": {
+  "floor": -59.5,
+  "threshold": -47.5,
+  "peak": -18.5,
+  "first10ms": -38.2,
+  "last10ms": -59.7,
+  "edgeArtefacts": [],
+  "onset": 0.0,
+  "release": 2.49,
+  "activeMedian": -29.6,
+  "bodyPeak": -18.5,
+  "status": "flag",
+  "reason": "voice already sounding at the file start (first 10 ms -38.2 dB, threshold -47.5)"
+ },
+ "player-ember-cast-03": {
+  "floor": -55.9,
+  "threshold": -45,
+  "peak": -18.8,
+  "first10ms": -39.0,
+  "last10ms": -96.5,
+  "edgeArtefacts": [
+   [
+    0.0,
+    0.15,
+    -38.1
+   ]
+  ],
+  "onset": 0.5,
+  "release": 0.93,
+  "activeMedian": -26.6,
+  "bodyPeak": -18.8,
+  "status": "accepted",
+  "how": "whole performance",
+  "keep": [
+   0.45,
+   1.08
+  ],
+  "vocal": [
+   0.5,
+   0.93
+  ],
+  "lead": 0.05,
+  "tail": 0.15,
+  "vocalSeconds": 0.43,
+  "aboveReportBound": false,
+  "gainDb": 2.1,
+  "lufs": -22.0,
+  "samplePeakDbfs": -8.1,
+  "probe": [
+   "aac,44100,1",
+   "0.630000"
+  ],
+  "decodeErrors": 0,
+  "finalSeconds": 0.63,
+  "finalMaxRms": -16.7,
+  "endRms10ms": -77.7,
+  "sha256": "142a29c8a5133762b6e8e0bf1877707c9f2b1f14bc1099c9a7686ec75392bf5d",
+  "output": "public/audio/reactions-v4/player-ember-cast-03.m4a"
+ }
+}

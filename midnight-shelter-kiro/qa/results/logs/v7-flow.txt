@@ -1,0 +1,42 @@
+PASS  A: the title menu offers Play game, Practice and Private duel  (Sound: off | Settings | Play game | Practice | Private duel | Gallery | Credits)
+PASS  A: no customization, voice, hurt-face or drawn-mode control on the title
+PASS  A: Play game has focus
+PASS  A: held Enter reaches the opening and stops on passage 1  ({"id":"opening-1","paused":"false","ended":"false","narration":"idle","text":"Seven nights... no dawn. In Kiro Town, mercy became a bargain. A father, a performer, a keeper of names... each signed to save another. The Devil kept every promise... and every soul.","hint":true,"storyboard":false})
+PASS  A: the old storyboard is gone (no shot cards, roll-call cards or storyboard label)
+PASS  A: passage 1 shows the full narration script as text, and says Sound is needed for narration  (Seven nights... no dawn. In Kiro Town, mercy became a bargain. A father, a performer, a keeper of names... each signed to save another. The Devil kept every promise... and every soul.)
+PASS  A: the opening film plays (not looping), whole frame (contain)  ({"src":"/v7/video/opening-1.mp4","t":0.5164,"d":15.083333,"paused":false,"ended":false,"loop":false,"err":null,"w":1344,"h":768,"fit":"contain"})
+PASS  A: with Sound off nothing is requested for narration
+PASS  A: switching Sound on during passage 1 starts its Warden narration (v7:opening-1)  ({"screen":"opening","motion":"full","sound":"on","music":"","voice":"v7:opening-1","seal":"","ducked":"true"})
+PASS  A: the narration file is requested once  (/v7/audio/opening-1.m4a)
+PASS  A: Space pauses the film and stops the narration (no late speech), the words stay  ({"o":{"id":"opening-1","paused":"true","ended":"false","narration":"stopped","text":"Seven nights... no dawn. In Kiro Town, mercy became a bargain. A father, a performer, a keeper of names... each signed to save another. The Devil kept every promise... and every soul.","hint":false,"storyboard":false},"vp":{"src":"/v7/video/opening-1.mp4","t":1.0212,"d":15.083333,"paused":true,"ended":false,"loop":false,"err":null,"w":1344,"h":768,"fit":"contain"},"voice":""})
+PASS  A: nothing speaks while paused
+PASS  A: the film reaches its end and holds the last frame (no restart, no auto-advance)  ({"vEnd":{"src":"/v7/video/opening-1.mp4","t":15.083333,"d":15.083333,"paused":true,"ended":true,"loop":false,"err":null,"w":1344,"h":768,"fit":"contain"},"vHold":{"src":"/v7/video/opening-1.mp4","t":15.083333,"d":15.083333,"paused":true,"ended":true,"loop":false,"err":null,"w":1344,"h":768,"fit":"contain"},"o":{"id":"opening-1","paused":"false","ended":"true","narration":"stopped","text":"Seven nights... no dawn. In Kiro Town, mercy became a bargain. A father, a performer, a keeper of names... each signed to save another. The Devil kept every promise... and every soul.","hint":false,"storyboard":false}})
+PASS  A: Enter goes to passage 2 and its full text
+PASS  A: a held Enter inside the guard does not skip passage 2  (opening-2)
+PASS  A: Back returns to passage 1
+PASS  A: passage 3 is the hero passage with its full script  (Wayfarer... you were called to break what steel cannot. Name the lost. Unmake their chains. Climb the tower... and deny the Devil his final signature. Bring dawn home.)
+PASS  A: Begin leads to the story intro, which plays the Ember story film  ({"sc":"story-intro","sv":{"src":"/v7/story/ember-story-intro.mp4","t":0.3871,"d":6.583333,"paused":false,"ended":false,"loop":false,"err":null,"w":1344,"h":768,"fit":"contain"}})
+PASS  A: the scene title and note sit above the film (no overlap)  ({"headBottom":87,"frameTop":87,"clear":true})
+PASS  A: the story intro leads to tutorial lesson 1 (cast), explained first
+PASS  A: skipping the tutorial lands on the map with only the first level open  (miso:open,rattle:locked,moth:locked,devil:locked)
+PASS  A: the map node plays the enemy intro (Ember film), then the briefing  ({"src":"/v7/story/ember-miso-intro.mp4","t":0.3852,"d":6.583333,"paused":false,"ended":false,"loop":false,"err":null,"w":1344,"h":768,"fit":"contain"})
+PASS  A: the battle stands in the empty Grinwick arena (not the old intro still with an enemy baked in)  (linear-gradient(rgba(11, 10, 8, 0.55), rgba(11, 10, 8, 0.82)), url("http://127.0.0.1:4182/v7/arenas/clown.webp"))
+PASS  A: the HUD names the fixed hero  (The Wayfarer | Grinwick · Phase 1/2 · 32 WPM)
+PASS  A: the saved profile holds the fixed hero only and nothing typed  ({"name":"The Wayfarer","pronouns":"","bio":"","voice":"ember","skin":"umber","hairStyle":"curls","hairColor":"black","height":"average","build":"average","robe":"oxblood","staff":"ember","gear":"none","avatarMode":"painted","portrait":"ember"})
+PASS  A: no external requests and no page errors
+PASS  B: an old custom identity is discarded on load (fixed hero saved), never shown  ({"name":"The Wayfarer","pronouns":"","bio":"","voice":"ember","skin":"umber","hairStyle":"curls","hairColor":"black","height":"average","build":"average","robe":"oxblood","staff":"ember","gear":"none","avatarMode":"painted","portrait":"ember"})
+PASS  B: progress and settings are kept  ({"progress":{"completed":["miso"],"trainingDone":true,"wizardSaved":true,"seenScenes":["opening","story-intro","miso-intro","miso-release"],"seenHints":[]},"settings":{"master":61,"music":12,"effects":44,"voice":77,"muted":false,"reducedMotion":"off","typoAssist":true}})
+PASS  B: practice, duel, gallery, credits and settings have no customization, voice, hurt-face or drawn-mode control  (practice:none | duel:none | gallery:none | credits:none | settings:none:clean)
+PASS  C: all ten story scenes play the fixed hero's Ember film whole (contain), incl. the corrected defeat; victory is never replaced by the painting
+PASS  C: a story film plays once and holds its last frame (no loop, no restart)  ({"end":{"src":"/v7/story/ember-miso-release.mp4","t":5.166667,"d":5.166667,"paused":true,"ended":true,"loop":false,"err":null,"w":1344,"h":768,"fit":"contain"},"hold":{"src":"/v7/story/ember-miso-release.mp4","t":5.166667,"d":5.166667,"paused":true,"ended":true,"loop":false,"err":null,"w":1344,"h":768,"fit":"contain"}})
+PASS  C: 390x844: the cinematic title and note never cover the film (faces), no horizontal overflow  (victory:ok | defeat:ok | story-intro:ok)
+PASS  C: 1280x720: the cinematic title and note never cover the film (faces), no document or nested scroll  (victory:ok | defeat:ok | story-intro:ok)
+PASS  D: the Devil node plays its intro first
+PASS  D: the first Devil loss goes straight to the complete defeat scene (no generic death finale before it)  (battle>cinematic)
+PASS  D: the defeat scene plays the corrected Ember defeat film  ({"src":"/v7/story/ember-defeat.mp4","t":0.6286,"d":15.083333,"paused":false,"ended":false,"loop":false,"err":null,"w":1344,"h":768,"fit":"contain"})
+PASS  D: the result follows with Retry, and plays no second death cry or laugh  (5->5 voice=)
+PASS  D: the first loss is recorded (a repeat loss is fast)  (opening,story-intro,miso-intro,miso-release,rattle-intro,rattle-release,moth-intro,moth-release,devil-intro,finale-death-devil,defeat)
+PASS  D: no page errors
+PASS  E: a first non-Devil story loss plays the neutral Wayfarer defeat film, nothing drawn over it, a caption of what it shows  ({"f":{"kind":"death","overlays":0},"v":{"src":"/v7/video/defeat-neutral.mp4","t":1.1902,"d":6.583333,"paused":false,"ended":false,"loop":false,"err":null,"w":1344,"h":768,"fit":"contain"},"caption":"Your Spirit gives out. You stagger inside a closing occult ring."})
+PASS  E: the death cry is fetched for the finale only; the result after it requests no second death cry  (1 -> 1)
+v7-flow: 41 passed, 0 failed

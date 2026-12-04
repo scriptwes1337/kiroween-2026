@@ -1,0 +1,12 @@
+after-exit check at 2026-12-03T12:52:40Z
+archived log: kiro-server-persistence.txt a15f003681d35ff8 (source a15f003681d35ff8)
+launchctl list: 69693	0	local.midnight-shelter-kiro.preview
+listening PID 69693
+  PID  PPID ELAPSED COMMAND
+69693     1   01:15 /opt/homebrew/opt/node@22/bin/node --experimental-strip-types server/index.ts
+node    69693 wellesley   14u  IPv4 0x3f69016f6a69727b      0t0  TCP localhost:4182 (LISTEN)
+index 200
+bundle refs: assets/index-2f_xZQie.js assets/index-yT339BAI.css 
+asset /assets/index-2f_xZQie.js 200 372371
+tasks unchecked: 0
+staged:        0

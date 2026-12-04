@@ -1,0 +1,12 @@
+$ curl smoke on http://127.0.0.1:4182
+index 200 text/html; charset=utf-8
+video 200 video/mp4 1583203
+traversal 400
+traversal-encoded 400
+missing 404
+
+> midnight-shelter-kiro@0.1.0 start
+> NODE_ENV=production PORT=4182 node --experimental-strip-types server/index.ts
+
+Midnight Shelter (rebuild) on http://127.0.0.1:4182/
+       0

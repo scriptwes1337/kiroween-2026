@@ -1,0 +1,252 @@
+{
+  "name": "privacy",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T23:08:15.866Z",
+  "passed": 43,
+  "failed": 0,
+  "items": [
+    {
+      "label": "M: an old stored name, pronouns and bio are discarded on load; the saved wizard is the fixed hero",
+      "pass": true,
+      "detail": "{\"name\":\"The Wayfarer\",\"pronouns\":\"\",\"bio\":\"\",\"voice\":\"ember\",\"skin\":\"umber\",\"hairStyle\":\"curls\",\"hairColor\":\"black\",\"height\":\"average\",\"build\":\"average\",\"robe\":\"oxblood\",\"staff\":\"ember\",\"gear\":\"none\",\"avatarMode\":\"painted\",\"portrait\":\"ember\"}"
+    },
+    {
+      "label": "M: no marker anywhere in the title DOM; no customization control",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "label": "A: opening, story intro and training entry reached the map with real clicks and keys",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: no marker in the DOM during the journey",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: the battle HUD names the fixed hero and no marker",
+      "pass": true,
+      "detail": "The Wayfarer Spirit 100/100 WINDUP · Custard Pie 0/12 Soulfire 0% Soulfire Shift"
+    },
+    {
+      "label": "A: practice battle played with real typing",
+      "pass": true,
+      "detail": "101 keys, ended timeout, 8 distinct card/cast texts"
+    },
+    {
+      "label": "A: every HTTP(S) request goes to the app origin only",
+      "pass": true,
+      "detail": "origins: http://127.0.0.1:4182; 140 requests (Playwright 70, CDP 70); other schemes: none"
+    },
+    {
+      "label": "A: request path categories are only static app assets and media (+vite dev modules)",
+      "pass": true,
+      "detail": "{\"document\":8,\"assets\":48,\"video\":8,\"fonts\":24,\"v7-media\":34,\"v5-media\":4,\"static-file\":14}"
+    },
+    {
+      "label": "A: every request is GET (no POST/PUT/beacon)",
+      "pass": true,
+      "detail": "{\"GET\":140}"
+    },
+    {
+      "label": "A: no request carries a body",
+      "pass": true,
+      "detail": "140 checked"
+    },
+    {
+      "label": "A: no Ping/beacon, Fetch-to-elsewhere or Preflight request types",
+      "pass": true,
+      "detail": "{\"Document\":4,\"Script\":4,\"Stylesheet\":4,\"Image\":44,\"Font\":12,\"Media\":2}"
+    },
+    {
+      "label": "A: no service worker registered or used",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: no request URL, body or header contains the old stored markers (name, pronouns, bio)",
+      "pass": true,
+      "detail": "140 requests scanned"
+    },
+    {
+      "label": "A: no request contains any typed battle sentence",
+      "pass": true,
+      "detail": "8 texts checked"
+    },
+    {
+      "label": "A: solo play opens no game WebSocket (/ws)",
+      "pass": true,
+      "detail": "game sockets 0; other sockets: none"
+    },
+    {
+      "label": "A: any other socket is only the same-origin Vite HMR channel and carries no marker or typed text",
+      "pass": true,
+      "detail": "no sockets at all"
+    },
+    {
+      "label": "B: after play the saved wizard is still the fixed hero; no old marker was saved again",
+      "pass": true,
+      "detail": "{\"name\":\"The Wayfarer\",\"pronouns\":\"\",\"bio\":\"\",\"voice\":\"ember\",\"skin\":\"umber\",\"hairStyle\":\"curls\",\"hairColor\":\"black\",\"height\":\"average\",\"build\":\"average\",\"robe\":\"oxblood\",\"staff\":\"ember\",\"gear\":\"none\""
+    },
+    {
+      "label": "B: documented shape: top keys v,wizard,settings,progress",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: wizard keys = name, pronouns, bio, voice + 10 look enums (compatible shape; values fixed)",
+      "pass": true,
+      "detail": "[\"avatarMode\",\"bio\",\"build\",\"gear\",\"hairColor\",\"hairStyle\",\"height\",\"name\",\"portrait\",\"pronouns\",\"robe\",\"skin\",\"staff\",\"voice\"]"
+    },
+    {
+      "label": "B: settings kept from the old save",
+      "pass": true,
+      "detail": "{\"master\":61,\"music\":12,\"effects\":44,\"voice\":77,\"muted\":false,\"reducedMotion\":\"off\",\"typoAssist\":true}"
+    },
+    {
+      "label": "B: progress keys",
+      "pass": true,
+      "detail": "[\"completed\",\"seenHints\",\"seenScenes\",\"trainingDone\",\"wizardSaved\"]"
+    },
+    {
+      "label": "B: localStorage has exactly the one profile key; nothing in sessionStorage, cookies, IndexedDB, CacheStorage or service workers",
+      "pass": true,
+      "detail": "{\"ls\":[\"midnightShelterKiro.profile.v1\"],\"ss\":[],\"cookies\":0,\"idb\":[],\"caches\":[],\"sw\":[]}"
+    },
+    {
+      "label": "B: no typed battle sentence or typed word (>= 4 chars) is stored anywhere",
+      "pass": true,
+      "detail": "8 texts, 15 distinct words checked; words equal to profile vocabulary (not typed text): none"
+    },
+    {
+      "label": "B: after a reload the profile is still the fixed hero, no marker in storage or DOM, no identity control",
+      "pass": true,
+      "detail": "{\"name\":\"The Wayfarer\",\"pronouns\":\"\",\"bio\":\"\",\"voice\":\"ember\",\"skin\":\"umber\",\"hairStyle\":\"curls\",\"hairColor\":\"black\",\"he"
+    },
+    {
+      "label": "E: wrong room code shows a plain-text message, no HTML, stack trace or internal path",
+      "pass": true,
+      "detail": "text=\"No room has that code. Check it with your friend.\""
+    },
+    {
+      "label": "D: no stored marker appears in either duel screen",
+      "pass": true,
+      "detail": "[false,false]"
+    },
+    {
+      "label": "D: both clients opened a same-origin ws(s)://host/ws socket",
+      "pass": true,
+      "detail": "A:ws://127.0.0.1:4182/ws B:ws://127.0.0.1:4182/ws B:ws://127.0.0.1:4182/ws"
+    },
+    {
+      "label": "D: create/join frames carry only t, (code), the seat name and the 10 whitelisted look enums of the fixed hero",
+      "pass": true,
+      "detail": "A:{\"t\":\"create\",\"name\":\"East Wayfarer\",\"look\":{\"skin\":\"umber\",\"hairStyle\":\"curls\",\"hairColor\":\"black\",\"height\":\"average\",\"build\":\"average\",\"ro || B:{\"t\":\"join\",\"code\":\"ZZZZZZ\",\"name\":\"West Wayfarer\",\"look\":{\"skin\":\"umber\",\"hairStyle\":\"curls\",\"hairColor\":\"black\",\"height\":\"average\",\"build\" || B:{\"t\":\"join\",\"code\":\"UV2DTG\",\"name\":\"West Wayfarer\",\"look\":{\"skin\":\"umber\",\"hairStyle\":\"curls\",\"hairColor\":\"black\",\"height\":\"average\",\"build\""
+    },
+    {
+      "label": "D: no outgoing frame contains a stored marker, pronouns, bio, voice, progress or settings",
+      "pass": true,
+      "detail": "17 outgoing frames"
+    },
+    {
+      "label": "D: no received frame contains a stored marker, pronouns, bio, voice, progress or settings",
+      "pass": true,
+      "detail": "60 received frames"
+    },
+    {
+      "label": "D: after ready, outgoing frames are only create/join/ready/intent/leave; intents carry only seq, kind, key/n",
+      "pass": true,
+      "detail": "{\"create\":1,\"ready\":2,\"intent\":11,\"leave\":1,\"join\":2}"
+    },
+    {
+      "label": "D: duel phase made no cross-origin HTTP request, and no request body or marker",
+      "pass": true,
+      "detail": "44 requests"
+    },
+    {
+      "label": "D: after leaving, A's storage has no typed duel text and no marker (9 key intents were sent, none stored)",
+      "pass": true,
+      "detail": "6 card/cast texts checked"
+    },
+    {
+      "label": "D: after leaving, B's storage has no typed duel text and no marker (9 key intents were sent, none stored)",
+      "pass": true,
+      "detail": "6 card/cast texts checked"
+    },
+    {
+      "label": "C: a stored markup name/pronouns/bio is discarded on load (fixed hero saved)",
+      "pass": true,
+      "detail": "{\"name\":\"The Wayfarer\",\"pronouns\":\"\",\"bio\":\"\",\"voice\":\"ember\",\"skin\":\"umber\",\"hairStyle\":\"curls\",\"hairColor\":\"black\",\"he"
+    },
+    {
+      "label": "C: the title injects nothing and shows no stored markup",
+      "pass": true,
+      "detail": "{\"imgs\":0,\"bold\":0,\"literal\":false}"
+    },
+    {
+      "label": "C: the duel menu shows the fixed hero name, not the stored markup; nothing injected",
+      "pass": true,
+      "detail": "The Wayfarer {\"imgs\":0,\"bold\":0,\"literal\":false}"
+    },
+    {
+      "label": "C: the battle HUD shows the fixed hero name; no stored markup, nothing injected",
+      "pass": true,
+      "detail": "{\"t\":\"The Wayfarer\\nSpirit 100/100\\nWINDUP · Custard Pie 0/12\\nSoulfi\",\"imgs\":0}"
+    },
+    {
+      "label": "C: after more play (battle, timeout) nothing was injected and no stored markup shown",
+      "pass": true,
+      "detail": "{\"imgs\":0,\"bold\":0,\"literal\":false}"
+    },
+    {
+      "label": "C: no stack trace or internal path anywhere in the visible DOM",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: window.__pwned is still undefined at the end",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no external requests (harness list)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "deferred": null,
+  "wallSeconds": 48.4,
+  "retired": [
+    {
+      "old": "B: profile key holds the typed wizard name, pronouns and bio markers",
+      "now": "M/B: markers seeded in old storage are discarded on load; the saved wizard is the fixed hero (this suite, v7-flow B)"
+    },
+    {
+      "old": "B: after a reload the saved profile is restored in the wizard editor",
+      "now": "B: after a reload the profile is still the fixed hero with no marker; no identity control exists (this suite, v7-flow B)"
+    },
+    {
+      "old": "C: the name input stops at 20 characters (field and saved profile)",
+      "now": "no input exists; tests/server-protocol.test.ts NAME_MAX/cleanName bound the wire name, storage.ts cleanText/validateProfile replace any stored identity"
+    },
+    {
+      "old": "C: markup typed into the wizard fields stays inside the fields",
+      "now": "C: markup seeded as an old stored name/pronouns/bio is never rendered or injected (title, duel menu, HUD, battle)"
+    },
+    {
+      "old": "C: duel menu and HUD show the typed markup name as literal text",
+      "now": "C: duel menu and HUD show the fixed hero name; the stored markup never reaches the DOM"
+    },
+    {
+      "old": "D: create/join frames carry the typed player names",
+      "now": "D: create/join frames carry only the seat names East/West Wayfarer and the fixed look (also v7-duel)"
+    }
+  ]
+}

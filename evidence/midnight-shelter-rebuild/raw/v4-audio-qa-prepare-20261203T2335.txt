@@ -1,0 +1,179 @@
+zsh:1: no matches found: --include=*.tsx
+32:    <fieldset className={styles.group} data-group={field}>
+37:            style={swatch ? { background: SWATCH[o] } : undefined} onClick={() => onPick(o)} data-option={o}>
+87:          <div className={styles.paintedBlock} data-group="portrait">
+113:        <fieldset className={styles.group} data-group="voice">
+117:              <button key={v} type="button" className={styles.opt} aria-pressed={w.voice === v} onClick={() => set({ voice: v })} data-option={v}>{v === 'ember' ? 'Ember' : 'Ash'}</button>
+119:            <Button onActivate={preview} data-action="voice-preview">Preview voice</Button>
+BattleScreen.tsx
+Briefing.module.css
+Briefing.tsx
+Cinematic.module.css
+Cinematic.tsx
+Credits.module.css
+Credits.tsx
+DuelSlot.module.css
+DuelSlot.tsx
+Gallery.module.css
+Gallery.tsx
+MapScreen.module.css
+MapScreen.tsx
+Practice.module.css
+Practice.tsx
+Result.module.css
+Result.tsx
+Title.module.css
+Title.tsx
+TrainingScreen.tsx
+WizardScreen.module.css
+WizardScreen.tsx
+qa/lib/chrome.mjs:7:export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
+qa/lib/chrome.mjs:8:export const BASE = process.env.MS_BASE ?? 'http://127.0.0.1:4182';
+qa/lib/chrome.mjs:9:export const SHOTS = resolve(ROOT, '..', 'evidence', 'midnight-shelter-rebuild', 'screenshots');
+qa/lib/chrome.mjs:10:export const RESULTS = join(ROOT, 'qa', 'results');
+qa/lib/chrome.mjs:14:export async function launch(opts = {}) {
+qa/lib/chrome.mjs:40:export async function useVirtualClock(page) { await page.clock.install(); clockPage = page; }
+qa/lib/chrome.mjs:41:export const sleep = async ms => { if (clockPage) await clockPage.clock.runFor(ms); else await realSleep(ms); };
+qa/lib/chrome.mjs:42:export const realWait = realSleep;
+qa/lib/chrome.mjs:44:export class Checks {
+qa/lib/chrome.mjs:72:export async function shot(page, name) { await page.screenshot({ path: join(SHOTS, `${name}.png`) }); }
+qa/lib/chrome.mjs:75:export async function scrollReport(page) {
+qa/lib/chrome.mjs:90:export async function smallTargets(page) {
+qa/lib/chrome.mjs:107:export async function regionReport(page) {
+qa/lib/chrome.mjs:131:export const AUDIO_SPY = `(() => {
+qa/lib/chrome.mjs:159:export function audioSnapshot(page) {
+qa/lib/chrome.mjs:177:export const appAttrs = page => page.evaluate(() => { const a = document.querySelector('[data-screen]'); return { screen: a?.getAttribute(
+qa/lib/chrome.mjs:179:export const SIZES = [{ name: '1280x720', viewport: { width: 1280, height: 720 } }, { name: '1366x768', viewport: { width: 1366, height: 7
+qa/lib/chrome.mjs:182:export async function until(page, fn, arg, ms = 4000) { try { await page.waitForFunction(fn, arg, { timeout: ms, polling: 25 }); return tr
+qa/lib/practice.mjs:5:export async function startPractice(page, { rival = 'miso', wpm = null, seed = 11 } = {}) {
+qa/lib/practice.mjs:16:export const meters = page => page.evaluate(() => [...document.querySelectorAll('[data-region=hud] [role=meter]')].map(m => Number(m.getA
+qa/lib/practice.mjs:19:export const clipped = page => page.evaluate(() => {
+qa/lib/practice.mjs:32:export async function dismissHint(page) {
+qa/lib/bot.mjs:6:export function rng(seed) {
+qa/lib/bot.mjs:44:export const readState = page => page.evaluate(READ);
+qa/lib/bot.mjs:50:export async function playBattle(page, opts = {}) {
+qa/lib/bot.mjs:136:export async function waitScreen(page, name, timeout = 15000) {
+qa/lib/journey.mjs:5:export const screenOf = page => page.evaluate(() => document.querySelector('[data-screen]')?.getAttribute('data-screen'));
+qa/lib/journey.mjs:8:export async function enterThroughCinematic(page) {
+qa/lib/journey.mjs:19:export async function doWizardContinue(page) {
+qa/lib/journey.mjs:25:export async function trainLesson(page, key, seed = 5) {
+qa/lib/journey.mjs:37:export async function finishLesson(page) {
+qa/lib/journey.mjs:42:export { playBattle, readState, waitScreen };
+src/cinematics/FinaleScreen.tsx:12: * - music keeps playing under a cinematic duck (setCinematicDuck), cleared on done, skip, exit and unmount;
+src/cinematics/FinaleScreen.tsx:13: * - beat cues use the existing effect keys; Skip and exit call cancelCues();
+src/cinematics/FinaleScreen.tsx:23:  useEffect(() => { audio.setCinematicDuck(true); return () => { audio.setCinematicDuck(false); audio.cancelCues(); audio.cancelVoice(); }; }, [audio]);
+src/cinematics/FinaleScreen.tsx:29:    audio.reaction(me, 'death', () => { audio.reaction(boss, 'laugh'); });
+src/cinematics/FinaleScreen.tsx:35:      onDone={a => { audio.cancelCues(); audio.cancelVoice(); audio.setCinematicDuck(false); app.send({ type: 'finale-done' }, a); }} onCue={onCue} onPauseAudio={onPauseAudio} />
+src/cinematics/DuelFinaleView.tsx:24:  useEffect(() => { audio.setCinematicDuck(true); return () => { audio.setCinematicDuck(false); audio.cancelCues(); audio.cancelVoice(); }; }, [audio]);
+src/cinematics/DuelFinaleView.tsx:27:    audio.reaction(playerActor(app.wizard.voice), 'death');
+src/cinematics/DuelFinaleView.tsx:34:      onDone={() => { audio.cancelCues(); audio.cancelVoice(); audio.setCinematicDuck(false); onDone(); }} onPauseAudio={onPauseAudio} />
+src/cinematics/audioPlan.ts:2:import type { ReactionActor } from '../services/audio/reactions.ts';
+src/app/sceneMusic.ts:12:    // The finale keeps the chapter's score under the cinematic duck (FinaleScreen holds setCinematicDuck).
+src/screens/Result.tsx:28:    app.audio.reaction(playerActor(voice), 'death', () => { app.audio.reaction(c.boss, 'laugh'); });
+src/cinematics/FinaleScreen.tsx
+src/cinematics/DuelFinaleView.tsx
+src/cinematics/audioPlan.ts
+src/cinematics/Finale.module.css
+src/cinematics/keys.ts
+src/cinematics/duel.ts
+src/cinematics/manifest.ts
+src/cinematics/Finale.tsx
+src/app/App.tsx
+src/app/flow.ts
+import { BASE, sleep } from './chrome.mjs';
+import { waitScreen } from './bot.mjs';
+
+/** Opens Practice for a boss and pace and starts the battle with real clicks. A `seed` in the URL is the documented QA aid. */
+export async function startPractice(page, { rival = 'miso', wpm = null, seed = 11 } = {}) {
+  await page.goto(`${BASE}/?seed=${seed}`);
+  await page.locator('[data-action=practice]').click();
+  await waitScreen(page, 'practice');
+  await page.locator(`[data-rival=${rival}]`).click();
+  if (wpm !== null) await page.locator(`[data-preset="${wpm}"]`).click();
+  await page.locator('[data-action=start-practice]').click();
+  await waitScreen(page, 'battle');
+  await page.waitForSelector('[data-card]');
+}
+
+export const meters = page => page.evaluate(() => [...document.querySelectorAll('[data-region=hud] [role=meter]')].map(m => Number(m.getAttribute('aria-valuenow'))));
+
+/** Elements inside the battle's regions whose content is cut off vertically (clipped by overflow: hidden). */
+export const clipped = page => page.evaluate(() => {
+  const out = [];
+  for (const el of document.querySelectorAll('[data-battle] [data-region], [data-battle] [data-region] *')) {
+    const cs = getComputedStyle(el);
+    if (cs.display === 'none' || el.clientHeight === 0) continue;
+    if (el.closest('[role=img]')) continue; // deliberate portrait crops
+    if (el.closest('.sr-only')) continue; // deliberate 1x1 screen-reader text (base.css), not visible content
+    if (cs.overflowY !== 'visible' && el.scrollHeight > el.clientHeight + 2) out.push(`${el.getAttribute('data-region') ?? el.tagName.toLowerCase() + '.' + String(el.className).split('_')[1]} ${el.scr
+  }
+  return out;
+});
+
+/** Dismisses a first-occurrence hint only if one is actually open. Returns its text, or null. */
+export async function dismissHint(page) {
+  const open = await page.locator('dialog[data-dialog=hint][open]').count();
+  if (!open) return null;
+  const text = await page.locator('[data-hint-text]').textContent();
+  await page.waitForTimeout(450); // longer than the dialog's 400 ms key guard; this is a click anyway
+  await page.locator('[data-action=hint-ok]').click();
+  await page.waitForTimeout(80);
+  return text;
+}
+19:  /** `audioHandled`: a finale already played this ending's cues and vocals, so the result panel stays quiet. */
+26:  | { name: 'finale'; kind: 'finisher' | 'death'; chapter: ChapterId; mode: 'story' | 'practice'; next: Screen; replay: boolean };
+40:  | { type: 'finale-done' } | { type: 'replay-finale'; kind: 'finisher' | 'death'; chapter: ChapterId }
+98:      if (sc.name === 'battle' || sc.name === 'cinematic' || sc.name === 'quit' || sc.name === 'finale') return state;
+135:      if (sc.mode === 'story') return go({ name: 'finale', kind: 'finisher', chapter: sc.chapter, mode: 'story', next: result, replay: false }, progress);
+141:      // v4: the FIRST real story loss of each chapter plays the death finale automatically (then the result panel;
+142:      // Retry goes straight to the briefing). The flag lives in progress.seenScenes as `finale-death-<chapter>`, so it
+148:        return go({ name: 'finale', kind: 'death', chapter: sc.chapter, mode: 'story', next: result, replay: false }, { ...p, seenScenes: add(p.seenScenes, flag) });
+173:    case 'finale-done':
+174:      if (sc.name !== 'finale') return state;
+175:      // The finale played the ending's audio (or it was skipped): the result panel must not play it again.
+177:    case 'replay-finale':
+180:      return go({ name: 'finale', kind: ev.kind, chapter: ev.chapter, mode: sc.name === 'result' ? sc.mode : 'story', next: sc, replay: true });
+190:export const deathFlag = (chapter: ChapterId): string => `finale-death-${chapter}`;
+src/cinematics/Finale.tsx:149:    <section className={styles.finale} data-screen-name="finale" data-finale-kind={spec.kind} data-finale-id={spec.id} data-beat={phase} data-outcome={outcome}
+src/cinematics/Finale.tsx:188:        {ended ? <p className={styles.title} data-finale-title>{spec.title}</p> : null}
+src/cinematics/Finale.tsx:194:        {reduced && !ended ? <Button onActivate={nextStep} data-action="finale-next">Next (Enter)</Button> : null}
+src/cinematics/Finale.tsx:195:        {!reduced ? <Button onActivate={togglePause} aria-pressed={paused} data-action="finale-pause">{paused ? 'Resume (Space)' : 'Pause (Space)'}</Button> : null}
+      const from = sc.back.name === 'battle' ? sc.back.mode : 'story';
+      return go(from === 'practice' ? { name: 'practice' } : { name: 'map' });
+    }
+    case 'finale-done':
+      if (sc.name !== 'finale') return state;
+      // The finale played the ending's audio (or it was skipped): the result panel must not play it again.
+      return go(sc.next.name === 'result' ? { ...sc.next, audioHandled: true } : sc.next);
+    case 'replay-finale':
+      // Optional replays (never part of a required path): from the gallery or a result panel; nothing is recorded.
+      if (sc.name !== 'gallery' && sc.name !== 'result') return state;
+      return go({ name: 'finale', kind: ev.kind, chapter: ev.chapter, mode: sc.name === 'result' ? sc.mode : 'story', next: sc, replay: true });
+    case 'replay-scene':
+      if (sc.name !== 'gallery' && sc.name !== 'map') return state;
+      return go({ name: 'cinematic', scene: ev.scene, next: sc, replay: true });
+    default:
+      return state;
+zsh:1: no matches found: --include=*.tsx
+src/app/flow.ts
+src/screens/Result.tsx
+194:        {reduced && !ended ? <Button onActivate={nextStep} data-action="finale-next">Next (Enter)</Button> : null}
+195:        {!reduced ? <Button onActivate={togglePause} aria-pressed={paused} data-action="finale-pause">{paused ? 'Resume (Space)' : 'Pause (Space)'}</Button> : null}
+196:        <Button variant="primary" onActivate={a => finish(a.origin, a.repeat)} data-action={ended ? 'finale-continue' : 'finale-skip'}>
+51-            <>
+52-              <Button variant="primary" autoFocus onActivate={a => app.send({ type: 'retry' }, a)} data-action="retry">Retry chapter</Button>
+53:              <Button onActivate={a => app.send({ type: 'replay-finale', kind: 'death', chapter: spec.chapter }, a)} data-action="replay-death">Replay the death</Button>
+54-              {spec.mode === 'story' && spec.chapter === 'devil' ? <Button onActivate={a => app.send({ type: 'watch-defeat' }, a)} data-action="watch-defeat">Watch the town fall</Button> : null}
+55-              <Button onActivate={a => app.send({ type: 'open', target: spec.mode === 'story' ? 'map' : 'practice' }, a)} data-action="result-leave">{spec.mode === 'story' ? 'Chapter map' : 'Practice setup'}</Button>
+49:            <Button variant="primary" autoFocus onActivate={a => app.send({ type: 'result-continue' }, a)} data-action="result-continue">Continue</Button>
+52:              <Button variant="primary" autoFocus onActivate={a => app.send({ type: 'retry' }, a)} data-action="retry">Retry chapter</Button>
+53:              <Button onActivate={a => app.send({ type: 'replay-finale', kind: 'death', chapter: spec.chapter }, a)} data-action="replay-death">Replay the death</Button>
+54:              {spec.mode === 'story' && spec.chapter === 'devil' ? <Button onActivate={a => app.send({ type: 'watch-defeat' }, a)} data-action="watch-defeat">Watch the town fall</Button> : null}
+55:              <Button onActivate={a => app.send({ type: 'open', target: spec.mode === 'story' ? 'map' : 'practice' }, a)} data-action="result-leave">{spec.mode === 'story' ? 'Chapter map' : 'Practi
+58:          <Button onActivate={a => app.send({ type: 'open', target: 'title' }, a)} data-action="result-title">Title</Button>
+reactions 54 story 25
+34:          {[10, 32, 60, 90, 120, 150].map(n => <Button key={n} onActivate={() => setWpm(n)} aria-pressed={wpm === n} data-preset={n}>{n}</Button>)}
+14:        <Button autoFocus onActivate={a => app.send({ type: 'open', target: 'title' }, a)} data-action="gallery-back">Title</Button>
+25:              <Button onActivate={a => app.send({ type: 'replay-scene', scene: id }, a)} aria-label={`Play ${sc.title}`} data-action={`play-${id}`}>Play</But
+35:          <Button onActivate={a => app.send({ type: 'open', target: 'gallery' }, a)} data-action="gallery">Gallery</B
+node --check qa/v4-audio.mjs OK

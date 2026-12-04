@@ -1,0 +1,13 @@
+2026-12-03T16:59:52Z
+pid 42454
+42454     1 /opt/homebrew/opt/node@22/bin/node --experimental-strip-types server/index.ts
+node    42454 wellesley   14u  IPv4 0x3e8c2ffb37e95fad      0t0  TCP 127.0.0.1:4182 (LISTEN)
+index-BvBKyvd2.js
+index-BMbbQdR7.css
+content-security-policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' ws://127.0.0.1:4182 wss://127.0.0.1:4182; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
+/v5/video/morrow-seal.mp4 200 video/mp4
+/v5/scenes/journey-map.webp 200 image/webp
+/audio/voices-v4/devil-taunt.m4a 200 audio/mp4
+HTTP/1.1 206 Partial Content
+content-range: bytes 0-99/1738038
+ok

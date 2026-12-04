@@ -1,0 +1,18 @@
+total 344
+drwxr-xr-x@ 17 wellesley  staff    544 Dec  3 19:25 .
+drwxr-xr-x@ 21 wellesley  staff    672 Dec  3 19:38 ..
+-rw-r--r--@  1 wellesley  staff   2322 Dec  3 19:34 battle-cards.json
+-rw-r--r--@  1 wellesley  staff  23038 Dec  3 19:14 cinematic.json
+-rw-r--r--@  1 wellesley  staff   6594 Dec  3 19:22 duel.json
+-rw-r--r--@  1 wellesley  staff  25309 Dec  3 19:26 feedback.json
+-rw-r--r--@  1 wellesley  staff   3370 Dec  3 19:34 first-use.json
+-rw-r--r--@  1 wellesley  staff  16282 Dec  3 19:29 keyboard-focus.json
+-rw-r--r--@  1 wellesley  staff  25938 Dec  3 19:28 layout.json
+drwxr-xr-x@  2 wellesley  staff     64 Dec  3 19:25 logs
+-rw-r--r--@  1 wellesley  staff   6832 Dec  3 19:20 loss-retry.json
+-rw-r--r--@  1 wellesley  staff  16275 Dec  3 19:13 media.json
+-rw-r--r--@  1 wellesley  staff   8638 Dec  3 19:36 memory-curses.json
+-rw-r--r--@  1 wellesley  staff   6355 Dec  3 19:27 privacy.json
+-rw-r--r--@  1 wellesley  staff   3394 Dec  3 19:42 story-wins.json
+-rw-r--r--@  1 wellesley  staff   5723 Dec  3 19:05 tutorial.json
+-rw-r--r--@  1 wellesley  staff   4037 Dec  3 19:03 wizard.json

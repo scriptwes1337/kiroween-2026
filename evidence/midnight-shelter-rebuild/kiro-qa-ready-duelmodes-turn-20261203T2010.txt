@@ -1,0 +1,64 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+OWNED SOURCE FROZEN. Browser QA on my slice is not finished. The full record is in `evidence/midnight-shelter-rebuild/qa-completion.md`.
+
+**Results that ran:**
+- **Audio unit tests:** 47 pass, 0 fail. These use a fake audio graph, so they show call order and state, not real sound.
+- **Whole suite:** `npm test` 337 pass, 0 fail; `npm run typecheck` exits 0.
+- **On 4192, default Chrome policy, sound turned on by a real click:**
+  - `qa/media.mjs` 20/0: all 54 audio files and all 10 videos decode in Chrome.
+  - `qa/cinematic.mjs` 73/0: all 10 scenes play muted. Voice ducks music to 35 %. Pause, Next and Esc cancel the voice. Mute, master 0, voice 0 and Sound off silence output.
+- **On the stale 4182 build:** wizard 23/0 with 1 skip (no duel lobby yet) and tutorial 38/0. Neither has been re-run on 4192.
+- **Earlier failing runs, kept as records:** media 19/1 and cinematic 71/2 and 72/1. All were problems in my test scripts, now fixed.
+- **`qa/loss-retry.mjs`:** never passed:
+  - 35/4 on 4182.
+  - 35/8 on 4192 (sound turned itself off before chapter 3).
+  - 34/5 on 4192, stopped at the 120 s cap.
+  - A last run was interrupted and saved no result.
+- **`qa/counters.mjs` and `qa/practice.mjs`:** never run; they only pass `node --check`.
+
+**App bugs for the UI owner:**
+1. **The defeat voice never plays.** `Result.tsx` starts the death cry and then the boss laugh, and an effect in `App.tsx` cancels it straight away. This failed in all 4 chapters across 3 runs. Switching that `App.tsx` cancel to `useLayoutEffect` should fix it. Until then the loss-retry death-cry checks will keep failing.
+2. **Sound once turned itself off mid-journey**, in one run. The cause is unconfirmed. loss-retry now records sound state and focus per chapter to find it.
+
+**Can't be tested in solo play:** a final seal that gets countered and must be recast. In Story and Practice, opposing spells always meet before either lands, and the rival stops casting once its ward breaks. It can only happen in a duel, and `tests/engine-final.test.ts` covers it.
+
+**Audio service changes:**
+- Sound off now closes the audio context.
+- A voice line's end callback fires only once.
+- Music asked for during a pause now starts on resume.
+- The Devil's memory taunt now points at a file that exists.
+
+**Helper (`qa/lib/chrome.mjs`):**
+- Chrome runs with its normal autoplay policy; the override flag is gone.
+- The audio spy only watches Web Audio calls.
+- `useVirtualClock` speeds up page time; durations are measured in the page.
+- Each script has a hard cap (90 s by default) that saves a partial result marked as failed.
+- External-request checks now cover WebSocket connections too.
+- Existing imports are unchanged.
+
+**Runner (`qa/run-all.mjs`):** runs the 16 scripts that exist, one at a time, against a server that is already running at `MS_BASE`. It never builds or starts one.
+- **Caps:** 95 s each by default; keyboard-focus 155 s, privacy 115 s, loss-retry and story-wins 125 s.
+- **Cleanup:** each script runs in its own process group. At the cap the group gets SIGTERM, then SIGKILL 3 s later. The group is also killed after every exit, so no Chrome outlives its script.
+- **Results:** a result counts only if it was written during that run. The runner exits 0 only if all scripts pass.
+- **Not yet exercised against an app:** only its "no server" and "unknown script" error paths have run.
+
+**Evidence:**
+- Result files are copied to `raw/qa-audio-results-20261203T1922/`.
+- All four `/tmp/midnight-kiro-rebuild-qa*.log` files are copied as `kiro-qa*-historical-interrupted-20261203T1945.txt`, alongside earlier partial copies.
+- My nine files pass `node --check`.
+
+**Still blocked until the browser token and a fresh production build:**
+- Re-running all seven of my scripts on 4182.
+- The wizard duel-payload check, which needs the duel lobby.
+- The full `npm run qa`.
+
+Not claimed: human listening, real phones, other browsers or screen readers. All edits were by Kiro, and nothing was staged or committed.

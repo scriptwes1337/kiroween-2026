@@ -1,0 +1,26 @@
+persistence step at 2026-12-03T12:51:14Z
+log archived: kiro-handoff.txt sha d96545be0816c5cf (source d96545be0816c5cf)
+PID 68610 alive? no
+listening on 4182 before: 
+node: /opt/homebrew/opt/node@22/bin/node (v22.23.5) realpath /opt/homebrew/Cellar/node@22/22.23.5_1/bin/node
+existing job with my label:
+  none
+server bind line:
+44:server.listen(port, '127.0.0.1', () => {
+
+$ launchctl submit -l local.midnight-shelter-kiro.preview -o /tmp/local.midnight-shelter-kiro.preview.out -e /tmp/local.midnight-shelter-kiro.preview.err -- /bin/zsh -c 'cd /Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro && NODE_ENV=production PORT=4182 exec /opt/homebrew/opt/node@22/bin/node --experimental-strip-types server/index.ts'
+submit exit=0
+launchctl list | grep label:
+69693	0	local.midnight-shelter-kiro.preview
+listening PID 69693
+  PID  PPID  PGID ELAPSED COMMAND
+69693     1 69693   00:03 /opt/homebrew/opt/node@22/bin/node --experimental-strip-types server/index.ts
+parent:     1 /sbin/launchd
+cwd=/Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro
+node    69693 wellesley   14u  IPv4 0x3f69016f6a69727b      0t0  TCP localhost:4182 (LISTEN)
+index 200
+bundle refs: assets/index-2f_xZQie.js assets/index-yT339BAI.css 
+asset /assets/index-2f_xZQie.js 200 372371
+stdout: Midnight Shelter (rebuild) on http://127.0.0.1:4182/
+stderr: 
+stop command: launchctl remove local.midnight-shelter-kiro.preview

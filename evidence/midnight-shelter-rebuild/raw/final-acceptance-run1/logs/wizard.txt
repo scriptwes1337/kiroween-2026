@@ -1,0 +1,27 @@
+PASS  the wizard fits one screen at 1280x720 (no scroll)  ({"dh":720,"vh":720,"dw":1280,"vw":1280})
+PASS  option counts: skin 6, hair style 5, hair colour 6, height 3, build 3, robe 4, staff 3, gear 4, voice 2  ({"skin":6,"hairColor":6,"hairStyle":5,"robe":4,"height":3,"build":3,"staff":3,"gear":4,"voice":2})
+PASS  picking a skin changes the live preview
+PASS  choosing a voice does not change the look
+PASS  Preview voice plays the chosen voice (player-ash-promise)
+PASS  the name stops at 20 characters  (20: <img src=x onerror=1)
+PASS  the preview still shows the chosen look after text edits
+PASS  localStorage holds exactly one key, the versioned profile  (["midnightShelterKiro.profile.v1"])
+PASS  the profile saves the look, voice, name, pronouns and bio locally  ({"name":"<img src=x onerror=1","pronouns":"zed/zir-QA","bio":"Secret bio sentinel 7731 lamp-keeper of nowhere","skin":"ebony","hairStyle":"braids","hairColor":"silver","height":"tall","build":"broad","robe":"forest","staff":"moon","gear":"circlet","voice":"ash"})
+PASS  after Continue and a reload the profile is intact and the wizard is marked saved
+PASS  the wizard reopens with every saved choice selected  (build=broad,gear=circlet,hairColor=silver,hairStyle=braids,height=tall,robe=forest,skin=ebony,staff=moon,voice=ash)
+PASS  name, pronouns and bio are restored
+PASS  the preview after reload matches the one before
+PASS  the HTML-looking name appears as literal text in the HUD, and nothing was injected  ({"t":"<img src=x onerror=1\nSpirit 100/100\nRival casting 0/5 words\nSoulfire 0%\nSoulfire","i":0})
+PASS  no alert or page error from the name
+PASS  every request is a plain GET of an app file with no body  (24 requests, 0 suspicious)
+PASS  no request URL carries the pronouns, the bio or the name
+PASS  solo play opens no WebSocket  ([])
+PASS  no external requests
+PASS  a corrupt saved profile falls back to defaults without a crash  ({"skin":"sand","voice":"ember","name":"Wayfarer"})
+PASS  the create frame is exactly {t, name, look}  ({"t":"create","name":"Wayfarer","look":{"skin":"sand","hairStyle":"short","hairColor":"brown","height":"average","build":"average","robe":"oxblood","staff":"ember","gear":"none"}})
+PASS  look holds only the 8 appearance enums (no voice, pronouns, bio)  ({"skin":"sand","hairStyle":"short","hairColor":"brown","height":"average","build":"average","robe":"oxblood","staff":"ember","gear":"none"})
+PASS  no WebSocket frame contains the pronouns or the bio
+PASS  only same-origin /ws sockets  (ws://127.0.0.1:4182/ws)
+PASS  no external requests (whole run)
+PASS  no page errors (whole run)
+wizard: 26 passed, 0 failed

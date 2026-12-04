@@ -1,0 +1,1235 @@
+{
+ "description": "The 25 MiniMax Design Seed Audio source jobs for the v4 story voices, as supplied by the orchestrator (verified get_output local paths and frozen prompt parameters). No URLs, tokens or account configuration. 'ingest' holds Kiro CLI's processing and probe results for each key.",
+ "date": "2026-12-03",
+ "records": [
+  {
+   "key": "player-ash-death",
+   "taskId": "tsk_131e2b8ed3e7",
+   "versionId": "ver_3a37e571e6d4",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_3a37e571e6d4.wav",
+   "durationSeconds": 3.28,
+   "resourceName": "Midnight Shelter v4 — player-ash-death",
+   "input": {
+    "prompt": "@音频1 Use this same voice identity, accent and natural human texture for Ash, the weary alert human wizard. Say the NEW dialogue below; do not repeat the reference's words. Original dark-fantasy game acting, one speaker, dry close microphone. Direction for the performance, never spoken: raw fear and disbelief, breaking. Let breath and emphasis change with the meaning, with natural pauses at punctuation and a human emotional intention; no stiff recital, no robotic monotone, no voice filter or imitation of an existing actor/character. The ONLY spoken words must be this exact quotation: \"No! My soul!\" Do not paraphrase, omit or add words. Do not read directions or labels. Brief quiet lead-in and tail; no music, effects, ambience, echo or other speaker. Normal conversational pacing, not rushed.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    },
+    "references": [
+     {
+      "versionId": "ver_f76dc8582a6e"
+     }
+    ]
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/player-ash-death.m4a",
+    "sha256": "498e4a680359ea52cf9153582ddfa1d46df4a7b429727a69b3b7d151943bce2c",
+    "sourceSha256": "44e7595b6c9191d7577da68dded1ad5a98f05ee91737d71c8cdb1aaf4f32a9db",
+    "trimSeconds": [
+     0.36,
+     3.28
+    ],
+    "durationSeconds": 2.92,
+    "decodeErrors": 0,
+    "peakDbfs": -7.170906,
+    "rmsDb": -23.70431,
+    "integratedLufs": -21.5,
+    "samplePeakDbfs": -7.2,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "player-ember-death",
+   "taskId": "tsk_9ece3d126561",
+   "versionId": "ver_9d645dada4ac",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_9d645dada4ac.wav",
+   "durationSeconds": 3.58,
+   "resourceName": "Midnight Shelter v4 — player-ember-death",
+   "input": {
+    "prompt": "@音频1 Use this same voice identity, accent and natural human texture for Ember, the weary resolute human wizard. Say the NEW dialogue below; do not repeat the reference's words. Original dark-fantasy game acting, one speaker, dry close microphone. Direction for the performance, never spoken: raw fear and disbelief, breaking. Let breath and emphasis change with the meaning, with natural pauses at punctuation and a human emotional intention; no stiff recital, no robotic monotone, no voice filter or imitation of an existing actor/character. The ONLY spoken words must be this exact quotation: \"No! My soul!\" Do not paraphrase, omit or add words. Do not read directions or labels. Brief quiet lead-in and tail; no music, effects, ambience, echo or other speaker. Normal conversational pacing, not rushed.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    },
+    "references": [
+     {
+      "versionId": "ver_685739158d0b"
+     }
+    ]
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/player-ember-death.m4a",
+    "sha256": "6dd8caef8f18e2a47743ecbf97eb0bad4ea617a4b76f0373097e02ceb815d00e",
+    "sourceSha256": "3039d00659912baf3608ac24ab6d2e731e40b23c6fefc40c1f8871669d9a9e84",
+    "trimSeconds": [
+     0.2,
+     3.58
+    ],
+    "durationSeconds": 3.38,
+    "decodeErrors": 0,
+    "peakDbfs": -5.681055,
+    "rmsDb": -22.647044,
+    "integratedLufs": -21.6,
+    "samplePeakDbfs": -5.7,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "devil-march",
+   "taskId": "tsk_ca2b8db4c1d3",
+   "versionId": "ver_18cf7a517b0e",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_18cf7a517b0e.wav",
+   "durationSeconds": 5.3,
+   "resourceName": "Midnight Shelter v4 — devil-march",
+   "input": {
+    "prompt": "@音频1 Use this same voice identity, accent and natural human texture for the Devil, the commanding cruel antagonist. Say the NEW dialogue below; do not repeat the reference's words. Original dark-fantasy game acting, one speaker, dry close microphone. Direction for the performance, never spoken: commanding a crowd, triumphant. Let breath and emphasis change with the meaning, with natural pauses at punctuation and a human emotional intention; no stiff recital, no robotic monotone, no voice filter or imitation of an existing actor/character. The ONLY spoken words must be this exact quotation: \"Rise, my faithful. Kiro Town is ours.\" Do not paraphrase, omit or add words. Do not read directions or labels. Brief quiet lead-in and tail; no music, effects, ambience, echo or other speaker. Normal conversational pacing, not rushed.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    },
+    "references": [
+     {
+      "versionId": "ver_852f179c9c87"
+     }
+    ]
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/devil-march.m4a",
+    "sha256": "cae16f39a9f8b8d9ac9fe3671ca7e1ce5eb92ba4abc62219e5178fff902f8568",
+    "sourceSha256": "5fb2c748b516ed9e8010a9c9bd2002522a5aa7d5b21fb7f8dfc0f8199e2cc1f3",
+    "trimSeconds": [
+     0.43,
+     5.3
+    ],
+    "durationSeconds": 4.87,
+    "decodeErrors": 0,
+    "peakDbfs": -3.131805,
+    "rmsDb": -22.603221,
+    "integratedLufs": -21.5,
+    "samplePeakDbfs": -3.1,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "devil-soul",
+   "taskId": "tsk_8156d16b2297",
+   "versionId": "ver_2efa81960201",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_2efa81960201.wav",
+   "durationSeconds": 9.3,
+   "resourceName": "Midnight Shelter v4 — devil-soul",
+   "input": {
+    "prompt": "@音频1 Use this same voice identity, accent and natural human texture for the Devil, the commanding cruel antagonist. Say the NEW dialogue below; do not repeat the reference's words. Original dark-fantasy game acting, one speaker, dry close microphone. Direction for the performance, never spoken: intimate, delighted, cruel generosity. Let breath and emphasis change with the meaning, with natural pauses at punctuation and a human emotional intention; no stiff recital, no robotic monotone, no voice filter or imitation of an existing actor/character. The ONLY spoken words must be this exact quotation: \"Such a gifted wizard. Such a generous soul. Welcome to my collection.\" Do not paraphrase, omit or add words. Do not read directions or labels. Brief quiet lead-in and tail; no music, effects, ambience, echo or other speaker. Normal conversational pacing, not rushed.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    },
+    "references": [
+     {
+      "versionId": "ver_852f179c9c87"
+     }
+    ]
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/devil-soul.m4a",
+    "sha256": "595d65235f108f9e82d92a2ea800e4e9c55d7a21eedee37b8efc4c8673cd2109",
+    "sourceSha256": "7281473643c2da8d44a76aff62d8e837110ef8d3bea1cf7a6ff0cf9edd26a69c",
+    "trimSeconds": [
+     0.26,
+     9.3
+    ],
+    "durationSeconds": 9.04,
+    "decodeErrors": 0,
+    "peakDbfs": -2.490741,
+    "rmsDb": -24.56239,
+    "integratedLufs": -22.0,
+    "samplePeakDbfs": -2.5,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "warden-dawn",
+   "taskId": "tsk_e09421baad8c",
+   "versionId": "ver_a00fcf977e7b",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_a00fcf977e7b.wav",
+   "durationSeconds": 9.3,
+   "resourceName": "Midnight Shelter v4 — warden-dawn",
+   "input": {
+    "prompt": "@音频1 Use this same voice identity, accent and natural human texture for Warden Rowan, the exhausted compassionate guardian. Say the NEW dialogue below; do not repeat the reference's words. Original dark-fantasy game acting, one speaker, dry close microphone. Direction for the performance, never spoken: disbelieving joy, nearly crying, rising to a shout on the last sentence. Let breath and emphasis change with the meaning, with natural pauses at punctuation and a human emotional intention; no stiff recital, no robotic monotone, no voice filter or imitation of an existing actor/character. The ONLY spoken words must be this exact quotation: \"Look! The sun. Elias, Tomas, Mara. You are all here. Kiro Town is alive again!\" Do not paraphrase, omit or add words. Do not read directions or labels. Brief quiet lead-in and tail; no music, effects, ambience, echo or other speaker. Normal conversational pacing, not rushed.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    },
+    "references": [
+     {
+      "versionId": "ver_74dff9edadae"
+     }
+    ]
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/warden-dawn.m4a",
+    "sha256": "81760da108c9cc3e3d4e214708b36ff2f289fffc0eae2539b86c48f7a0909b5c",
+    "sourceSha256": "7a3497ae1a0051a764fa728a187aad64dbadeff0161705205303ca59f8c672d2",
+    "trimSeconds": [
+     0.4,
+     9.3
+    ],
+    "durationSeconds": 8.9,
+    "decodeErrors": 0,
+    "peakDbfs": -3.962861,
+    "rmsDb": -23.480093,
+    "integratedLufs": -21.5,
+    "samplePeakDbfs": -4.0,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "devil-break",
+   "taskId": "tsk_0e3420da60f9",
+   "versionId": "ver_3abf72ab0e86",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_3abf72ab0e86.wav",
+   "durationSeconds": 4.58,
+   "resourceName": "Midnight Shelter v4 — devil-break",
+   "input": {
+    "prompt": "@音频1 Use this same voice identity, accent and natural human texture for the Devil, the commanding cruel antagonist. Say the NEW dialogue below; do not repeat the reference's words. Original dark-fantasy game acting, one speaker, dry close microphone. Direction for the performance, never spoken: shock turning to rage; a real scream on \"belong to me\". Let breath and emphasis change with the meaning, with natural pauses at punctuation and a human emotional intention; no stiff recital, no robotic monotone, no voice filter or imitation of an existing actor/character. The ONLY spoken words must be this exact quotation: \"No. Their names belong to me!\" Do not paraphrase, omit or add words. Do not read directions or labels. Brief quiet lead-in and tail; no music, effects, ambience, echo or other speaker. Normal conversational pacing, not rushed.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    },
+    "references": [
+     {
+      "versionId": "ver_852f179c9c87"
+     }
+    ]
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/devil-break.m4a",
+    "sha256": "d3e3152dc4898a412b7193c47b690180c7c7ad4bae9e412af9530991e8edb5ec",
+    "sourceSha256": "329f758be7899d5d937bc78e9733501df56b7380fcf324c1bca5816941ab32e9",
+    "trimSeconds": [
+     0.4,
+     4.58
+    ],
+    "durationSeconds": 4.18,
+    "decodeErrors": 0,
+    "peakDbfs": -9.547099,
+    "rmsDb": -24.905674,
+    "integratedLufs": -21.5,
+    "samplePeakDbfs": -9.5,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "player-ash-defy",
+   "taskId": "tsk_cdebf1ff902c",
+   "versionId": "ver_c6d5a8bafdcd",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_c6d5a8bafdcd.wav",
+   "durationSeconds": 6.5,
+   "resourceName": "Midnight Shelter v4 — player-ash-defy",
+   "input": {
+    "prompt": "@音频1 Use this same voice identity, accent and natural human texture for Ash, the weary alert human wizard. Say the NEW dialogue below; do not repeat the reference's words. Original dark-fantasy game acting, one speaker, dry close microphone. Direction for the performance, never spoken: controlled anger, protective. Let breath and emphasis change with the meaning, with natural pauses at punctuation and a human emotional intention; no stiff recital, no robotic monotone, no voice filter or imitation of an existing actor/character. The ONLY spoken words must be this exact quotation: \"You preyed on their kindness. Their debts end with me.\" Do not paraphrase, omit or add words. Do not read directions or labels. Brief quiet lead-in and tail; no music, effects, ambience, echo or other speaker. Normal conversational pacing, not rushed.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    },
+    "references": [
+     {
+      "versionId": "ver_f76dc8582a6e"
+     }
+    ]
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/player-ash-defy.m4a",
+    "sha256": "41bc03d9838c28cb3e912e1f70592e088082ee6409a1bb4071b18dd5a364f22b",
+    "sourceSha256": "88cbb6180839dcda115db8813ea4031bcc25e0559195a2776e4ff8d02e6c0567",
+    "trimSeconds": [
+     0.38,
+     6.5
+    ],
+    "durationSeconds": 6.12,
+    "decodeErrors": 0,
+    "peakDbfs": -2.460476,
+    "rmsDb": -24.109913,
+    "integratedLufs": -21.8,
+    "samplePeakDbfs": -2.5,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain, short peak limiter at -2.5 dBFS (loudest transient reduced by about 9.4 dB); no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "player-ember-defy",
+   "taskId": "tsk_1d2e1d43ef6b",
+   "versionId": "ver_13c6ab838008",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_13c6ab838008.wav",
+   "durationSeconds": 6.18,
+   "resourceName": "Midnight Shelter v4 — player-ember-defy",
+   "input": {
+    "prompt": "@音频1 Use this same voice identity, accent and natural human texture for Ember, the weary resolute human wizard. Say the NEW dialogue below; do not repeat the reference's words. Original dark-fantasy game acting, one speaker, dry close microphone. Direction for the performance, never spoken: controlled anger, protective. Let breath and emphasis change with the meaning, with natural pauses at punctuation and a human emotional intention; no stiff recital, no robotic monotone, no voice filter or imitation of an existing actor/character. The ONLY spoken words must be this exact quotation: \"You preyed on their kindness. Their debts end with me.\" Do not paraphrase, omit or add words. Do not read directions or labels. Brief quiet lead-in and tail; no music, effects, ambience, echo or other speaker. Normal conversational pacing, not rushed.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    },
+    "references": [
+     {
+      "versionId": "ver_685739158d0b"
+     }
+    ]
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/player-ember-defy.m4a",
+    "sha256": "dca1d93333ac0da014a9f4847ab8ab706c540efe1815b2906b91148323379c86",
+    "sourceSha256": "e37d404932d6501bb9ee537b16caef7a58c05d1776ca18cfa7516998128e336c",
+    "trimSeconds": [
+     0.43,
+     6.18
+    ],
+    "durationSeconds": 5.75,
+    "decodeErrors": 0,
+    "peakDbfs": -4.536181,
+    "rmsDb": -22.380957,
+    "integratedLufs": -21.5,
+    "samplePeakDbfs": -4.5,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "devil-taunt",
+   "taskId": "tsk_59b135d145d6",
+   "versionId": "ver_b192d8b2f27a",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_b192d8b2f27a.wav",
+   "durationSeconds": 11.418254,
+   "resourceName": "Midnight Shelter v4 — devil-taunt",
+   "input": {
+    "prompt": "@音频1 Continue the same voice identity and human vocal texture for the Devil, in the same commanding cruel textured human bass. Do NOT repeat the reference dialogue; speak the NEW line only. Original English dark-fantasy game performance, dry close microphone, natural human breath and intention. Direction never spoken: Quiet velvet contempt, a tiny amused smile on agreements, then the smile vanishes into a precise intimate threat on the final sentence. Unhurried, no shouting or movie-trailer narration. The ONLY spoken words are the exact quotation: \"You call them curses. I call them agreements. You freed three names from my ledger. Now I will write yours.\" Preserve every word, no paraphrasing, labels or stage directions. Natural pauses at punctuation and short quiet lead/tail, no robotic recital, no speedup/pitch filter, no impersonation, music, ambience, effects or other speaker.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    },
+    "references": [
+     {
+      "versionId": "ver_852f179c9c87"
+     }
+    ]
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/devil-taunt.m4a",
+    "sha256": "3593a140f8fc600bf84a34da57aeeaf17724e4cf890bdd6373d0d20db89a824f",
+    "sourceSha256": "673f14671d9431f7beb47ec69d9f072500ea1fdaac38dbcb4d84bbe35b04397c",
+    "trimSeconds": [
+     0.42,
+     11.41
+    ],
+    "durationSeconds": 10.99,
+    "decodeErrors": 0,
+    "peakDbfs": -3.657022,
+    "rmsDb": -22.36773,
+    "integratedLufs": -21.5,
+    "samplePeakDbfs": -3.7,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "warden-revenant",
+   "taskId": "tsk_e41dcde75674",
+   "versionId": "ver_587ce4030c2d",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_587ce4030c2d.wav",
+   "durationSeconds": 10,
+   "resourceName": "Midnight Shelter v4 — warden-revenant",
+   "input": {
+    "prompt": "@音频1 Use this same voice identity, accent and natural human texture for Warden Rowan, the exhausted compassionate guardian. Say the NEW dialogue below; do not repeat the reference's words. Original dark-fantasy game acting, one speaker, dry close microphone. Direction for the performance, never spoken: hope cut by fear; firm resolve on the last sentence. Let breath and emphasis change with the meaning, with natural pauses at punctuation and a human emotional intention; no stiff recital, no robotic monotone, no voice filter or imitation of an existing actor/character. The ONLY spoken words must be this exact quotation: \"The three souls are free. But the Devil can bind them again. End this in the clock tower.\" Do not paraphrase, omit or add words. Do not read directions or labels. Brief quiet lead-in and tail; no music, effects, ambience, echo or other speaker. Normal conversational pacing, not rushed.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    },
+    "references": [
+     {
+      "versionId": "ver_74dff9edadae"
+     }
+    ]
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/warden-revenant.m4a",
+    "sha256": "902acabe0d0157093476d08a7db7cd5fffb15ec48e761f9494ca1195060c361e",
+    "sourceSha256": "441ab0d7ae250bdfca5b68830a8e6d248e02a2bbf439d3a246292cd8b0384dc2",
+    "trimSeconds": [
+     0.33,
+     9.88
+    ],
+    "durationSeconds": 9.55,
+    "decodeErrors": 0,
+    "peakDbfs": -2.4835,
+    "rmsDb": -22.997131,
+    "integratedLufs": -21.5,
+    "samplePeakDbfs": -2.5,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain, short peak limiter at -2.5 dBFS (loudest transient reduced by about 2.6 dB); no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "undertaker-memory",
+   "taskId": "tsk_5e98a1dfcc2d",
+   "versionId": "ver_276e3665829d",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_276e3665829d.wav",
+   "durationSeconds": 11.88,
+   "resourceName": "Midnight Shelter v4 — undertaker-memory",
+   "input": {
+    "prompt": "@音频1 Continue the same voice identity and human vocal texture for Tomas, the grieving father, in the same low exhausted human bass. Do NOT repeat the reference dialogue; speak the NEW line only. Original English dark-fantasy game performance, dry close microphone, natural human breath and intention. Direction never spoken: With grief contained in a very low voice; a natural catch on 'my daughter', small defeated breath, intimate human sorrow. The ONLY spoken words are the exact quotation: \"When the fever came, I stayed. He said he could bring my daughter home.\" Preserve every word, no paraphrasing, labels or stage directions. Natural pauses at punctuation and short quiet lead/tail, no robotic recital, no speedup/pitch filter, no impersonation, music, ambience, effects or other speaker.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    },
+    "references": [
+     {
+      "versionId": "ver_d2a746b4f33c"
+     }
+    ]
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/undertaker-memory.m4a",
+    "sha256": "ad2fb7f671889c034aa4ed1eac731c0501b5473046ffb86eca534cda93e091f3",
+    "sourceSha256": "93cfbbd2afe7727eee31f8dbd12e963c66648ebe45a6c1cbb7840eba9b0f5dd6",
+    "trimSeconds": [
+     0.17,
+     11.88
+    ],
+    "durationSeconds": 11.71,
+    "decodeErrors": 0,
+    "peakDbfs": -2.496436,
+    "rmsDb": -24.206972,
+    "integratedLufs": -21.6,
+    "samplePeakDbfs": -2.5,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain, short peak limiter at -2.5 dBFS (loudest transient reduced by about 11.9 dB); no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "revenant-release",
+   "taskId": "tsk_e3e2c73034b4",
+   "versionId": "ver_4431988e7dba",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_4431988e7dba.wav",
+   "durationSeconds": 13.8,
+   "resourceName": "Midnight Shelter v4 — revenant-release",
+   "input": {
+    "prompt": "@音频1 Use this same voice identity, accent and natural human texture for Mara / the Black Veil, the haunted warm librarian. Say the NEW dialogue below; do not repeat the reference's words. Original dark-fantasy game acting, one speaker, dry close microphone. Direction for the performance, never spoken: warm and clear again, urgent on the instruction. Let breath and emphasis change with the meaning, with natural pauses at punctuation and a human emotional intention; no stiff recital, no robotic monotone, no voice filter or imitation of an existing actor/character. The ONLY spoken words must be this exact quotation: \"My name is Mara. He owns the promises, not the people. Destroy the first contract in the clock tower.\" Do not paraphrase, omit or add words. Do not read directions or labels. Brief quiet lead-in and tail; no music, effects, ambience, echo or other speaker. Normal conversational pacing, not rushed.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    },
+    "references": [
+     {
+      "versionId": "ver_ae152d9c16ce"
+     }
+    ]
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/revenant-release.m4a",
+    "sha256": "bc194f55af91ec29e42e41db0b9190fe311a88c7d4aaceb55015a4644777a80e",
+    "sourceSha256": "c279468cef49982c6b0c58faee89c573a9308091c20ac20cf6d8036edbbf61e1",
+    "trimSeconds": [
+     0.45,
+     13.8
+    ],
+    "durationSeconds": 13.35,
+    "decodeErrors": 0,
+    "peakDbfs": -2.502424,
+    "rmsDb": -23.522409,
+    "integratedLufs": -21.6,
+    "samplePeakDbfs": -2.5,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain, short peak limiter at -2.5 dBFS (loudest transient reduced by about 2.4 dB); no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "undertaker-release",
+   "taskId": "tsk_ae5f07af4d6b",
+   "versionId": "ver_b53da1b9eb1a",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_b53da1b9eb1a.wav",
+   "durationSeconds": 10.3,
+   "resourceName": "Midnight Shelter v4 — undertaker-release",
+   "input": {
+    "prompt": "@音频1 Continue the same voice identity and human vocal texture for Tomas, the grieving father, in the same low exhausted human bass. Do NOT repeat the reference dialogue; speak the NEW line only. Original English dark-fantasy game performance, dry close microphone, natural human breath and intention. Direction never spoken: At first disoriented, then small tender grief. He is finally himself; the final sentence is a soft plea, not a threat. The ONLY spoken words are the exact quotation: \"I am Tomas. I was afraid she would be alone. Tell her I never stopped looking.\" Preserve every word, no paraphrasing, labels or stage directions. Natural pauses at punctuation and short quiet lead/tail, no robotic recital, no speedup/pitch filter, no impersonation, music, ambience, effects or other speaker.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    },
+    "references": [
+     {
+      "versionId": "ver_d2a746b4f33c"
+     }
+    ]
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/undertaker-release.m4a",
+    "sha256": "98a0fad31ec01e36a500ed1a59105d9614e8f28f4bfe3d5fd393d743e136d2dd",
+    "sourceSha256": "15debb9ca8c80d15677891110c9af83d561cf245f1167aebf84d32cbae155918",
+    "trimSeconds": [
+     0.11,
+     10.3
+    ],
+    "durationSeconds": 10.19,
+    "decodeErrors": 0,
+    "peakDbfs": -3.054177,
+    "rmsDb": -23.410437,
+    "integratedLufs": -21.6,
+    "samplePeakDbfs": -3.1,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "warden-undertaker",
+   "taskId": "tsk_fc5cbb975924",
+   "versionId": "ver_6935b779ce5d",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_6935b779ce5d.wav",
+   "durationSeconds": 7.4,
+   "resourceName": "Midnight Shelter v4 — warden-undertaker",
+   "input": {
+    "prompt": "@音频1 Use this same voice identity, accent and natural human texture for Warden Rowan, the exhausted compassionate guardian. Say the NEW dialogue below; do not repeat the reference's words. Original dark-fantasy game acting, one speaker, dry close microphone. Direction for the performance, never spoken: gratitude, then lowered and grave. Let breath and emphasis change with the meaning, with natural pauses at punctuation and a human emotional intention; no stiff recital, no robotic monotone, no voice filter or imitation of an existing actor/character. The ONLY spoken words must be this exact quotation: \"You brought Tomas back. The last contract is hidden in the town library.\" Do not paraphrase, omit or add words. Do not read directions or labels. Brief quiet lead-in and tail; no music, effects, ambience, echo or other speaker. Normal conversational pacing, not rushed.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    },
+    "references": [
+     {
+      "versionId": "ver_74dff9edadae"
+     }
+    ]
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/warden-undertaker.m4a",
+    "sha256": "07c4a3341bf1aa38399897967d5b38771bcb33ee38b9f22f7445083863288bf4",
+    "sourceSha256": "a1849b3527f950c4b72b808caebdbe8c569e9e4e2e706c9536e451fb0ba1dc33",
+    "trimSeconds": [
+     0.39,
+     7.4
+    ],
+    "durationSeconds": 7.01,
+    "decodeErrors": 0,
+    "peakDbfs": -2.563838,
+    "rmsDb": -21.452839,
+    "integratedLufs": -21.8,
+    "samplePeakDbfs": -2.6,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "revenant-memory",
+   "taskId": "tsk_5979ec288cb1",
+   "versionId": "ver_920ac4a73845",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_920ac4a73845.wav",
+   "durationSeconds": 11.88,
+   "resourceName": "Midnight Shelter v4 — revenant-memory",
+   "input": {
+    "prompt": "@音频1 Use this same voice identity, accent and natural human texture for Mara / the Black Veil, the haunted warm librarian. Say the NEW dialogue below; do not repeat the reference's words. Original dark-fantasy game acting, one speaker, dry close microphone. Direction for the performance, never spoken: haunted, trembling at \"he locked the doors\". Let breath and emphasis change with the meaning, with natural pauses at punctuation and a human emotional intention; no stiff recital, no robotic monotone, no voice filter or imitation of an existing actor/character. The ONLY spoken words must be this exact quotation: \"I hid them between the shelves. He promised the fire would never reach them. Then he locked the doors.\" Do not paraphrase, omit or add words. Do not read directions or labels. Brief quiet lead-in and tail; no music, effects, ambience, echo or other speaker. Normal conversational pacing, not rushed.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    },
+    "references": [
+     {
+      "versionId": "ver_ae152d9c16ce"
+     }
+    ]
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/revenant-memory.m4a",
+    "sha256": "b33d05c9f165594a5dd1b73cc3b4d7dc97eeef4a592d51d9147e1501dab7d462",
+    "sourceSha256": "f5370687783642321d4418ab72fc6e719764989c236cf7eeddf36a2dc58a5db7",
+    "trimSeconds": [
+     0.37,
+     11.85
+    ],
+    "durationSeconds": 11.48,
+    "decodeErrors": 0,
+    "peakDbfs": -2.494856,
+    "rmsDb": -23.608345,
+    "integratedLufs": -22.0,
+    "samplePeakDbfs": -2.5,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "clown-memory",
+   "taskId": "tsk_213c32d74d8a",
+   "versionId": "ver_523f612e72b8",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_523f612e72b8.wav",
+   "durationSeconds": 9.8,
+   "resourceName": "Midnight Shelter v4 — clown-memory",
+   "input": {
+    "prompt": "@音频1 Use this same voice identity, accent and natural human texture for Elias / Grinwick, the tragic cursed entertainer. Say the NEW dialogue below; do not repeat the reference's words. Original dark-fantasy game acting, one speaker, dry close microphone. Direction for the performance, never spoken: the mask slips; small, ashamed, tearful. Let breath and emphasis change with the meaning, with natural pauses at punctuation and a human emotional intention; no stiff recital, no robotic monotone, no voice filter or imitation of an existing actor/character. The ONLY spoken words must be this exact quotation: \"I only wanted the children to laugh again. He promised they would never be afraid.\" Do not paraphrase, omit or add words. Do not read directions or labels. Brief quiet lead-in and tail; no music, effects, ambience, echo or other speaker. Normal conversational pacing, not rushed.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    },
+    "references": [
+     {
+      "versionId": "ver_5ab78332bb04"
+     }
+    ]
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/clown-memory.m4a",
+    "sha256": "3360122a2e8ff8d34646a07aee42cacc12a3b29a9ec58c8c132e6b65896b3be0",
+    "sourceSha256": "122b4eb25f81c2238aaa302c99ceaeec39e4291ba9a1457e6429c0c6b50fabf6",
+    "trimSeconds": [
+     0.42,
+     9.8
+    ],
+    "durationSeconds": 9.38,
+    "decodeErrors": 0,
+    "peakDbfs": -4.511299,
+    "rmsDb": -23.91375,
+    "integratedLufs": -21.5,
+    "samplePeakDbfs": -4.5,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "clown-release",
+   "taskId": "tsk_d8817e4b0699",
+   "versionId": "ver_e564fb59d928",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_e564fb59d928.wav",
+   "durationSeconds": 9.165941,
+   "resourceName": "Midnight Shelter v4 — clown-release",
+   "input": {
+    "prompt": "@音频1 Use this same voice identity, accent and natural human texture for Elias / Grinwick, the tragic cursed entertainer. Say the NEW dialogue below; do not repeat the reference's words. Original dark-fantasy game acting, one speaker, dry close microphone. Direction for the performance, never spoken: his own gentle voice returns; shaky gratitude. Let breath and emphasis change with the meaning, with natural pauses at punctuation and a human emotional intention; no stiff recital, no robotic monotone, no voice filter or imitation of an existing actor/character. The ONLY spoken words must be this exact quotation: \"My name was Elias. I remember their laughter now. Please, do not let him take it again.\" Do not paraphrase, omit or add words. Do not read directions or labels. Brief quiet lead-in and tail; no music, effects, ambience, echo or other speaker. Normal conversational pacing, not rushed.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    },
+    "references": [
+     {
+      "versionId": "ver_5ab78332bb04"
+     }
+    ]
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/clown-release.m4a",
+    "sha256": "764782c5fb176b6eaae65ca52de55bcb5e156ab5f6c9a0ceee6623604c744d71",
+    "sourceSha256": "18a59f2e625687fb1b61f8c37063bcc4d7a60558c87cc99a1d1193ad7bac84f8",
+    "trimSeconds": [
+     0.43,
+     9.13
+    ],
+    "durationSeconds": 8.7,
+    "decodeErrors": 0,
+    "peakDbfs": -4.847158,
+    "rmsDb": -24.1341,
+    "integratedLufs": -21.5,
+    "samplePeakDbfs": -4.8,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "warden-clown",
+   "taskId": "tsk_f3b896fffbf2",
+   "versionId": "ver_c3dea6707ae1",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_c3dea6707ae1.wav",
+   "durationSeconds": 8.8,
+   "resourceName": "Midnight Shelter v4 — warden-clown",
+   "input": {
+    "prompt": "@音频1 Use this same voice identity, accent and natural human texture for Warden Rowan, the exhausted compassionate guardian. Say the NEW dialogue below; do not repeat the reference's words. Original dark-fantasy game acting, one speaker, dry close microphone. Direction for the performance, never spoken: breath of relief, then urgency returns on the bell. Let breath and emphasis change with the meaning, with natural pauses at punctuation and a human emotional intention; no stiff recital, no robotic monotone, no voice filter or imitation of an existing actor/character. The ONLY spoken words must be this exact quotation: \"Elias is free. The funeral bell is still ringing. Follow it to the graveyard.\" Do not paraphrase, omit or add words. Do not read directions or labels. Brief quiet lead-in and tail; no music, effects, ambience, echo or other speaker. Normal conversational pacing, not rushed.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    },
+    "references": [
+     {
+      "versionId": "ver_74dff9edadae"
+     }
+    ]
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/warden-clown.m4a",
+    "sha256": "e1704b7009fa9f0c41336f86c1bbb9817fc6f2b3ca92b90b6475ff4465f9c10a",
+    "sourceSha256": "8eebdfd7ecb54c76ab76aeb99a4e237fdd0899922de7c8d0085b809708375fd0",
+    "trimSeconds": [
+     1.47,
+     8.8
+    ],
+    "durationSeconds": 7.33,
+    "decodeErrors": 0,
+    "peakDbfs": -5.731872,
+    "rmsDb": -22.735703,
+    "integratedLufs": -21.5,
+    "samplePeakDbfs": -5.7,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "warden-curse",
+   "taskId": "tsk_0c85763ab78a",
+   "versionId": "ver_73a743d05823",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_73a743d05823.wav",
+   "durationSeconds": 14.6,
+   "resourceName": "Midnight Shelter v4 — warden-curse",
+   "input": {
+    "prompt": "@音频1 Use this same voice identity, accent and natural human texture for Warden Rowan, the exhausted compassionate guardian. Say the NEW dialogue below; do not repeat the reference's words. Original dark-fantasy game acting, one speaker, dry close microphone. Direction for the performance, never spoken: grief held down; quiet anger on \"He took their souls instead.\". Let breath and emphasis change with the meaning, with natural pauses at punctuation and a human emotional intention; no stiff recital, no robotic monotone, no voice filter or imitation of an existing actor/character. The ONLY spoken words must be this exact quotation: \"Those creatures were our neighbours. The Devil offered to save the people they loved. He took their souls instead.\" Do not paraphrase, omit or add words. Do not read directions or labels. Brief quiet lead-in and tail; no music, effects, ambience, echo or other speaker. Normal conversational pacing, not rushed.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    },
+    "references": [
+     {
+      "versionId": "ver_74dff9edadae"
+     }
+    ]
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/warden-curse.m4a",
+    "sha256": "1025c9d222e20f7cb5cc3f73345f04a4f914850abce97d35feed7270a2b3ea8e",
+    "sourceSha256": "e21c42772133a7150d84f103acb6c59f683a48a46424c00fda2fb31cdaaa5cca",
+    "trimSeconds": [
+     0.33,
+     14.6
+    ],
+    "durationSeconds": 14.27,
+    "decodeErrors": 0,
+    "peakDbfs": -2.453159,
+    "rmsDb": -21.236529,
+    "integratedLufs": -21.5,
+    "samplePeakDbfs": -2.5,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain, short peak limiter at -2.5 dBFS (loudest transient reduced by about 2.2 dB); no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "player-ash-promise",
+   "taskId": "tsk_a41a082c37d5",
+   "versionId": "ver_f76dc8582a6e",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_f76dc8582a6e.wav",
+   "durationSeconds": 7.5,
+   "resourceName": "Midnight Shelter v4 — player-ash-promise",
+   "input": {
+    "prompt": "Original English dark-fantasy game voice acting, one character, dry close microphone. Ash is an adult human wizard, a dry lightly husky middle baritone, neutral British English, worn but resolute and conversational. Distinct from the very low heavy grieving Tomas; Ash has quicker, more alert articulation and breath. No impersonation of any actor or franchise character. Performance direction, never spoken: tired, quiet, absolute resolve. Deliver as an emotionally present HUMAN speaking to another person in a dangerous town: natural breath, tiny meaningful pauses at punctuation, intention changing with the meaning, no rushed pitch-shifted delivery, no robotic text reading, no recital. The ONLY spoken words are the exact quotation: \"Then I will break his contracts. No soul left behind.\" Do not add words, labels or commentary, and do not paraphrase. Brief quiet lead and tail. No music, sound effects, background, reverb or other speaker.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    }
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/player-ash-promise.m4a",
+    "sha256": "b8ed6bfca6bc5a41f021113e5075ab895903cb6d39c7bd2c7d00523a6b0fffaf",
+    "sourceSha256": "f718fcd729e1bf31a34bcb76cdd7215932bb074d797394b7e9cd43a7aba97db0",
+    "trimSeconds": [
+     0.35,
+     6.59
+    ],
+    "durationSeconds": 6.24,
+    "decodeErrors": 0,
+    "peakDbfs": -4.188636,
+    "rmsDb": -23.790136,
+    "integratedLufs": -21.5,
+    "samplePeakDbfs": -4.2,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "undertaker-taunt",
+   "taskId": "tsk_dc9417287912",
+   "versionId": "ver_d2a746b4f33c",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_d2a746b4f33c.wav",
+   "durationSeconds": 10.8,
+   "resourceName": "Midnight Shelter v4 — undertaker-taunt",
+   "input": {
+    "prompt": "Original English dark-fantasy game voice acting, one character, dry close microphone. Tomas, the Pallbearer, is a grieving middle-aged father. A very low resonant human bass with a rough exhausted chest texture, careful slow English and intimate sorrow. Distinct from the player's lighter alert baritone; no exaggerated movie-announcer cadence. No impersonation of any actor or franchise character. Performance direction, never spoken: low, slow, bone-tired threat; no shouting. Deliver as an emotionally present HUMAN speaking to another person in a dangerous town: natural breath, tiny meaningful pauses at punctuation, intention changing with the meaning, no rushed pitch-shifted delivery, no robotic text reading, no recital. The ONLY spoken words are the exact quotation: \"I dug a grave for every neighbour. There is one left. It has your name.\" Do not add words, labels or commentary, and do not paraphrase. Brief quiet lead and tail. No music, sound effects, background, reverb or other speaker.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    }
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/undertaker-taunt.m4a",
+    "sha256": "7de829ed46ce70eec2d67ae75cf76c1e8886b49ca3ddf24b20f0efcf3ab6d16e",
+    "sourceSha256": "93c14b8e9162e010bd5739a9e1eb402154126a6f06b371791cca80f722a9a6ae",
+    "trimSeconds": [
+     0.05,
+     10.8
+    ],
+    "durationSeconds": 10.75,
+    "decodeErrors": 0,
+    "peakDbfs": -4.525338,
+    "rmsDb": -24.094703,
+    "integratedLufs": -21.6,
+    "samplePeakDbfs": -4.5,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "warden-warning",
+   "taskId": "tsk_dae83cd267a2",
+   "versionId": "ver_74dff9edadae",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_74dff9edadae.wav",
+   "durationSeconds": 11.68,
+   "resourceName": "Midnight Shelter v4 — warden-warning",
+   "input": {
+    "prompt": "Original English dark-fantasy game voice acting, one character, dry close microphone. Warden Rowan is an exhausted older human guardian, warm grainy mid-low male voice, neutral British English, compassionate urgent intention, audible fatigue after sleepless nights but never a booming narrator. No impersonation of any actor or franchise character. Performance direction, never spoken: urgent relief, voice worn from sleepless nights; warmth on \"Thank you for coming.\". Deliver as an emotionally present HUMAN speaking to another person in a dangerous town: natural breath, tiny meaningful pauses at punctuation, intention changing with the meaning, no rushed pitch-shifted delivery, no robotic text reading, no recital. The ONLY spoken words are the exact quotation: \"Kiro Town has not seen dawn in seven nights. We called for our finest wizard. Thank you for coming.\" Do not add words, labels or commentary, and do not paraphrase. Brief quiet lead and tail. No music, sound effects, background, reverb or other speaker.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    }
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/warden-warning.m4a",
+    "sha256": "e2800af44685a3d1cb056df0e5ac0f384a8f873dd2d209bd18683c99254e27c5",
+    "sourceSha256": "cc48a64f5dd9dd85424cf8a9885c80f724198cddc49b41b247374ece7a2fd6ca",
+    "trimSeconds": [
+     0.4,
+     11.54
+    ],
+    "durationSeconds": 11.14,
+    "decodeErrors": 0,
+    "peakDbfs": -4.047412,
+    "rmsDb": -22.351609,
+    "integratedLufs": -21.6,
+    "samplePeakDbfs": -4.0,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "clown-taunt",
+   "taskId": "tsk_5f95a3cead64",
+   "versionId": "ver_5ab78332bb04",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_5ab78332bb04.wav",
+   "durationSeconds": 7.18,
+   "resourceName": "Midnight Shelter v4 — clown-taunt",
+   "input": {
+    "prompt": "Original English dark-fantasy game voice acting, one character, dry close microphone. Elias, called Grinwick, is a once-kind adult male entertainer. An unstable bright tenor with a dry human catch, theatrical mania that cracks into grief and frightened pleading. Neutral British English, no cartoon squeak or synthetic monster effect. No impersonation of any actor or franchise character. Performance direction, never spoken: manic, too-bright, breaking into a plea on \"Make the screaming stop.\". Deliver as an emotionally present HUMAN speaking to another person in a dangerous town: natural breath, tiny meaningful pauses at punctuation, intention changing with the meaning, no rushed pitch-shifted delivery, no robotic text reading, no recital. The ONLY spoken words are the exact quotation: \"A wizard! Do a trick for me. Make the screaming stop.\" Do not add words, labels or commentary, and do not paraphrase. Brief quiet lead and tail. No music, sound effects, background, reverb or other speaker.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    }
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/clown-taunt.m4a",
+    "sha256": "f87ff0870e4d21b2d9052e13c1bfb6c5e4bcbf4795834347755910eeef2f2821",
+    "sourceSha256": "3aa5c5b9c39cb7f6bc990e722531ddac13e91db3a0b3a8e4b4e21e93fc28e6d5",
+    "trimSeconds": [
+     0.32,
+     7.18
+    ],
+    "durationSeconds": 6.86,
+    "decodeErrors": 0,
+    "peakDbfs": -4.868614,
+    "rmsDb": -23.563624,
+    "integratedLufs": -21.5,
+    "samplePeakDbfs": -4.9,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "revenant-taunt",
+   "taskId": "tsk_fe302d9f93d8",
+   "versionId": "ver_ae152d9c16ce",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_ae152d9c16ce.wav",
+   "durationSeconds": 11.38,
+   "resourceName": "Midnight Shelter v4 — revenant-taunt",
+   "input": {
+    "prompt": "Original English dark-fantasy game voice acting, one character, dry close microphone. Mara, the Black Veil, is an adult librarian with a warm textured lower-middle feminine voice, clear neutral British English, whisper-close humanity beneath a threatening curse. Uneven natural breath and sorrow, not airy robotic monotone. No impersonation of any actor or franchise character. Performance direction, never spoken: whisper-close, sorrow under the threat. Deliver as an emotionally present HUMAN speaking to another person in a dangerous town: natural breath, tiny meaningful pauses at punctuation, intention changing with the meaning, no rushed pitch-shifted delivery, no robotic text reading, no recital. The ONLY spoken words are the exact quotation: \"Every name in this book is a person I could not save. Shall I write yours next?\" Do not add words, labels or commentary, and do not paraphrase. Brief quiet lead and tail. No music, sound effects, background, reverb or other speaker.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    }
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/revenant-taunt.m4a",
+    "sha256": "de5af4c3748d38140e60f1c4bdebd969b042a9934ae74ae24cc0608859cb0b03",
+    "sourceSha256": "690de7cd09f8de6c4cabfba395da247e19a15d74debabfc610ad1d7180b6ccf3",
+    "trimSeconds": [
+     0,
+     11.38
+    ],
+    "durationSeconds": 11.38,
+    "decodeErrors": 0,
+    "peakDbfs": -4.471315,
+    "rmsDb": -24.259043,
+    "integratedLufs": -21.6,
+    "samplePeakDbfs": -4.5,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  },
+  {
+   "key": "player-ember-promise",
+   "taskId": "tsk_20c6826a0f0b",
+   "versionId": "ver_685739158d0b",
+   "provider": "bytedance",
+   "tool": "MiniMax Design",
+   "model": "generate_speech:seed-audio-1.0",
+   "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_685739158d0b.wav",
+   "durationSeconds": 8.68,
+   "resourceName": "Midnight Shelter v4 — Ember promise preview",
+   "input": {
+    "prompt": "An original English-language dark-fantasy game performance, dry close microphone, single adult woman named Ember, a weary but highly trained human wizard. Warm lower-middle feminine register, slightly breath-worn natural texture, clear neutral British English, grounded conversational human delivery rather than an announcer or robotic recitation. No impersonation. A short quiet inhale, then as if answering a frightened guardian after a long journey: tired yet absolutely resolute, she speaks softly with restrained protective anger on 'break his contracts', takes a natural half-beat breath between the sentences, and lands the final words with quiet conviction. Speak ONLY these exact quoted words, no direction labels: \"Then I will break his contracts. No soul left behind.\" Let her breath settle naturally after the last word. No music, sound effects, ambient bed, echo, voice filter, or other speaker. Do not add or paraphrase words.",
+    "params": {
+     "format": "wav",
+     "pitch": 0,
+     "sample_rate": "44100",
+     "speed": 1,
+     "volume": 1
+    }
+   },
+   "ingest": {
+    "output": "public/audio/voices-v4/player-ember-promise.m4a",
+    "sha256": "4d4ab6f4e022682b3f723cc1c5a8bac3c5b91247c5c14e92d9d867798612af09",
+    "sourceSha256": "b732fb446a03f78178d53ed91efc4e17851c5be44fbf87f5fa508187cd88a840",
+    "trimSeconds": [
+     0,
+     8.68
+    ],
+    "durationSeconds": 8.68,
+    "decodeErrors": 0,
+    "peakDbfs": -4.898846,
+    "rmsDb": -22.581783,
+    "integratedLufs": -21.5,
+    "samplePeakDbfs": -4.9,
+    "format": "AAC 128 kb/s, 44.1 kHz, mono",
+    "processing": "silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain; no pitch, speed, EQ or voice filter",
+    "promptTextMatchesStory": true
+   }
+  }
+ ],
+ "verificationWav": {
+  "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/inputs/v4-story-verification.wav",
+  "format": "PCM 16-bit, 44.1 kHz, mono",
+  "durationSeconds": 240.17,
+  "layout": "1 s silence, then each final clip decoded in key order (alphabetical), each followed by 1 s silence; no spoken labels",
+  "sha256": "e3b616f30a9ef19e8490dd139267b25c343e44d5820c0fff9a989cd02415fe28",
+  "offsets": [
+   {
+    "key": "clown-memory",
+    "start": 1.0,
+    "end": 10.38,
+    "exactExpectedText": "I only wanted the children to laugh again. He promised they would never be afraid."
+   },
+   {
+    "key": "clown-release",
+    "start": 11.38,
+    "end": 20.08,
+    "exactExpectedText": "My name was Elias. I remember their laughter now. Please, do not let him take it again."
+   },
+   {
+    "key": "clown-taunt",
+    "start": 21.08,
+    "end": 27.94,
+    "exactExpectedText": "A wizard! Do a trick for me. Make the screaming stop."
+   },
+   {
+    "key": "devil-break",
+    "start": 28.94,
+    "end": 33.12,
+    "exactExpectedText": "No. Their names belong to me!"
+   },
+   {
+    "key": "devil-march",
+    "start": 34.12,
+    "end": 38.99,
+    "exactExpectedText": "Rise, my faithful. Kiro Town is ours."
+   },
+   {
+    "key": "devil-soul",
+    "start": 39.99,
+    "end": 49.03,
+    "exactExpectedText": "Such a gifted wizard. Such a generous soul. Welcome to my collection."
+   },
+   {
+    "key": "devil-taunt",
+    "start": 50.03,
+    "end": 61.02,
+    "exactExpectedText": "You call them curses. I call them agreements. You freed three names from my ledger. Now I will write yours."
+   },
+   {
+    "key": "player-ash-death",
+    "start": 62.02,
+    "end": 64.94,
+    "exactExpectedText": "No! My soul!"
+   },
+   {
+    "key": "player-ash-defy",
+    "start": 65.94,
+    "end": 72.06,
+    "exactExpectedText": "You preyed on their kindness. Their debts end with me."
+   },
+   {
+    "key": "player-ash-promise",
+    "start": 73.06,
+    "end": 79.3,
+    "exactExpectedText": "Then I will break his contracts. No soul left behind."
+   },
+   {
+    "key": "player-ember-death",
+    "start": 80.3,
+    "end": 83.68,
+    "exactExpectedText": "No! My soul!"
+   },
+   {
+    "key": "player-ember-defy",
+    "start": 84.68,
+    "end": 90.43,
+    "exactExpectedText": "You preyed on their kindness. Their debts end with me."
+   },
+   {
+    "key": "player-ember-promise",
+    "start": 91.43,
+    "end": 100.11,
+    "exactExpectedText": "Then I will break his contracts. No soul left behind."
+   },
+   {
+    "key": "revenant-memory",
+    "start": 101.11,
+    "end": 112.59,
+    "exactExpectedText": "I hid them between the shelves. He promised the fire would never reach them. Then he locked the doors."
+   },
+   {
+    "key": "revenant-release",
+    "start": 113.59,
+    "end": 126.94,
+    "exactExpectedText": "My name is Mara. He owns the promises, not the people. Destroy the first contract in the clock tower."
+   },
+   {
+    "key": "revenant-taunt",
+    "start": 127.94,
+    "end": 139.32,
+    "exactExpectedText": "Every name in this book is a person I could not save. Shall I write yours next?"
+   },
+   {
+    "key": "undertaker-memory",
+    "start": 140.32,
+    "end": 152.03,
+    "exactExpectedText": "When the fever came, I stayed. He said he could bring my daughter home."
+   },
+   {
+    "key": "undertaker-release",
+    "start": 153.03,
+    "end": 163.22,
+    "exactExpectedText": "I am Tomas. I was afraid she would be alone. Tell her I never stopped looking."
+   },
+   {
+    "key": "undertaker-taunt",
+    "start": 164.22,
+    "end": 174.97,
+    "exactExpectedText": "I dug a grave for every neighbour. There is one left. It has your name."
+   },
+   {
+    "key": "warden-clown",
+    "start": 175.97,
+    "end": 183.3,
+    "exactExpectedText": "Elias is free. The funeral bell is still ringing. Follow it to the graveyard."
+   },
+   {
+    "key": "warden-curse",
+    "start": 184.3,
+    "end": 198.57,
+    "exactExpectedText": "Those creatures were our neighbours. The Devil offered to save the people they loved. He took their souls instead."
+   },
+   {
+    "key": "warden-dawn",
+    "start": 199.57,
+    "end": 208.47,
+    "exactExpectedText": "Look! The sun. Elias, Tomas, Mara. You are all here. Kiro Town is alive again!"
+   },
+   {
+    "key": "warden-revenant",
+    "start": 209.47,
+    "end": 219.02,
+    "exactExpectedText": "The three souls are free. But the Devil can bind them again. End this in the clock tower."
+   },
+   {
+    "key": "warden-undertaker",
+    "start": 220.02,
+    "end": 227.03,
+    "exactExpectedText": "You brought Tomas back. The last contract is hidden in the town library."
+   },
+   {
+    "key": "warden-warning",
+    "start": 228.03,
+    "end": 239.17,
+    "exactExpectedText": "Kiro Town has not seen dawn in seven nights. We called for our finest wizard. Thank you for coming."
+   }
+  ]
+ }
+}

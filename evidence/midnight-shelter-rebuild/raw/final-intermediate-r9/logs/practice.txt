@@ -1,0 +1,20 @@
+PASS  four rivals can be chosen
+PASS  pace presets include 10, 120 and 150  (10,32,60,90,120,150)
+PASS  choosing the Devil sets the pace to 120
+PASS  the pace slider tops out at 150
+PASS  the pace slider bottoms out at 10
+PASS  the setup says there is no accuracy gate and progress is not affected
+PASS  at 150 WPM the rival launches after about 2 s (5 words at 2.5 words/s)  (2.03 s)
+PASS  at 120 WPM the rival launches after about 2.5 s  (2.53 s)
+PASS  the battle HUD and stats show no overall countdown and no accuracy gate  (Accuracy -- Pace 0 WPM)
+PASS  at 10 WPM the rival launches after about 30 s  (30.08 s)
+PASS  practice is untimed: after 3 idle minutes the battle is still on (only Spirit can end it)  (battle, spirit 62)
+PASS  the Peek control says it is free in practice
+PASS  Peek (Enter) re-shows the word and costs no Spirit in practice  (locked, 100 -> 100)
+PASS  a practice win is possible below 90% accuracy (no gate in practice)  (outcome=won, accuracy=80.3, keys=168, wrong=27)
+PASS  a practice battle can really be lost
+PASS  Retry in practice starts the same practice battle again (no briefing, no cinematic)
+PASS  story progress is unchanged by practice (no chapter completed, no scene seen)  ({"completed":[],"trainingDone":false,"wizardSaved":false,"seenScenes":[],"seenHints":["curse:bones","memory","counter","final"]})
+PASS  no external requests
+PASS  no page errors
+practice: 19 passed, 0 failed

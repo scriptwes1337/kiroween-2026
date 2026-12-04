@@ -1,0 +1,202 @@
+{
+  "method": "Band-limited normalized waveform matching against every original selected spoken performance, within \u00b160ms of each scheduled cue, at 2kHz. This checks identity/alignment; it is not a semantic or human listening review.",
+  "decodedSeconds": 179.533,
+  "checks": [
+    {
+      "key": "warden",
+      "scheduledSeconds": 0.2,
+      "recordingSeconds": 14.27,
+      "correlation": 0.971974679575706,
+      "matchedSeconds": 0.2,
+      "errorSeconds": 0
+    },
+    {
+      "key": "elias-intro-enemy",
+      "scheduledSeconds": 19.5,
+      "recordingSeconds": 3.65,
+      "correlation": 0.9834495834747173,
+      "matchedSeconds": 19.5,
+      "errorSeconds": 0
+    },
+    {
+      "key": "elias-intro-hero",
+      "scheduledSeconds": 23.35,
+      "recordingSeconds": 3.13,
+      "correlation": 0.9971221474827775,
+      "matchedSeconds": 23.35,
+      "errorSeconds": 0
+    },
+    {
+      "key": "combat",
+      "scheduledSeconds": 26.650000000000002,
+      "recordingSeconds": 22.78,
+      "correlation": 0.9529973580058466,
+      "matchedSeconds": 26.65,
+      "errorSeconds": -3.552713678800501e-15
+    },
+    {
+      "key": "enemy_attack",
+      "scheduledSeconds": 49.7,
+      "recordingSeconds": 3.78,
+      "correlation": 0.8218708816847148,
+      "matchedSeconds": 49.7,
+      "errorSeconds": 0
+    },
+    {
+      "key": "soulfire",
+      "scheduledSeconds": 57.2,
+      "recordingSeconds": 7.08,
+      "correlation": 0.9452879991757064,
+      "matchedSeconds": 57.2,
+      "errorSeconds": 0
+    },
+    {
+      "key": "seal_guide",
+      "scheduledSeconds": 65.14999999999999,
+      "recordingSeconds": 5.3,
+      "correlation": 0.9486993054841748,
+      "matchedSeconds": 65.15,
+      "errorSeconds": 1.4210854715202004e-14
+    },
+    {
+      "key": "seal-miso",
+      "scheduledSeconds": 70.83099999999999,
+      "recordingSeconds": 5,
+      "correlation": 0.9860729697023285,
+      "matchedSeconds": 70.831,
+      "errorSeconds": 1.4210854715202004e-14
+    },
+    {
+      "key": "elias",
+      "scheduledSeconds": 77.93333333333334,
+      "recordingSeconds": 2,
+      "correlation": 0.8491523785744083,
+      "matchedSeconds": 77.9335,
+      "errorSeconds": 0.00016666666665798857
+    },
+    {
+      "key": "tomas-intro-enemy",
+      "scheduledSeconds": 79.93333333333334,
+      "recordingSeconds": 4.05,
+      "correlation": 0.8967785615525314,
+      "matchedSeconds": 79.9335,
+      "errorSeconds": 0.00016666666665798857
+    },
+    {
+      "key": "tomas-intro-hero",
+      "scheduledSeconds": 84.13333333333334,
+      "recordingSeconds": 2.75,
+      "correlation": 0.9365630716215558,
+      "matchedSeconds": 84.1335,
+      "errorSeconds": 0.00016666666665798857
+    },
+    {
+      "key": "seal-rattle",
+      "scheduledSeconds": 93.53333333333333,
+      "recordingSeconds": 4.68,
+      "correlation": 0.936719902116584,
+      "matchedSeconds": 93.5335,
+      "errorSeconds": 0.00016666666667219943
+    },
+    {
+      "key": "tomas",
+      "scheduledSeconds": 100.73333333333333,
+      "recordingSeconds": 2,
+      "correlation": 0.8975565180392231,
+      "matchedSeconds": 100.7335,
+      "errorSeconds": 0.00016666666667219943
+    },
+    {
+      "key": "mara-intro-enemy",
+      "scheduledSeconds": 102.73333333333333,
+      "recordingSeconds": 1.73,
+      "correlation": 0.9120651304661156,
+      "matchedSeconds": 102.7335,
+      "errorSeconds": 0.00016666666667219943
+    },
+    {
+      "key": "mara-intro-hero",
+      "scheduledSeconds": 104.73333333333333,
+      "recordingSeconds": 5.2,
+      "correlation": 0.9343723034862388,
+      "matchedSeconds": 104.7335,
+      "errorSeconds": 0.00016666666667219943
+    },
+    {
+      "key": "seal-moth",
+      "scheduledSeconds": 113.53333333333333,
+      "recordingSeconds": 5.68,
+      "correlation": 0.8946357474134932,
+      "matchedSeconds": 113.5335,
+      "errorSeconds": 0.00016666666667219943
+    },
+    {
+      "key": "mara",
+      "scheduledSeconds": 120.73333333333333,
+      "recordingSeconds": 2,
+      "correlation": 0.9459848966675809,
+      "matchedSeconds": 120.7335,
+      "errorSeconds": 0.00016666666667219943
+    },
+    {
+      "key": "devil-intro-enemy",
+      "scheduledSeconds": 122.73333333333333,
+      "recordingSeconds": 4.45,
+      "correlation": 0.9019461660214936,
+      "matchedSeconds": 122.7335,
+      "errorSeconds": 0.00016666666667219943
+    },
+    {
+      "key": "devil-intro-hero",
+      "scheduledSeconds": 127.58333333333333,
+      "recordingSeconds": 2.75,
+      "correlation": 0.9224163064300607,
+      "matchedSeconds": 127.5835,
+      "errorSeconds": 0.00016666666667219943
+    },
+    {
+      "key": "seal-devil",
+      "scheduledSeconds": 135.82733333333334,
+      "recordingSeconds": 5.3,
+      "correlation": 0.9421135615731754,
+      "matchedSeconds": 135.8275,
+      "errorSeconds": 0.00016666666664377772
+    },
+    {
+      "key": "dawn",
+      "scheduledSeconds": 143.28333333333333,
+      "recordingSeconds": 8.9,
+      "correlation": 0.8378939483337579,
+      "matchedSeconds": 143.2835,
+      "errorSeconds": 0.00016666666667219943
+    },
+    {
+      "key": "friends",
+      "scheduledSeconds": 152.43333333333334,
+      "recordingSeconds": 8.6,
+      "correlation": 0.8724803670491458,
+      "matchedSeconds": 152.4335,
+      "errorSeconds": 0.00016666666667219943
+    },
+    {
+      "key": "build",
+      "scheduledSeconds": 161.43333333333334,
+      "recordingSeconds": 14.5,
+      "correlation": 0.8716666162116058,
+      "matchedSeconds": 161.4335,
+      "errorSeconds": 0.00016666666667219943
+    },
+    {
+      "key": "closing",
+      "scheduledSeconds": 176.33333333333334,
+      "recordingSeconds": 3.08,
+      "correlation": 0.8781914322596837,
+      "matchedSeconds": 176.3335,
+      "errorSeconds": 0.00016666666664377772
+    }
+  ],
+  "plannedSpokenPerformanceOverlaps": 0,
+  "failures": [],
+  "candidateSha256": "5bf3ab729fef6ad81f9831638b95655d966f2436e4981b89311b65671fac706e",
+  "candidateFile": "midnight-shelter-demo-v7.mp4"
+}

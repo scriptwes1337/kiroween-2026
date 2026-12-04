@@ -1,0 +1,42 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The duel lockout for a player whose own ward is broken is back, and the engine is frozen again. Focused tests: 175 of 175 pass (`engine-*.test.ts` plus `simulation.test.ts`), and `tsc --noEmit` exits 0.
+
+**Contract now** (written at the top of `combat-v3-engine.md`, with a note that my earlier broadening is corrected):
+- `canLaunchOrdinary(b, side)` is false once the battle has a result, and false for a duel side whose own ward is broken. It is true otherwise, including for a living caster whose own seal is in flight.
+- **Duel side with its own ward broken:**
+  - It cannot choose a card, type into an ordinary card, or use Soulfire. Those intents return the same state, and it cannot heal.
+  - An unfinished card fizzles at the moment of the break, and the side waits in stage `done` with no hand.
+  - It can still defend a curse already on it, and its packets already in flight keep flying and can still counter.
+- **Both wards broken:** both sides type and recast the seal. A broken side waits in `done` while its own seal flies, and a countered seal reopens the `final` stage.
+- **Living caster:** after typing the seal it gets a normal hand at once. `sealInFlight` is advisory, and a countered seal is queued after the current card, which is kept.
+
+Everything else in v3 is unchanged: the rival's typing clock, moves, phases, stagger, metrics and the packet and event metadata. Story and Practice balance is untouched and I re-ran no sweeps.
+
+**Tests**
+- `tests/engine-duel-broken.test.ts` is rewritten, not restored. The original file was never committed to git, and I had deleted my temporary backup, so I rebuilt it from the documented contract. It has 17 tests, including the old lockout checks (choose 1–3, keys and Soulfire refused with no state change) and the both-broken cases.
+- In `tests/engine-combat-v3.test.ts`, I replaced the three tests that encoded the broadened rule. One checks that the living winner keeps a hand while its seal flies. The other checks that a packet launched before the break counters the winner's seal and the winner recasts and wins.
+- I did not touch `tests/server.test.ts`. Its lockout assertions should match the engine again. Its old `seal-flight` assertion is still yours to change to `sealInFlight` plus `choose`.
+
+`kiro-combat-v3-finish.txt` in the evidence folder is a byte-for-byte copy of `/tmp/midnight-kiro-combat-v3-finish.log`. Raw test and typecheck output is in `raw/combat-v3-engine-tests-lockout-restored.txt` and `raw/combat-v3-typecheck-lockout-restored.txt`.

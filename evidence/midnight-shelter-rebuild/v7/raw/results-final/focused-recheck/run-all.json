@@ -1,0 +1,54 @@
+{
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T22:59:47.770Z",
+  "scripts": 2,
+  "passed": 2,
+  "notPassed": 0,
+  "rows": [
+    {
+      "name": "practice",
+      "file": "qa/practice.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 17.4,
+      "passed": 19,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "v7-ult-counter",
+      "file": "qa/v7-ult.mjs",
+      "args": [
+        "counter"
+      ],
+      "capMs": 240000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 50.8,
+      "passed": 3,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    }
+  ],
+  "retired": [
+    {
+      "file": "qa/wizard.mjs",
+      "covered": "wizard creation, live preview, voice choice, name length, HTML in fields, reload restore",
+      "replacement": "superseded: no editor exists. Fixed identity and old-identity migration: v7-flow A/B, privacy M/B/C; no chooser on any screen: v7-flow B, v3-media, v4-audio; wire name/look: privacy D, v7-duel, duel core; name bound: tests/server-protocol.test.ts"
+    },
+    {
+      "file": "qa/tutorial.mjs",
+      "covered": "5-lesson Training Hall played for real, skip paths, key guard, stored profile afterwards",
+      "replacement": "v7-tutorial (all 14 lessons, Start/action/guarded Continue, focus), layout and v7-layout (14 lesson texts visible), first-use (lesson 1, Back pause, skip to map), v7-flow A (profile holds nothing typed)"
+    },
+    {
+      "file": "qa/v4-cinematics.mjs",
+      "covered": "finisher only after a real seal, death only after a real loss, finale skip/pause/reduced motion, Soulfire cut-in 3 s, custom-wizard framing, native clip probes",
+      "replacement": "v7-seal and story-wins (finisher after the real seal, click skip), v7-flow D/E and loss-retry (first-loss townfall and neutral film, Esc skip, watch to end), v7-ult soulfire/reduced and duel core (cut-in film, reduced-motion still), cinematic (Space pause in story films), media + verify:media (all shipped clips). Custom-wizard framing: superseded. Space pause inside a real finale (timeline and native video hold, resume, Skip): v7-seal F. Soulfire cut-in held while paused (engine data-cutin-left and native clip frozen 1.4 s, Resume plays the remainder, full 3.0 s unpaused): v7-ult-soulfire"
+    }
+  ]
+}

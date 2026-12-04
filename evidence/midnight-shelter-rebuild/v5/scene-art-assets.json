@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "author": "Kiro CLI",
+  "tools": {
+    "cwebp": "1.6.0 (libsharpyuv 0.4.2)"
+  },
+  "operation": "scale to 1600 px width with the source aspect ratio kept (no crop, no distortion), encode lossy WebP quality 90; no redraw or pixel edit",
+  "visualCheck": "Kiro CLI image reader on both sources and on the dawn-reunion result; a tool check, not a human art review",
+  "assets": [
+    {
+      "path": "midnight-shelter-kiro/public/v5/scenes/journey-map.webp",
+      "url": "/v5/scenes/journey-map.webp",
+      "scene": "journey map (Kiro Town: carnival, graveyard, library, clock tower)",
+      "source": {
+        "path": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-6001f5db-d033-4ecb-a2e8-ee22db715560.png",
+        "sha256": "35b02749fb9c480844bdf4968d1428e91493bc297ffd9f2637c472e9fc492c7a",
+        "width": 1619,
+        "height": 971,
+        "bytes": 2874089,
+        "format": "PNG, no alpha",
+        "aspect": "1.667 (5:3; not the nominal 16:9)"
+      },
+      "output": {
+        "sha256": "55b9673d32521e167308f54bd90879475c97b4ed932b3a9729fbffef0734068a",
+        "width": 1600,
+        "height": 960,
+        "bytes": 290694,
+        "format": "WebP lossy, no alpha",
+        "aspect": "1.667 (5:3)",
+        "psnrAllDb": 44.93
+      },
+      "command": "cwebp -mt -m 6 -q 90 -resize 1600 0 -metadata none /Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-6001f5db-d033-4ecb-a2e8-ee22db715560.png -o midnight-shelter-kiro/public/v5/scenes/journey-map.webp",
+      "generator": {
+        "tool": "built-in image generation (image_gen__imagegen)",
+        "transparent_background": false,
+        "not": "MiniMax",
+        "note": "opaque scene art"
+      },
+      "prompt": "Use case: stylized-concept. Asset type: premium original Gothic RPG world map BACKGROUND ONLY for The Midnight Shelter's journey UI. Wide 5:3 landscape composition, intended canvas1000x600. High oblique bird's-eye painted miniature of haunted medieval Kiro Town, weathered illuminated manuscript mixed with tactile realistic dark fantasy environment painting, mossy stone, black pines, tarnished gold candlelights, restrained oxblood touches, smoky night haze. Place small detailed landmarks at these normalized coordinates: old town/inn roofs at x.10 y.80; abandoned fairground tent at x.215 y.40; graveyard at x.72 y.925; arched stone archive at x.62 y.27; sinister clocktower at x.944 y.52. Keep each landmark entirely within canvas margins and readable in silhouette. Quieter darker negative-space areas for UI node cards around (.095,.925),(.24,.567),(.46,.85),(.66,.48),(.86,.167). Terrain connects as a believable compact town with forest and stone terraces. Important: NO roads or dotted paths, NO characters, NO labels, NO text, NO compass letters, NO typography, NO borders, NO UI, NO icon markers, NO fake map controls; those are added by the app. Atmospheric but clear functional background, no bright central moon or giant decorative skull, avoid clutter. Full opaque illustrated background.",
+      "sourceNote": "the source file name (exec-<id>.png) is an image file ID, not a task ID",
+      "promptProvenance": "exact verbatim prompt text received from the parent session's actual tool history (provided by root); not regenerated and not reconstructed by Kiro",
+      "references": [],
+      "mapNote": "actual render is 5:3 (1619 x 971 source); landmark placement follows the prompt only approximately; it is an illustration, not guaranteed geometry. The UI's own node buttons and paths remain authoritative."
+    },
+    {
+      "path": "midnight-shelter-kiro/public/v5/scenes/dawn-reunion.webp",
+      "url": "/v5/scenes/dawn-reunion.webp",
+      "scene": "dawn reunion in the square (Elias, Tomas with Nell, Mara, Warden Rowan, townsfolk)",
+      "source": {
+        "path": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-2465b695-21e5-4694-b1e5-bb752eed672a.png",
+        "sha256": "d4f3d09df45478fc319a2dd3858ec1f66f3f14b36b9e7929247c826e63dc924b",
+        "width": 1672,
+        "height": 941,
+        "bytes": 3224299,
+        "format": "PNG, no alpha",
+        "aspect": "1.777 (16:9)"
+      },
+      "output": {
+        "sha256": "19c16022d8f3430b5ed850f8f8b2f63c11b61684f34b28ad8c85acde6bb91c82",
+        "width": 1600,
+        "height": 901,
+        "bytes": 389332,
+        "format": "WebP lossy, no alpha",
+        "aspect": "1.776 (16:9)",
+        "psnrAllDb": 44.15
+      },
+      "command": "cwebp -mt -m 6 -q 90 -resize 1600 0 -metadata none /Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-2465b695-21e5-4694-b1e5-bb752eed672a.png -o midnight-shelter-kiro/public/v5/scenes/dawn-reunion.webp",
+      "generator": {
+        "tool": "built-in image generation (image_gen__imagegen)",
+        "transparent_background": false,
+        "not": "MiniMax",
+        "note": "opaque scene art"
+      },
+      "prompt": "Use case: illustration-story. Production landscape16:9 ending key art for The Midnight Shelter. Input images1\u20134 are EXACT NPC identity references:1 elderly Warden Rowan with silver beard and brass lantern,2 Elias the freed performer holding paper flower,3 Tomas the freed gravedigger with hat,4 Mara the freed archivist holding ledger. Preserve their faces, garments and distinctive props; all are living humans, not monsters. Scene: first dawn after seven nights in Kiro Town, a weathered Gothic stone town square and clocktower behind them. In the center Tomas embraces his daughter Nell, a fully clothed school-age girl in a simple medieval wool dress, both safe and visibly relieved. Elias nearby offers a paper flower to a small gathering of living townsfolk; Mara has opened her ledger to read the rescued names; Warden Rowan lowers his lantern and watches with quiet joy. Storytelling through natural gestures, tears of relief and exhaustion, no posed character lineup. No player wizard is baked into this scene: the game handles the player's chosen identity separately. Match the sophisticated dark fantasy painted realism and tangible worn materials of the reference art, now transformed by restrained warm dawn rays through fading night mist. Old stone and faces still realistically textured, not bright cartoon style. Keep all main faces within the central70% of frame for safe viewport crops. No monsters, no gore, no text, no UI, no speech bubbles, no logos. One cohesive cinematic illustration, full opaque environment.",
+      "sourceNote": "the source file name (exec-<id>.png) is an image file ID, not a task ID",
+      "promptProvenance": "exact verbatim prompt text received from the parent session's actual tool history (provided by root); not regenerated and not reconstructed by Kiro",
+      "references": [
+        {
+          "order": 1,
+          "identity": "Warden Rowan",
+          "file": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-e18d0c77-3aef-4c27-8bd1-b3ca8cf48e8f.png",
+          "note": "original NPC source PNG (generation identity file ID, not a task ID), not the converted WebP"
+        },
+        {
+          "order": 2,
+          "identity": "Elias",
+          "file": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-3b74c032-ff0c-44e7-a092-6c8af606a050.png",
+          "note": "original NPC source PNG (generation identity file ID, not a task ID), not the converted WebP"
+        },
+        {
+          "order": 3,
+          "identity": "Tomas",
+          "file": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-dadac094-c15a-4d64-9152-f0dab8484e0b.png",
+          "note": "original NPC source PNG (generation identity file ID, not a task ID), not the converted WebP"
+        },
+        {
+          "order": 4,
+          "identity": "Mara",
+          "file": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-dcd90f15-cf4b-46a5-bb1e-08b4753b9858.png",
+          "note": "original NPC source PNG (generation identity file ID, not a task ID), not the converted WebP"
+        }
+      ],
+      "framingNote": "tool observation (image reader, approximate): the faces of Elias, Tomas, Nell and Mara are inside the central 70 % horizontally; Warden Rowan's face sits at about x 0.88 of the width, outside the central 70 % the prompt asked for. Nothing was cropped by the conversion."
+    }
+  ]
+}

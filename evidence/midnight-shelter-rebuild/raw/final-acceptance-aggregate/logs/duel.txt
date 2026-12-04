@@ -1,0 +1,52 @@
+PASS  the duel menu states what is sent and what never leaves the device
+PASS  the menu shows the saved wizard name
+PASS  the host gets a 6-character room code  (4JPJH8)
+PASS  the host waits for a second player
+PASS  a wrong code shows a clear message and stays in the menu
+PASS  both players see both names  (Ada (you) | Bo)
+PASS  a third player is refused: the room holds two
+PASS  one Ready does not start the match
+PASS  both Ready starts a countdown on both screens
+PASS  after the countdown both players are in the battle with 100 Spirit each
+PASS  A: duel battle has no document or nested scroll at 1280x720  ({"docH":720,"vh":720,"docW":1280,"vw":1280,"nested":[]})
+PASS  B: duel battle has no document or nested scroll at 1280x720  ({"docH":720,"vh":720,"docW":1280,"vw":1280,"nested":[]})
+PASS  A: 1280x720 hand view: no region overlaps, nothing clipped, event strip and typing field not covered  ({"docW":1280,"vw":1280,"innerW":1280,"wide":[],"docH":720,"vh":720,"overlaps":[],"clipped":[],"covered":[]})
+PASS  A: every control in the battle is at least 44 px
+PASS  B: 1280x720 hand view: no region overlaps, nothing clipped, event strip and typing field not covered  ({"docW":1280,"vw":1280,"innerW":1280,"wide":[],"docH":720,"vh":720,"overlaps":[],"clipped":[],"covered":[]})
+PASS  B: every control in the battle is at least 44 px
+PASS  each player sees their own three cards
+PASS  B: 1280x720 cast view has no overlap, clipping or covered text  ({"docW":1280,"vw":1280,"innerW":1280,"wide":[],"docH":720,"vh":720,"overlaps":[],"clipped":[],"covered":[]})
+PASS  three wrong keys cost the typist 6 Spirit, the rival sees it, and the rival gains 12 Soulfire
+PASS  Backspace repairs the wrong keys without refunding Spirit
+PASS  both packets travelled the same lane at once
+PASS  the two packets clashed in mid-air (CLASH shown / counter reported)
+PASS  the server applied exactly the clash difference (strength rule), not client numbers  (A cast 12, B cast 6; A 100/88, B 88/100)
+PASS  25 wrong keys by B filled A Soulfire and cost B 50 Spirit (server-side)  (B 88 -> 38)
+PASS  Soulfire Convergence shows a cut-in to both players
+PASS  the Soulfire wave is not instant and lands for 25  (B 38 -> 13)
+PASS  A broke the rival ward through real damage and the final seal opened  (By this name, the last seal breaks.)
+PASS  B was cursed while defending and could answer from the screen  (ink)
+PASS  the final seal arrived: A won and B lost, on both screens  (won / lost)
+PASS  the result says why and shows accuracy for both
+PASS  the result screen has no scroll at 1280x720  ({"docH":720,"vh":720,"docW":1280,"vw":1280,"nested":[]})
+PASS  a rematch request is shown to the other player
+PASS  the rematch starts fresh: 100 Spirit each, nothing in the lane
+PASS  a blurred window shows "You are away. The duel keeps running."
+PASS  Escape opens a leave dialog and the match keeps running (B can still act)
+PASS  when A leaves, B gets a clear result: A left, B wins
+PASS  after an opponent leaves there is no rematch button
+PASS  second room: both players reach the battle after the countdown  (room W7Z4C9)
+PASS  when B’s browser disappears, A gets a disconnect result
+PASS  there is no reconnect or Internet claim on the result
+PASS  nothing typed in the duel was written to localStorage
+PASS  the clients sent only create, join, ready, intent and leave  (create,ready,intent,leave,join)
+PASS  create and join carry only name and appearance enums
+PASS  intents carry only seq, kind and key/choice (no side, damage, Spirit or time)  (212 intents)
+PASS  pronouns and bio never appear in any frame sent or received
+PASS  all sockets were same-origin /ws  (ws://127.0.0.1:4182/ws ws://127.0.0.1:4182/ws ws://127.0.0.1:4182/ws ws://127.0.0.1:4182/ws ws://127.0.0.1:4182/ws ws://127.0.0.1:4182/ws)
+PASS  no request left the app origin
+PASS  A: no page errors
+PASS  B: no page errors
+PASS  C: no page errors
+PASS  the whole run finished inside the core budget (170 s)  (33 s)
+duel: 51 passed, 0 failed

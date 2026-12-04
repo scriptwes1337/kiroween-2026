@@ -1,0 +1,40 @@
+QA against http://127.0.0.1:4182, 1 scripts, sequential.
+
+=== duel-phone (watchdog 60 s, hard kill 65 s) ===
+PASS  phone 390x844, menu: no horizontal overflow, no overlap, nothing clipped or covered  ({"docW":390,"vw":390,"innerW":390,"wide":[],"docH":844,"vh":844,"overlaps":[],"clipped":[],"covered":[]})
+PASS  phone menu: targets are at least 44 px
+PASS  phone 390x844, lobby: no horizontal overflow, no overlap, nothing clipped or covered  ({"docW":390,"vw":390,"innerW":390,"wide":[],"docH":844,"vh":844,"overlaps":[],"clipped":[],"covered":[]})
+PASS  phone 390x844, countdown: no horizontal overflow, no overlap, nothing clipped or covered  ({"docW":390,"vw":390,"innerW":390,"wide":[],"docH":844,"vh":844,"overlaps":[],"clipped":[],"covered":[]})
+FAIL  phone 390x844, battle (hand): no horizontal overflow, no overlap, nothing clipped or covered  ({"docW":906,"vw":390,"innerW":906,"wide":["header[topbar]._bar_yljwh_1 right 906","div._actions_yljwh_4 right 896","button._btn_285h4_1 _ghost_285h4_13 right 789","button._btn_285h4_1 _ghost_285h4_13 right 896","main[screen]._main_gi1vd_2 right 906","section._duel_wlp38_1 right 906","div._battle_wlp38_28 right 906","header[hud]._hud_d5tlc_1 right 906"],"docH":1961,"vh":1961,"overlaps":[],"clipped":[],"covered":[]})
+PASS  phone battle: the hand shows and the text says typing needs a physical keyboard
+PASS  phone battle: controls are at least 44 px
+FAIL  phone 390x844, battle (casting): no horizontal overflow, no overlap, nothing clipped or covered  ({"docW":730,"vw":390,"innerW":730,"wide":["header[topbar]._bar_yljwh_1 right 730","div._actions_yljwh_4 right 720","button._btn_285h4_1 _ghost_285h4_13 right 613","button._btn_285h4_1 _ghost_285h4_13 right 720","main[screen]._main_gi1vd_2 right 730","section._duel_wlp38_1 right 730","div._battle_wlp38_28 right 730","header[hud]._hud_d5tlc_1 right 730"],"docH":1580,"vh":1580,"overlaps":[],"clipped":[],"covered":[]})
+FAIL  the duel run completed without an exception  (locator.tap: Timeout 4000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-action=duel-leave]')[22m
+[2m    - locator resolved to <button type="button" data-action="duel-leave" class="_btn_285h4_1 _danger_285h4_12">Leave duel</button>[22m
+[2m  - attempting tap action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+[2m    - element is visible, enabled and stable[22m
+[2m    - scrolling into view if needed[22m
+[2m    - done scrolling[22m
+[2m    - <p data-route="true" class="_route_kscsj_10">Choose a spell to cast at Pia</p> from <section data-region="stage" class="_stage_kscsj_1 _stage_wlp38_29">…</section> subtree intercepts pointer events[22m
+[2m  - retrying tap action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+[2m    - element is visible, enabled and stable[22m
+[2m    - scrolling into view if needed[22m
+[2m    - done scrolling[22m
+[2m    - <span class="_effect_cxm8d_13">…</span> from <section data-region="primary" class="_primary_wlp38_30">…</section> subtree intercepts pointer events[22m
+[2m  - retrying tap action[22m
+[2m    - waiting 20ms[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+[2m    - element is visible, enabled and stable[22m
+[2m    - scrolling into view if needed[22m
+[2m    - done scrolling[22m
+[2m    - <p data-route="true" class="_route_kscsj_10">Choose a spell to cast at Pia</p> from <section data-region="stage" class="_stage_kscsj_1 _stage_)
+duel-phone: 6 passed, 3 failed
+=== duel-phone: failed (9.5 s)
+
+Summary
+failed         duel-phone         6 pass   3 fail  9.5 s
+0/1 scripts passed.

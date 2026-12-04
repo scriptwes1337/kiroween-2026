@@ -1,0 +1,305 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Next is `qa/duel.mjs`: the stale `typeLive` cadence, the lockout setup and the phone overflow check.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Every element simply stretches with the widened layout viewport, so measuring widths can't show which one forces it. I'll look in the duel CSS for anything with a fixed minimum width.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Hiding the footer alone brings the page back to 390 px, so the footer is the cause. I'll look at its markup.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The other nowrap texts sit in `minmax(0, …)` tracks, and the solo screens pass the phone layout check. I'll rebuild, restart 4182 and re-run `duel-phone`.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+I'll revert the extra `docH <= vh` condition. On desktop, `scrollIntoView` does nothing when the page cannot scroll, so the original "below the viewport" check already works unchanged.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the two duel modes that had harness problems, `duel-recast` and `duel-lockout`, one at a time.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Still 3 ms, so the wait condition was already true before A's last key. I'll check how the samples and the `from` labels work in this mode.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+All four duel modes pass now. Next, the remaining suites that failed in the first run, re-run in sequence with run-all: feedback, counters, layout, keyboard-focus, privacy and loss-retry.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the counters memory finish and the privacy wait for the final message.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The production build (CSS `index-yT339BAI.css`, JS `index-2f_xZQie.js`) is now served on 4182, PID 54798. I'll start the full 19-suite aggregate.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+No secrets in the copied logs. Next are the docs, starting with `tasks.md` and the requirement texts that the final build contradicts.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+All 19 tasks (T00–T18) are now checked. Next I'll update the steering file's stale QA note and the app README.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The server binds only to 127.0.0.1, so "two machines on the same network" is wrong. I'll fix that line.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+I'll add one line to CREDITS saying the code came from several coordinated Kiro CLI sessions. Then I'll write FINAL-VERIFICATION.md from the actual run results.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+Before relying on the summary, I'll confirm that its specific claims (Back, rapid cinematic Enter, blur pause, duel frames) match real passing checks in the aggregate.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The claims match real passing checks. Next: the activity record, the `.kiro` index, and a small banner at the top of the root README.
+[tool] Run Command
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the activity record. It's appended, so the older phases stay as written.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The Midnight Shelter rebuild is complete. It passed the full production acceptance run on the final build, and the server is running at **http://127.0.0.1:4182/** (PID 54798).
+
+**Final results on that build:**
+- `npm run typecheck` passes, and `npm test` passes 341 of 341.
+- `npm run build` passes, and all 101 media files are byte-identical to the original manifest in both `public/` and `dist/`.
+- `npm run verify:provenance` passes.
+- `npm run qa` passed all 19 Chrome suites (823 checks, 0 failures), run one at a time against the production server.
+- The suites cover every area you listed, including all four Story wins and every chapter's loss and Retry, a real two-browser duel with the final-seal recast, and laptop and 390 px phone layouts. The list per suite is in `FINAL-VERIFICATION.md`.
+
+**The first run passed 10 of 19 suites.** Those failures are kept in `raw/final-acceptance-run1/`. Three were real app bugs, all in CSS:
+- On the phone, battle cards were 60 px tall for 136 px of content, and the hand title clipped a pixel.
+- The six bones keys were 338 px wide in a 324 px phone panel.
+- The duel footer's hint text made a 390 px phone lay the page out 906 px wide. I found it by hiding one screen region at a time.
+
+The other failures were test-script problems, which I fixed without loosening any check:
+- an outdated launch-text pattern;
+- the memory ward pausing the battle in the counters suite;
+- two checkboxes counted as one control;
+- a 4-character wrong room code (codes are 6);
+- the defeat voice check looking too late (the app does play the death cry, then the boss laugh);
+- duel typing that pressed keys twice;
+- a lockout setup that weakened the intended winner;
+- a phone width check that compared the page width with itself.
+
+**I also changed `npm start`** so it no longer forces port 4182. The server still defaults to 4182 and now respects `PORT`.
+
+**Not verified:**
+- A browser tab becoming hidden. Chrome never produced that here, headless or in a visible window, so it is recorded as unverified rather than passed. A real window blur pausing the game was verified.
+- Nothing involving people, other browsers or real devices: no human playtest, listening review, Safari, Firefox, screen reader, physical phone or Internet multiplayer. The server only accepts connections from this computer.
+
+**Docs updated after the results existed:**
+- Tasks T06–T18 are checked. T11's countered-and-recast seal is proven by the duel recast suite, because it can't happen in Story or Practice.
+- The requirements now say 6-character room codes.
+- The design notes and steering file are updated, the app README now describes the finished game, and the credits note that several Kiro sessions wrote the code.
+- I added a short banner to the top of the root README pointing to the new app. The Last Bus content below it is unchanged.
+
+The legacy app and its media are untouched, nothing is committed or staged, and no secrets turned up in the code, docs or copied logs. The other workstreams' logs are copied into `evidence/midnight-shelter-rebuild/`. The current continuation log is still being written, so it isn't claimed complete.
+
+To use it: open the URL. For a duel, open two browser windows on this computer. To re-run the checks, keep the server running and run `MS_BASE=http://127.0.0.1:4182 npm run qa` from `midnight-shelter-kiro/` (about 12 minutes).
+
+Everything is in `evidence/midnight-shelter-rebuild/`:
+- FINAL-VERIFICATION.md
+- activity.md

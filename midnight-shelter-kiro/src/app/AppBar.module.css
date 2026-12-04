@@ -1,0 +1,6 @@
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 2px 16px; background: #0f090d; border-bottom: 2px solid var(--line); min-height: 0; }
+.brand { font-size: 22px; color: var(--gold); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.crumb { color: var(--muted); font-size: 18px; }
+.actions { display: flex; gap: 8px; align-items: center; }
+.actions button { padding: 4px 12px; font-size: 14px; }
+@media (max-width: 760px) { .bar { padding: 4px 10px; flex-wrap: wrap; } .brand { font-size: 18px; } }

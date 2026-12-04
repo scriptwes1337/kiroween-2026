@@ -1,0 +1,20 @@
+.lane { --end: 52px; position: relative; height: 100px; width: 100%; border-block: 2px solid var(--line); background: var(--bg); overflow: clip; }
+.track { position: absolute; left: var(--end); right: var(--end); height: 44px; }
+.mine { top: 4px; border-bottom: 1px dashed var(--line); }
+.theirs { bottom: 4px; }
+.end { z-index: 2; position: absolute; top: 0; bottom: 0; width: var(--end); display: grid; place-items: center; font-family: var(--font-mono); font-size: 14px; font-weight: 700; color: var(--ink); background: #050403; }
+.left { left: 0; border-right: 2px solid var(--line); }
+.right { right: 0; border-left: 2px solid var(--line); }
+.right { margin-left: auto; }
+.packet { position: absolute; height: 40px; display: inline-flex; align-items: center; gap: 4px; padding: 0 10px; border-radius: 22px; white-space: nowrap; font-family: var(--font-mono); font-weight: 700; font-size: 15px; border: 2px solid; z-index: 1; }
+.out { background: #241a0c; border-color: var(--gold); color: #f1dfb4; }
+.in { background: #26110d; border-color: var(--blood); color: #f3d3c9; }
+.curse, .jinx { background: #1d1826; border-color: var(--violet); color: var(--ink); }
+.ultimate { background: #2e1e08; border-color: var(--candle); color: #f6e6c2; }
+@media (max-width: 760px) { .src { display: none; } .lane { --end: 44px; height: 96px; } .packet { font-size: 14px; padding: 0 8px; } .end { font-size: 14px; } }
+.glyph { width: 24px; height: 24px; flex: none; }
+.out[data-tier='2'] { border-width: 3px; } .out[data-tier='3'] { border-width: 3px; box-shadow: 0 0 0 2px #050403, 0 0 0 4px #7a5f2a; }
+.out[data-tier='4'], .out[data-tier='5'] { border-width: 3px; box-shadow: 0 0 0 2px #050403, 0 0 0 4px var(--gold); }
+.finisher { background: #241a0c; border-color: #e9dcb8; color: #f1e6c8; border-style: double; border-width: 4px; }
+.lethal { display: inline-flex; align-items: center; gap: 3px; font-size: 14px; font-weight: 700; color: #fff6ea; background: var(--blood); padding: 0 5px; border-radius: 3px; margin-left: 4px; }
+.finishing { font-size: 14px; font-weight: 700; color: #16100a; background: var(--gold); padding: 0 5px; border-radius: 3px; margin-left: 4px; }

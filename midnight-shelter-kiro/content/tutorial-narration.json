@@ -1,0 +1,84 @@
+{
+  "clips": {
+    "cast": {
+      "text": "Click a spell card or press one, two, or three.",
+      "seconds": 5.97
+    },
+    "typo": {
+      "text": "Choose a spell card. Then watch the example.",
+      "seconds": 5.56
+    },
+    "heal": {
+      "text": "Choose the card marked Ward. Finish typing its words to recover Spirit.",
+      "seconds": 6.825
+    },
+    "long": {
+      "text": "Choose a card with three or more stars. Type the spell exactly as shown.",
+      "seconds": 8.189
+    },
+    "counter": {
+      "text": "Choose a spell card. Finish it while a rival spell is in the lane, so they meet.",
+      "seconds": 9.451
+    },
+    "curse": {
+      "text": "Type the cleansing word before the timer runs out. Start when you are ready.",
+      "seconds": 7.662
+    },
+    "curse-bones": {
+      "text": "Press J, K, and L in the order shown. A wrong key starts the order over. Start when you are ready.",
+      "seconds": 12.932
+    },
+    "curse-swarm": {
+      "text": "Type each ghost's name to its last letter. No space is needed. Start when you are ready.",
+      "seconds": 8.59
+    },
+    "curse-mirror": {
+      "text": "Type the word backwards, last letter first. Start when you are ready.",
+      "seconds": 7.666
+    },
+    "curse-storm": {
+      "text": "Press the arrow keys in the order shown. A wrong arrow starts the order over. Start when you are ready.",
+      "seconds": 12.933
+    },
+    "memory": {
+      "text": "Press Enter to reveal the word.",
+      "seconds": 4.193
+    },
+    "final": {
+      "text": "Choose a spell card.",
+      "seconds": 2.24
+    },
+    "ultimate": {
+      "text": "Your Soulfire is full. Press Shift and Enter together, or tap Soulfire.",
+      "seconds": 6.816
+    },
+    "boss": {
+      "text": "Choose a spell card. Bring the rival below seventy percent to see it power up.",
+      "seconds": 8.605
+    },
+    "typo-backspace": {
+      "text": "That red letter is a typo. Press Backspace to remove it.",
+      "seconds": 6.376
+    },
+    "memory-hide": {
+      "text": "Read the word. Press Enter to hide it.",
+      "seconds": 5.04
+    },
+    "memory-peek": {
+      "text": "Press Enter to peek at the word.",
+      "seconds": 4.617
+    },
+    "memory-type": {
+      "text": "Now type the word from memory.",
+      "seconds": 4.624
+    },
+    "final-seal": {
+      "text": "Type the final seal exactly. It wins when it arrives.",
+      "seconds": 6.376
+    },
+    "boss-demo": {
+      "text": "Watch the Wayfarer cast a spell to stop Curtain Call before it reaches you.",
+      "seconds": 7.662
+    }
+  }
+}

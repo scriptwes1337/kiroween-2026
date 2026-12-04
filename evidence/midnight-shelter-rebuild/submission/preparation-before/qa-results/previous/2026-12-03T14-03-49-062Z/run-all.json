@@ -1,0 +1,22 @@
+{
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T14:03:27.849Z",
+  "scripts": 1,
+  "passed": 1,
+  "notPassed": 0,
+  "rows": [
+    {
+      "name": "v3-combat",
+      "file": "qa/v3-combat.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 19.5,
+      "passed": 37,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    }
+  ]
+}

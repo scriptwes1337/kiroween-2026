@@ -1,0 +1,14 @@
+PASS  lockout room: both players reach the battle after the countdown  (room VDFVBP)
+PASS  L filled its Soulfire to 100 by casting cheap spells  (100)
+FAIL  L ward broke through W real damage  (no break by the deadline; L 48 Spirit, W stage done)
+FAIL  the final seal resolved: W won, L lost, reason is the seal
+PASS  the clients sent only create, join, ready, intent and leave  (create,ready,intent,join)
+PASS  create and join carry only name and appearance enums
+PASS  intents carry only seq, kind and key/choice (no side, damage, Spirit or time)  (270 intents)
+PASS  pronouns and bio never appear in any frame sent or received
+PASS  all sockets were same-origin /ws  (ws://127.0.0.1:4182/ws ws://127.0.0.1:4182/ws)
+PASS  no request left the app origin
+PASS  L: no page errors
+PASS  W: no page errors
+PASS  the whole run finished inside the lockout budget (120 s)  (65 s)
+duel-lockout: 11 passed, 2 failed

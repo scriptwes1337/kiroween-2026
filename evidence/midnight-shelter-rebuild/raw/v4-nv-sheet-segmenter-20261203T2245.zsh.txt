@@ -1,0 +1,32 @@
+#!/bin/zsh
+# Segments a continuous nonverbal sheet from its decoded PCM: 10 ms mono RMS envelope, adaptive threshold, gaps >= 0.5 s.
+# Read-only analysis (temporary helper).
+f="$1"; name="$2"
+env=($(ffmpeg -hide_banner -i "$f" -af "aformat=channel_layouts=mono,asetnsamples=n=441:p=0,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=-" -f null - 2>/dev/null | grep RMS_level | cut -d= -f2 | awk '{print ($1=="-inf")?-120:$1}'))
+n=$#env
+sorted=($(printf '%s\n' $env | sort -n))
+floor=${sorted[$(( n / 10 > 0 ? n / 10 : 1 ))]}
+p95=${sorted[$(( n * 95 / 100 ))]}
+thr=$(( floor + 0.35 * (p95 - floor) ))
+(( thr < -55 )) && thr=-55
+echo "$name: frames(10ms)=$n floor(p10)=$floor dB p95=$p95 dB threshold=$(printf %.1f $thr) dB"
+# Active frames above threshold; merge across gaps shorter than 0.5 s (50 frames); drop blips under 0.12 s.
+start=-1; last=-1; segs=()
+for i in {1..$n}; do
+  v=$env[i]
+  if (( v > thr )); then
+    if (( start < 0 )); then start=$i; elif (( i - last > ${GAPF:-50} )); then segs+=("$start:$last"); start=$i; fi
+    last=$i
+  fi
+done
+(( start >= 0 )) && segs+=("$start:$last")
+k=0
+for s in $segs; do
+  a=${s%%:*}; b=${s##*:}; len=$(( (b - a + 1) * 0.01 ))
+  (( len < 0.12 )) && { echo "  (blip ignored at $(( (a-1)*0.01 ))s, ${len}s)"; continue; }
+  k=$((k+1))
+  pk=-120; sum=0; for j in {$a..$b}; do (( env[j] > pk )) && pk=$env[j]; done
+  gap_next=""
+  printf '  seg %d: %.2f-%.2f s (%.2f s) maxRMS10ms=%.1f dB\n' $k $(( (a-1)*0.01 )) $(( b*0.01 )) $len $pk
+done
+echo "  segments=$k"

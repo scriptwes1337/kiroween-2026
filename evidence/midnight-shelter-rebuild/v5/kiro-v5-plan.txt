@@ -1,0 +1,166 @@
+# ARCHIVED COPY. Completed stdout log of the v5 planning CLI session (copied exactly as found below this line). Plan and documents only; no app changes.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The v5 plan is written as three documents. As asked, I changed no app code, tests or assets and opened no browser.
+
+**Files**
+- `.kiro/specs/midnight-shelter-rebuild/v5-addendum.md`: requirements, design notes, owners and tasks V5-T00 to T09. Only T00 (the plan itself) is checked.
+- `evidence/midnight-shelter-rebuild/v5/event-asset-catalog.md`: every event the game actually has, taken from the code, with a coverage-gaps section at the end.
+- `evidence/midnight-shelter-rebuild/v5/art-production-brief.md`: existing art and where it is used, which NPCs really exist, the new image batch, and how the player's wizard is handled in videos.
+- Small pointer updates in `.kiro/README.md` and the steering file.
+- The completed story-ready log is archived as `v4/kiro-v4-story-ready.txt`, with a correction note at the top.
+
+**Build check:** the log's summary was wrong. The running build (`index-DAcjtnMp.js`) already contains the new Devil taunt. Only the Rowan narrator line is newer than the build; the build still has the old wording.
+
+**Findings from the code that change the plan**
+- **Accuracy gate:** the final seal is the only accuracy gate in the engine. Ordinary spells have no gate, so "keep ordinary gates unchanged" means there is nothing to keep. Removing the seal gate also means:
+  - removing "need N%" text from the Briefing, the stage note, the typing strip and the Result panel;
+  - replacing my v4-cinematics failed-seal check, which relied on the gate.
+- **Memory reveal:** today it is one global 3 s reveal (2 s on peek). Each chapter has a single memory word: lantern, roads, ledger, midnight.
+- **Map:** today it is a static list of four chapter cards.
+- **Gaps worth knowing:**
+  - Freed Elias, Tomas and Mara are shown with their monster art even in their release lines.
+  - Warden Rowan is only a simple code-drawn picture.
+  - Nell appears in story text but is never shown.
+  - The Gallery has no finisher replays.
+  - Several original images and the `town-screams` sound are not used anywhere.
+
+**Art and identity decisions**
+- **Warden Rowan:** an older warden, not a wizard. Silver hair and beard, a worn moss-green greatcoat, a brass hand lantern, keys, and the folded contract copy. No staff or robe, so Rowan can't be confused with the player portraits named `rowan` (grey cloak, crystal staff) and `ash` (grey-haired elder with a lantern staff). This follows the existing drawing and adds no backstory or pronouns.
+- **Name clash:** `rowan` is also a player portrait name. Whether to change its display label is your call. The stored value stays, because saved profiles and the duel protocol use it.
+- **New image batch:**
+  - Rowan, full portrait plus an optional bust crop;
+  - freed portraits of Elias, Tomas and Mara, used only for their release lines;
+  - the journey-map background;
+  - Nell, optional.
+- **Wizard videos:** 8 clips, a 3.0 s ultimate and a 2.4–3 s seal-break for each painted portrait (ember, rowan, ash, morrow). They feature the player's portrait, never Rowan. The existing 6 v4 clips stay as the fallback with no wizard in them.
+- **Custom (drawn) wizards:** they never get a baked video. They are shown beside the clip in their own frame rather than drawn on top of it. That on-top drawing is what looked mismatched in the v4 screenshots. We never claim a custom robe or hair is in a video.
+- **Kept byte-identical:** the 101 originals, the 22 v3 additions (including the 12 painted wizard images) and the 12 v4 video files. New files go under `public/v5/` with their own hash list and records of how they were made.
+
+v4 is still not final: the 79 audio files and the full 23-suite run on one build are pending. Nothing is staged, and the preview job is still running as PID 89534.

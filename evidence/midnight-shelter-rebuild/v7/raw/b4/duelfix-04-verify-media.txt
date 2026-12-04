@@ -1,0 +1,28 @@
+public original: 101/101 files match
+public additions: 22/22 files match
+public v4-video: 12/12 files match
+public v4-audio: 79/79 files match
+public v5-npc: 4/4 files match
+public v5-scenes: 2/2 files match
+public v5-wizard-video: 16/16 files match
+public v7-films: 22/22 files match
+public v7-story: 20/20 files match
+public v7-voices: 7/7 files match
+public v7-poses: 10/10 files match
+public v7-arenas: 4/4 files match
+public v7-neutral-defeat: 2/2 files match
+dist original: 101/101 files match
+dist additions: 22/22 files match
+dist v4-video: 12/12 files match
+dist v4-audio: 79/79 files match
+dist v5-npc: 4/4 files match
+dist v5-scenes: 2/2 files match
+dist v5-wizard-video: 16/16 files match
+dist v7-films: 22/22 files match
+dist v7-story: 20/20 files match
+dist v7-voices: 7/7 files match
+dist v7-poses: 10/10 files match
+dist v7-arenas: 4/4 files match
+dist v7-neutral-defeat: 2/2 files match
+13 manifests, 301 files listed, 301 distinct paths
+exit 0

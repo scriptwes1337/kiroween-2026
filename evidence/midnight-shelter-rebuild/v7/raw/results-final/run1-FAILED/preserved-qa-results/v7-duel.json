@@ -1,0 +1,65 @@
+{
+  "name": "v7-duel",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T20:43:04.475Z",
+  "passed": 11,
+  "failed": 0,
+  "items": [
+    {
+      "label": "create: the room frame has the host seat East Wayfarer with a non-null, strictly valid fixed hero look",
+      "pass": true,
+      "detail": "[{\"side\":\"a\",\"name\":\"East Wayfarer\",\"look\":{\"skin\":\"umber\",\"hairStyle\":\"curls\",\"hairColor\":\"black\",\"height\":\"average\",\"build\":\"average\",\"robe\":\"oxblood\",\"staff\":\"ember\",\"gear\":\"none\",\"avatarMode\":\"painted\",\"portrait\":\"ember\"},\"ready\":false}]"
+    },
+    {
+      "label": "create: the lobby renders (no blank page, no client error)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "join: both seats (East/West Wayfarer) carry the fixed hero look, nothing else",
+      "pass": true,
+      "detail": "[{\"side\":\"a\",\"name\":\"East Wayfarer\",\"look\":{\"skin\":\"umber\",\"hairStyle\":\"curls\",\"hairColor\":\"black\",\"height\":\"average\",\"build\":\"average\",\"robe\":\"oxblood\",\"staff\":\"ember\",\"gear\":\"none\",\"avatarMode\":\"painted\",\"portrait\":\"ember\"},\"ready\":false},{\"side\":\"b\",\"name\":\"West Wayfarer\",\"look\":{\"skin\":\"umber\",\"hairStyle\":\"curls\",\"hairColor\":\"black\",\"height\":\"average\",\"build\":\"average\",\"robe\":\"oxblood\",\"staff\":\"ember\",\"gear\":\"none\",\"avatarMode\":\"painted\",\"portrait\":\"ember\"},\"ready\":false}]"
+    },
+    {
+      "label": "start: names and looks are the seats and the fixed hero",
+      "pass": true,
+      "detail": "{\"t\":\"start\",\"you\":\"a\",\"countdownMs\":3000,\"names\":{\"a\":\"East Wayfarer\",\"b\":\"West Wayfarer\"},\"looks\":{\"a\":{\"skin\":\"umber\",\"hairStyle\":\"curls\",\"hairColor\":\"black\",\"height\":\"average\",\"build\":\"average\",\"robe\":\"oxblood\",\"staff\":\"ember\",\"gear\":\"none\",\"avatarMode\":\"painted\",\"portrait\":\"ember\"},\"b\":{\"skin\":\"umber\",\"hairStyle\":\"curls\",\"hairColor\":\"black\",\"height\":\"average\",\"build\":\"average\",\"robe\":\"oxblood\",\"staff\":\"ember\",\"gear\":\"none\",\"avatarMode\":\"painted\",\"portrait\":\"ember\"}}}"
+    },
+    {
+      "label": "pace: both seats show 0 WPM before any typing",
+      "pass": true,
+      "detail": "{\"a\":{\"a\":0,\"b\":0},\"b\":{\"a\":0,\"b\":0}}"
+    },
+    {
+      "label": "pace: after real typing the typist shows a nonzero recent WPM on both screens (same aggregate); the idle seat stays 0",
+      "pass": true,
+      "detail": "{\"a\":{\"a\":57,\"b\":0},\"b\":{\"a\":0,\"b\":57}}"
+    },
+    {
+      "label": "privacy: the opponent snapshot has the foe pace aggregate only (wpm, accuracy, spanSeconds, keys), no key log, no typed text, bio, voice or settings",
+      "pass": true,
+      "detail": "{\"foe\":{\"spirit\":100,\"charge\":12,\"stage\":\"cast\",\"wardBroken\":false,\"panic\":false,\"task\":{\"kind\":\"cast\",\"cardId\":\"black-candle\",\"name\":\"Black Candle\",\"stars\":3,\"typedCount\":13,\"length\":26},\"curse\":null,\"jinx\":false,\"accuracy\":100,\"pace\":{\"wpm\":56.1,\"accuracy\":100,\"spanSeconds\":7.9,\"keys\":37}},\"leak\":[]}"
+    },
+    {
+      "label": "privacy: the create frame carries only t, name and look",
+      "pass": true,
+      "detail": "[{\"t\":\"create\",\"name\":\"East Wayfarer\",\"look\":{\"skin\":\"umber\",\"hairStyle\":\"curls\",\"hairColor\":\"black\",\"height\":\"average\",\"build\":\"average\",\"robe\":\"oxblood\",\"staff\":\"ember\",\"gear\":\"none\",\"avatarMode\":\"painted\",\"portrait\":\"ember\"}}]"
+    },
+    {
+      "label": "ending: a real sealed win shows duel-won to the winner and duel-lost to the loser, both the neutral Wayfarer film, nothing drawn over it",
+      "pass": true,
+      "detail": "{\"r\":\"stopWhen\",\"fa\":{\"kind\":\"duel-won\",\"src\":\"/v7/video/defeat-neutral.mp4\",\"t\":1.3857,\"caption\":\"Your seal breaks West Wayfarer's ward. West Wayfarer staggers inside the ring.\",\"overlays\":0},\"fb\":{\"kind\":\"duel-lost\",\"src\":\"/v7/video/defeat-neutral.mp4\",\"t\":2.8992,\"caption\":\"A soul flame is drawn out of your chest.\",\"overlays\":0}}"
+    },
+    {
+      "label": "ending: captions name the defeated seat (West Wayfarer)",
+      "pass": true,
+      "detail": "Your seal breaks West Wayfarer's ward. West Wayfarer staggers inside the ring. | A soul flame is drawn out of your chest."
+    },
+    {
+      "label": "no page errors on either client",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "wallSeconds": 38
+}

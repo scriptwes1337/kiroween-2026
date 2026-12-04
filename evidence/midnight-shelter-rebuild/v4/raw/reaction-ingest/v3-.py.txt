@@ -1,0 +1,86 @@
+# v4 reaction replacement ingest (policy v2 classifier, unchanged). Sequential, 1 encode worker. Temporary helper.
+import json, re, subprocess, hashlib, os
+ROOT = '/Users/wellesley/hackathons/last-bus-teletext-v2/'
+APP = ROOT + 'midnight-shelter-kiro/'
+EV = ROOT + 'evidence/midnight-shelter-rebuild/'
+src = open(EV + 'v4/raw/reaction-ingest/v2-process.py.txt').read().split('jobs = json.load')[0]
+g = {}; exec(src, g)
+env, classify, lufs, ff = g['env'], g['classify'], g['lufs'], g['ff']
+LOG = open('/tmp/kiro-repl.log', 'a')
+def log(s): print(s); LOG.write(s + '\n'); LOG.flush()
+sha = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
+recs = json.load(open('/tmp/kiro-repl-records.json'))
+jobs = json.load(open(EV + 'v4-reaction-source-jobs.json'))
+old_sources = {o['sourceSha256'] for r in jobs['records'] for o in r['outputs']}
+NOMINAL = {'cast': 1.0, 'hurt': 1.0, 'ultimate': 1.25, 'death': 1.25, 'laugh': 2.5}
+results = {'candidates': {}, 'selected': {}, 'unfilled': [], 'optional': {}}
+seen_hash = set()
+for rec in recs:
+    kind = rec['kind']; actor = rec['actor']
+    cands = []
+    for o in rec['outputs']:
+        p = o['path']
+        if not os.path.exists(p):
+            log(f"MISSING {actor}-{kind} cand {o['candidate']} {o['versionId']}"); results['candidates'][o['versionId']] = {'status': 'missing'}; continue
+        h = sha(p)
+        dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p], capture_output=True, text=True).stdout.strip())
+        dup = h in old_sources or h in seen_hash
+        seen_hash.add(h)
+        e = env(p)
+        c = classify(kind, e)
+        c.update({'versionId': o['versionId'], 'candidate': o['candidate'], 'path': p, 'sourceSha256': h, 'probedSeconds': dur, 'recordSeconds': o['durationSeconds'], 'durationMatches': abs(dur - o['durationSeconds']) <= 0.05, 'duplicateSource': dup})
+        if dup: c['status'] = 'flag'; c['reason'] = 'source hash duplicates another take'
+        results['candidates'][o['versionId']] = {k: v for k, v in c.items() if k != 'path'}
+        log(f"{actor}-{kind} cand {o['candidate']} {o['versionId']} {dur}s: {c['status']} {c.get('how') or c.get('reason')} vocal {c.get('vocal')} ({c.get('vocalSeconds')} s) artefacts {c['edgeArtefacts']}")
+        if c['status'] == 'accept' and c['durationMatches']: cands.append(c)
+    def score(c):
+        return (c['how'] == 'whole performance', not c['aboveReportBound'], not c['edgeArtefacts'], min(c['lead'], 0.05) + min(c['tail'], 0.15), -abs(c['vocalSeconds'] - NOMINAL[kind]))
+    cands.sort(key=score, reverse=True)
+    targets = rec['targets']
+    optional = rec.get('optionalQualityReplacement', False)
+    for t in targets:
+        key = f"{actor}-{kind}-{t}"
+        pick = next((c for c in cands if not c.get('_used')), None)
+        if optional:
+            clean = pick and pick['how'] == 'whole performance' and not pick['edgeArtefacts'] and not pick['aboveReportBound']
+            if not clean:
+                results['optional'][key] = 'kept existing accepted take (no clean whole candidate)'; log(f'OPTIONAL {key}: kept existing'); continue
+        if not pick:
+            results['unfilled'].append(key); log(f'UNFILLED {key}: no complete candidate'); continue
+        pick['_used'] = True
+        results['selected'][key] = pick
+    # Optional third Devil cast for devil-cast-01 (MediaKit/Whisper disagreement), only if a clean unused candidate remains.
+    if actor == 'devil' and kind == 'cast':
+        rest = next((c for c in cands if not c.get('_used')), None)
+        if rest and rest['how'] == 'whole performance' and not rest['edgeArtefacts'] and not rest['aboveReportBound']:
+            rest['_used'] = True; results['selected']['devil-cast-01'] = rest; results['optional']['devil-cast-01'] = 'replaced with a clean third candidate'
+        else:
+            results['optional']['devil-cast-01'] = 'kept existing accepted take (no clean third candidate)'
+        log(f"OPTIONAL devil-cast-01: {results['optional']['devil-cast-01']}")
+# Encode the selected takes (same chain as policy v2).
+OUT = APP + 'public/audio/reactions-v4/'
+STAGE = '/tmp/kiro-repl-stage/'; os.makedirs(STAGE, exist_ok=True)
+for key, c in results['selected'].items():
+    m4a = OUT + key + '.m4a'
+    old = sha(m4a) if os.path.exists(m4a) else None
+    s0, s1 = c['keep']; L = c['probedSeconds']; s1 = min(s1, L); length = s1 - s0
+    fi = max(0.003, round(c['lead'], 3)); fo = max(0.01, round(c['tail'], 3))
+    pad_lead = round(0.05 - c['lead'], 3); pad_tail = round(0.15 - c['tail'], 3)
+    chain = f"atrim=start={s0:.3f}:end={s1:.3f},asetpts=PTS-STARTPTS,pan=mono|c0=0.5*c0+0.5*c1,afade=t=in:st=0:d={fi},afade=t=out:st={max(0, length - fo):.3f}:d={fo}"
+    if pad_lead > 0: chain += f",adelay={int(pad_lead * 1000)}"
+    if pad_tail > 0: chain += f",apad=pad_dur={pad_tail}"
+    wav = STAGE + key + '.wav'
+    ff(['-y', '-i', c['path'], '-af', chain, '-ar', '44100', '-c:a', 'pcm_f32le', wav])
+    I, P = lufs(wav)
+    gdb = round(min(-22 - I, -2.5 - P), 2)
+    ff(['-y', '-i', wav, '-af', f'volume={gdb}dB', '-ar', '44100', '-ac', '1', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', m4a])
+    I2, P2 = lufs(m4a)
+    pr = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_name,sample_rate,channels:format=duration', '-of', 'csv=p=0', m4a], capture_output=True, text=True).stdout.split()
+    derr = len(ff(['-v', 'error', '-i', m4a, '-f', 'null', '-']).stderr.strip().splitlines())
+    e2 = env(m4a)
+    ok = pr[:1] == ['aac,44100,1'] and derr == 0 and max(e2) > -60 and P2 <= -2.45
+    c.update({'gainDb': gdb, 'lufs': I2, 'samplePeakDbfs': P2, 'decodeErrors': derr, 'finalSeconds': round(float(pr[1]), 3), 'sha256': sha(m4a), 'previousSha256': old, 'status': 'accepted' if ok else 'flag'})
+    log(f"{'ENCODED' if ok else 'FAILED '} {key} <- {c['versionId']} vocal {c['vocal']} ({c['vocalSeconds']} s) {c['how']} -> {c['finalSeconds']} s, {I2} LUFS, peak {P2} dBFS{'' if not old else ' (replaced old ' + old[:12] + ')'}")
+for c in results['selected'].values(): c.pop('_used', None); c.pop('path', None)
+json.dump(results, open('/tmp/kiro-repl-results.json', 'w'), indent=1)
+log(f"selected {len(results['selected'])}, unfilled {results['unfilled']}")

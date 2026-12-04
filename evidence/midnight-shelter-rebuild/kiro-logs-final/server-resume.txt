@@ -1,0 +1,244 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Good first run. Look at the 7 failures.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now a look at the screenshots.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] Sub-agent: general-task-execution
+[tool] status: InProgress
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+My test expectation was wrong (the `o` and `B` were adjacent in the input). Fix the expected value.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+T14 and T15 are built and tested, but production is not live yet. `dist/` and port 4182 were not rebuilt or restarted, so the production bundle still has the old `DuelSlot`. The owner needs to run `npm run build` to pick up the new screen.
+
+## Results
+- **Focused tests:** 61 pass, 0 fail across `tests/server-protocol.test.ts` (13) and `tests/server.test.ts` (48). The server tests use real `ws` clients on an ephemeral port with an injected clock.
+- **Chrome e2e:** `qa/duel.mjs` passes 44 of 44 checks with two separate Chrome contexts, plus a third for the full-room check. It ran against my own server on an ephemeral port, which I stopped afterwards.
+- **Full suite:** `npm test` passes 326 and `tsc --noEmit` exits 0.
+- **Provenance:** `check-provenance.mjs` is ok.
+- **Review:** a read-only sub-agent reviewed the server. I applied four of its fixes: a crash-risk error listener on refused upgrades, a try/catch so one room can't stop the others, frames ignored on a closing socket, and bidi/zero-width characters stripped from names. I did not apply per-IP throttling or per-IP room caps, the guessable 4-character codes, or the Origin-equals-Host check that leaves DNS rebinding open. These are listed in the evidence file.
+- **Not covered:** Chrome only, headless, bot-speed typing, localhost. The duel screens were not measured at 390 px. `vite dev` has no `/ws` proxy, so duels only work against `npm start`.
+- **Port clash:** 4192 was already in use by another worker, so I used port 0 and did not touch it.
+
+## API
+- **Server:** `attachDuels(httpServer, options?)` returns `{ close(), roomCount(), clientCount(), tick(), stats(), inspect() }`. Options: `path`, `now`, `tickMs`, `countdownMs`, `idleMs`, `maxRooms`, `maxClients`, `rate`, `allowedOrigins`, `seed`, `maxCatchUpSeconds`, `maxStrikes`, `heartbeatMs`. `server/index.ts` already calls it and closes it on SIGINT/SIGTERM. A new `MS_DIST` env var serves a separate build without touching `dist/`.
+- **Client:** `DuelSlot` keeps its export name, so `App.tsx` needed no edit. It exports `DuelTransport`, `reduce` and `toBattle`. The transport lives inside `DuelSlot.tsx` because `src/services/net.ts` was no longer in my ownership list.
+- **Protocol:** client messages are `create`, `join`, `ready`, `intent` (`key`, `choose`, `peek`, `ultimate`, `confirm`) and `leave`. Server messages are `room`, `start`, `snap` (20 Hz), `end`, `closed` and `error`. Names and appearance enums are the only profile data sent, and the seed is never sent.
+- **Rematch:** after a finished match both players press Ready again to start a new match in the same room.
+
+## Notes
+- No engine bug was found. A duel never ends by Spirit alone, matching design §13.
+- The event strip sits partly behind the Hand panel in the duel battle screenshot. That comes from the shared battle layout, which I did not edit.
+- `kiro-server-partial.txt` is a byte-for-byte copy of the `/tmp` log. It holds only the first tool trace of an interrupted session.
+
+All evidence is in `evidence/midnight-shelter-rebuild/`: `duel-completion.md` (commands, results, fixes and the list above), `raw/server-*.txt`, `screenshots/duel-*.png`, plus `qa/results/duel.json`. The app as a whole is not marked done.

@@ -1,0 +1,11 @@
+2026-12-03T14:13:03Z
+18899	0	local.midnight-shelter-kiro.preview
+old pid 18899
+new pid 34071
+  PID  PPID COMMAND
+34071     1 /opt/homebrew/opt/node@22/bin/node --experimental-strip-types server/index.ts
+n/Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro
+index-Bu85wc2l.js
+index-CIvefnT3.css
+/assets/wizard/ember.webp 200 image/webp
+/audio/sfx/player-attack.m4a 200 audio/mp4

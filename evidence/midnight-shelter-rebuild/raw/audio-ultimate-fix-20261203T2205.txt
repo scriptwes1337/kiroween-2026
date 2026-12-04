@@ -1,0 +1,8 @@
+$ node --experimental-strip-types --test tests/audio-director.test.ts tests/audio.test.ts
+  ✔ regression: your Soulfire (side a) plays the cue and YOUR voice; the rival's Soulfire (side b) never plays your voice (0.334917ms)
+ℹ tests 59
+ℹ pass 59
+ℹ fail 0
+ℹ skipped 0
+$ npx tsc --noEmit
+exit 0

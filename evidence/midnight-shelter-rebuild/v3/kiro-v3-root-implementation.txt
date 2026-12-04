@@ -1,0 +1,252 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+First I'll archive the completed story-plan log, then read the files I now own: protocol Look, storage, the three screens, content loader, tokens and base CSS.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The media owner has already started on `src/ui/avatar/painted.ts`, which reads `look.avatarMode` and `look.portrait`. I'll read its expectations so the schema contract matches.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Typecheck is clean. Now the focused profile and protocol tests: the existing ones that encode the 8-key shape, plus a new migration test file.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Both files changed at 21:25, while my run was in progress, so the media owner is still editing them. I'll re-run the avatar test against the current version.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The schema work is green. Next, story content. First I'll check what pins the memory words and story text, so I know which edits need coordination.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+QA scripts may assert exact strings on these screens. I'll check which ones before changing any text.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Two paragraphs on a loss could break the no-scroll layout budget, which hasn't been measured yet. I'll merge the reason and the story line into one paragraph.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The engine and simulation suite passes at 161 of 161, matching the earlier focused count. Next is the global theme. I'll read the current tokens and base CSS.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Before writing the report I'll check which QA scripts encode the old 8-key look or the old story text, so the integrator knows what will need updating.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the root implementation report. It records the contract for the UI and media owners, the QA lines that will need updating at integration, and exactly what was and wasn't verified.
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+My v3 work (story, content baseline, avatar schema, global theme) is ready for integration. Only focused checks ran: no full suite, browser, build or server restart. The 4182 preview job still shows PID 69693 and still serves the old build.
+
+**Story (Pitch A, "The Shelter Ledger")**
+- **The rule:**
+  - Each neighbour's signature locks the clock tower, and their promise burns in one of the three lit lanterns from the Devil intro video.
+  - Typing their true name back erases the signature and breaks a lock.
+  - After three locks the tower opens, and burning the First Contract frees the lanterns.
+- **Defeat:** the Devil adds your name to the ledger and uses your soul to relight their promises, which is why they come back cursed.
+- **Dawn:** Tomas finds Nell, who was hidden in Mara's ledger. Elias hands out paper flowers, and Mara reads every name aloud.
+- **Changes to `story.json`:**
+  - Short narrator bridges of 16–30 words, never a scene's first line, because the cinematic QA checks that line 1 is voiced.
+  - The three repeated player lines are removed.
+  - Every other voice line is verbatim and in order, checked by script.
+  - There are no new voice keys, and the counts are unchanged (10 scenes, 39 voices).
+- **`chapters.json`:**
+  - New objective, map subtitle, win/loss result and "New here" text, which the Map, Briefing and Result screens now read.
+  - Memory words are now lantern, roads, ledger and midnight, so the leftover "whisker" is gone.
+  - The Briefing still has three list items, and the Result keeps the strings QA checks.
+
+**Content baseline**
+- `snapshot.json` story and chapter digests were recomputed with the same method the content test uses. The old digests are kept, and spells are unchanged.
+- I didn't run the legacy extractor or edit the content test.
+
+**Avatar schema**
+- The profile has `avatarMode` (painted/custom) and `portrait` (ember/rowan/ash/morrow).
+  - A new wizard defaults to painted Ember.
+  - A saved wizard without these fields migrates to custom, so its current look doesn't change.
+- The duel connection accepts both fields as optional, strictly checked values.
+  - A missing field from an older client becomes custom/ember.
+  - Unknown values, URLs, `data:` URIs, paths, arrays and extra keys are rejected.
+  - Pronouns and bio are never sent.
+- The base 8-field `Look` type is unchanged, so the media owner's renderer types still fit.
+
+**Theme**
+- Dark-fantasy palette with the same variable names: soot stone, tarnished bronze edges, bone parchment, tarnished gold, oxblood and verdigris.
+- Every text colour is at least 6.35:1 (the old minimum was 5.19).
+- Border lines now reach at least 3:1 on the backgrounds (they were 2.1:1).
+- The page has a candlelit vignette. Layout, scrolling and reduced motion are unchanged.
+
+**Docs**
+- In the v3 addendum:
+  - narrower owner list;
+  - the Souls-like art reference;
+  - the painted-versus-custom trade-off: painted portraits have a fixed face and outfit, so the look choices only apply in custom mode;
+  - the new-voice task marked conditional and not needed;
+  - corrected chronology: the plan was written while other owners were already working.
+- The decision and what was implemented are recorded in `story-v3-options.md`.
+- The plan log is archived; this turn's log is still being written.
+
+**Focused checks**
+
+| Check | Result |
+|---|---|
+| Typecheck | clean |
+| Storage, protocol and new profile tests | 31/31 |
+| Server tests | 59/59 |
+| Avatar tests (media owner's) | 9 pass, 1 skip for stress art not delivered |
+| Content and related tests | 92 pass, 1 skip for sound effects not delivered |
+| Engine and simulations, with the new memory words | 161/161 |
+| Final re-run of profile and content tests | 42/42 |
+| Media | 101/101 byte-identical |
+| Provenance | OK |
+| Git | nothing staged or committed |
+
+I made one narrow edit in `tests/server.test.ts`: the room now echoes the normalised 10-key look.
+
+**For other owners before the integration run** (I didn't edit these files):
+- **Old plum colours** are hard-coded in `src/battle/Stage.module.css`, `src/ui/Meter.module.css`, `src/ui/WizardSvg.tsx` and `src/ui/Portraits.tsx`.
+- **QA still expects the 8-key look** and will fail by design until updated to 10 keys: `qa/duel.mjs` ~l.687, `qa/privacy.mjs` l.92/192/293 and `qa/wizard.mjs` l.126–128.
+- **"120 words a minute"** is spoken in the Devil's taunt and shown in the Briefing. It stays true only if the engine keeps 120 as the real rival pace.
+- **Browser suites still to run:** first-use, story-wins, loss-retry, cinematic, layout, feedback, wizard, privacy and duel.
+
+Everything is in `evidence/midnight-shelter-rebuild/v3/`:
+- root-implementation.md
+- story-v3-options.md
+- content-before/

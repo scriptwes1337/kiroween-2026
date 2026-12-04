@@ -1,0 +1,19 @@
+PASS  P miso: the phase-2 power-up appears once with the plan's real facts  ({"guarded":true,"frozen":true,"text":"Types its windups at 35 WPM (was 32).\nRests 15% shorter after each move.\nNew move order: Custard Pie, Big Top Slam, Giggling Hex, Custard Pie, Custard Pie, Giggling Hex.\nUnlocks Curtain Call: its charge is full now, so it comes after the current move. 14 damage and an ink curse (unless you are already cursed or defending). Counter it with a spell of 14 or more, or clear it with Soulfire.","title":"Grinwick: Encore","want":{"title":"Grinwick: Encore","lines":["Types its windups at 35 WPM (was 32).","Rests 15% shorter after each move.","New move order: Custard Pie, Big Top Slam, Giggling Hex, Custard Pie, Custard Pie, Giggling Hex.","Unlocks Curtain Call: its charge is full now, so it comes after the current move. 14 damage and an ink curse (unless you are already cursed or defending). Counter it with a spell of 14 or more, or clear it with Soulfire."]},"focusBack":true,"closed":true})
+PASS  P miso: while held nothing moves (lane, meters, curse timer); an Enter inside 400 ms does not close it; Continue returns focus to typing  ({"frozen":true,"guarded":true,"closed":true,"focusBack":true})
+FAIL  P miso: Curtain Call lands for real: its own film plays, damage applies once (14) and its effect is stated
+FAIL  P miso: Esc during the film pauses it (one pause dialog, film still), Resume continues; the button reads Skip until the end
+FAIL  P miso: a later Curtain Call met by a counter (if it happened) shows no film and no effect  (countered=not reached hits=0 ended=timeout)
+PASS  P miso: never more than one blocking layer (no stacked power-up, film, cut-in or dialog)
+PASS  P miso: you and Grinwick show prepare and release poses (delivered art), a typo shows panic, cast pop-ups name the spells  ({"prepare":2137,"release":46,"panic":12,"foePrepare":144,"foeRelease":22,"notes":["Preparing","Released"],"anchorBad":[]})
+PASS  P miso: release projectiles start at the measured prop tip of the release painting  (you 46, foe 22 samples)
+PASS  P miso: the empty clown arena is the backdrop
+PASS  P miso: no page errors
+FAIL  script ran without an exception  (locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-action=resume]')[22m
+
+    at /Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/v7-combat.mjs:80:363
+    at async Object.onHold (/Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/v7-combat.mjs:80:26)
+    at async playBattle (/Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/lib/bot.mjs:84:26)
+    at async file:///Users/wellesley/hackathons/)
+v7-combat: 7 passed, 4 failed

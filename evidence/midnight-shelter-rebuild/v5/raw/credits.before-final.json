@@ -1,0 +1,41 @@
+{
+  "title": "The Midnight Shelter",
+  "tagline": "Their souls are lost. Yours is next.",
+  "sections": [
+    {
+      "id": "minimax",
+      "heading": "MiniMax Design",
+      "text": "Music, ambience and effects (12 recordings, ElevenLabs Music v2 instrumentals), 35 spoken lines (MiniMax Speech-2.8-HD stock voices, no voice cloning), 4 fictional villain laughs and 2 ending crowd atmospheres (Seed Audio 1.0), the Devil score (ElevenLabs Music v2) and the 10 silent cinematic videos (MiniMax H3, 768p, 16:9) were generated in MiniMax Design. Local copies are byte-identical to the originals; the files were processed (loudness, trimming, H.264 encode) before the rebuild. Added later, under new paths (the originals untouched): 10 attack and hit effects (ElevenLabs Music v2), 25 regenerated story lines and 54 nonverbal battle reactions (Seed Audio 1.0), and 14 silent videos for the boss finishers, the death, the Soulfire ultimate and each painted wizard's ultimate and seal-break (MiniMax H3, retimed). Voice checks were machine checks only; no human listening review."
+    },
+    {
+      "id": "imagegen",
+      "heading": "Original stills (built-in image generation)",
+      "text": "The boss portraits and their one-second panic variants (Grinwick, the Pallbearer, the Black Veil, the Devil) were created with the built-in image generation tool, then encoded to WebP. The earlier animal-shelter stills and the cat/dog familiar art from previous iterations are kept in the media folder, unused by this rebuild. The four painted player-wizard portraits, the Warden Rowan painting, the freed Elias, Tomas and Mara, the journey map and the dawn reunion painting were made the same way, as new files."
+    },
+    {
+      "id": "code-art",
+      "heading": "Deterministic code art",
+      "text": "The customizable wizard, the original Warden Rowan drawing (kept as a fallback), spell cards, lane, curse and impact effects and all interface art are SVG/CSS drawn in code by this project. They are not generated images."
+    },
+    {
+      "id": "text",
+      "heading": "Text",
+      "text": "Literary excerpts are public domain: Edgar Allan Poe, The Raven (1845); Mary Shelley, Frankenstein (1818); Bram Stoker, Dracula (1897). The Devil's passage, the story dialogue, spell incantations and character backstories are original game writing. Sources and normalization notes are in the baseline TEXT-SOURCES.md."
+    },
+    {
+      "id": "fonts",
+      "heading": "Fonts",
+      "text": "Courier Prime and IM Fell English, shipped with their OFL licence texts."
+    },
+    {
+      "id": "code",
+      "heading": "Code",
+      "text": "The rebuild code was written by Kiro CLI. The legacy engine, UI, CSS, audio and network code are not used. No accounts, analytics, external requests or runtime AI."
+    },
+    {
+      "id": "limits",
+      "heading": "Honest limits",
+      "text": "No human playtest, listening review, Safari/Firefox, screen-reader or physical-device test is claimed. Rival speeds are game settings, not measured human thresholds."
+    }
+  ]
+}

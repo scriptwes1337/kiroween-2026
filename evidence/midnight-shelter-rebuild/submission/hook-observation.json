@@ -1,0 +1,80 @@
+{
+  "kiroVersion": "3.8.1",
+  "method": "Fresh tool-free Kiro CLI v3 sessions in an isolated copy of current game source; source-only copy plus symlink to installed dependencies. No account configuration copied. No project app changes.",
+  "hookSha256": "f0b7e81ae8f861025315c484dfa4ecdfa55605f3d65566c1ec10df643bc3c7f6",
+  "definitionSha256": "2852140159e1bd1ff582bdddd1507eff090adcaae9cc78e73dc5d8b0388cf201",
+  "events": [
+    {
+      "timestamp": "2026-12-03T16:33:30.059Z",
+      "event": "Stop",
+      "result": "passed",
+      "typecheck": {
+        "status": "passed",
+        "exit": 0
+      },
+      "tests": {
+        "status": "passed",
+        "exit": 0,
+        "files": 4,
+        "tests": 53,
+        "pass": 53,
+        "fail": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-03T16:33:37.455Z",
+      "event": "Stop",
+      "result": "failed",
+      "typecheck": {
+        "status": "failed",
+        "exit": 1
+      },
+      "tests": {
+        "status": "failed",
+        "exit": 1,
+        "files": 4,
+        "tests": 54,
+        "pass": 53,
+        "fail": 1
+      }
+    },
+    {
+      "timestamp": "2026-12-03T16:33:59.903Z",
+      "event": "Stop",
+      "result": "failed",
+      "typecheck": {
+        "status": "passed",
+        "exit": 0
+      },
+      "tests": {
+        "status": "failed",
+        "exit": 1,
+        "files": 4,
+        "tests": 54,
+        "pass": 53,
+        "fail": 1
+      }
+    }
+  ],
+  "probes": [
+    {
+      "name": "positive",
+      "protocolEvents": 21,
+      "toolCallEvents": 0,
+      "agentCompleted": true
+    },
+    {
+      "name": "negative",
+      "protocolEvents": 21,
+      "toolCallEvents": 0,
+      "agentCompleted": true
+    },
+    {
+      "name": "negative-corrected",
+      "protocolEvents": 22,
+      "toolCallEvents": 0,
+      "agentCompleted": true
+    }
+  ],
+  "negativeFixtureCorrection": "First negative probe used test() without its import, so both typecheck and test module failed. Corrected fixture imports test as hookProbeTest: typecheck then passed and exactly one intentional test failed. Both failed probe records are retained; no fixture copied back."
+}

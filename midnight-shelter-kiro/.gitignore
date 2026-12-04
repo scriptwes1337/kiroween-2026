@@ -1,0 +1,5 @@
+node_modules/
+dist/
+qa/results/tmp/
+qa/results/previous/
+*.tsbuildinfo

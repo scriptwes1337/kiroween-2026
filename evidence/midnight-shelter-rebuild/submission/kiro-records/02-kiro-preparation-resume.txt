@@ -1,0 +1,136 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Fetch URL
+[tool] status: InProgress
+[tool] status: Failed: Fetch URL
+[tool] Tool Call
+[tool] status: Failed: Tool Call
+[tool] Tool Load
+[tool] status: Completed
+[tool] web_search
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now SUBMISSION, KIRO_USAGE, DEMO_SCRIPT, CHECKLIST, HACKATHON_AUDIT.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now DEMO_SCRIPT and SUBMISSION_CHECKLIST.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The local submission docs, archive, license, launcher and Stop hook are written. I did not touch the app source, app `package.json`, app docs, existing QA files or steering. I ran no app build, tests, server or Chrome. The only tests I ran were the new isolated hook and launcher ones, which pass (12 and 4 tests).
+
+**Archive and `.kiro`**
+- I moved the last-bus-teletext, haunted-typewriter and the-last-server specs, `trust-and-rider.md` and the disabled `trust-tests-on-stop.json` to `docs/archive/kiro/`. This kept the owner's unstaged `trust-and-rider.md` edits and left `.kiro/disabled-hooks/` empty and removed.
+- Both Midnight Shelter spec sets and both steering docs are unchanged.
+- The old root `README.md`, `SUBMISSION.md`, `HACKATHON_AUDIT.md`, `package.json` and `package-lock.json` are archived verbatim under `docs/archive/legacy-submission/`. There is also an index at `docs/archive/README.md`.
+- `.kiro/README.md` is rewritten and marks final v5 verification as pending the main owner's report.
+- Before your scope change I copied `midnight-shelter-kiro/qa/results` into `evidence/midnight-shelter-rebuild/submission/preparation-before/qa-results/`. It is a read-only snapshot of a tree the main owner may already be overwriting.
+
+**Hook**
+- The hook is `.kiro/hooks/midnight-shelter-checks.json`, with the runner in `scripts/midnight-shelter-hook.mjs` and tests in `test/midnight-shelter-hook.test.mjs`.
+- The runner runs `tsc --noEmit` and then four focused test files, one after the other with timeouts. It never runs the Chrome suites.
+- It always exits 0, so it reports but never blocks or retries. A recursion guard stops it from running inside itself.
+- It writes one minimal line to `evidence/midnight-shelter-rebuild/submission/hook-events.jsonl`.
+- The tests use temporary fixture apps with a fake `tsc`. They cover success, a typecheck failure, a test failure, a timeout, missing dependencies, a missing test file, the recursion guard and running from another working directory.
+- **Paused for now:** I created `evidence/midnight-shelter-rebuild/submission/HOOK_PAUSED`, so the hook only logs "skipped: paused" and runs nothing. The main owner should delete that file when the 24-suite run ends.
+- **Probe pending:** I make no claim that Kiro fires it. The probe for Codex is in `docs/MIDNIGHT_SHELTER_HOOK.md` and the checklist.
+
+**Launcher and licensing**
+- Root `package.json` and its lock are now a launcher named `midnight-shelter-launcher`, with no lifecycle scripts. The tasks are `install:game`, `dev`, `build`, `start`, `typecheck`, `test`, `qa`, `verify:media` and `verify:provenance`.
+- `test` runs the game tests, then the launcher and hook tests. `test:legacy` and `start:legacy` keep the old bus app.
+- The launcher is `scripts/game.mjs`, with tests in `test/launcher.test.mjs`. It passes arguments without a shell, and dependencies install only into `midnight-shelter-kiro/node_modules`.
+- I added `LICENSE` (MIT, 2026 Midnight Shelter contributors) and `THIRD_PARTY_NOTICES.md`. The notices cover the fonts' own OFL files, the public-domain sources, dependency licenses and the generated-media boundary. They claim no legal review and do not extend MIT to the generated media.
+- I pointed one line in the legacy `test/hook.test.js` at the archived hook path. I did not run that test.
+
+**Docs written**
+- New: `KIRO_USAGE.md`, `DEMO_SCRIPT.md` (2:40–2:55), `SUBMISSION_CHECKLIST.md`, `DEPLOYMENT.md` and `docs/MIDNIGHT_SHELTER_HOOK.md`.
+- Replaced: `README.md` (judge entry), `SUBMISSION.md` (Devpost text) and `HACKATHON_AUDIT.md`.
+- I checked the local links in all of these and they resolve.
+
+**Left for the main owner or the owner**
+- **v5 report:** The final v5 verification and its test counts are not filled in anywhere.
+- **Stale docs:** The app README, `CREDITS.md`, `credits.json`, `.kiro/steering/midnight-shelter-rebuild.md` and the v5 addendum and tasks still need updating. Steering still says v5 is planned and describes the seal gate.
+- **Dead links:** The two Midnight Shelter steering docs, some `evidence/` files and the archived specs' internal links still point at the old `.kiro/` paths. I left them unchanged on purpose.
+- **Rules page:** `kiroween.devpost.com/rules` returned 403 to my fetch, so the exact 2026 judging criteria are not confirmed. `SUBMISSION.md` says so and maps only to themes. The Dec 4 14:00 PST = Dec 5 06:00 Singapore conversion is my own arithmetic.
+- **Owner-only items:** the public URL, public repo, demo video, Devpost entry, bonus eligibility and media-terms review are open. The checklist has blanks for them and invents none.
+- **Not run:** Docker was not run, and nothing was staged, committed, deployed or recorded.

@@ -1,0 +1,6 @@
+# v5-root-22-qa-full-final2.txt: CANCELED and SUPERSEDED (note added afterwards; the raw file is unchanged)
+
+- This second full run was started on the unverified bundle `index-BvBKyvd2.js` / `index-BMbbQdR7.css`. That bundle was built from two late edits made after the clean full run 17 (`src/screens/Cinematic.tsx` and `src/screens/Cinematic.module.css`: a phone layout band for the staged dawn painting). The owner had frozen the source.
+- The owner stopped it. Root terminated only this run's processes (npm 43033, runner 43052 and its descendants, the last in memory-curses) after checking their ancestry. No failure was reported before the stop: media, wizard, cinematic, first-use, tutorial, battle-cards and feedback had passed.
+- It is **not** a result. The authoritative aggregate is `v5-root-17-qa-full-final.txt` plus `v5-root-17-run-all.json` and `results-final/`: 24/24 suites, 1179 checks, 0 failures, on `index-BmiIFo_r.js`.
+- The two late edits were reversed exactly. The rebuild reproduced `index-BmiIFo_r.js` (SHA-256 c2aa7871…4b76c3) and `index-zT6_a0M0.css` (see `v5-root-23-build-restore.txt` and `v5-root-26-server-restore.txt`). `qa/results/*.json` were restored from `results-final/`.

@@ -1,0 +1,7 @@
+opening-1 script equals jobs[].line: true
+opening-2 script equals jobs[].line: true
+opening-3 script equals jobs[].line: true
+seal-miso caption equals jobs[].line: true
+seal-rattle caption equals jobs[].line: true
+seal-moth caption equals jobs[].line: true
+seal-devil caption equals jobs[].line: true

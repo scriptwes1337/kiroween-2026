@@ -1,0 +1,11 @@
+{"t":"2026-12-03T17:17:13.379Z","k":"url","v":"http://127.0.0.1:4182/"}
+{"t":"2026-12-03T17:17:16.900Z","k":"room","v":"BAYBF5"}
+{"t":"2026-12-03T17:17:19.170Z","k":"A-after-typos","v":{"stage":"cast","spirit":60,"foe":100,"inc":{"text":"ashen candle","typed":"","wrong":""},"stats":"Accuracy 0.0%Pace 0 WPM (last 3s)","result":null,"reason":null,"screen":"battle"}}
+{"t":"2026-12-03T17:17:24.607Z","k":"B-after-self-break","v":{"stage":"done","spirit":0,"foe":60,"inc":null,"stats":"Accuracy 0.0%Pace 0 WPM (last 8s)","result":null,"reason":null,"screen":"battle"}}
+{"t":"2026-12-03T17:17:25.246Z","k":"A-final-open","v":{"stage":"final","spirit":60,"foe":0,"inc":{"text":"By this name, the last seal breaks.","typed":"","wrong":""},"stats":"Accuracy 37.5%Pace 0 WPM (last 9s)","result":null,"reason":null,"screen":"battle"}}
+{"t":"2026-12-03T17:17:25.668Z","k":"A-wrong-key-on-seal","v":{"spiritBefore":60,"spiritAfter":58,"wrong":"#","typed":"B"}}
+{"t":"2026-12-03T17:17:27.629Z","k":"A-seal-typed","v":{"stage":"choose","spirit":58,"foe":0,"inc":null,"stats":"Accuracy 69.1%Pace 0 WPM (last 10s)","result":null,"reason":null,"screen":"battle"}}
+{"t":"2026-12-03T17:17:30.449Z","k":"result","v":{"A":{"stage":null,"inc":null,"result":null,"reason":null,"screen":"ended"},"B":{"stage":null,"inc":null,"result":null,"reason":null,"screen":"ended"}}}
+{"t":"2026-12-03T17:17:31.149Z","k":"errors","v":[]}
+{"t":"2026-12-03T17:17:31.149Z","k":"external","v":[]}
+{"t":"2026-12-03T17:17:31.150Z","k":"elapsed-s","v":20}

@@ -1,0 +1,20 @@
+{
+  "name": "v7-ult-lethal",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T23:32:05.775Z",
+  "passed": 2,
+  "failed": 0,
+  "items": [
+    {
+      "label": "lethal: a lethal Curtain Call plays to its last frame and holds it; Continue waits (still in battle)",
+      "pass": true,
+      "detail": "{\"seed\":33,\"low\":22,\"lethal\":\"true\",\"film\":{\"label\":\"Continue to the result (Enter)\",\"stillThere\":1,\"screenBefore\":\"battle\",\"outcome\":\"lost\"},\"ended\":{\"src\":\"/v7/video/ultimate-clown.mp4\",\"t\":6.583333,\"d\":6.583333,\"paused\":true,\"ended\":true,\"loop\":false,\"err\":null,\"w\":1344,\"h\":768,\"fit\":\"contain\"},\"r\":\"stopWhen\"}"
+    },
+    {
+      "label": "lethal: Continue then shows the loss result",
+      "pass": true,
+      "detail": "{\"label\":\"Continue to the result (Enter)\",\"stillThere\":1,\"screenBefore\":\"battle\",\"outcome\":\"lost\"}"
+    }
+  ],
+  "wallSeconds": 128
+}

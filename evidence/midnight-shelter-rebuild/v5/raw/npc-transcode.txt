@@ -1,0 +1,86 @@
+$ cwebp -mt -m 6 -q 90 -alpha_q 100 -exact -resize 0 1024 -metadata none /Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-e18d0c77-3aef-4c27-8bd1-b3ca8cf48e8f.png -o midnight-shelter-kiro/public/v5/npc/warden-rowan.webp
+Saving file 'midnight-shelter-kiro/public/v5/npc/warden-rowan.webp'
+File:      /Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-e18d0c77-3aef-4c27-8bd1-b3ca8cf48e8f.png
+Dimension: 684 x 1024 (with alpha)
+Output:    127724 bytes Y-U-V-All-PSNR 45.81 50.50 50.62   46.90 dB
+           (1.46 bpp)
+block count:  intra4:       1378  (50.07%)
+              intra16:      1374  (49.93%)
+              skipped:      1367  (49.67%)
+bytes used:  header:            253  (0.2%)
+             mode-partition:   8648  (6.8%)
+             transparency:    45797 (99.0 dB)
+ Residuals bytes  |segment 1|segment 2|segment 3|segment 4|  total
+    macroblocks:  |       3%|      13%|      26%|      58%|    2752
+      quantizer:  |      12 |      12 |      10 |       7 |
+   filter level:  |       4 |       3 |       2 |       0 |
+Lossless-alpha compressed size: 45796 bytes
+  * Header size: 274 bytes, image data size: 45522
+  * Precision Bits: histogram=5 cache=0
+  * Palette size:   255
+exit 0
+$ cwebp -mt -m 6 -q 90 -alpha_q 100 -exact -resize 0 1024 -metadata none /Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-3b74c032-ff0c-44e7-a092-6c8af606a050.png -o midnight-shelter-kiro/public/v5/npc/elias.webp
+Saving file 'midnight-shelter-kiro/public/v5/npc/elias.webp'
+File:      /Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-3b74c032-ff0c-44e7-a092-6c8af606a050.png
+Dimension: 684 x 1024 (with alpha)
+Output:    158166 bytes Y-U-V-All-PSNR 45.49 48.23 47.30   46.12 dB
+           (1.81 bpp)
+block count:  intra4:       1329  (48.29%)
+              intra16:      1423  (51.71%)
+              skipped:      1413  (51.34%)
+bytes used:  header:            404  (0.3%)
+             mode-partition:   8557  (5.4%)
+             transparency:    54262 (99.0 dB)
+ Residuals bytes  |segment 1|segment 2|segment 3|segment 4|  total
+    macroblocks:  |       6%|      18%|      20%|      56%|    2752
+      quantizer:  |      12 |      12 |      10 |       7 |
+   filter level:  |       4 |       3 |       2 |       0 |
+Lossless-alpha compressed size: 54261 bytes
+  * Header size: 2130 bytes, image data size: 52131
+  * Lossless features used: PREDICTION PALETTE
+  * Precision Bits: histogram=5 prediction=3 cache=0
+  * Palette size:   255
+exit 0
+$ cwebp -mt -m 6 -q 90 -alpha_q 100 -exact -resize 0 1024 -metadata none /Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-dadac094-c15a-4d64-9152-f0dab8484e0b.png -o midnight-shelter-kiro/public/v5/npc/tomas.webp
+Saving file 'midnight-shelter-kiro/public/v5/npc/tomas.webp'
+File:      /Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-dadac094-c15a-4d64-9152-f0dab8484e0b.png
+Dimension: 683 x 1024 (with alpha)
+Output:    115456 bytes Y-U-V-All-PSNR 45.80 49.84 49.46   46.75 dB
+           (1.32 bpp)
+block count:  intra4:       1660  (60.32%)
+              intra16:      1092  (39.68%)
+              skipped:       509  (18.50%)
+bytes used:  header:            286  (0.2%)
+             mode-partition:   9028  (7.8%)
+             transparency:    35717 (99.0 dB)
+ Residuals bytes  |segment 1|segment 2|segment 3|segment 4|  total
+    macroblocks:  |       3%|      12%|      20%|      66%|    2752
+      quantizer:  |      12 |      12 |      10 |       7 |
+   filter level:  |       4 |       3 |       2 |       6 |
+Lossless-alpha compressed size: 35716 bytes
+  * Header size: 350 bytes, image data size: 35366
+  * Precision Bits: histogram=5 cache=1
+  * Palette size:   255
+exit 0
+$ cwebp -mt -m 6 -q 90 -alpha_q 100 -exact -resize 0 1024 -metadata none /Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-dcd90f15-cf4b-46a5-bb1e-08b4753b9858.png -o midnight-shelter-kiro/public/v5/npc/mara.webp
+Saving file 'midnight-shelter-kiro/public/v5/npc/mara.webp'
+File:      /Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-dcd90f15-cf4b-46a5-bb1e-08b4753b9858.png
+Dimension: 683 x 1024 (with alpha)
+Output:    141724 bytes Y-U-V-All-PSNR 45.29 48.92 48.59   46.17 dB
+           (1.62 bpp)
+block count:  intra4:       1681  (61.08%)
+              intra16:      1071  (38.92%)
+              skipped:       444  (16.13%)
+bytes used:  header:            349  (0.2%)
+             mode-partition:   9636  (6.8%)
+             transparency:    43882 (99.0 dB)
+ Residuals bytes  |segment 1|segment 2|segment 3|segment 4|  total
+    macroblocks:  |       6%|      12%|      21%|      61%|    2752
+      quantizer:  |      12 |      12 |      10 |       7 |
+   filter level:  |       4 |       3 |       2 |      21 |
+Lossless-alpha compressed size: 43881 bytes
+  * Header size: 1898 bytes, image data size: 41983
+  * Lossless features used: PREDICTION
+  * Precision Bits: histogram=5 prediction=3 cache=0
+  * Palette size:   255
+exit 0

@@ -1,0 +1,9 @@
+$ npm ci (2026-12-03T11:47:51Z)
+
+added 31 packages, and audited 32 packages in 1s
+
+8 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+exit=0

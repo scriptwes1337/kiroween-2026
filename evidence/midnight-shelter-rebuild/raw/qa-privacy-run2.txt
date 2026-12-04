@@ -1,0 +1,9 @@
+PASS  solo: wizard, prologue and training lesson 1 played with real keys  (25 keys, ended stopWhen)
+PASS  solo: practice battle played with real typing  (70 keys, ended timeout, 6 distinct card/cast texts)
+FAIL  the privacy run completed without an exception  (locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-action=leave]')[22m
+
+    at /Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/privacy.mjs:92:44)
+wall time 69.8 s
+privacy: 2 passed, 1 failed

@@ -1,0 +1,20 @@
+{
+  "name": "v7-ult-reduced",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T20:57:25.679Z",
+  "passed": 2,
+  "failed": 0,
+  "items": [
+    {
+      "label": "reduced: the power-up keeps its facts without the surge animation",
+      "pass": true,
+      "detail": "{\"reduced\":\"true\",\"facts\":\"Types its windups at 35 WPM (was 32).\\nRests 15% shorter after each move.\\nNew move order: Custard Pie, Big Top Slam, Giggling Hex, Custard Pie, Custard Pie, Giggling Hex.\\nUnlocks Curtain Call: its charge is full now, so it comes after the current move. 14 damage and an ink curse (unless you are already cursed or defending). Counter it with a spell of 14 or more, or clear it with Soulfire.\",\"anim\":0}"
+    },
+    {
+      "label": "reduced: the landed Curtain Call shows its poster still (no video) with the caption, the damage and the effect",
+      "pass": true,
+      "detail": "{\"media\":\"still\",\"video\":0,\"img\":\"/v7/video/ultimate-clown.webp\",\"caption\":\"Spectral marionette ribbons bind you and throw you to one knee.\",\"result\":\"-14 Spirit. An ink curse takes hold.\",\"meta\":\"Film: 6.6s left. The battle is frozen. Still image (reduced motion).\"}"
+    }
+  ],
+  "wallSeconds": 30
+}

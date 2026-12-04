@@ -1,0 +1,39 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The server is back on 4182 as PID 68610, leading its own process group, and serving the same bundle names recorded in FINAL-VERIFICATION.md. Next I'll check the tasks once and add the handoff notes.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The handoff is done, but the production server did not survive the end of the previous session. At this check nothing was listening on 4182. I restarted it without changing any code or bundle. It now runs at **http://127.0.0.1:4182/** as PID 68610, detached in its own session, with working directory `midnight-shelter-kiro/`. I can't observe from here whether it outlives this session; if 4182 is down afterwards, run `npm start` in `midnight-shelter-kiro/`.
+
+- **Live check after the restart:** the index returns HTTP 200 and references `index-2f_xZQie.js` and `index-yT339BAI.css`, the same bundle names as in FINAL-VERIFICATION.md. The JS file and `video/town-dawn.mp4` also return 200.
+- **Media:** still 101/101 byte-identical in `public/` and `dist/`.
+- **Final counts (unchanged):** 19/19 Chrome suites with 823 checks and 0 failures, `npm test` 341/341, typecheck, build and provenance all passing.
+- **Tasks:** T00–T18 are all checked and none are unchecked. Only the owner-only items remain: publishing, deployment, submission, video, licence choice, human participants, and removing the legacy app.
+- **Logs:**
+  - The completed continuation log is copied unchanged as `kiro-final-production-complete.txt`.
+  - `kiro-final-production-part1.txt` is labelled as the interrupted first turn.
+  - Earlier failed results are still preserved in `raw/final-acceptance-run1/`.
+- **Records:** the handoff check and restart are in `raw/final-20-handoff.txt`, with the server log in `raw/final-20-server.log`. I added a handoff note to FINAL-VERIFICATION.md and activity.md that records the server failure honestly.
+- **Git:** nothing is staged, committed, pushed or deployed. The rebuild is untracked and there are no git remotes. No secret or account files are in the new paths.
+- **Legacy app:** untouched apart from the README change that was already there before this work.
+- **Not verified:** a browser tab becoming hidden never happened in testing (window blur was verified). Also not done: no human playtest or listening review, and no Safari, Firefox, screen reader, physical phone or Internet multiplayer test. The server only accepts connections from this computer.
+
+The current handoff log is still being written, so it isn't archived yet. Everything is in `evidence/midnight-shelter-rebuild/`:
+- FINAL-VERIFICATION.md
+- activity.md
+- raw/

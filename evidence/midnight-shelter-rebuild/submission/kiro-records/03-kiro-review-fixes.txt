@@ -1,0 +1,50 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+All four fixes are in. The new tests pass: 14 in the hook runner file and 4 in the launcher file, 18 in all. I ran no app tests, build or Chrome.
+
+1. **Criteria:** `SUBMISSION.md` now has a five-row table of the equal 20% criteria, each with our evidence and honest limits. They are Potential Impact, Technological Implementation, Design, Innovation/Idea and Presentation. It links the rules page, gives the Dec 4 14:00 PST = Dec 5 06:00 Singapore deadline and the Jan 29, 2027 judging end, and no longer mentions 2025. The checklist now says Codex confirmed the rules page, because this session could not fetch it.
+
+2. **Hook bug:** if any focused test file is missing, the runner no longer starts the test child. It records `failed` with reason `missing-focused-tests` and `tests: {status:'not-run', files, expected}`, with no counts. Typecheck is still reported. A pass now also needs a readable test count above zero and zero failures.
+   - The regression test builds a fixture with all four focused files missing and a decoy suite that fails and writes a marker file. The marker never appears, and the failure is reported.
+   - A separate test covers the zero-count rule. A test file with no tests counts as one test in Node's own output, so I tested that rule directly instead of through a fixture.
+
+3. **Docs:**
+   - The hook docs and `KIRO_USAGE.md` now say 14 runner tests, and the hardcoded "35 test files" is gone.
+   - The "every session log / every failed run" wording is now "saved logs and preserved failed runs".
+   - `KIRO_USAGE.md` now lists what is not claimed: Kiro IDE/Web/Crew, custom agents, MCP, Powers and property-based testing. Media generation is credited separately.
+   - The hook docs say the pause is lifted later by the main owner and that firing is still unproven.
+
+4. **Links:** I fixed the `trust-and-rider` link in `.kiro/steering/midnight-shelter.md` to `../../docs/archive/kiro/steering/trust-and-rider.md`, changing nothing else. The archived snapshots are untouched.
+
+**For root and the main owner:** `.kiro/steering/midnight-shelter-rebuild.md` line 8 still links `[rules](trust-and-rider.md)`. It should become `[rules](../../docs/archive/kiro/steering/trust-and-rider.md)`. I left it because the main owner owns that file.
+
+**Hook log:** `submission/hook-events.jsonl` now holds one line from an automatic Stop at 2026-12-03T16:30:53Z with `result: skipped, reason: paused`. Because the hook was paused, it shows only that the script was invoked and that the pause works. It is not evidence of the hook's checks and not the fresh-session probe. `HOOK_PAUSED` is still in place.

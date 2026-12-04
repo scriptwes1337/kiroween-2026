@@ -1,0 +1,67 @@
+# Writes v4-reaction-ingest-v2.md and appends a correction to the reject diagnosis. Temporary helper.
+import json
+EV = '/Users/wellesley/hackathons/last-bus-teletext-v2/evidence/midnight-shelter-rebuild/'
+j = json.load(open(EV + 'v4-reaction-source-jobs.json'))
+pv = j['policyV2']
+outs = sorted(((o['key'], o) for r in j['records'] for o in r['outputs']), key=lambda x: x[0])
+need = {'cast': 3, 'hurt': 2, 'laugh': 2, 'ultimate': 1, 'death': 1}
+actors = ['player-ember', 'player-ash', 'clown', 'undertaker', 'revenant', 'devil']
+acc = [k for k, o in outs if o['ingestV2']['status'] == 'accepted']
+new = [(k, o) for k, o in outs if o['ingestV2']['status'] == 'accepted' and o['ingestV2'].get('vocal')]
+flag = [(k, o) for k, o in outs if o['ingestV2']['status'] != 'accepted']
+L = ['# v4 reactions: ingest under policy v2 (Kiro CLI, asset-only)\n']
+L.append(f"**Result: {len(acc)} of 54 accepted** ({pv['counts']['acceptedV1Unchanged']} earlier accepts unchanged, plus {pv['counts']['newlyAcceptedV2']} newly accepted), and **{len(flag)} flagged for regeneration**.")
+L.append('- **Manifests:** the 79-file manifest (`media-voices-v4.sha256`) is **not written**. `media-voices-v4-provenance.json` is marked `policyV2.status: PENDING`.')
+L.append('- **Not claimed:** human listening, emotion, ASR or Chrome decode.')
+L.append('- **Unchanged:** runtime source, QA, content, the 13 earlier files, the 25 story files, and the 101 + 22 baseline files.\n')
+L.append('## Policy v2 (root decision: natural complete performances; supersedes the v1 1.5 s and relative-edge guards)')
+L.append('**Bounds (documented actual values):**')
+L.append('- cast, hurt, ultimate, death: **0.2–3.0 s**, reported above 2.5 s.')
+L.append('- laugh: **0.6–4.5 s**, reported above 4.0 s.')
+L.append('- Root may use these in `qa/v4-audio.mjs`; I did not edit it.\n')
+L.append('**Rules:**')
+for r in pv['rules']: L.append(f'- {r}')
+L.append('\n**Corrections made during this pass (all logged in `raw/v4-reaction-ingest-v2-20261203T2350.txt`; superseded outputs were deleted and are not in the result):**')
+L.append('- **v2a:** voice that was still loud at a file edge was judged only as "decaying". That was too lenient.')
+L.append('- **v2b:** added the absolute edge rule.')
+L.append('- **v2c:** a single complete event is now allowed before a take is flagged.')
+L.append('- **v2d:** the edge-artefact window widened from 20 to 50 ms. A 20 ms pop 30 ms from the end had capped one file\'s gain.')
+L.append('- **Mistake:** one rerun executed in parallel with its own patch and used the old script. Its files were deleted and the run was repeated sequentially.\n')
+L.append(f'## Newly accepted ({len(new)}): mono AAC 128k 44.1 kHz, 0 decode errors, distinct hashes')
+L.append('| Key | Source version | Vocal (s, in source) | Vocal length | Kept interval | How | LUFS | Peak dBFS | Edge artefacts outside the kept region |')
+L.append('|---|---|---|---|---|---|---|---|---|')
+for k, o in new:
+    v = o['ingestV2']
+    L.append(f"| `{k}` | `{o['versionId']}` | {v['vocal'][0]:.2f}–{v['vocal'][1]:.2f} | {v['vocalSeconds']} s{' (above report bound)' if v.get('aboveReportBound') else ''} | {v['keep'][0]:.2f}–{v['keep'][1]:.2f} | {v['how']} | {v['lufs']} | {v['samplePeakDbfs']} | {', '.join(f'{a}-{b} s ({p} dB)' for a, b, p in v['edgeArtefacts']) or 'none'} |")
+L.append('\n**Notes:**')
+L.append('- **Quieter than −22 LUFS** because the peak cap applied without a limiter: `clown-laugh-01` −24.1, `player-ember-death-01` −23.0 and `player-ash-hurt-02` −22.9.')
+L.append('- **One complete event used** where a later burst in the file was truncated: `player-ash-laugh-02` (a 0.87 s chuckle), `player-ash-death-01` (0.38 s) and `player-ember-hurt-02` (0.86 s).')
+L.append('- **Over 2.5 s, reported:** `undertaker-hurt-01` 2.98 s, `undertaker-cast-03` 2.92 s and `clown-cast-03` 2.63 s.\n')
+L.append(f'## Genuinely unresolved ({len(flag)}): regenerate these only')
+L.append('| Key | Source version | Reason (measured) |')
+L.append('|---|---|---|')
+for k, o in flag: L.append(f"| `{k}` | `{o['versionId']}` | {o['ingestV2'].get('reason')} |")
+L.append('\n**Prompt hint for these:** one complete, wordless performance of the category. Begin after **≥ 0.5 s of silence** and let the voice fully decay with **≥ 1 s of silence** at the end of the file. The flagged takes start or end in sounding voice, typically at a round file length such as 1.5, 1.78, 2.0 or 2.9 s.\n')
+L.append('## Pools now (accepted / required)')
+L.append('| Actor | ' + ' | '.join(f'{k} {need[k]}' for k in need) + ' |')
+L.append('|---|' + '---|' * len(need))
+for a in actors: L.append(f'| {a} | ' + ' | '.join(f"{sum(1 for x in acc if x.startswith(f'{a}-{k}-'))}/{need[k]}" for k in need) + ' |')
+reel = pv['verificationReel']
+L.append(f"\n## External verification reel (all 54 source performances, for one ASR word check)")
+L.append(f"- **Path:** `{reel['path']}`.")
+L.append(f"- **Format:** PCM 16-bit, 44.1 kHz, mono, {reel['durationSeconds']} s.")
+L.append('- **Layout:** 1 s of silence, then each whole source as generated, in key order, each followed by 1 s of silence. There are no labels.')
+L.append('- **Includes** the not-yet-accepted candidates. It is not a runtime claim.')
+L.append('- **Offsets and SHA-256:** in `v4-reaction-source-jobs.json` → `policyV2.verificationReel`.')
+L.append('- **Expected:** wordless sounds. An ASR may print "ah" or "oh"; real words would be a reason to regenerate.\n')
+L.append('| key | start (s) | end (s) |')
+L.append('|---|---|---|')
+for x in reel['offsets']: L.append(f"| {x['key']} | {x['start']:.3f} | {x['end']:.3f} |")
+open(EV + 'v4-reaction-ingest-v2.md', 'w').write('\n'.join(L) + '\n')
+c = ['\n## Correction (policy v2, later the same day)']
+c.append('Root superseded the strict 1.5 s length and relative-edge guards. Under that policy the "31 genuine regenerations" above are **not valid as a regeneration list**: several were length-only failures, or edge clicks rather than truncation.')
+c.append(f'- **Re-ingest result:** {len(acc)} of 54 accepted and {len(flag)} flagged.')
+c.append('- **Authoritative list:** `v4-reaction-ingest-v2.md`.')
+c.append('- **Kept as history:** the analysis above. It is not deleted.')
+open(EV + 'v4-reaction-reject-diagnosis.md', 'a').write('\n'.join(c) + '\n')
+print('written', len(acc), len(new), len(flag))

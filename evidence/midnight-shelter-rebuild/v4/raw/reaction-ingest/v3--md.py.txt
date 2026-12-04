@@ -1,0 +1,57 @@
+# Writes evidence/midnight-shelter-rebuild/v4-final-audio-ingest.md. Temporary helper.
+import json
+EV = '/Users/wellesley/hackathons/last-bus-teletext-v2/evidence/midnight-shelter-rebuild/'
+j = json.load(open(EV + 'v4-reaction-source-jobs.json'))
+fs = j['finalSelection']; rj = j['replacementJobs']
+byKey = {o['key']: o for r in j['records'] for o in r['outputs']}
+rep = {k: byKey[k]['ingestV3'] for k in byKey if 'ingestV3' in byKey[k]}
+L = ['# v4 final audio ingest (Kiro CLI, asset-only)\n']
+L.append('**Result: all 79 v4 voice files are in place:** 25 story lines and 54 reactions.')
+L.append('- **Written:** `media-voices-v4.sha256` (79 entries), and `media-voices-v4-provenance.json` with `finalized: true` and `allSeventyNineReady: true`.')
+L.append('- **Test:** `tests/media-voices-v4.test.ts` was the only test run, with **6 pass, 0 fail, 0 skipped**.')
+L.append('- **Not claimed:** human listening, emotion, or Chrome decode. The Chrome check is root\'s `qa/v4-audio.mjs` run.')
+L.append('- **Unchanged:** runtime source, QA, content and UI.\n')
+L.append('## Integrity')
+L.append('- **Baselines:** `media-manifest.sha256` (101) and `media-additions.sha256` (22 v3) both pass `shasum -c`. The 25 story files match their recorded hashes.')
+L.append('- **Earlier accepted reactions:** every one not selected for replacement is byte-identical.')
+L.append('- **The 54 reaction files:**')
+L.append('  - mono AAC 44.1 kHz with 0 decode errors;')
+L.append('  - recorded duration within 0.06 s of the probed duration (compatible with the `qa/v4-audio.mjs` resolver, which reads the latest accepted `ingest*` block);')
+L.append('  - **54 distinct file hashes** and **54 distinct source versions**, so no version is used twice.')
+L.append('- **Across all 79:** 79 distinct hashes and 79 distinct source versions.\n')
+L.append(f"## Replacements ingested ({len(rep)} keys from the {len(rj['records'])} supplied jobs)")
+L.append('These use the same policy v2 classifier as before:')
+L.append('- whole natural performances;')
+L.append('- edge clicks left outside the kept region;')
+L.append('- 50 ms lead and 150 ms tail with fades only on non-vocal audio;')
+L.append('- gain toward −22 LUFS capped at −2.5 dBFS, with no limiter, pitch or speed change;')
+L.append('- the best complete candidate chosen per target, and different source versions for multi-target groups.\n')
+L.append('| Key | Source version (task) | Vocal in source (s) | Final s | LUFS | Peak dBFS | Note |')
+L.append('|---|---|---|---|---|---|---|')
+for k in sorted(rep):
+    v = rep[k]
+    note = []
+    if v.get('optionalQualityReplacement'): note.append(f"optional quality replacement; old file {(v.get('previousSha256') or '')[:12]} kept in history")
+    if v.get('aboveReportBound'): note.append('over the 2.5 s report bound')
+    if v.get('note'): note.append(v['note'])
+    if v['vocal'][0] <= 0.01: note.append('voice begins at the file start, below threshold + 6 dB')
+    L.append(f"| `{k}` | `{v['sourceVersionId']}` (`{v['sourceTaskId']}`) | {v['vocal'][0]:.2f}–{v['vocal'][1]:.2f} ({v['vocalSeconds']} s) | {v['finalSeconds']} | {v['lufs']} | {v['samplePeakDbfs']} | {'; '.join(note)} |")
+L.append('\n**Optional replacements:**')
+for k, why in rj['optional'].items(): L.append(f'- `{k}`: {why}.')
+L.append('- **`devil-cast-01`:** stays the earlier accepted take. MediaKit heard "let that so" and Whisper "Let us so", which is ambiguous, not proven speech. No clean unused third Devil cast candidate was left after filling 02 and 03.')
+L.append('- **`player-ash-hurt-01`:** stays as it is. MediaKit\'s "fuck off" is not confirmed: Whisper heard "Oh".')
+L.append('\n**Candidates not used:** every candidate\'s classification is in `v4-reaction-source-jobs.json` → `replacementJobs.candidates`. Rejected candidates had voice sounding at a file edge, no vocal event, or a whole performance outside the bounds.\n')
+L.append('**Quieter results, kept rather than crushed with a limiter:**')
+for k in sorted(rep):
+    if rep[k]['lufs'] < -22.6: L.append(f"- `{k}`: {rep[k]['lufs']} LUFS (peak-capped at {rep[k]['samplePeakDbfs']} dBFS).")
+L.append('\n## Blockers')
+L.append('- **None for the media set.**')
+L.append('- **Still to do:**')
+L.append('  - Root\'s serialized `qa/v4-audio.mjs` run (native Chrome decode and routing).')
+L.append('  - An optional ASR word screen of the 21 new replacement takes; the earlier reel screened the old sources only.')
+L.append('  - Human listening (not claimed).')
+L.append('\n## Raw')
+L.append('- `raw/v4-final-audio-ingest-20261204T0030.txt`: log including candidate classification, encodes, the `revenant-cast-02` re-encode and the focused test output.')
+L.append('- `v4/raw/reaction-ingest/v3-*.txt`: the scripts used.')
+open(EV + 'v4-final-audio-ingest.md', 'w').write('\n'.join(L) + '\n')
+print('written', len(rep))

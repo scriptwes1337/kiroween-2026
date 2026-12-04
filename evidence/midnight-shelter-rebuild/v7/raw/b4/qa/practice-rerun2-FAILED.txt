@@ -1,0 +1,28 @@
+PASS  four rivals can be chosen
+PASS  pace presets include 10, 120 and 150  (10,32,60,90,120,150)
+PASS  choosing the Devil sets the pace to 120
+PASS  the pace slider tops out at 150
+PASS  the pace slider bottoms out at 10
+PASS  the setup states no accuracy requirement and that story progress is not affected
+PASS  at 150 WPM the rival launches after about 0.96 s (its 12-character windup at 12.5 characters/s)  (1.01 s)
+PASS  at 120 WPM the rival launches after about 1.20 s  (1.2 s)
+PASS  the battle HUD and stats show no overall countdown and no accuracy requirement  (Accuracy -- Pace 0 WPM (last 1s))
+PASS  at 10 WPM the rival launches after about 14.4 s  (14.42 s)
+PASS  practice is untimed: after 3 idle minutes the battle is still on (only Spirit can end it)  (battle, spirit 34)
+PASS  the Peek control says it is free in practice
+FAIL  Peek (Enter) re-shows the word and costs no Spirit in practice  (unlocked, 100 -> 100)
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-action=leave]')[22m
+
+    at leave (/Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/practice.mjs:16:102)
+    at async file:///Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/practice.mjs:83:1 {
+  log: [ "  - waiting for locator('[data-action=leave]')" ],
+  name: 'TimeoutError'
+}
+
+Node.js v22.23.5

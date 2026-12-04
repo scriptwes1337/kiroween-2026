@@ -1,0 +1,123 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+The engine fix is in and tested, and the engine is ready and frozen for integration. A side with a broken ward in a duel can no longer start or finish new spells or cast an ultimate. I did not run the full `npm test`, the build or Chrome QA, so the whole-tree checks are still pending.
+
+## Diagnosis
+Breaking a ward only changed the opponent's stage. The broken side stayed in `choose` or `cast`, so it could still choose cards, finish casts (including duel curses and jinxes) and cast the ultimate. Every such spell has strength 6 or more, which destroys the opponent's strength-5 final seal. A zero-Spirit side could repeat this forever. Story and Practice were never affected.
+
+## New engine contract (duel only)
+- A broken side is locked out of ordinary casting. Its stage becomes `done` with no hand and no task.
+- A card in progress when the ward breaks fizzles. It emits a `kind:'cast'` event, "unfinished spell fizzles: a broken ward cannot cast", with no packet, no damage and no heal.
+- `choose`, `ultimate` and keys for an ordinary task become no-ops that return the same object. Charge is kept.
+- If the opponent's ward is already broken, or breaks later, both sides go to `final` and must cast valid seals. The result is the same whichever packet arrives first.
+- Preserved: active curse timer and keys, packets already in flight, the opponent's final arrival, seal recast after a counter, and the unbroken side's full abilities including its ultimate.
+- New read-only selector `canLaunchOrdinary(b, side)`.
+- UI and server owners need to render `done` as "ward broken, defend and wait". Details are in `integration-engine-review.md`.
+- Story and Practice behave as before. The code is in `battle.ts`.
+
+## Tests
+`tests/engine-duel-broken.test.ts` has 22 tests that go through the real `apply` and `step`. They cover the following:
+- refused choose, keys and ultimate;
+- mid-cast fizzle;
+- an old packet countering the winner's seal;
+- the winner recasting and then winning only on arrival;
+- curse defence on a broken side;
+- a ward broken by a failed curse;
+- simultaneous and sequential breaks;
+- Story and Practice unchanged.
+
+Two tests set state directly to check the guard in states normal play can't reach. They are labelled FIXTURE in the file.
+
+I also disabled the lock on purpose, and 12 of the 22 tests failed. I then restored `battle.ts` and confirmed no disabled code remained.
+
+## Actual checks
+| Check | Result |
+|---|---|
+| Engine and simulation tests | 161 run, 161 pass, exit 0 |
+| flow, storage, input, content, media, provenance | 57 run, 57 pass, exit 0 |
+| `npx tsc --noEmit` on the whole tree at that moment | exit 0 |
+| Mutation run, lock disabled | 12 of 22 fail (expected) |
+| Media | 101/101 files match |
+
+Raw outputs are under `evidence/midnight-shelter-rebuild/raw/engine-*`.
+
+## Failures I hit and fixed
+- A test assumed the winner took no damage when the old packet countered the seal. The surviving 3 of its 8 strength landed. I corrected the assertion to the exact value instead of loosening it.
+- A "jinx telegraph on a broken side" test turned out to be unreachable, because a telegraph freezes the lane. I replaced it with a realistic path where a failed curse breaks the ward.
+- An unused helper failed `tsc`. I removed it.
+
+## Checklist and evidence
+- `integration-checklist.md` now says the QA results are saved working-tree files, not committed. `git ls-files midnight-shelter-kiro` lists nothing.
+- The failing `memory-curses.json` (17 pass / 3 fail) is preserved unchanged, together with `cinematic.json` (71 pass / 2 fail) and `tutorial.json` (36 pass / 2 fail), under `raw/qa-results-failed-snapshot-20261203T1105/`.
+- `kiro-integration-review.txt` is an identical copy of the integration log (SHA-256 `ce158569…`).
+- I did not copy `/tmp/midnight-kiro-rebuild-integration-engine.log`; that is for a later stage.
+
+## Residual risk
+Both seals launched within 2.8 s of each other clash, because they have equal strength. Both players must recast. This is deterministic, but it can loop if both keep retyping together. The engine has no tiebreak. I left that as a product decision.
+
+I ran no build, no server on 4182, and no staging or commit. I did not touch media, legacy files or code outside my ownership. The suggested spec sentence for `REQ-DUE-03` is in the engine review, since I don't own the spec files.

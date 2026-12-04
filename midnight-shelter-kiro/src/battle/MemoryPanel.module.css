@@ -1,0 +1,11 @@
+.memory { display: flex; flex-direction: column; gap: 6px; align-items: center; justify-content: center; text-align: center; height: 100%; min-height: 0; border: 2px solid var(--line); border-radius: 8px; padding: 8px; }
+.locked { border-color: var(--gold); background: #1d170d; }
+.unlocked { border-color: var(--teal); background: #121a16; }
+.title { font-family: var(--font-mono); font-weight: 700; font-size: 24px; display: flex; align-items: center; gap: 10px; }
+.lock { flex: none; }
+.lead { font-size: 22px; color: var(--ink); }
+.word { font-family: var(--font-mono); font-size: 44px; font-weight: 700; letter-spacing: 0.18em; line-height: 1.1; }
+.blank { color: var(--muted); }
+.got { color: var(--good); }
+.bad { color: #fff6ea; background: var(--blood); }
+.jinx { font-family: var(--font-mono); font-weight: 700; font-size: 20px; color: var(--ink); background: #1d1826; border: 2px solid var(--violet); border-radius: 6px; padding: 6px 12px; min-height: 44px; }

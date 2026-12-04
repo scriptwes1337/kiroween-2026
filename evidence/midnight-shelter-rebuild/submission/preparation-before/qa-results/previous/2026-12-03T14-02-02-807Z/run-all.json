@@ -1,0 +1,37 @@
+{
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T14:00:00.852Z",
+  "scripts": 2,
+  "passed": 1,
+  "notPassed": 1,
+  "rows": [
+    {
+      "name": "v3-combat",
+      "file": "qa/v3-combat.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 18.5,
+      "passed": 36,
+      "failed": 1,
+      "failedChecks": [
+        "D: a lethal incoming packet did not lock typing"
+      ],
+      "skipped": []
+    },
+    {
+      "name": "v3-media",
+      "file": "qa/v3-media.mjs",
+      "args": [],
+      "capMs": 240000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 25.5,
+      "passed": 68,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    }
+  ]
+}

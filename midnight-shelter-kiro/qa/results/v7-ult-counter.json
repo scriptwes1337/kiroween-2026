@@ -1,0 +1,25 @@
+{
+  "name": "v7-ult-counter",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T23:28:34.282Z",
+  "passed": 3,
+  "failed": 0,
+  "items": [
+    {
+      "label": "counter: a real spell met Curtain Call in the lane and countered it (the event is shown)",
+      "pass": true,
+      "detail": "ended=stopWhen last=Grinwick's spell lands on The Wayfarer: -8 Spirit. || Grinwick casts Curtain Call (ultimate, 14 damage) at The Wayfarer. It lands in 2.8 seconds. || The Wayfarer casts Sepulchral Apparition: 20 damage at Grinwick. It lands in 2.8 seconds. || The Wayfarer counters Curtain Call. It does nothing. || The Wayfarer's spell lands on Grinwick: -6 Spirit."
+    },
+    {
+      "label": "counter: no hit film, no -14 Spirit and no ink curse from it",
+      "pass": true,
+      "detail": "{\"phase2\":true,\"armed\":false,\"released\":true,\"hits\":0,\"spiritAtLaunch\":92,\"after\":{\"me\":92,\"foe\":0,\"soul\":70,\"cursed\":false,\"jinx\":false,\"strip\":\"The Wayfarer's spell lands on Grinwick: -6 Spirit.\"},\"seen\":[\"Grinwick prepares Custard Pie.\",\"The Wayfarer chooses Whispering Bone (2 stars).\",\"The Wayfarer casts Whispering Bone: 12 damage at Grinwick. It lands in 2.8 seconds.\",\"The Wayfarer chooses Ghoul Nip (1 star).\",\"New: Memory ward.\",\"The word is hidden. Type it from memory.\",\"The Wayfarer's spell lands on Grinwick: -12 Spirit.\",\"The Wayfarer's spell lands on Grinwick: -6 Spirit.\",\"Grinwick powers up: Encore. Read the changes, then press Enter.\",\"The Wayfarer casts Ashen Candle: 12 damage at Grinwick. It lands in 2.8 seconds.\",\"The Wayfarer's spell lands on Grinwick: -12 Spirit.\",\"The Wayfarer chooses Sepulchral Apparition (3 stars).\",\"The Wayfarer's spell lands on Grinwick: -12 Spirit.\",\"Grinwick casts Custard Pie (8 damage) at The Wayfarer. It lands in 2.8 seconds.\",\"Grinwick begins Curtain Call! 14 damage and an ink curse (unless you are already cursed or defending), in about 26 s. Counter it with a spell of 14 or more, or clear it with Soulfire.\",\"Grinwick's spell lands on The Wayfarer: -8 Spirit.\",\"Grinwick casts Curtain Call (ultimate, 14 damage) at The Wayfarer. It lands in 2.8 seconds.\",\"The Wayfarer casts Sepulchral Apparition: 20 damage at Grinwick. It lands in 2.8 seconds.\",\"The Wayfarer counters Curtain Call. It does nothing.\",\"The Wayfarer's spell lands on Grinwick: -6 Spirit.\"],\"chosenDmg\":20,\"heldDmg\":20}"
+    },
+    {
+      "label": "counter: no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "wallSeconds": 50
+}

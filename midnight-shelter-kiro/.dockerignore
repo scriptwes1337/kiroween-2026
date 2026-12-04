@@ -1,0 +1,11 @@
+node_modules
+dist
+qa
+tests
+tools
+*.log
+*.tsbuildinfo
+.DS_Store
+.git
+Dockerfile
+compose.yml

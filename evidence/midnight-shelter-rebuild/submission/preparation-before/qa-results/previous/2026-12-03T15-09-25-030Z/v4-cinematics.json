@@ -1,0 +1,200 @@
+{
+  "name": "v4-cinematics",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T15:07:12.894Z",
+  "passed": 37,
+  "failed": 1,
+  "items": [
+    {
+      "label": "A: after the real winning seal the finisher opens (story)",
+      "pass": true,
+      "detail": "finale after 358 keys"
+    },
+    {
+      "label": "A: the finale says the outcome is a win",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: the finisher followed the real winning seal arrival, not a forecast",
+      "pass": true,
+      "detail": "last battle line: \"Wayfarer's final seal arrives. The contract breaks.\""
+    },
+    {
+      "label": "A: a failed seal (accuracy under the 90 % gate, reached by real wrong keys) did not open the finisher: the battle went on",
+      "pass": true,
+      "detail": "failure events seen in battle samples: 12, outside the battle: 0, sabotage done"
+    },
+    {
+      "label": "A: in the real flow the clown finisher video actually plays (no error, readyState >= 2, not paused, currentTime +0.3 s over 0.5 s wall)",
+      "pass": true,
+      "detail": "{\"status\":\"delivered\",\"ok\":true,\"a\":{\"src\":\"/v4/video/clown.mp4\",\"paused\":false,\"readyState\":1,\"t\":0,\"dur\":8,\"w\":1344,\"h\":768,\"error\":null},\"b\":{\"src\":\"/v4/video/clown.mp4\",\"paused\":false,\"readyState\":4,\"t\":0.5001,\"dur\":8,\"w\":1344,\"h\":768,\"error\":null}}"
+    },
+    {
+      "label": "A: the live custom wizard is drawn over the finale (no baked face)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: during the beam the wizard casts",
+      "pass": true,
+      "detail": "beam"
+    },
+    {
+      "label": "A: Space pauses the finale timeline",
+      "pass": true,
+      "detail": "3.4 -> 3.4"
+    },
+    {
+      "label": "A: Enter skips to the won result, and a held Enter does not go further",
+      "pass": true,
+      "detail": "result"
+    },
+    {
+      "label": "B: the first real story loss of the chapter opens the death finale",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: the live wizard is drawn in the death finale",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: in the real flow the death video actually plays (no error, readyState >= 2, not paused, currentTime advancing)",
+      "pass": true,
+      "detail": "{\"ok\":true,\"a\":{\"src\":\"/v4/video/death.mp4\",\"paused\":false,\"readyState\":4,\"t\":0.0043,\"dur\":6,\"w\":1344,\"h\":768,\"error\":null},\"b\":{\"src\":\"/v4/video/death.mp4\",\"paused\":false,\"readyState\":4,\"t\":0.5074,\"dur\":6,\"w\":1344,\"h\":768,\"error\":null}}"
+    },
+    {
+      "label": "B: skip goes to the lost result, with Retry focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: Retry goes straight to the briefing (no cinematic, no second death finale)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: a repeated loss goes straight to the result (no automatic death)",
+      "pass": true,
+      "detail": "result"
+    },
+    {
+      "label": "B: Replay the death opens it on request",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: Esc returns to the same lost result",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A+B: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: the Training Hall Soulfire lesson is reached",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: the delivered 3.0 s ultimate clip is used (or an honest still if Chrome refuses it)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: the ultimate video actually plays in the cut-in (no error, readyState >= 2, not paused, currentTime advancing)",
+      "pass": true,
+      "detail": "{\"ok\":true,\"a\":{\"src\":\"/v4/video/ultimate.mp4\",\"paused\":false,\"readyState\":0,\"t\":0,\"dur\":null,\"w\":0,\"h\":0,\"error\":null},\"b\":{\"src\":\"/v4/video/ultimate.mp4\",\"paused\":false,\"readyState\":4,\"t\":0.5158,\"dur\":3,\"w\":1344,\"h\":768,\"error\":null}}"
+    },
+    {
+      "label": "C: pausing during the cut-in holds its clock (engine and clip together)",
+      "pass": true,
+      "detail": "2.2 -> 2.2"
+    },
+    {
+      "label": "C: while paused the native video is paused and its currentTime does not move",
+      "pass": true,
+      "detail": "{\"v1\":{\"src\":\"/v4/video/ultimate.mp4\",\"paused\":true,\"readyState\":4,\"t\":0.8192,\"dur\":3,\"w\":1344,\"h\":768,\"error\":null},\"v2\":{\"src\":\"/v4/video/ultimate.mp4\",\"paused\":true,\"readyState\":4,\"t\":0.8192,\"dur\":3,\"w\":1344,\"h\":768,\"error\":null}}"
+    },
+    {
+      "label": "C: the clip time matches the engine cut-in elapsed time (3.0 - data-cutin-left, within 0.25 s)",
+      "pass": true,
+      "detail": "video 0.82 s, engine elapsed 0.80 s"
+    },
+    {
+      "label": "C: the cut-in lasted at least 3.0 s of play plus the pause",
+      "pass": true,
+      "detail": "4.93 s wall"
+    },
+    {
+      "label": "C: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "D: reduced motion shows a still and no video",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "D: every caption can be stepped with Enter and the title appears",
+      "pass": true,
+      "detail": "The final seal strikes home. | An occult circle closes around the cursed shell. | Soulfire pours through your staff. | The possessed shell cracks and shatters into ash. | The paint falls away. Elias breathes again. | A soul walks free."
+    },
+    {
+      "label": "D: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "E: /v4/video/clown.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1344x768, 8 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1344,\"h\":768,\"dur\":8,\"paused\":false,\"advanced\":0.5021,\"wallMs\":502,\"frames\":12}"
+    },
+    {
+      "label": "E: /v4/video/undertaker.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1344x768, 8 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1344,\"h\":768,\"dur\":8,\"paused\":false,\"advanced\":0.5017,\"wallMs\":502,\"frames\":12}"
+    },
+    {
+      "label": "E: /v4/video/revenant.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1344x768, 8 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1344,\"h\":768,\"dur\":8,\"paused\":false,\"advanced\":0.5018,\"wallMs\":502,\"frames\":13}"
+    },
+    {
+      "label": "E: /v4/video/devil.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1344x768, 8 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1344,\"h\":768,\"dur\":8,\"paused\":false,\"advanced\":0.502,\"wallMs\":502,\"frames\":12}"
+    },
+    {
+      "label": "E: /v4/video/death.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1344x768, 6 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1344,\"h\":768,\"dur\":6,\"paused\":false,\"advanced\":0.5019,\"wallMs\":502,\"frames\":12}"
+    },
+    {
+      "label": "E: /v4/video/ultimate.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1344x768, 3 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1344,\"h\":768,\"dur\":3,\"paused\":false,\"advanced\":0.5006,\"wallMs\":501,\"frames\":13}"
+    },
+    {
+      "label": "E: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "F: with death.mp4 aborted, the death finale shows the loaded poster (no video), status failed, an honest still label and its caption",
+      "pass": false,
+      "detail": "{\"kind\":\"death\",\"media\":\"still\",\"status\":\"failed\",\"video\":false,\"poster\":\"/video/soul-taken.webp\",\"posterLoaded\":true,\"label\":\"Still image with authored effects: the video could not be played.\",\"caption\":\"Your Spirit gives out.\"}"
+    },
+    {
+      "label": "F: Skip still works in the fallback and leads to the lost result",
+      "pass": true,
+      "detail": "result"
+    }
+  ],
+  "wallSeconds": 125
+}

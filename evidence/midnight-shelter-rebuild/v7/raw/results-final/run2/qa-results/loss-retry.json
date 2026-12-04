@@ -1,0 +1,340 @@
+{
+  "name": "loss-retry",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T23:08:44.724Z",
+  "passed": 51,
+  "failed": 0,
+  "items": [
+    {
+      "label": "chapter 1: the first story loss plays the death finale (kind death, outcome lost)",
+      "pass": true,
+      "detail": "{\"where\":\"finale\",\"death\":{\"kind\":\"death\",\"id\":\"death\",\"beat\":\"falter\",\"paused\":false,\"ended\":false,\"media\":\"video\",\"mediaStatus\":\"delivered\",\"elapsed\":0,\"outcome\":\"lost\",\"outcomeFrom\":\"data-outcome\",\"caption\":\"Your Spirit gives out. You stagger inside a closing occult ring.\",\"title\":null,\"actions\":[\"finale-pause\",\"finale-skip\"]}}"
+    },
+    {
+      "label": "chapter 1: watched to its end, Continue leaves the death finale for the result",
+      "pass": true,
+      "detail": "{\"seen\":true,\"kind\":\"death\",\"id\":\"death\",\"outcome\":\"lost\",\"outcomeFrom\":\"data-outcome\",\"how\":\"watch\",\"gone\":true,\"after\":\"result\"}"
+    },
+    {
+      "label": "chapter 1: lost once, the result panel says why and shows accuracy",
+      "pass": true,
+      "detail": "Your Spirit is gone. / The Wayfarer has no Spirit left. Elias is still bound by his signature. Try again. / Accuracy 0.0% / 100 typos · pace 0 WPM / Your Spirit left: 0 · Grinwick's Spirit left: 60 of"
+    },
+    {
+      "label": "chapter 1: Retry chapter has focus; Chapter map and Title are offered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 1: the defeat cue plays",
+      "pass": true,
+      "detail": "cue=true"
+    },
+    {
+      "label": "chapter 1: nothing restarts by itself (still on the result panel after 2.5 s)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 1: the result panel does not replay the death chain (no new voice start in 2.5 s; finale voice starts 1)",
+      "pass": true,
+      "detail": "{\"vResult\":3,\"vAfter\":3,\"since\":[],\"last\":[],\"attrs\":{\"sound\":\"on\",\"voice\":\"\",\"ducked\":\"false\"}}"
+    },
+    {
+      "label": "chapter 1: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice",
+      "pass": true,
+      "detail": "{\"screen\":\"briefing\",\"sound\":\"on\",\"music\":\"menu\",\"voice\":\"\",\"ducked\":\"false\",\"motion\":\"full\"}"
+    },
+    {
+      "label": "chapter 1: a repeat loss goes straight to the result (no second death finale)",
+      "pass": true,
+      "detail": "{\"again\":\"result\",\"finale\":null}"
+    },
+    {
+      "label": "chapter 1: the won retry plays the boss finisher (kind finisher, outcome won), then Skip leads to the result",
+      "pass": true,
+      "detail": "{\"kind\":\"finisher\",\"id\":\"finisher-clown\",\"beat\":\"seal\",\"paused\":false,\"ended\":false,\"media\":\"video\",\"mediaStatus\":\"delivered\",\"elapsed\":0,\"outcome\":\"won\",\"outcomeFrom\":\"data-outcome\",\"caption\":\"You raise your staff. The seal rune ignites between you and Grinwick.\",\"title\":null,\"actions\":[\"finale-pause\",\"finale-skip\"]}"
+    },
+    {
+      "label": "chapter 1: the retry can be won (137 keys)",
+      "pass": true,
+      "detail": "won"
+    },
+    {
+      "label": "chapter 1: the victory cue plays on the result panel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 1: after the release scene the player is on the map",
+      "pass": true,
+      "detail": "map"
+    },
+    {
+      "label": "chapter 2: the first story loss plays the death finale (kind death, outcome lost)",
+      "pass": true,
+      "detail": "{\"where\":\"finale\",\"death\":{\"kind\":\"death\",\"id\":\"death\",\"beat\":\"falter\",\"paused\":false,\"ended\":false,\"media\":\"video\",\"mediaStatus\":\"delivered\",\"elapsed\":0,\"outcome\":\"lost\",\"outcomeFrom\":\"data-outcome\",\"caption\":\"Your Spirit gives out. You stagger inside a closing occult ring.\",\"title\":null,\"actions\":[\"finale-pause\",\"finale-skip\"]}}"
+    },
+    {
+      "label": "chapter 2: Escape leaves the death finale for the result",
+      "pass": true,
+      "detail": "{\"seen\":true,\"kind\":\"death\",\"id\":\"death\",\"outcome\":\"lost\",\"outcomeFrom\":\"data-outcome\",\"how\":\"key-skip\",\"gone\":true,\"after\":\"result\"}"
+    },
+    {
+      "label": "chapter 2: lost once, the result panel says why and shows accuracy",
+      "pass": true,
+      "detail": "Your Spirit is gone. / The Wayfarer has no Spirit left. Tomas still guards the graves. Try again. / Accuracy 0.0% / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Pallbearer's Spirit left: 90 of 90"
+    },
+    {
+      "label": "chapter 2: Retry chapter has focus; Chapter map and Title are offered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 2: the defeat cue plays",
+      "pass": true,
+      "detail": "cue=true"
+    },
+    {
+      "label": "chapter 2: nothing restarts by itself (still on the result panel after 2.5 s)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 2: the result panel does not replay the death chain (no new voice start in 2.5 s; finale voice starts 0)",
+      "pass": true,
+      "detail": "{\"vResult\":15,\"vAfter\":15,\"since\":[],\"last\":[],\"attrs\":{\"sound\":\"on\",\"voice\":\"\",\"ducked\":\"false\"}}"
+    },
+    {
+      "label": "chapter 2: a held Enter on Retry goes to the briefing and stops there (does not start the battle)",
+      "pass": true,
+      "detail": "briefing"
+    },
+    {
+      "label": "chapter 2: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice",
+      "pass": true,
+      "detail": "{\"screen\":\"briefing\",\"sound\":\"on\",\"music\":\"menu\",\"voice\":\"\",\"ducked\":\"false\",\"motion\":\"full\"}"
+    },
+    {
+      "label": "chapter 2: the won retry plays the boss finisher (kind finisher, outcome won), then Skip leads to the result",
+      "pass": true,
+      "detail": "{\"kind\":\"finisher\",\"id\":\"finisher-undertaker\",\"beat\":\"seal\",\"paused\":false,\"ended\":false,\"media\":\"video\",\"mediaStatus\":\"delivered\",\"elapsed\":0,\"outcome\":\"won\",\"outcomeFrom\":\"data-outcome\",\"caption\":\"You raise your staff. The seal rune ignites between you and the Pallbearer.\",\"title\":null,\"actions\":[\"finale-pause\",\"finale-skip\"]}"
+    },
+    {
+      "label": "chapter 2: the retry can be won (288 keys)",
+      "pass": true,
+      "detail": "won"
+    },
+    {
+      "label": "chapter 2: the victory cue plays on the result panel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 2: after the release scene the player is on the map",
+      "pass": true,
+      "detail": "map"
+    },
+    {
+      "label": "chapter 3: the first story loss plays the death finale (kind death, outcome lost)",
+      "pass": true,
+      "detail": "{\"where\":\"finale\",\"death\":{\"kind\":\"death\",\"id\":\"death\",\"beat\":\"falter\",\"paused\":false,\"ended\":false,\"media\":\"video\",\"mediaStatus\":\"delivered\",\"elapsed\":0,\"outcome\":\"lost\",\"outcomeFrom\":\"data-outcome\",\"caption\":\"Your Spirit gives out. You stagger inside a closing occult ring.\",\"title\":null,\"actions\":[\"finale-pause\",\"finale-skip\"]}}"
+    },
+    {
+      "label": "chapter 3: Escape leaves the death finale for the result",
+      "pass": true,
+      "detail": "{\"seen\":true,\"kind\":\"death\",\"id\":\"death\",\"outcome\":\"lost\",\"outcomeFrom\":\"data-outcome\",\"how\":\"key-skip\",\"gone\":true,\"after\":\"result\"}"
+    },
+    {
+      "label": "chapter 3: lost once, the result panel says why and shows accuracy",
+      "pass": true,
+      "detail": "Your Spirit is gone. / The Wayfarer has no Spirit left. The names are still locked in the ledger. Try again. / Accuracy 0.0% / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Black Veil's Spirit lef"
+    },
+    {
+      "label": "chapter 3: Retry chapter has focus; Chapter map and Title are offered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 3: the defeat cue plays",
+      "pass": true,
+      "detail": "cue=true"
+    },
+    {
+      "label": "chapter 3: nothing restarts by itself (still on the result panel after 2.5 s)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 3: the result panel does not replay the death chain (no new voice start in 2.5 s; finale voice starts 0)",
+      "pass": true,
+      "detail": "{\"vResult\":26,\"vAfter\":26,\"since\":[],\"last\":[],\"attrs\":{\"sound\":\"on\",\"voice\":\"\",\"ducked\":\"false\"}}"
+    },
+    {
+      "label": "chapter 3: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice",
+      "pass": true,
+      "detail": "{\"screen\":\"briefing\",\"sound\":\"on\",\"music\":\"menu\",\"voice\":\"\",\"ducked\":\"false\",\"motion\":\"full\"}"
+    },
+    {
+      "label": "chapter 3: the won retry plays the boss finisher (kind finisher, outcome won), then Skip leads to the result",
+      "pass": true,
+      "detail": "{\"kind\":\"finisher\",\"id\":\"finisher-revenant\",\"beat\":\"seal\",\"paused\":false,\"ended\":false,\"media\":\"video\",\"mediaStatus\":\"delivered\",\"elapsed\":0,\"outcome\":\"won\",\"outcomeFrom\":\"data-outcome\",\"caption\":\"You raise your staff. The seal rune ignites between you and the Black Veil.\",\"title\":null,\"actions\":[\"finale-pause\",\"finale-skip\"]}"
+    },
+    {
+      "label": "chapter 3: the retry can be won (335 keys)",
+      "pass": true,
+      "detail": "won"
+    },
+    {
+      "label": "chapter 3: the victory cue plays on the result panel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 3: after the release scene the player is on the map",
+      "pass": true,
+      "detail": "map"
+    },
+    {
+      "label": "chapter 4: the first Devil story loss plays the complete defeat scene (no death finale)",
+      "pass": true,
+      "detail": "{\"where\":\"cinematic\",\"scene\":\"defeat\"}"
+    },
+    {
+      "label": "chapter 4: lost once, the result panel says why and shows accuracy",
+      "pass": true,
+      "detail": "Your Spirit is gone. / The Wayfarer has no Spirit left. Your name is in the ledger now. Try again. / Accuracy 0.0% / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Devil's Spirit left: 220 of 220 /"
+    },
+    {
+      "label": "chapter 4: Retry chapter has focus; Chapter map and Title are offered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Devil: \"Watch the town fall\" is offered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 4: the defeat cue plays (or the defeat scene already ended the story)",
+      "pass": true,
+      "detail": "cue=true"
+    },
+    {
+      "label": "chapter 4: nothing restarts by itself (still on the result panel after 2.5 s)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 4: the result panel does not replay the death chain (no new voice start in 2.5 s; finale voice starts 1)",
+      "pass": true,
+      "detail": "{\"vResult\":36,\"vAfter\":36,\"since\":[\"player-ember-death\"],\"last\":[\"player-ember-death\"],\"attrs\":{\"sound\":\"on\",\"voice\":\"\",\"ducked\":\"false\"}}"
+    },
+    {
+      "label": "Watch the town fall replays the soul-taken scene",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Esc from the replay returns to the same result panel (no loop)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 4: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice",
+      "pass": true,
+      "detail": "{\"screen\":\"briefing\",\"sound\":\"on\",\"music\":\"menu\",\"voice\":\"\",\"ducked\":\"false\",\"motion\":\"full\"}"
+    },
+    {
+      "label": "no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "sound stayed on for the whole journey (only the player toggles it; an Enter meant for the game never hits the Sound button)",
+      "pass": true,
+      "detail": "all on"
+    }
+  ],
+  "log": [
+    {
+      "chapter": 1,
+      "id": "miso",
+      "loseSeconds": 2,
+      "finale": {
+        "seen": true,
+        "kind": "death",
+        "id": "death",
+        "outcome": "lost",
+        "outcomeFrom": "data-outcome",
+        "how": "watch",
+        "gone": true,
+        "after": "result"
+      },
+      "finaleVoiceStarts": 1,
+      "panel": "Your Spirit is gone. / The Wayfarer has no Spirit left. Elias is still bound by his signature. Try again. / Accuracy 0.0% / 100 typos · pace 0 WPM / Your Spirit left: 0 · Grinwick's Spirit left: 60 of",
+      "defeatCue": true,
+      "retryWon": true,
+      "winKeys": 137
+    },
+    {
+      "chapter": 2,
+      "id": "rattle",
+      "loseSeconds": 1,
+      "finale": {
+        "seen": true,
+        "kind": "death",
+        "id": "death",
+        "outcome": "lost",
+        "outcomeFrom": "data-outcome",
+        "how": "key-skip",
+        "gone": true,
+        "after": "result"
+      },
+      "finaleVoiceStarts": 0,
+      "panel": "Your Spirit is gone. / The Wayfarer has no Spirit left. Tomas still guards the graves. Try again. / Accuracy 0.0% / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Pallbearer's Spirit left: 90 of 90",
+      "defeatCue": true,
+      "retryWon": true,
+      "winKeys": 288
+    },
+    {
+      "chapter": 3,
+      "id": "moth",
+      "loseSeconds": 1,
+      "finale": {
+        "seen": true,
+        "kind": "death",
+        "id": "death",
+        "outcome": "lost",
+        "outcomeFrom": "data-outcome",
+        "how": "key-skip",
+        "gone": true,
+        "after": "result"
+      },
+      "finaleVoiceStarts": 0,
+      "panel": "Your Spirit is gone. / The Wayfarer has no Spirit left. The names are still locked in the ledger. Try again. / Accuracy 0.0% / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Black Veil's Spirit lef",
+      "defeatCue": true,
+      "retryWon": true,
+      "winKeys": 335
+    }
+  ],
+  "trail": [
+    "beforeBegin1:on:briefing:begin-battle",
+    "afterResult1:on:result:retry",
+    "afterRetry1:on:briefing:begin-battle",
+    "beforeBegin2:on:briefing:begin-battle",
+    "afterResult2:on:result:retry",
+    "afterRetry2:on:briefing:begin-battle",
+    "beforeBegin3:on:briefing:begin-battle",
+    "afterResult3:on:result:retry",
+    "afterRetry3:on:briefing:begin-battle",
+    "beforeBegin4:on:briefing:begin-battle",
+    "afterResult4:on:result:retry",
+    "afterRetry4:on:briefing:begin-battle"
+  ]
+}

@@ -1,0 +1,25 @@
+*, *::before, *::after { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+body {
+  /* Candlelight vignette over soot-black stone. Text contrast is computed against both ends of the gradient. */
+  background: radial-gradient(ellipse 120% 90% at 50% 0%, var(--vignette) 0%, var(--bg) 70%) fixed, var(--bg);
+  color: var(--ink); font-family: var(--font-display); font-size: var(--fs-body); line-height: 1.35;
+  overflow: hidden; -webkit-text-size-adjust: 100%;
+}
+button, input, select, textarea { font: inherit; color: inherit; }
+h1, h2, h3, p { margin: 0; }
+:focus { outline: none; }
+:focus-visible { outline: none; box-shadow: var(--focus-ring); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.mono { font-family: var(--font-mono); }
+.label { font-family: var(--font-mono); font-size: var(--fs-label); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+
+/* Phone: the page may scroll vertically, never horizontally. Laptop: no scrolling at all. */
+@media (max-width: 760px) {
+  body { overflow-x: hidden; overflow-y: auto; }
+  #root { height: auto; min-height: 100%; }
+}
+/* Reduced motion (system or in-app): no animation or transition anywhere. */
+[data-motion='reduce'] *, [data-motion='reduce'] *::before, [data-motion='reduce'] *::after {
+  animation: none !important; transition: none !important; scroll-behavior: auto !important;
+}

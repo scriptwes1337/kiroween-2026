@@ -1,0 +1,72 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the completion record update.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+I fixed every candidate failure that turned out to be a real problem, except one I kept on purpose (START AGAIN, below). None of it has been checked in a browser yet: I launched no browser and wrote no QA results. Typecheck passes, `npm test` passes 338 of 338, and the provenance check is OK. My source is now frozen.
+
+Fixed in source:
+- **Phone layout at 390 px (21 layout failures):**
+  - **Settings rows:** they now stack on narrow screens, so the motion select no longer runs past the edge.
+  - **Stage:** the two figures now share the top row and the route line and lane use the full width below. The chips (YOU, TARGET) and the route line wrap instead of being cut. This also removes the over-wide page that was clipping the Soulfire button.
+  - **Typing field:** its prompt now wraps.
+  - **Scrolling:** vertical scrolling is allowed on the phone (REQ-LAY-03), never horizontal.
+- **Focus leaving dialogs (keyboard-focus Tab failures):** Chrome's built-in modal lets Tab escape to the browser bar, which also blurs the window and opened a stray Pause behind the hint. All dialogs now keep Tab and Shift+Tab inside themselves.
+- **Held Escape closing Pause or Quit:** Chrome closes a dialog on a second Escape without warning the page, which left the battle paused with nothing on screen. Escape is now handled directly on key press, held repeats and presses in the first 400 ms are ignored, and a dialog closed any other way reopens while it should still be showing.
+- **Contrast:**
+  - **Disabled buttons:** they used transparency and now use solid muted text.
+  - **Next letter:** while a typo is pending it was dimmed to 2.95:1 and now has full contrast with a dashed outline.
+  - **Text over the backdrop image:** the chips, route line and lane now have solid backgrounds.
+- **Cast message:** one line now names caster, spell, damage, target and arrival, for example "Wayfarer casts Omen Flash: 6 damage at Grinwick. It lands in 2.8 seconds. Heals 8 Spirit." Rival launches keep their own wording. It has a unit test.
+- **Soulfire cut-in:** the effect text is now one sentence.
+
+Two candidates I left as they are:
+- **START AGAIN after a typo in a spell:** I kept "FIX THE WORD: Backspace". The game never restarts a spell after a typo; you repair it with Backspace. So "START AGAIN" would be false there, and it appears only where the order really restarts (the bones and storm curses). `feedback.mjs` will keep failing that check until whoever owns the spec decides whether to reword REQ-FDB-06. I did not edit the spec.
+- **Second wrong key not restarting the shake (233 ms):** probably slow measurement under CPU load. Each wrong key rebuilds the element, so the animation should restart; this needs the serialized run to confirm.
+
+I read through the browser Back behaviour from last turn and found nothing to change. Battle and training pause, the quit dialog stays, a cinematic steps back one line, other screens step back towards the title, and on the title Back leaves the app. No Back press advances the story or records a result.
+
+For the duel screen, the Hand can no longer grow past its panel. By my calculation the longest card needs about 167 px of the 176 px available at 1280×720, so nothing gets cut off. `DuelSlot.*` was not edited.
+
+Still waiting for your browser token, run one at a time:
+- `layout.mjs`, `keyboard-focus.mjs` and `feedback.mjs` (the QA session's scripts).
+- My four scripts: `first-use.mjs`, `battle-cards.mjs`, `memory-curses.mjs`, `story-wins.mjs`. The story-wins step that loses to the Devil and retries to the Briefing has never finished a run.
+- `duel.mjs`.
+- A Back check on each screen, which no script covers yet.
+
+The disposition of every candidate, the reasoning on START AGAIN and the raw outputs are in `evidence/midnight-shelter-rebuild/ui-completion.md` and `evidence/midnight-shelter-rebuild/raw/ui/`. Both logs you asked for are copied into evidence as `kiro-ui-final-source.txt` and `kiro-ui-consolidate.txt`.

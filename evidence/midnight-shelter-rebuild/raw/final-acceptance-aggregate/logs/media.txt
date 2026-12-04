@@ -1,0 +1,21 @@
+PASS  manifest lists 54 audio, 10 video and 10 poster files  (54/10/10)
+PASS  all 54 audio files decode natively (status 200, duration over 0.2 s)
+PASS  audio is served as audio/mp4  (audio/mp4)
+PASS  music loops and ambience are longer than short cues (sanity of the files)
+PASS  39 voice files all decode  (39)
+PASS  video video/clown-intro.mp4 decodes, plays muted and advances  ({"src":"video/clown-intro.mp4","w":1280,"h":732,"dur":6.583333,"muted":true,"currentTime":0.5195,"frames":15,"audioTracks":null})
+PASS  video video/clown-release.mp4 decodes, plays muted and advances  ({"src":"video/clown-release.mp4","w":1280,"h":732,"dur":5.166667,"muted":true,"currentTime":0.5163,"frames":15,"audioTracks":null})
+PASS  video video/devil-intro.mp4 decodes, plays muted and advances  ({"src":"video/devil-intro.mp4","w":1280,"h":732,"dur":6.583333,"muted":true,"currentTime":0.5168,"frames":15,"audioTracks":null})
+PASS  video video/revenant-intro.mp4 decodes, plays muted and advances  ({"src":"video/revenant-intro.mp4","w":1280,"h":732,"dur":6.583333,"muted":true,"currentTime":0.5208,"frames":15,"audioTracks":null})
+PASS  video video/revenant-release.mp4 decodes, plays muted and advances  ({"src":"video/revenant-release.mp4","w":1280,"h":732,"dur":5.166667,"muted":true,"currentTime":0.5173,"frames":16,"audioTracks":null})
+PASS  video video/soul-taken.mp4 decodes, plays muted and advances  ({"src":"video/soul-taken.mp4","w":1280,"h":732,"dur":10.125,"muted":true,"currentTime":0.5205,"frames":16,"audioTracks":null})
+PASS  video video/town-dawn.mp4 decodes, plays muted and advances  ({"src":"video/town-dawn.mp4","w":1280,"h":732,"dur":8,"muted":true,"currentTime":0.5208,"frames":15,"audioTracks":null})
+PASS  video video/town-night.mp4 decodes, plays muted and advances  ({"src":"video/town-night.mp4","w":1280,"h":732,"dur":8,"muted":true,"currentTime":0.5204,"frames":15,"audioTracks":null})
+PASS  video video/undertaker-intro.mp4 decodes, plays muted and advances  ({"src":"video/undertaker-intro.mp4","w":1280,"h":732,"dur":6.583333,"muted":true,"currentTime":0.5184,"frames":16,"audioTracks":null})
+PASS  video video/undertaker-release.mp4 decodes, plays muted and advances  ({"src":"video/undertaker-release.mp4","w":1280,"h":732,"dur":5.166667,"muted":true,"currentTime":0.5177,"frames":16,"audioTracks":null})
+PASS  all 10 videos decode natively
+PASS  the videos are silent files (no audio track)  (,,,,,,,,,)
+PASS  all 10 video posters decode
+PASS  no external requests
+PASS  no page errors
+media: 20 passed, 0 failed

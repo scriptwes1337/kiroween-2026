@@ -1,0 +1,6 @@
+$ node scripts/verify-media.mjs public dist (2026-12-03T13:54:40Z)
+public original: 101/101 files match
+public additions: 22/22 files match
+dist original: 101/101 files match
+dist additions: 22/22 files match
+exit=0

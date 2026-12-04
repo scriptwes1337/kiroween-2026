@@ -1,0 +1,165 @@
+{
+  "name": "duel-recast",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T16:57:11.172Z",
+  "passed": 31,
+  "failed": 0,
+  "items": [
+    {
+      "label": "recast room: both players reach the battle after the countdown",
+      "pass": true,
+      "detail": "room YTZXJG"
+    },
+    {
+      "label": "A took itself to 2 Spirit with 49 wrong keys, repaired the card, and B (idle) is untouched at 100",
+      "pass": true,
+      "detail": "{\"b\":100,\"aSeenByB\":2,\"stage\":\"choose\"}"
+    },
+    {
+      "label": "A completed a strong ordinary spell: its packet is in flight before A broke its own ward",
+      "pass": true,
+      "detail": "power 20; [\"20 dmg\"] before the break key"
+    },
+    {
+      "label": "A broke its own ward (49 + 1 wrong keys): Spirit 0, \"Your ward is broken. Defend and wait.\"",
+      "pass": true,
+      "detail": "46 ms after the spell was completed"
+    },
+    {
+      "label": "A existing strong packet persists after the ward break and keeps travelling (position increases over 3+ samples)",
+      "pass": true,
+      "detail": "[0.026,0.044,0.044,0.062]"
+    },
+    {
+      "label": "B final seal opened only after A self-break",
+      "pass": true,
+      "detail": "31 ms after the wrong key"
+    },
+    {
+      "label": "B launched its seal inside A packet flight (under 2.8 s after A launch)",
+      "pass": true,
+      "detail": "1318 ms after A's launch key (engine run: about 1540)"
+    },
+    {
+      "label": "B own seal is visibly in flight on B lane (SEAL packet)",
+      "pass": true,
+      "detail": "choose"
+    },
+    {
+      "label": "v3: B (ward intact, the living caster) keeps a normal hand while its own seal flies (stage choose or cast, never a typing lock)",
+      "pass": true,
+      "detail": "choose"
+    },
+    {
+      "label": "the seal and the strong packet clashed in mid-air (CLASH shown on B)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B sees the counter and a clear recast: own SEAL packet -> CLASH -> SEAL gone -> final stage with the seal text and nothing typed",
+      "pass": true,
+      "detail": "{\"seal\":true,\"clash\":true,\"gone\":true,\"strip\":\"Bo: the final seal is open. Type it, then it must arrive.\"}"
+    },
+    {
+      "label": "the countered packet carried on with power minus 5 and landed on B (clash rule)",
+      "pass": true,
+      "detail": "B 85, A card 20"
+    },
+    {
+      "label": "recast: B sees the winner finale (kind duel-won, data-outcome won) after the real seal",
+      "pass": true,
+      "detail": "{\"kind\":\"duel-won\",\"id\":\"duel-won\",\"beat\":\"seal\",\"paused\":false,\"ended\":false,\"media\":\"video\",\"mediaStatus\":\"delivered\",\"elapsed\":0,\"outcome\":\"won\",\"outcomeFrom\":\"data-outcome\",\"caption\":\"Your seal breaks Ada's ward.\",\"title\":null,\"actions\":[\"finale-pause\",\"finale-skip\"]}"
+    },
+    {
+      "label": "recast: A sees the loser finale (kind duel-lost, data-outcome lost) after the real seal",
+      "pass": true,
+      "detail": "{\"kind\":\"duel-lost\",\"id\":\"duel-lost\",\"beat\":\"falter\",\"paused\":false,\"ended\":false,\"media\":\"video\",\"mediaStatus\":\"delivered\",\"elapsed\":0,\"outcome\":\"lost\",\"outcomeFrom\":\"data-outcome\",\"caption\":\"Your rival's seal breaks your ward.\",\"title\":null,\"actions\":[\"finale-pause\",\"finale-skip\"]}"
+    },
+    {
+      "label": "recast: Skip on A leads to the plain duel result panel",
+      "pass": true,
+      "detail": "{\"seen\":true,\"kind\":\"duel-lost\",\"id\":\"duel-lost\",\"outcome\":\"lost\",\"outcomeFrom\":\"data-outcome\",\"how\":\"click-skip\",\"gone\":true,\"after\":\"duel\"}"
+    },
+    {
+      "label": "recast: Skip on B leads to the plain duel result panel",
+      "pass": true,
+      "detail": "{\"seen\":true,\"kind\":\"duel-won\",\"id\":\"duel-won\",\"outcome\":\"won\",\"outcomeFrom\":\"data-outcome\",\"how\":\"click-skip\",\"gone\":true,\"after\":\"duel\"}"
+    },
+    {
+      "label": "the recast seal arrived once the lane was clear: B won, A lost, reason final seal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B typed with 100% accuracy and 0 mistakes (A accuracy is irrelevant)",
+      "pass": true,
+      "detail": "100% / 0"
+    },
+    {
+      "label": "client A: at most 30 frames in any second (the server limit)",
+      "pass": true,
+      "detail": "22 peak, 130 frames"
+    },
+    {
+      "label": "client B: at most 30 frames in any second (the server limit)",
+      "pass": true,
+      "detail": "28 peak, 72 frames"
+    },
+    {
+      "label": "timeline recorded",
+      "pass": true,
+      "detail": "{\"aLaunchToBreakKeyMs\":3,\"aLaunchToSealLaunchMs\":1318,\"aLaunchToCounterVisibleMs\":2030,\"recastTypedMs\":1952}"
+    },
+    {
+      "label": "the clients sent only create, join, ready, intent and leave",
+      "pass": true,
+      "detail": "create,ready,intent,join"
+    },
+    {
+      "label": "create and join carry only name and appearance enums",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "intents carry only seq, kind and key/choice (no side, damage, Spirit or time)",
+      "pass": true,
+      "detail": "198 intents; other keys: none"
+    },
+    {
+      "label": "enough real play went over the wire to make that payload check meaningful",
+      "pass": true,
+      "detail": "198 intents"
+    },
+    {
+      "label": "pronouns and bio never appear in any frame sent or received",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "all sockets were same-origin /ws",
+      "pass": true,
+      "detail": "ws://127.0.0.1:4182/ws ws://127.0.0.1:4182/ws"
+    },
+    {
+      "label": "no request left the app origin",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the whole run finished inside the recast budget (90 s)",
+      "pass": true,
+      "detail": "18 s"
+    }
+  ],
+  "elapsedSeconds": 18
+}

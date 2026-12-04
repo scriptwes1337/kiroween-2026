@@ -1,0 +1,5 @@
+
+> midnight-shelter-kiro@0.1.0 verify:provenance
+> node scripts/check-provenance.mjs
+
+provenance ok: no legacy imports or paths in src, server, tests, qa

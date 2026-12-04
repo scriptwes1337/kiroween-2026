@@ -1,0 +1,23 @@
+{
+  "note": "Frozen counts and digests of the authored content extracted from the baseline; tests compare content/*.json to this.",
+  "counts": {
+    "spells": 30,
+    "videos": 10,
+    "voices": 39,
+    "bosses": 4,
+    "scenes": 10
+  },
+  "starCounts": {
+    "1": 7,
+    "2": 7,
+    "3": 8,
+    "4": 4,
+    "5": 4
+  },
+  "wardCount": 5,
+  "digests": {
+    "spells": "095f02386dc7086f",
+    "story": "31345e8df28ea76d",
+    "chapters": "a911f77dc238b413"
+  }
+}

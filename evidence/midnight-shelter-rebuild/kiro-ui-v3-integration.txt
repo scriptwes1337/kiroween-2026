@@ -1,0 +1,225 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Engine v3 APIs exist. Reading them.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+Now the card frame CSS, rewritten for worn stone, parchment and tarnished metals.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Doing a palette pass over the remaining battle CSS with the root tokens.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the Hud with the engine's rival move view and effective pace.
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Sub-agent: general-task-execution
+[tool] status: InProgress
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The battle UI and wizard screen are now in the dark-fantasy style and wired to the real engine and avatar APIs. My files are frozen. Typecheck passes and the 11 focused UI tests pass; nothing has been checked in a browser yet.
+
+**Art direction**
+- **Palette:** everything uses root's tokens (soot stone, bronze lines, tarnished gold, candle, verdigris, ashen lilac, oxblood). The neon accents and radial gradients are gone. Motif inks are muted, and meter fills are dark enough that bone text on them is at least 6:1 by my calculation.
+- **Cards:** worn stone body with frames in iron, bronze, worn silver, tarnished gold and ember-gilt. The incantation sits on a parchment strip, dark ink on vellum, and the casting panel uses the same parchment.
+- **Emoji:** replaced with original SVG sigils (shield, reticle, wisp, seal tick, lethal mark, chevrons). I kept one "✔" on cleared ghost names because the root-owned QA bot reads that character; it renders as text, not emoji.
+- **Effects:** small warm embers and a weighty, toned-down recoil. Clashes show a tarnished-gold "CLASH −N". There is still no full-screen flash, and reduced motion is static.
+
+**Engine v3 wiring (actual exports, nothing invented)**
+- **Rival HUD:** `botMoveView` drives a line like "WINDUP · Grave Toll ×3 12/30", "OPENING · rival recovers 1.3s" or "STAGGERED". It also shows the rival's real typing rate in WPM during a windup and "Phase n/m" for multi-phase bosses.
+- **Player pace:** `effectivePace` gives "N WPM now" in the HUD and "Pace N WPM (last Ns)" in the typing strip. Accuracy stays the lifetime value, because that is what the seal gate checks.
+- **Lethal tags:** `pendingLethal` marks the incoming packet that would end you as LETHAL (blood) and your packet that would finish the rival as FINISHING (gold). They are advisory and never block input.
+- **Seal in flight:** while your seal flies (`sealInFlight`), the stage reads "lands in N s. Keep casting." Play stays live, and a battle still ends only on the engine's won or lost phase.
+- **Lane:** tokens use the packet's card id for the motif, and the clash mark uses the event's exact position and removed strength.
+
+**Avatar API wiring**
+- **Pose:** panic wins (shown as "hit" if an impact landed within the last second); a launch in the last half second shows "cast".
+- **Anchors and facing:** the stage uses `wizardAnchors` and `BOSS_ANCHORS`, with the painted portrait's real aspect ratio. Ember holds her staff on the viewer's left, so she is mirrored with her anchors to face the rival.
+
+**Wizard screen**
+- A "Wizard style" choice under the preview: Painted portrait or Custom drawn wizard. Both pickers work by keyboard (arrow keys) and touch, with a clearly framed selection.
+- Painted mode shows a 2×2 grid of thumbnails with names and descriptions from `PAINTED_PORTRAITS`, with no hard-coded paths. It hides the eight appearance controls and says plainly that a painted portrait can't change hair, skin, height, build, robe, staff or gear.
+- Custom mode keeps every original control. Name, pronouns, bio and voice stay in both modes.
+
+A second read-only sub-agent audit found eight issues and I fixed them:
+- wrong font on the mode buttons
+- the phone preview could collapse
+- Ember's staff streak crossed her body
+- three misleading seal labels
+- the phase name was hidden in a tooltip
+- my own seal was tagged LETHAL
+- a dead colour value
+
+**Still needed before acceptance**
+- **Browser QA, one script at a time:** `battle-cards`, `memory-curses`, `first-use`, `story-wins`, `layout` at 1280×720, 1366×768 and 390×844, `feedback`, `keyboard-focus`, and a reduced-motion run.
+- **QA change for the wizard screen:** a fresh profile now starts in painted mode, so `qa/wizard.mjs` (QA session) must click `[data-mode=custom]` before touching custom options.
+- **Layout risks:**
+  - The longest card (`inexorable-revenant`) has only about 1 px to spare at 1280×720.
+  - A wizard figure could stretch if its column ever clamps the width; by my numbers the widest figure needs 148 px of a 150 px column.
+- **Screenshot review:** cards, casting panel, launch, clash, impact, heal pulse, the LETHAL and FINISHING tags, the cut-in, and both wizard modes.
+- **Open questions for the other agents:**
+  - Engine: does stage `seal-flight` still occur? If not, the old flight view is simply unused.
+  - Server: the duel snapshot needs the new packet and event fields for duels to show motifs and clash positions.
+  - Media: if a painted image fails to load, the drawn fallback keeps the portrait's aspect ratio. It's a minor issue in their renderer.
+
+The record is in `evidence/midnight-shelter-rebuild/ui-v3-implementation.md` and raw outputs are in `raw/ui/ui-v3-integration-*.txt`. Both logs are copied as `kiro-ui-v3-implementation.txt` and `kiro-ui-v3-integration.txt`.

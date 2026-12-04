@@ -1,0 +1,24 @@
+PASS  the story reaches the memory ward
+PASS  first-occurrence hint freezes the clocks while it is open  ({"lane":"0.417,0.000","cast":"1","t":"New: memory. Read it, then press Enter."})
+PASS  the hint is one sentence with Got it (Enter)
+PASS  memory is ready: MEMORY WARD and an explicit ready control
+PASS  study state is LOCKED with the word visible  (lantern)
+PASS  locked input did not change anything  (spirit 100 -> 100)
+PASS  after 3 seconds the field is UNLOCKED
+PASS  Peek costs 4 Spirit in the story and shows the word again  (100 -> 96)
+FAIL  typing the word from memory completes the ward  (mem={"state":"unlocked","word":null,"typed":"","wrong":""} strip="New: counter. Read it, then press Enter." curse=undefined)
+PASS  storm: a wrong key shows START AGAIN, resets to the first key and costs Spirit  (again=1 index=0 80->79)
+PASS  bones: a wrong key shows START AGAIN, resets to the first key and costs Spirit  (again=1 index=0 58->57)
+PASS  ink: a wrong character shows red and must be repaired  (#)
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.evaluate: Target page, context or browser has been closed
+    at readState (/Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/lib/bot.mjs:38:39)
+    at playBattle (/Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/lib/bot.mjs:63:21)
+    at async file:///Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/memory-curses.mjs:110:15 {
+  log: []
+}
+
+Node.js v22.23.5

@@ -1,0 +1,387 @@
+{
+  "requests": [
+    {
+      "key": "combat",
+      "args": {
+        "capabilityId": "generate_speech:seed-audio-1.0",
+        "params": {
+          "speed": 1,
+          "format": "wav",
+          "sample_rate": "48000"
+        },
+        "references": [
+          {
+            "versionId": "ver_06bc24c18436"
+          }
+        ],
+        "prompt": "@\u97f3\u98911 \u7528\u8fd9\u4e2a\u97f3\u8272\u8bf4\u82f1\u8bed\u3002 Preserve the reference narrator's adult English voice, accent, lower-mid register and texture. This is a lively, friendly gameplay demo for someone who has never played, clear and exciting without a slow trailer growl. Natural brisk delivery, around 160 words per minute, short sentence pauses. Dry studio speech only: no music, sound effects, or extra words. Speak exactly: \"Choose a spell card. Type the words on it. Wrong keys cost Spirit, your health, and help your enemy attack sooner. Backspace to fix it. Finish typing to cast. Your spell flies across the battlefield and hits your enemy. Casting spells charges Soulfire.\"",
+        "output": {
+          "resources": [
+            {
+              "mode": "create",
+              "name": "Midnight Shelter v5 \u2014 combat plain-language narration"
+            }
+          ],
+          "composition": {
+            "compositionId": "cmp_5eb858f2fbf9",
+            "placements": [
+              {
+                "role": "v5 combat narration"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "enemy_attack",
+      "args": {
+        "capabilityId": "generate_speech:seed-audio-1.0",
+        "params": {
+          "speed": 1,
+          "format": "wav",
+          "sample_rate": "48000"
+        },
+        "references": [
+          {
+            "versionId": "ver_06bc24c18436"
+          }
+        ],
+        "prompt": "@\u97f3\u98911 \u7528\u8fd9\u4e2a\u97f3\u8272\u8bf4\u82f1\u8bed\u3002 Preserve the reference narrator's adult English voice, accent, lower-mid register and texture. This is a lively, friendly gameplay demo for someone who has never played, clear and exciting without a slow trailer growl. Natural brisk delivery, around 160 words per minute, short sentence pauses. Dry studio speech only: no music, sound effects, or extra words. Speak exactly: \"Enemies have powerful attacks too.\"",
+        "output": {
+          "resources": [
+            {
+              "mode": "create",
+              "name": "Midnight Shelter v5 \u2014 enemy_attack plain-language narration"
+            }
+          ],
+          "composition": {
+            "compositionId": "cmp_5eb858f2fbf9",
+            "placements": [
+              {
+                "role": "v5 enemy_attack narration"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "soulfire",
+      "args": {
+        "capabilityId": "generate_speech:seed-audio-1.0",
+        "params": {
+          "speed": 1,
+          "format": "wav",
+          "sample_rate": "48000"
+        },
+        "references": [
+          {
+            "versionId": "ver_06bc24c18436"
+          }
+        ],
+        "prompt": "@\u97f3\u98911 \u7528\u8fd9\u4e2a\u97f3\u8272\u8bf4\u82f1\u8bed\u3002 Preserve the reference narrator's adult English voice, accent, lower-mid register and texture. This is a lively, friendly gameplay demo for someone who has never played, clear and exciting without a slow trailer growl. Natural brisk delivery, around 160 words per minute, short sentence pauses. Dry studio speech only: no music, sound effects, or extra words. Speak exactly: \"Press Shift and Enter to clear attacks and curses, then blast back with Soulfire.\"",
+        "output": {
+          "resources": [
+            {
+              "mode": "create",
+              "name": "Midnight Shelter v5 \u2014 soulfire plain-language narration"
+            }
+          ],
+          "composition": {
+            "compositionId": "cmp_5eb858f2fbf9",
+            "placements": [
+              {
+                "role": "v5 soulfire narration"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "seal_guide",
+      "args": {
+        "capabilityId": "generate_speech:seed-audio-1.0",
+        "params": {
+          "speed": 1,
+          "format": "wav",
+          "sample_rate": "48000"
+        },
+        "references": [
+          {
+            "versionId": "ver_06bc24c18436"
+          }
+        ],
+        "prompt": "@\u97f3\u98911 \u7528\u8fd9\u4e2a\u97f3\u8272\u8bf4\u82f1\u8bed\u3002 Preserve the reference narrator's adult English voice, accent, lower-mid register and texture. This is a lively, friendly gameplay demo for someone who has never played, clear and exciting without a slow trailer growl. Natural brisk delivery, around 160 words per minute, short sentence pauses. Dry studio speech only: no music, sound effects, or extra words. Speak exactly: \"Empty their Spirit. Type the final seal to defeat them.\"",
+        "output": {
+          "resources": [
+            {
+              "mode": "create",
+              "name": "Midnight Shelter v5 \u2014 seal_guide plain-language narration"
+            }
+          ],
+          "composition": {
+            "compositionId": "cmp_5eb858f2fbf9",
+            "placements": [
+              {
+                "role": "v5 seal_guide narration"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "friends",
+      "args": {
+        "capabilityId": "generate_speech:seed-audio-1.0",
+        "params": {
+          "speed": 1,
+          "format": "wav",
+          "sample_rate": "48000"
+        },
+        "references": [
+          {
+            "versionId": "ver_06bc24c18436"
+          }
+        ],
+        "prompt": "@\u97f3\u98911 \u7528\u8fd9\u4e2a\u97f3\u8272\u8bf4\u82f1\u8bed\u3002 Preserve the reference narrator's adult English voice, accent, lower-mid register and texture. This is a lively, friendly gameplay demo for someone who has never played, clear and exciting without a slow trailer growl. Natural brisk delivery, around 160 words per minute, short sentence pauses. Dry studio speech only: no music, sound effects, or extra words. Speak exactly: \"Battle your friends. Share a room code, ready up, and race to land the winning spell.\"",
+        "output": {
+          "resources": [
+            {
+              "mode": "create",
+              "name": "Midnight Shelter v5 \u2014 friends plain-language narration"
+            }
+          ],
+          "composition": {
+            "compositionId": "cmp_5eb858f2fbf9",
+            "placements": [
+              {
+                "role": "v5 friends narration"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "build",
+      "args": {
+        "capabilityId": "generate_speech:seed-audio-1.0",
+        "params": {
+          "speed": 1,
+          "format": "wav",
+          "sample_rate": "48000"
+        },
+        "references": [
+          {
+            "versionId": "ver_06bc24c18436"
+          }
+        ],
+        "prompt": "@\u97f3\u98911 \u7528\u8fd9\u4e2a\u97f3\u8272\u8bf4\u82f1\u8bed\u3002 Preserve the reference narrator's adult English voice, accent, lower-mid register and texture. This is a lively, friendly gameplay demo for someone who has never played, clear and exciting without a slow trailer growl. Natural brisk delivery, around 160 words per minute, short sentence pauses. Dry studio speech only: no music, sound effects, or extra words. Speak exactly: \"Kiro CLI built the battles, story screens and friend matches. Specs described how they should work. Steering kept the rules consistent. A hook automatically checked the code and ran tests.\"",
+        "output": {
+          "resources": [
+            {
+              "mode": "create",
+              "name": "Midnight Shelter v5 \u2014 build plain-language narration"
+            }
+          ],
+          "composition": {
+            "compositionId": "cmp_5eb858f2fbf9",
+            "placements": [
+              {
+                "role": "v5 build narration"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "tasks": {
+    "combat": "tsk_1acbd09235e7",
+    "enemy_attack": "tsk_29633988a6f9",
+    "soulfire": "tsk_8ac5a4d019e8",
+    "seal_guide": "tsk_a60b9ca35049",
+    "friends": "tsk_7e8a386f56dd",
+    "build": "tsk_26d08f474eab"
+  },
+  "ready": {
+    "enemy_attack": {
+      "id": "tsk_29633988a6f9",
+      "status": "completed",
+      "revision": 17,
+      "capabilityId": "generate_speech:seed-audio-1.0",
+      "compositionId": "cmp_5eb858f2fbf9",
+      "prompt": "@\u97f3\u98911 \u7528\u8fd9\u4e2a\u97f3\u8272\u8bf4\u82f1\u8bed\u3002 Preserve the reference narrator's adult English voice, accent, lower-mid register and texture. This is a ",
+      "outputs": [
+        {
+          "key": "primary",
+          "name": "Midnight Shelter v5 \u2014 enemy_attack plain-language narration",
+          "kind": "audio",
+          "resourceId": "res_9d8853af9aae",
+          "versionId": "ver_7fff5cd51319",
+          "disposition": "adopted",
+          "availability": "available",
+          "durationSeconds": 3.78
+        }
+      ],
+      "placements": [
+        {
+          "key": "primary",
+          "compositionId": "cmp_5eb858f2fbf9",
+          "memberId": "mem_2e3bd176fdd8",
+          "status": "applied",
+          "appliedRevision": 27
+        }
+      ],
+      "billing": {
+        "estimatedCredits": 150
+      }
+    },
+    "soulfire": {
+      "id": "tsk_8ac5a4d019e8",
+      "status": "completed",
+      "revision": 17,
+      "capabilityId": "generate_speech:seed-audio-1.0",
+      "compositionId": "cmp_5eb858f2fbf9",
+      "prompt": "@\u97f3\u98911 \u7528\u8fd9\u4e2a\u97f3\u8272\u8bf4\u82f1\u8bed\u3002 Preserve the reference narrator's adult English voice, accent, lower-mid register and texture. This is a ",
+      "outputs": [
+        {
+          "key": "primary",
+          "name": "Midnight Shelter v5 \u2014 soulfire plain-language narration",
+          "kind": "audio",
+          "resourceId": "res_48666a56380b",
+          "versionId": "ver_7f793ad0df2b",
+          "disposition": "adopted",
+          "availability": "available",
+          "durationSeconds": 7.08
+        }
+      ],
+      "placements": [
+        {
+          "key": "primary",
+          "compositionId": "cmp_5eb858f2fbf9",
+          "memberId": "mem_8232a1f8ef3f",
+          "status": "applied",
+          "appliedRevision": 28
+        }
+      ],
+      "billing": {
+        "estimatedCredits": 150
+      }
+    },
+    "seal_guide": {
+      "id": "tsk_a60b9ca35049",
+      "status": "completed",
+      "revision": 17,
+      "capabilityId": "generate_speech:seed-audio-1.0",
+      "compositionId": "cmp_5eb858f2fbf9",
+      "prompt": "@\u97f3\u98911 \u7528\u8fd9\u4e2a\u97f3\u8272\u8bf4\u82f1\u8bed\u3002 Preserve the reference narrator's adult English voice, accent, lower-mid register and texture. This is a ",
+      "outputs": [
+        {
+          "key": "primary",
+          "name": "Midnight Shelter v5 \u2014 seal_guide plain-language narration",
+          "kind": "audio",
+          "resourceId": "res_61600302a426",
+          "versionId": "ver_f1c56a60ea33",
+          "disposition": "adopted",
+          "availability": "available",
+          "durationSeconds": 5.3
+        }
+      ],
+      "placements": [
+        {
+          "key": "primary",
+          "compositionId": "cmp_5eb858f2fbf9",
+          "memberId": "mem_8848935b09d2",
+          "status": "applied",
+          "appliedRevision": 30
+        }
+      ],
+      "billing": {
+        "estimatedCredits": 150
+      }
+    },
+    "friends": {
+      "id": "tsk_7e8a386f56dd",
+      "status": "completed",
+      "revision": 17,
+      "capabilityId": "generate_speech:seed-audio-1.0",
+      "compositionId": "cmp_5eb858f2fbf9",
+      "prompt": "@\u97f3\u98911 \u7528\u8fd9\u4e2a\u97f3\u8272\u8bf4\u82f1\u8bed\u3002 Preserve the reference narrator's adult English voice, accent, lower-mid register and texture. This is a ",
+      "outputs": [
+        {
+          "key": "primary",
+          "name": "Midnight Shelter v5 \u2014 friends plain-language narration",
+          "kind": "audio",
+          "resourceId": "res_cebf401159d7",
+          "versionId": "ver_bc6464c59efc",
+          "disposition": "adopted",
+          "availability": "available",
+          "durationSeconds": 8.6
+        }
+      ],
+      "placements": [
+        {
+          "key": "primary",
+          "compositionId": "cmp_5eb858f2fbf9",
+          "memberId": "mem_932e9b575ddc",
+          "status": "applied",
+          "appliedRevision": 26
+        }
+      ],
+      "billing": {
+        "estimatedCredits": 150
+      }
+    },
+    "build": {
+      "id": "tsk_26d08f474eab",
+      "status": "completed",
+      "revision": 17,
+      "capabilityId": "generate_speech:seed-audio-1.0",
+      "compositionId": "cmp_5eb858f2fbf9",
+      "prompt": "@\u97f3\u98911 \u7528\u8fd9\u4e2a\u97f3\u8272\u8bf4\u82f1\u8bed\u3002 Preserve the reference narrator's adult English voice, accent, lower-mid register and texture. This is a ",
+      "outputs": [
+        {
+          "key": "primary",
+          "name": "Midnight Shelter v5 \u2014 build plain-language narration",
+          "kind": "audio",
+          "resourceId": "res_ca0e656254ab",
+          "versionId": "ver_235e152e03d5",
+          "disposition": "adopted",
+          "availability": "available",
+          "durationSeconds": 14.5
+        }
+      ],
+      "placements": [
+        {
+          "key": "primary",
+          "compositionId": "cmp_5eb858f2fbf9",
+          "memberId": "mem_319f773c95b0",
+          "status": "applied",
+          "appliedRevision": 29
+        }
+      ],
+      "billing": {
+        "estimatedCredits": 150
+      }
+    },
+    "combat": {
+      "id": "tsk_1acbd09235e7",
+      "status": "completed",
+      "outputs": [
+        {
+          "versionId": "ver_40bf8b581bed",
+          "durationSeconds": 22.78
+        }
+      ]
+    }
+  },
+  "ASR": {
+    "originalDialogue": "ver_23845c6f7cac",
+    "narration": "ver_61e31b7951e6",
+    "combat": "ver_1dd9266d5b4a"
+  }
+}

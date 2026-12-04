@@ -1,0 +1,245 @@
+# v5 wizard video ingest proof 20261203T155145Z (Kiro CLI)
+## existing manifests after ingest (before: 101/22/12/79/4 OK, 0 not OK)
+media-manifest.sha256: 101 OK, 0 not OK (manifest sha256 3978fa6fe5336826)
+media-additions.sha256: 22 OK, 0 not OK (manifest sha256 01028a33f9ddd03a)
+finisher-assets.sha256: 12 OK, 0 not OK (manifest sha256 40948c2ffb8eadab)
+media-voices-v4.sha256: 79 OK, 0 not OK (manifest sha256 f4da7539502b6f3c)
+npc-art-assets.sha256: 4 OK, 0 not OK (manifest sha256 22e67ed99f729e6c)
+## new manifest
+v5/video/ember-ultimate.mp4: OK
+v5/video/ember-ultimate.webp: OK
+v5/video/ember-seal.mp4: OK
+v5/video/ember-seal.webp: OK
+v5/video/rowan-ultimate.mp4: OK
+v5/video/rowan-ultimate.webp: OK
+v5/video/rowan-seal.mp4: OK
+v5/video/rowan-seal.webp: OK
+v5/video/ash-ultimate.mp4: OK
+v5/video/ash-ultimate.webp: OK
+v5/video/ash-seal.mp4: OK
+v5/video/ash-seal.webp: OK
+v5/video/morrow-ultimate.mp4: OK
+v5/video/morrow-ultimate.webp: OK
+v5/video/morrow-seal.mp4: OK
+v5/video/morrow-seal.webp: OK
+## new hashes colliding with any existing manifest entry
+evidence/midnight-shelter-rebuild/media-manifest.sha256:0
+evidence/midnight-shelter-rebuild/media-additions.sha256:0
+evidence/midnight-shelter-rebuild/v4/finisher-assets.sha256:0
+evidence/midnight-shelter-rebuild/media-voices-v4.sha256:0
+evidence/midnight-shelter-rebuild/v5/npc-art-assets.sha256:0
+## public/v5 tree
+v5/npc/elias.webp
+v5/npc/mara.webp
+v5/npc/tomas.webp
+v5/npc/warden-rowan.webp
+v5/scenes/dawn-reunion.webp
+v5/scenes/journey-map.webp
+v5/video/ash-seal.mp4
+v5/video/ash-seal.webp
+v5/video/ash-ultimate.mp4
+v5/video/ash-ultimate.webp
+v5/video/ember-seal.mp4
+v5/video/ember-seal.webp
+v5/video/ember-ultimate.mp4
+v5/video/ember-ultimate.webp
+v5/video/morrow-seal.mp4
+v5/video/morrow-seal.webp
+v5/video/morrow-ultimate.mp4
+v5/video/morrow-ultimate.webp
+v5/video/rowan-seal.mp4
+v5/video/rowan-seal.webp
+v5/video/rowan-ultimate.mp4
+v5/video/rowan-ultimate.webp
+## sources after (sha256, unchanged from before)
+95d239d13babdb05346a770e65a609167171757e9ec596cbd976e0455b360dc8  ver_b7aef5186811.mp4
+f560e4fbf4f0373b13ec992fa8b45aa5e55ef6bd5c6d527df41e29ddd6582bc8  ver_5c8203634f6a.mp4
+918a7a533584e07c90280bbc11291ed8310bb85a395bd90212557d1d25a06afc  ver_ecb544b60a70.mp4
+51815e57e9b33cb0e182557440d47483a529f156ca74c73bd101a6d5e674c1a1  ver_9bd3653cfa48.mp4
+e57c32c94af4884efdfb4ad21cef584dbefd2dd4f783455fe572b2d92bd6e35d  ver_3ae48ab6a922.mp4
+ccd18ad8f68fc086ce13923e54d06d91d3e41d4acd309efed418d194c5907b91  ver_af965d0d10a1.mp4
+dd21a1340b3aa6bd978ffebf27c58bec94b8c47be08ac25df5d6f9a55ce868b3  ver_5f429d9a7d8e.mp4
+744e82cca5abb4c29556a105724cda2ce00a39c00000c9f6aa4bb02e51155c35  ver_0faaa04039cb.mp4
+## output probes, full decode, atom order, end-frame PSNR
+== ember-ultimate
+stream|codec_name=h264|profile=High|codec_type=video|width=1280|height=720|sample_aspect_ratio=1:1|pix_fmt=yuv420p|r_frame_rate=24/1|duration=3.000000|nb_read_frames=72
+format|nb_streams=1|duration=3.000000|bit_rate=4634768
+audio streams: 0
+full decode errors: none
+atom order: ftyp moov free mdat
+out frame 0 vs source frame 0: PSNR average:47.731699
+out frame 71 vs source frame 106: PSNR average:44.567571
+== ember-seal
+stream|codec_name=h264|profile=High|codec_type=video|width=1280|height=720|sample_aspect_ratio=1:1|pix_fmt=yuv420p|r_frame_rate=24/1|duration=3.000000|nb_read_frames=72
+format|nb_streams=1|duration=3.000000|bit_rate=3728093
+audio streams: 0
+full decode errors: none
+atom order: ftyp moov free mdat
+out frame 0 vs source frame 0: PSNR average:46.933121
+out frame 71 vs source frame 106: PSNR average:45.199299
+== rowan-ultimate
+stream|codec_name=h264|profile=High|codec_type=video|width=1280|height=720|sample_aspect_ratio=1:1|pix_fmt=yuv420p|r_frame_rate=24/1|duration=3.000000|nb_read_frames=72
+format|nb_streams=1|duration=3.000000|bit_rate=5217896
+audio streams: 0
+full decode errors: none
+atom order: ftyp moov free mdat
+out frame 0 vs source frame 0: PSNR average:46.926745
+out frame 71 vs source frame 106: PSNR average:43.486399
+== rowan-seal
+stream|codec_name=h264|profile=High|codec_type=video|width=1280|height=720|sample_aspect_ratio=1:1|pix_fmt=yuv420p|r_frame_rate=24/1|duration=3.000000|nb_read_frames=72
+format|nb_streams=1|duration=3.000000|bit_rate=4025733
+audio streams: 0
+full decode errors: none
+atom order: ftyp moov free mdat
+out frame 0 vs source frame 0: PSNR average:46.914750
+out frame 71 vs source frame 106: PSNR average:45.920136
+== ash-ultimate
+stream|codec_name=h264|profile=High|codec_type=video|width=1280|height=720|sample_aspect_ratio=1:1|pix_fmt=yuv420p|r_frame_rate=24/1|duration=3.000000|nb_read_frames=72
+format|nb_streams=1|duration=3.000000|bit_rate=4311229
+audio streams: 0
+full decode errors: none
+atom order: ftyp moov free mdat
+out frame 0 vs source frame 0: PSNR average:46.901978
+out frame 71 vs source frame 106: PSNR average:44.096073
+== ash-seal
+stream|codec_name=h264|profile=High|codec_type=video|width=1280|height=720|sample_aspect_ratio=1:1|pix_fmt=yuv420p|r_frame_rate=24/1|duration=3.000000|nb_read_frames=72
+format|nb_streams=1|duration=3.000000|bit_rate=4745738
+audio streams: 0
+full decode errors: none
+atom order: ftyp moov free mdat
+out frame 0 vs source frame 0: PSNR average:45.364570
+out frame 71 vs source frame 106: PSNR average:44.259598
+== morrow-ultimate
+stream|codec_name=h264|profile=High|codec_type=video|width=1280|height=720|sample_aspect_ratio=1:1|pix_fmt=yuv420p|r_frame_rate=24/1|duration=3.000000|nb_read_frames=72
+format|nb_streams=1|duration=3.000000|bit_rate=4392082
+audio streams: 0
+full decode errors: none
+atom order: ftyp moov free mdat
+out frame 0 vs source frame 0: PSNR average:47.817394
+out frame 71 vs source frame 106: PSNR average:45.646533
+== morrow-seal
+stream|codec_name=h264|profile=High|codec_type=video|width=1280|height=720|sample_aspect_ratio=1:1|pix_fmt=yuv420p|r_frame_rate=24/1|duration=3.000000|nb_read_frames=72
+format|nb_streams=1|duration=3.000000|bit_rate=4345720
+audio streams: 0
+full decode errors: none
+atom order: ftyp moov free mdat
+out frame 0 vs source frame 0: PSNR average:45.876150
+out frame 71 vs source frame 106: PSNR average:45.407171
+## poster decode (dwebp)
+ash-seal.webp: 1280x720
+ash-ultimate.webp: 1280x720
+ember-seal.webp: 1280x720
+ember-ultimate.webp: 1280x720
+morrow-seal.webp: 1280x720
+morrow-ultimate.webp: 1280x720
+rowan-seal.webp: 1280x720
+rowan-ultimate.webp: 1280x720
+## motion (160x90 grey, mean abs diff 0-255)
+{
+ "ember-ultimate": {
+  "frames": 72,
+  "consecutiveMeanAbsDiff": {
+   "mean": 9.966,
+   "min": 1.787,
+   "max": 45.502,
+   "maxAtFrame": 35
+  },
+  "zeroDiffPairs": 0,
+  "firstVsLast": 43.959,
+  "firstVsMiddle": 37.015,
+  "distinctDecodedFrames(framemd5)": 72
+ },
+ "ember-seal": {
+  "frames": 72,
+  "consecutiveMeanAbsDiff": {
+   "mean": 6.754,
+   "min": 0.952,
+   "max": 51.282,
+   "maxAtFrame": 37
+  },
+  "zeroDiffPairs": 0,
+  "firstVsLast": 34.758,
+  "firstVsMiddle": 42.116,
+  "distinctDecodedFrames(framemd5)": 72
+ },
+ "rowan-ultimate": {
+  "frames": 72,
+  "consecutiveMeanAbsDiff": {
+   "mean": 9.569,
+   "min": 2.874,
+   "max": 44.297,
+   "maxAtFrame": 35
+  },
+  "zeroDiffPairs": 0,
+  "firstVsLast": 34.789,
+  "firstVsMiddle": 32.422,
+  "distinctDecodedFrames(framemd5)": 72
+ },
+ "rowan-seal": {
+  "frames": 72,
+  "consecutiveMeanAbsDiff": {
+   "mean": 6.822,
+   "min": 0.364,
+   "max": 41.912,
+   "maxAtFrame": 35
+  },
+  "zeroDiffPairs": 0,
+  "firstVsLast": 29.65,
+  "firstVsMiddle": 27.401,
+  "distinctDecodedFrames(framemd5)": 72
+ },
+ "ash-ultimate": {
+  "frames": 72,
+  "consecutiveMeanAbsDiff": {
+   "mean": 12.203,
+   "min": 3.034,
+   "max": 52.67,
+   "maxAtFrame": 36
+  },
+  "zeroDiffPairs": 0,
+  "firstVsLast": 47.469,
+  "firstVsMiddle": 27.836,
+  "distinctDecodedFrames(framemd5)": 72
+ },
+ "ash-seal": {
+  "frames": 72,
+  "consecutiveMeanAbsDiff": {
+   "mean": 9.201,
+   "min": 0.437,
+   "max": 49.138,
+   "maxAtFrame": 35
+  },
+  "zeroDiffPairs": 0,
+  "firstVsLast": 46.432,
+  "firstVsMiddle": 58.208,
+  "distinctDecodedFrames(framemd5)": 72
+ },
+ "morrow-ultimate": {
+  "frames": 72,
+  "consecutiveMeanAbsDiff": {
+   "mean": 8.15,
+   "min": 1.823,
+   "max": 41.982,
+   "maxAtFrame": 35
+  },
+  "zeroDiffPairs": 0,
+  "firstVsLast": 28.497,
+  "firstVsMiddle": 31.004,
+  "distinctDecodedFrames(framemd5)": 72
+ },
+ "morrow-seal": {
+  "frames": 72,
+  "consecutiveMeanAbsDiff": {
+   "mean": 8.691,
+   "min": 0.664,
+   "max": 42.943,
+   "maxAtFrame": 35
+  },
+  "zeroDiffPairs": 0,
+  "firstVsLast": 34.986,
+  "firstVsMiddle": 31.197,
+  "distinctDecodedFrames(framemd5)": 72
+ }
+}
+## luma
+{"ember-ultimate": {"meanLuma": {"min": 40.3, "max": 131.4, "maxAtFrame": 47}, "largestFrameToFrameLumaRise": 31.3, "atFrame": 42}, "ember-seal": {"meanLuma": {"min": 39.0, "max": 71.4, "maxAtFrame": 44}, "largestFrameToFrameLumaRise": 12.4, "atFrame": 40}, "rowan-ultimate": {"meanLuma": {"min": 38.1, "max": 94.8, "maxAtFrame": 49}, "largestFrameToFrameLumaRise": 13.3, "atFrame": 42}, "rowan-seal": {"meanLuma": {"min": 35.2, "max": 66.7, "maxAtFrame": 45}, "largestFrameToFrameLumaRise": 11.5, "atFrame": 38}, "ash-ultimate": {"meanLuma": {"min": 31.9, "max": 119.0, "maxAtFrame": 57}, "largestFrameToFrameLumaRise": 15.3, "atFrame": 48}, "ash-seal": {"meanLuma": {"min": 43.0, "max": 107.9, "maxAtFrame": 39}, "largestFrameToFrameLumaRise": 22.5, "atFrame": 36}, "morrow-ultimate": {"meanLuma": {"min": 36.4, "max": 111.5, "maxAtFrame": 45}, "largestFrameToFrameLumaRise": 21.8, "atFrame": 42}, "morrow-seal": {"meanLuma": {"min": 41.8, "max": 76.2, "maxAtFrame": 50}, "largestFrameToFrameLumaRise": 21.5, "atFrame": 48}}

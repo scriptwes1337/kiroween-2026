@@ -1,0 +1,464 @@
+{
+  "description": "22 media files added to midnight-shelter-kiro/public after the 101-file baseline. The 101 baseline files are unchanged and stay in media-manifest.sha256.",
+  "date": "2026-12-03",
+  "reviewed": "not human-reviewed for listening, likeness or quality; decode verified with ffmpeg/ffprobe only; not decoded in Chrome yet",
+  "count": 22,
+  "files": [
+    {
+      "path": "assets/wizard/ash-stress.webp",
+      "sha256": "3b885227b52ec9f62e8d50ba87209d8332f058fba82fcfffb34af838d5b44c41",
+      "bytes": 223726,
+      "width": 800,
+      "height": 1024,
+      "kind": "portrait-stress",
+      "source": {
+        "tool": "built-in image generation (orchestrator, authorised)",
+        "file": "/Users/wellesley/.codex/generated_images/01a23b8b-50c2-7d93-8a00-62d6860c132c/exec-8f0a87ac-8a09-48fd-be1c-fd90dea4fc73.png",
+        "sha256": "5cd91f0eb12b8df739d48c820279f921bc7b33a6754026865841227b66a6278f",
+        "brief": "Identity-preserving stressed variant: only widened eyes, tense brows and jaw; face identity, robe, hair, staff, pose and framing preserved; transparent background requested."
+      },
+      "processing": "same scale and encode as the normal image (same output size, so the 1 s panic swap does not jump)",
+      "generatedBy": "authorised external image generation tool, operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "assets/wizard/ash-thumb.webp",
+      "sha256": "01c956fa55066816e902f88a70f5d3fcef17fdbf838d4598abb7760f39812fbd",
+      "bytes": 27660,
+      "width": 256,
+      "height": 256,
+      "kind": "portrait-thumbnail",
+      "source": {
+        "tool": "built-in image generation (orchestrator, authorised)",
+        "file": "/Users/wellesley/.codex/generated_images/01a23b8b-50c2-7d93-8a00-62d6860c132c/exec-26b49906-a2b8-4088-b50a-54b4f684dea8.png",
+        "sha256": "ab7cd1f760d3f69272707f65180e9ed44812342bbc9c8e7a1f8376e8d331c3fe",
+        "brief": "Derived from the normal portrait (no new generation)."
+      },
+      "processing": "square face crop (side 0.36 x width, centre 0.46, 0.12) of the 1024 px image, scaled to 256x256, cwebp -q 88 -alpha_q 100",
+      "generatedBy": "authorised external image generation tool, operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "assets/wizard/ash.webp",
+      "sha256": "32c1c1c00b14897cdcadd5d57c3970c82846ab8c7f0659ff84c32796a5ec3616",
+      "bytes": 241616,
+      "width": 800,
+      "height": 1024,
+      "kind": "portrait",
+      "source": {
+        "tool": "built-in image generation (orchestrator, authorised)",
+        "file": "/Users/wellesley/.codex/generated_images/01a23b8b-50c2-7d93-8a00-62d6860c132c/exec-26b49906-a2b8-4088-b50a-54b4f684dea8.png",
+        "sha256": "ab7cd1f760d3f69272707f65180e9ed44812342bbc9c8e7a1f8376e8d331c3fe",
+        "brief": "Polished Souls-like painted human wizard matching the illustrated Gothic bosses; dark desaturated cloth and metal; full figure, transparent background."
+      },
+      "processing": "scale to 1024 px high (ffmpeg lanczos), cwebp -q 88 -alpha_q 100 -m 6; alpha kept",
+      "generatedBy": "authorised external image generation tool, operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "assets/wizard/ember-stress.webp",
+      "sha256": "396b13a53d3a2f281fd2920eb55ec0ba2832066cea59c6ef9bc6554e6c88d10d",
+      "bytes": 192614,
+      "width": 682,
+      "height": 1024,
+      "kind": "portrait-stress",
+      "source": {
+        "tool": "built-in image generation (orchestrator, authorised)",
+        "file": "/Users/wellesley/.codex/generated_images/01a23b8b-50c2-7d93-8a00-62d6860c132c/exec-4d94a1bb-2cec-4832-a6ec-417ec3496816.png",
+        "sha256": "2ebc175583d570f3897f01b5959e99ab70e0c5fcefaf083b1776737a8efebf5f",
+        "brief": "Identity-preserving stressed variant: only widened eyes, tense brows and jaw; face identity, robe, hair, staff, pose and framing preserved; transparent background requested."
+      },
+      "processing": "same scale and encode as the normal image (same output size, so the 1 s panic swap does not jump)",
+      "generatedBy": "authorised external image generation tool, operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "assets/wizard/ember-thumb.webp",
+      "sha256": "381ea277ae96ba0bfca584d290096761895b39f94c16332572dc0e52b563afb5",
+      "bytes": 19212,
+      "width": 256,
+      "height": 256,
+      "kind": "portrait-thumbnail",
+      "source": {
+        "tool": "built-in image generation (orchestrator, authorised)",
+        "file": "/Users/wellesley/.codex/generated_images/01a23b8b-50c2-7d93-8a00-62d6860c132c/exec-f7ab9dcd-fce4-4fd3-8d0d-8a29f616c3c6.png",
+        "sha256": "d32a2a994a334ac73439f7100b1a958bb3f57f608a62fa52aa66c1f6ec1ed5a8",
+        "brief": "Derived from the normal portrait (no new generation)."
+      },
+      "processing": "square face crop (side 0.36 x width, centre 0.44, 0.1) of the 1024 px image, scaled to 256x256, cwebp -q 88 -alpha_q 100",
+      "generatedBy": "authorised external image generation tool, operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "assets/wizard/ember.webp",
+      "sha256": "5f8a796c062faaaceb328bc6b4ce9df6367f852f61c2528920c7bfe94d88e2d4",
+      "bytes": 196236,
+      "width": 682,
+      "height": 1024,
+      "kind": "portrait",
+      "source": {
+        "tool": "built-in image generation (orchestrator, authorised)",
+        "file": "/Users/wellesley/.codex/generated_images/01a23b8b-50c2-7d93-8a00-62d6860c132c/exec-f7ab9dcd-fce4-4fd3-8d0d-8a29f616c3c6.png",
+        "sha256": "d32a2a994a334ac73439f7100b1a958bb3f57f608a62fa52aa66c1f6ec1ed5a8",
+        "brief": "Polished Souls-like painted human wizard matching the illustrated Gothic bosses; dark desaturated cloth and metal; full figure, transparent background."
+      },
+      "processing": "scale to 1024 px high (ffmpeg lanczos), cwebp -q 88 -alpha_q 100 -m 6; alpha kept",
+      "generatedBy": "authorised external image generation tool, operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "assets/wizard/morrow-stress.webp",
+      "sha256": "f20e188240b2d2466ef39869d3a1668ecb1c9a5b73bdc0ea12f465ab95f3131b",
+      "bytes": 195024,
+      "width": 682,
+      "height": 1024,
+      "kind": "portrait-stress",
+      "source": {
+        "tool": "built-in image generation (orchestrator, authorised)",
+        "file": "/Users/wellesley/.codex/generated_images/01a23b8b-50c2-7d93-8a00-62d6860c132c/exec-f71e5060-5f83-40f7-be8f-f0d75b5c608e.png",
+        "sha256": "b709f08e7911cb4bd3bbd83935f3a2e9a0810385b15a62220ea10b2a24ab4a62",
+        "brief": "Identity-preserving stressed variant: only widened eyes, tense brows and jaw; face identity, robe, hair, staff, pose and framing preserved; transparent background requested."
+      },
+      "processing": "same scale and encode as the normal image (same output size, so the 1 s panic swap does not jump)",
+      "generatedBy": "authorised external image generation tool, operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "assets/wizard/morrow-thumb.webp",
+      "sha256": "32e661db64c2f22c783373195ac7bc1796ce9d3673f3b4ab28f0cf570227e834",
+      "bytes": 25230,
+      "width": 256,
+      "height": 256,
+      "kind": "portrait-thumbnail",
+      "source": {
+        "tool": "built-in image generation (orchestrator, authorised)",
+        "file": "/Users/wellesley/.codex/generated_images/01a23b8b-50c2-7d93-8a00-62d6860c132c/exec-41c70292-9079-4bb7-a318-f76e66f4c32a.png",
+        "sha256": "05eace2d5a6f23b1e4cb229fa927f821fe226943f5bdcfda1a025cfd24cb976f",
+        "brief": "Derived from the normal portrait (no new generation)."
+      },
+      "processing": "square face crop (side 0.36 x width, centre 0.45, 0.115) of the 1024 px image, scaled to 256x256, cwebp -q 88 -alpha_q 100",
+      "generatedBy": "authorised external image generation tool, operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "assets/wizard/morrow.webp",
+      "sha256": "d407189e0bb8745c77d1b085cf9ff3ba0470e93dc4b6b1759c99804cecc55e2b",
+      "bytes": 219570,
+      "width": 682,
+      "height": 1024,
+      "kind": "portrait",
+      "source": {
+        "tool": "built-in image generation (orchestrator, authorised)",
+        "file": "/Users/wellesley/.codex/generated_images/01a23b8b-50c2-7d93-8a00-62d6860c132c/exec-41c70292-9079-4bb7-a318-f76e66f4c32a.png",
+        "sha256": "05eace2d5a6f23b1e4cb229fa927f821fe226943f5bdcfda1a025cfd24cb976f",
+        "brief": "Polished Souls-like painted human wizard matching the illustrated Gothic bosses; dark desaturated cloth and metal; full figure, transparent background."
+      },
+      "processing": "scale to 1024 px high (ffmpeg lanczos), cwebp -q 88 -alpha_q 100 -m 6; alpha kept",
+      "generatedBy": "authorised external image generation tool, operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "assets/wizard/rowan-stress.webp",
+      "sha256": "00e6430d981bbbc63bb57f17b388d72e1b1f9518888024fe7e8c049778563c5a",
+      "bytes": 156592,
+      "width": 682,
+      "height": 1024,
+      "kind": "portrait-stress",
+      "source": {
+        "tool": "built-in image generation (orchestrator, authorised)",
+        "file": "/Users/wellesley/.codex/generated_images/01a23b8b-50c2-7d93-8a00-62d6860c132c/exec-6ca55f0d-3bdb-42e6-aad1-25bf90b2a5b8.png",
+        "sha256": "b3c2cefa05c5d9a2dc6d73a3ebb3db38cbd14e281f346f2cc21643929d161bec",
+        "brief": "Identity-preserving stressed variant: only widened eyes, tense brows and jaw; face identity, robe, hair, staff, pose and framing preserved; transparent background requested."
+      },
+      "processing": "same scale and encode as the normal image (same output size, so the 1 s panic swap does not jump)",
+      "generatedBy": "authorised external image generation tool, operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "assets/wizard/rowan-thumb.webp",
+      "sha256": "949bb69d80b9f2da04bbcf91d52c52be525f2dac4a6653adee27687e0569319d",
+      "bytes": 21572,
+      "width": 256,
+      "height": 256,
+      "kind": "portrait-thumbnail",
+      "source": {
+        "tool": "built-in image generation (orchestrator, authorised)",
+        "file": "/Users/wellesley/.codex/generated_images/01a23b8b-50c2-7d93-8a00-62d6860c132c/exec-ffa97fb2-94fd-4d4c-b223-2737ee581bef.png",
+        "sha256": "b652617b455cc17113e327a2c00369a23cddb910d04fbc615b9796ac6104eed6",
+        "brief": "Derived from the normal portrait (no new generation)."
+      },
+      "processing": "square face crop (side 0.36 x width, centre 0.47, 0.1) of the 1024 px image, scaled to 256x256, cwebp -q 88 -alpha_q 100",
+      "generatedBy": "authorised external image generation tool, operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "assets/wizard/rowan.webp",
+      "sha256": "10e41ec268f926181f832ed24db252517930f75e734277b6a53066aa8a7ebb00",
+      "bytes": 183940,
+      "width": 682,
+      "height": 1024,
+      "kind": "portrait",
+      "source": {
+        "tool": "built-in image generation (orchestrator, authorised)",
+        "file": "/Users/wellesley/.codex/generated_images/01a23b8b-50c2-7d93-8a00-62d6860c132c/exec-ffa97fb2-94fd-4d4c-b223-2737ee581bef.png",
+        "sha256": "b652617b455cc17113e327a2c00369a23cddb910d04fbc615b9796ac6104eed6",
+        "brief": "Polished Souls-like painted human wizard matching the illustrated Gothic bosses; dark desaturated cloth and metal; full figure, transparent background."
+      },
+      "processing": "scale to 1024 px high (ffmpeg lanczos), cwebp -q 88 -alpha_q 100 -m 6; alpha kept",
+      "generatedBy": "authorised external image generation tool, operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "audio/sfx/clown-attack.m4a",
+      "sha256": "5f51a986735d23ab2d26e8e7f70410c2c4a21b78bd2724c763e5d1a862f889e2",
+      "bytes": 17570,
+      "durationSeconds": 1,
+      "kind": "sfx-attack",
+      "source": {
+        "tool": "MiniMax Design generate_music, model elevenlabs-music-v2, mode instrumental, length 3 s (3.024 s file)",
+        "note": "a short generated instrumental adapted to a sound effect, not a purpose-built SFX model",
+        "project": "p_411d7fb9039494767da791b0",
+        "composition": "cmp_7674b97b4c2a",
+        "task": "tsk_29095a174813",
+        "version": "ver_7b918da7afa2",
+        "resourceName": "Midnight Shelter v3 — clown-cast one-shot",
+        "file": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_7b918da7afa2.mp3",
+        "sha256": "37a4eaa1f93781f7be3af6c68a5019f5d11cc295c0b3aa054270257be0fcfc7f",
+        "sourceDurationSeconds": 3.024,
+        "brief": "warped toy and piano clink with a ratchet-flutter whoosh; single isolated immediate transient with a tail to silence within 2 s; no melody, beat, rhythm, voice or background bed; controlled peaks; original horror; dark, gritty, weighty, not arcade"
+      },
+      "processing": "atrim start 0.01 s duration 1 s, 5 ms fade-in, 0.2 s fade-out, linear gain to -21 LUFS capped at -3 dBFS peak, AAC 128 kb/s 44.1 kHz stereo",
+      "generatedBy": "authorised external generation tool (MiniMax Design), operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "audio/sfx/clown-hit.m4a",
+      "sha256": "d91ec802c3a82f6921c8ec32262f79a9a3624944f7547e9420b1a00e1496fe94",
+      "bytes": 17521,
+      "durationSeconds": 1,
+      "kind": "sfx-hit",
+      "source": {
+        "tool": "MiniMax Design generate_music, model elevenlabs-music-v2, mode instrumental, length 3 s (3.024 s file)",
+        "note": "a short generated instrumental adapted to a sound effect, not a purpose-built SFX model",
+        "project": "p_411d7fb9039494767da791b0",
+        "composition": "cmp_7674b97b4c2a",
+        "task": "tsk_71c50fea4474",
+        "version": "ver_18cdb0589a0e",
+        "resourceName": "Midnight Shelter v3 — clown-hit one-shot",
+        "file": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_18cdb0589a0e.mp3",
+        "sha256": "8eac12fa2de164a037619dcd5a37e422860f2e2e7e5c0e91982de89efb31e428",
+        "sourceDurationSeconds": 3.024,
+        "brief": "porcelain mask clack, squeeze creak, fabric thud; single isolated immediate transient with a tail to silence within 2 s; no melody, beat, rhythm, voice or background bed; controlled peaks; original horror; dark, gritty, weighty, not arcade"
+      },
+      "processing": "atrim start 0.15 s duration 1 s, 5 ms fade-in, 0.2 s fade-out, linear gain to -22 LUFS capped at -3 dBFS peak, AAC 128 kb/s 44.1 kHz stereo",
+      "generatedBy": "authorised external generation tool (MiniMax Design), operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "audio/sfx/devil-attack.m4a",
+      "sha256": "5ab257245b2d1372bc4beafef74d675e60d0f555b8c29427fcc6ab4d8d27a75b",
+      "bytes": 25316,
+      "durationSeconds": 1.5,
+      "kind": "sfx-attack",
+      "source": {
+        "tool": "MiniMax Design generate_music, model elevenlabs-music-v2, mode instrumental, length 3 s (3.024 s file)",
+        "note": "a short generated instrumental adapted to a sound effect, not a purpose-built SFX model",
+        "project": "p_411d7fb9039494767da791b0",
+        "composition": "cmp_7674b97b4c2a",
+        "task": "tsk_4bf66ff29666",
+        "version": "ver_cec25ed806ca",
+        "resourceName": "Midnight Shelter v3 — devil-cast one-shot",
+        "file": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_cec25ed806ca.mp3",
+        "sha256": "ba5b380681c8265eb792c6108a42b9f4e614f3cb3bbc83f8c8103ec6f83c393c",
+        "sourceDurationSeconds": 3.024,
+        "brief": "iron gate snap, volcanic stone and a fire-lance launch; single isolated immediate transient with a tail to silence within 2 s; no melody, beat, rhythm, voice or background bed; controlled peaks; original horror; dark, gritty, weighty, not arcade"
+      },
+      "processing": "atrim start 0.01 s duration 1.5 s, 5 ms fade-in, 0.2 s fade-out, linear gain to -21 LUFS capped at -3 dBFS peak, AAC 128 kb/s 44.1 kHz stereo",
+      "generatedBy": "authorised external generation tool (MiniMax Design), operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "audio/sfx/devil-hit.m4a",
+      "sha256": "bd0db4dc19f77d9aff26f9450fe50d142324b551d8ca2ff7dcf542532a2426f3",
+      "bytes": 20623,
+      "durationSeconds": 1.2,
+      "kind": "sfx-hit",
+      "source": {
+        "tool": "MiniMax Design generate_music, model elevenlabs-music-v2, mode instrumental, length 3 s (3.024 s file)",
+        "note": "a short generated instrumental adapted to a sound effect, not a purpose-built SFX model",
+        "project": "p_411d7fb9039494767da791b0",
+        "composition": "cmp_7674b97b4c2a",
+        "task": "tsk_4c1cbf0edb1f",
+        "version": "ver_9775aac882ba",
+        "resourceName": "Midnight Shelter v3 — devil-hit one-shot",
+        "file": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_9775aac882ba.mp3",
+        "sha256": "61b3b7e30b358506eb2484569f10528ab2048999c8553f0d0b3f3845796787d6",
+        "sourceDurationSeconds": 3.024,
+        "brief": "iron armour crack, volcanic rock and a smothered flame; single isolated immediate transient with a tail to silence within 2 s; no melody, beat, rhythm, voice or background bed; controlled peaks; original horror; dark, gritty, weighty, not arcade"
+      },
+      "processing": "atrim start 0.01 s duration 1.2 s, 5 ms fade-in, 0.25 s fade-out, linear gain to -22 LUFS capped at -3 dBFS peak, AAC 128 kb/s 44.1 kHz stereo",
+      "generatedBy": "authorised external generation tool (MiniMax Design), operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "audio/sfx/player-attack.m4a",
+      "sha256": "0fc2f2bef478146470abd4edb80bd4f6a7743bba23f8792522376adf1f48b25b",
+      "bytes": 20785,
+      "durationSeconds": 1.2,
+      "kind": "sfx-attack",
+      "source": {
+        "tool": "MiniMax Design generate_music, model elevenlabs-music-v2, mode instrumental, length 3 s (3.024 s file)",
+        "note": "a short generated instrumental adapted to a sound effect, not a purpose-built SFX model",
+        "project": "p_411d7fb9039494767da791b0",
+        "composition": "cmp_7674b97b4c2a",
+        "task": "tsk_829d460ee209",
+        "version": "ver_e3493adec635",
+        "resourceName": "Midnight Shelter v3 — player-cast one-shot",
+        "file": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_e3493adec635.mp3",
+        "sha256": "4546db2563e0131977160d66f18a53d44adc22d19b96e5c8b869c4b3dd7883c9",
+        "sourceDurationSeconds": 3.024,
+        "brief": "dry leather and wooden wand movement with an ember-glass shimmer; single isolated immediate transient with a tail to silence within 2 s; no melody, beat, rhythm, voice or background bed; controlled peaks; original horror; dark, gritty, weighty, not arcade"
+      },
+      "processing": "atrim start 0.05 s duration 1.2 s, 5 ms fade-in, 0.25 s fade-out, linear gain to -21 LUFS capped at -3 dBFS peak, AAC 128 kb/s 44.1 kHz stereo",
+      "generatedBy": "authorised external generation tool (MiniMax Design), operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "audio/sfx/player-hit.m4a",
+      "sha256": "df0022447d19534a7625d99f614de78449b5f2848a7881c37a8af5b3a13c6926",
+      "bytes": 12790,
+      "durationSeconds": 0.7,
+      "kind": "sfx-hit",
+      "source": {
+        "tool": "MiniMax Design generate_music, model elevenlabs-music-v2, mode instrumental, length 3 s (3.024 s file)",
+        "note": "a short generated instrumental adapted to a sound effect, not a purpose-built SFX model",
+        "project": "p_411d7fb9039494767da791b0",
+        "composition": "cmp_7674b97b4c2a",
+        "task": "tsk_180381d0a399",
+        "version": "ver_415a3fd9ebd6",
+        "resourceName": "Midnight Shelter v3 — player-hit one-shot",
+        "file": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_415a3fd9ebd6.mp3",
+        "sha256": "94b0c233fd17438f5c2a020b089563e5817269b263ee97a23c28e73263152abe",
+        "sourceDurationSeconds": 3.024,
+        "brief": "chest thump, glass ward crack, short expelled air; single isolated immediate transient with a tail to silence within 2 s; no melody, beat, rhythm, voice or background bed; controlled peaks; original horror; dark, gritty, weighty, not arcade"
+      },
+      "processing": "atrim start 0.11 s duration 0.7 s, 5 ms fade-in, 0.15 s fade-out, linear gain to -22 LUFS capped at -3 dBFS peak, then +2 dB into alimiter at -3 dBFS (very transient source), AAC 128 kb/s 44.1 kHz stereo",
+      "generatedBy": "authorised external generation tool (MiniMax Design), operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "audio/sfx/revenant-attack.m4a",
+      "sha256": "8f9bee1bf434e411af01f383e0cd05821388e106b54d11930f781f54dd31c789",
+      "bytes": 19069,
+      "durationSeconds": 1.1,
+      "kind": "sfx-attack",
+      "source": {
+        "tool": "MiniMax Design generate_music, model elevenlabs-music-v2, mode instrumental, length 3 s (3.024 s file)",
+        "note": "a short generated instrumental adapted to a sound effect, not a purpose-built SFX model",
+        "project": "p_411d7fb9039494767da791b0",
+        "composition": "cmp_7674b97b4c2a",
+        "task": "tsk_c34b6cd85ad0",
+        "version": "ver_abfbf2d59b3c",
+        "resourceName": "Midnight Shelter v3 — revenant-cast one-shot",
+        "file": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_abfbf2d59b3c.mp3",
+        "sha256": "490daca91f5489cebbfd932259e017eeb53002ba18e34316ca17b6633b98d034",
+        "sourceDurationSeconds": 3.024,
+        "brief": "old paper, reversed air and a glass quill snap; single isolated immediate transient with a tail to silence within 2 s; no melody, beat, rhythm, voice or background bed; controlled peaks; original horror; dark, gritty, weighty, not arcade"
+      },
+      "processing": "atrim start 0.16 s duration 1.1 s, 5 ms fade-in, 0.2 s fade-out, linear gain to -21 LUFS capped at -3 dBFS peak, AAC 128 kb/s 44.1 kHz stereo",
+      "generatedBy": "authorised external generation tool (MiniMax Design), operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "audio/sfx/revenant-hit.m4a",
+      "sha256": "ce37e89a434e5b95851d864c5f8889aad34f0debfc487bc2d35f3bdfd89e70e6",
+      "bytes": 15915,
+      "durationSeconds": 0.9,
+      "kind": "sfx-hit",
+      "source": {
+        "tool": "MiniMax Design generate_music, model elevenlabs-music-v2, mode instrumental, length 3 s (3.024 s file)",
+        "note": "a short generated instrumental adapted to a sound effect, not a purpose-built SFX model",
+        "project": "p_411d7fb9039494767da791b0",
+        "composition": "cmp_7674b97b4c2a",
+        "task": "tsk_3b54a712814c",
+        "version": "ver_a289da2f3145",
+        "resourceName": "Midnight Shelter v3 — revenant-hit one-shot",
+        "file": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_a289da2f3145.mp3",
+        "sha256": "948843c2d0ae395256f774d7a5124ded0a92bbf4a7e72c3284865b1665401743",
+        "sourceDurationSeconds": 3.024,
+        "brief": "parchment tear, glass fracture, icy falling air; single isolated immediate transient with a tail to silence within 2 s; no melody, beat, rhythm, voice or background bed; controlled peaks; original horror; dark, gritty, weighty, not arcade"
+      },
+      "processing": "atrim start 0.22 s duration 0.9 s, 5 ms fade-in, 0.2 s fade-out, linear gain to -22 LUFS capped at -3 dBFS peak, AAC 128 kb/s 44.1 kHz stereo",
+      "generatedBy": "authorised external generation tool (MiniMax Design), operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "audio/sfx/undertaker-attack.m4a",
+      "sha256": "9f8b6d9746cac60d5d8bb0d7884de0fc94ff25854368c6dddb9763a87e2b46bb",
+      "bytes": 22386,
+      "durationSeconds": 1.3,
+      "kind": "sfx-attack",
+      "source": {
+        "tool": "MiniMax Design generate_music, model elevenlabs-music-v2, mode instrumental, length 3 s (3.024 s file)",
+        "note": "a short generated instrumental adapted to a sound effect, not a purpose-built SFX model",
+        "project": "p_411d7fb9039494767da791b0",
+        "composition": "cmp_7674b97b4c2a",
+        "task": "tsk_624aef2cd3fc",
+        "version": "ver_ce1b9f8a70c7",
+        "resourceName": "Midnight Shelter v3 — undertaker-cast one-shot",
+        "file": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_ce1b9f8a70c7.mp3",
+        "sha256": "e99c784c8dce2da13a498b75222b9dacd369adf1af408cd3d4a1bf6d7fb6a64e",
+        "sourceDurationSeconds": 3.024,
+        "brief": "brass bell, coffin hinge, grave wind and chain; single isolated immediate transient with a tail to silence within 2 s; no melody, beat, rhythm, voice or background bed; controlled peaks; original horror; dark, gritty, weighty, not arcade"
+      },
+      "processing": "atrim start 0.1 s duration 1.3 s, 5 ms fade-in, 0.25 s fade-out, linear gain to -21 LUFS capped at -3 dBFS peak, AAC 128 kb/s 44.1 kHz stereo",
+      "generatedBy": "authorised external generation tool (MiniMax Design), operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "audio/sfx/undertaker-hit.m4a",
+      "sha256": "21b2a6ad692a5285b572e288cc24160311dec741539be4fd1646106c267a8663",
+      "bytes": 15894,
+      "durationSeconds": 0.9,
+      "kind": "sfx-hit",
+      "source": {
+        "tool": "MiniMax Design generate_music, model elevenlabs-music-v2, mode instrumental, length 3 s (3.024 s file)",
+        "note": "a short generated instrumental adapted to a sound effect, not a purpose-built SFX model",
+        "project": "p_411d7fb9039494767da791b0",
+        "composition": "cmp_7674b97b4c2a",
+        "task": "tsk_95612b517520",
+        "version": "ver_9eac24bdfe51",
+        "resourceName": "Midnight Shelter v3 — undertaker-hit one-shot",
+        "file": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_9eac24bdfe51.mp3",
+        "sha256": "edc7633fc797af7256e0496eb7ae9d48bb0c2a737ca3ed28341e67af276320e7",
+        "sourceDurationSeconds": 3.024,
+        "brief": "coffin-wood thud, brittle clack, chain recoil; single isolated immediate transient with a tail to silence within 2 s; no melody, beat, rhythm, voice or background bed; controlled peaks; original horror; dark, gritty, weighty, not arcade"
+      },
+      "processing": "atrim start 0.01 s duration 0.9 s, 5 ms fade-in, 0.2 s fade-out, linear gain to -22 LUFS capped at -3 dBFS peak, AAC 128 kb/s 44.1 kHz stereo",
+      "generatedBy": "authorised external generation tool (MiniMax Design), operated by the orchestrator",
+      "copiedBy": "Kiro CLI",
+      "date": "2026-12-03"
+    }
+  ]
+}

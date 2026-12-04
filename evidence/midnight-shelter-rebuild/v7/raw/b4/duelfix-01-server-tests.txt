@@ -1,0 +1,855 @@
+TAP version 13
+# Subtest: four boss finishers, one per chapter, 6-10 s; death 6.583 s (v7 neutral film, native); the ultimate clip IS the engine cut-in (3.0 s)
+ok 1 - four boss finishers, one per chapter, 6-10 s; death 6.583 s (v7 neutral film, native); the ultimate clip IS the engine cut-in (3.0 s)
+  ---
+  duration_ms: 3.470583
+  type: 'test'
+  ...
+# Subtest: timelines start at 0, are strictly increasing, end before the clip ends, and every beat has a caption
+ok 2 - timelines start at 0, are strictly increasing, end before the clip ends, and every beat has a caption
+  ---
+  duration_ms: 0.367667
+  type: 'test'
+  ...
+# Subtest: flash budget: at most 2 local brightness changes per finale and never more than 3 in any second
+ok 3 - flash budget: at most 2 local brightness changes per finale and never more than 3 in any second
+  ---
+  duration_ms: 0.201541
+  type: 'test'
+  ...
+# Subtest: innocent bosses are released; the Devil is slain and not redeemed; duels have no story rescue
+ok 4 - innocent bosses are released; the Devil is slain and not redeemed; duels have no story rescue
+  ---
+  duration_ms: 0.192709
+  type: 'test'
+  ...
+# Subtest: the delivered v4 clip in use (ultimate): actual name under /v4/video/, hash equals the delivery record; the old death and 4 boss films stay
+ok 5 - the delivered v4 clip in use (ultimate): actual name under /v4/video/, hash equals the delivery record; the old death and 4 boss films stay
+  ---
+  duration_ms: 14.445708
+  type: 'test'
+  ...
+# Subtest: finale cue keys are the confirmed existing effect keys; the death and duel finales leave vocals to the reaction API
+ok 6 - finale cue keys are the confirmed existing effect keys; the death and duel finales leave vocals to the reaction API
+  ---
+  duration_ms: 0.159958
+  type: 'test'
+  ...
+# Subtest: duel finale only for a server seal result with a winner; both perspectives; captions name the defeated wizard
+ok 7 - duel finale only for a server seal result with a winner; both perspectives; captions name the defeated wizard
+  ---
+  duration_ms: 0.179667
+  type: 'test'
+  ...
+# Subtest: result audio after a finale is quiet; otherwise a win cue or one death reaction then a laugh; actor ids
+ok 8 - result audio after a finale is quiet; otherwise a win cue or one death reaction then a laugh; actor ids
+  ---
+  duration_ms: 0.066541
+  type: 'test'
+  ...
+# Subtest: pending clips are never requested; reduced motion and failures use stills
+ok 9 - pending clips are never requested; reduced motion and failures use stills
+  ---
+  duration_ms: 0.286875
+  type: 'test'
+  ...
+# Subtest: finale keys: held or early keys never skip; buttons handle their own Enter; Space pauses; reduced motion steps
+ok 10 - finale keys: held or early keys never skip; buttons handle their own Enter; Space pauses; reduced motion steps
+  ---
+  duration_ms: 0.391333
+  type: 'test'
+  ...
+# Subtest: duel protocol validation
+    # Subtest: accepts every well-formed client message
+    ok 1 - accepts every well-formed client message
+      ---
+      duration_ms: 2.031375
+      type: 'test'
+      ...
+    # Subtest: the appearance enums match the saved-profile enums exactly
+    ok 2 - the appearance enums match the saved-profile enums exactly
+      ---
+      duration_ms: 0.100625
+      type: 'test'
+      ...
+    # Subtest: rejects broken JSON, non-objects and a missing type
+    ok 3 - rejects broken JSON, non-objects and a missing type
+      ---
+      duration_ms: 0.304917
+      type: 'test'
+      ...
+    # Subtest: rejects oversize frames before parsing them
+    ok 4 - rejects oversize frames before parsing them
+      ---
+      duration_ms: 0.087875
+      type: 'test'
+      ...
+    # Subtest: rejects every extra field, including side, damage and profile text
+    ok 5 - rejects every extra field, including side, damage and profile text
+      ---
+      duration_ms: 0.111666
+      type: 'test'
+      ...
+    # Subtest: rejects missing fields
+    ok 6 - rejects missing fields
+      ---
+      duration_ms: 0.068625
+      type: 'test'
+      ...
+    # Subtest: validates appearance strictly: unknown values, extra and missing properties, wrong types
+    ok 7 - validates appearance strictly: unknown values, extra and missing properties, wrong types
+      ---
+      duration_ms: 0.122792
+      type: 'test'
+      ...
+    # Subtest: validates names: length, type and control characters
+    ok 8 - validates names: length, type and control characters
+      ---
+      duration_ms: 0.220167
+      type: 'test'
+      ...
+    # Subtest: validates room codes against the unambiguous alphabet
+    ok 9 - validates room codes against the unambiguous alphabet
+      ---
+      duration_ms: 0.261958
+      type: 'test'
+      ...
+    # Subtest: accepts only real keys in key intents
+    ok 10 - accepts only real keys in key intents
+      ---
+      duration_ms: 0.363458
+      type: 'test'
+      ...
+    # Subtest: validates seq and choose numbers
+    ok 11 - validates seq and choose numbers
+      ---
+      duration_ms: 0.119083
+      type: 'test'
+      ...
+    # Subtest: ready needs a real boolean
+    ok 12 - ready needs a real boolean
+      ---
+      duration_ms: 3.604167
+      type: 'test'
+      ...
+    # Subtest: parseServerFrame only passes known server types
+    ok 13 - parseServerFrame only passes known server types
+      ---
+      duration_ms: 0.382833
+      type: 'test'
+      ...
+    1..13
+ok 11 - duel protocol validation
+  ---
+  duration_ms: 8.872875
+  type: 'suite'
+  ...
+# Subtest: v7 duel look safety (batch 4)
+    # Subtest: the fixed hero has a valid wire look; a null or malformed server look is displayed as that hero
+    ok 1 - the fixed hero has a valid wire look; a null or malformed server look is displayed as that hero
+      ---
+      duration_ms: 0.204375
+      type: 'test'
+      ...
+    1..1
+ok 12 - v7 duel look safety (batch 4)
+  ---
+  duration_ms: 0.271792
+  type: 'suite'
+  ...
+# Subtest: v7 fixed hero wire look (batch 4 duel crash fix)
+    # Subtest: projectLook takes only the appearance keys of the fixed hero and validates them; parseLook stays strict
+    ok 1 - projectLook takes only the appearance keys of the fixed hero and validates them; parseLook stays strict
+      ---
+      duration_ms: 1.501333
+      type: 'test'
+      ...
+    1..1
+ok 13 - v7 fixed hero wire look (batch 4 duel crash fix)
+  ---
+  duration_ms: 2.138667
+  type: 'suite'
+  ...
+# Subtest: rooms, join and ready
+    # Subtest: creates a room with a 6-character code from the unambiguous alphabet and assigns side a to the host
+    ok 1 - creates a room with a 6-character code from the unambiguous alphabet and assigns side a to the host
+      ---
+      duration_ms: 16.318208
+      type: 'test'
+      ...
+    # Subtest: a guest joins, sides are assigned by the server and both see the same two players (lowercase code accepted)
+    ok 2 - a guest joins, sides are assigned by the server and both see the same two players (lowercase code accepted)
+      ---
+      duration_ms: 8.357416
+      type: 'test'
+      ...
+    # Subtest: wrong code, malformed code and a full room are refused with clear errors
+    ok 3 - wrong code, malformed code and a full room are refused with clear errors
+      ---
+      duration_ms: 17.894
+      type: 'test'
+      ...
+    # Subtest: too many wrong codes close the connection
+    ok 4 - too many wrong codes close the connection
+      ---
+      duration_ms: 6.037208
+      type: 'test'
+      ...
+    # Subtest: a connection can be in only one room
+    ok 5 - a connection can be in only one room
+      ---
+      duration_ms: 12.907458
+      type: 'test'
+      ...
+    # Subtest: intents and ready before a room exist are refused
+    ok 6 - intents and ready before a room exist are refused
+      ---
+      duration_ms: 6.577042
+      type: 'test'
+      ...
+    # Subtest: one ready does not start; both ready send start with the countdown, names and looks and no snapshots yet
+    ok 7 - one ready does not start; both ready send start with the countdown, names and looks and no snapshots yet
+      ---
+      duration_ms: 11.022541
+      type: 'test'
+      ...
+    # Subtest: actions during the countdown are refused (not applied), then play begins on the clock
+    ok 8 - actions during the countdown are refused (not applied), then play begins on the clock
+      ---
+      duration_ms: 21.33275
+      type: 'test'
+      ...
+    # Subtest: double ready sent at the same moment starts exactly one match
+    ok 9 - double ready sent at the same moment starts exactly one match
+      ---
+      duration_ms: 8.370959
+      type: 'test'
+      ...
+    # Subtest: a guest leaving the lobby frees the slot; the host leaving closes the room
+    ok 10 - a guest leaving the lobby frees the slot; the host leaving closes the room
+      ---
+      duration_ms: 13.39575
+      type: 'test'
+      ...
+    1..10
+ok 14 - rooms, join and ready
+  ---
+  duration_ms: 123.241208
+  type: 'suite'
+  ...
+# Subtest: malformed and hostile frames
+    # Subtest: malformed JSON, unknown types, extra fields and bad keys are answered with errors and change nothing
+    ok 1 - malformed JSON, unknown types, extra fields and bad keys are answered with errors and change nothing
+      ---
+      duration_ms: 38.511625
+      type: 'test'
+      ...
+    # Subtest: an oversize frame closes the connection (1009) before it is parsed
+    ok 2 - an oversize frame closes the connection (1009) before it is parsed
+      ---
+      duration_ms: 6.256208
+      type: 'test'
+      ...
+    # Subtest: a frame at exactly the limit is parsed (and rejected as a normal bad field)
+    ok 3 - a frame at exactly the limit is parsed (and rejected as a normal bad field)
+      ---
+      duration_ms: 3.706959
+      type: 'test'
+      ...
+    # Subtest: binary frames are refused
+    ok 4 - binary frames are refused
+      ---
+      duration_ms: 3.608833
+      type: 'test'
+      ...
+    # Subtest: repeated malformed frames close the connection
+    ok 5 - repeated malformed frames close the connection
+      ---
+      duration_ms: 4.322417
+      type: 'test'
+      ...
+    # Subtest: a stale or repeated intent seq is refused and not applied
+    ok 6 - a stale or repeated intent seq is refused and not applied
+      ---
+      duration_ms: 21.675875
+      type: 'test'
+      ...
+    1..6
+ok 15 - malformed and hostile frames
+  ---
+  duration_ms: 78.461708
+  type: 'suite'
+  ...
+# Subtest: rate limiting
+    # Subtest: floods are dropped with a rate-limit error and recover as time passes
+    ok 1 - floods are dropped with a rate-limit error and recover as time passes
+      ---
+      duration_ms: 12.561917
+      type: 'test'
+      ...
+    # Subtest: a flood that never stops closes the connection
+    ok 2 - a flood that never stops closes the connection
+      ---
+      duration_ms: 9.446041
+      type: 'test'
+      ...
+    # Subtest: does not penalise fast legitimate typing with corrections: 120 WPM and 240 WPM (default limits)
+    ok 3 - does not penalise fast legitimate typing with corrections: 120 WPM and 240 WPM (default limits)
+      ---
+      duration_ms: 1756.23375
+      type: 'test'
+      ...
+    # Subtest: rate boundaries: a burst of 40 passes and the 41st is dropped; one second later 30 more pass and the 31st is dropped
+    ok 4 - rate boundaries: a burst of 40 passes and the 41st is dropped; one second later 30 more pass and the 31st is dropped
+      ---
+      duration_ms: 20.440208
+      type: 'test'
+      ...
+    # Subtest: a sustained 29 frames a second is never limited; a sustained 40 a second is
+    ok 5 - a sustained 29 frames a second is never limited; a sustained 40 a second is
+      ---
+      duration_ms: 1865.215125
+      type: 'test'
+      ...
+    1..5
+ok 16 - rate limiting
+  ---
+  duration_ms: 3664.292042
+  type: 'suite'
+  ...
+# Subtest: per-address bounds
+    # Subtest: ipKey: IPv4 as is, IPv4-mapped unwrapped, IPv6 grouped by /64
+    ok 1 - ipKey: IPv4 as is, IPv4-mapped unwrapped, IPv6 grouped by /64
+      ---
+      duration_ms: 0.3225
+      type: 'test'
+      ...
+    # Subtest: a room has an absolute lifetime even when its players stay active
+    ok 2 - a room has an absolute lifetime even when its players stay active
+      ---
+      duration_ms: 15.501541
+      type: 'test'
+      ...
+    # Subtest: allowedHosts must be bare host names
+    ok 3 - allowedHosts must be bare host names
+      ---
+      duration_ms: 0.567583
+      type: 'test'
+      ...
+    # Subtest: limits connections, rooms and failed joins per remote address, and never reads X-Forwarded-For
+    ok 4 - limits connections, rooms and failed joins per remote address, and never reads X-Forwarded-For
+      ---
+      duration_ms: 15.901209
+      type: 'test'
+      ...
+    # Subtest: a shared per-address frame budget bounds many connections from one address
+    ok 5 - a shared per-address frame budget bounds many connections from one address
+      ---
+      duration_ms: 5.502042
+      type: 'test'
+      ...
+    # Subtest: perIp:false turns the address bounds off (reverse-proxy deployments) and tracked addresses are forgotten
+    ok 6 - perIp:false turns the address bounds off (reverse-proxy deployments) and tracked addresses are forgotten
+      ---
+      duration_ms: 14.637459
+      type: 'test'
+      ...
+    1..6
+ok 17 - per-address bounds
+  ---
+  duration_ms: 52.89525
+  type: 'suite'
+  ...
+# Subtest: origin, host and upgrade checks
+    # Subtest: accepts no Origin (non-browser) and the page own origin; refuses a foreign or opaque Origin; 404 on other paths
+    ok 1 - accepts no Origin (non-browser) and the page own origin; refuses a foreign or opaque Origin; 404 on other paths
+      ---
+      duration_ms: 4.005042
+      type: 'test'
+      ...
+    # Subtest: DNS rebinding: a page on an attacker name that resolves to this server is refused (Host and Origin both the attacker name)
+    ok 2 - DNS rebinding: a page on an attacker name that resolves to this server is refused (Host and Origin both the attacker name)
+      ---
+      duration_ms: 2.474958
+      type: 'test'
+      ...
+    # Subtest: exact loopback names are allowed by default: localhost, 127.0.0.1 and [::1]
+    ok 3 - exact loopback names are allowed by default: localhost, 127.0.0.1 and [::1]
+      ---
+      duration_ms: 1.522292
+      type: 'test'
+      ...
+    # Subtest: a deployment lists its own hosts explicitly, and the Origin must still match the Host
+    ok 4 - a deployment lists its own hosts explicitly, and the Origin must still match the Host
+      ---
+      duration_ms: 1.788167
+      type: 'test'
+      ...
+    # Subtest: extra allowed origins are exact matches only (and the Host must still be allowed)
+    ok 5 - extra allowed origins are exact matches only (and the Host must still be allowed)
+      ---
+      duration_ms: 0.904208
+      type: 'test'
+      ...
+    # Subtest: bounds rooms and clients
+    ok 6 - bounds rooms and clients
+      ---
+      duration_ms: 5.224334
+      type: 'test'
+      ...
+    1..6
+ok 18 - origin, host and upgrade checks
+  ---
+  duration_ms: 16.115916
+  type: 'suite'
+  ...
+# Subtest: a real duel on the shared engine
+    # Subtest: snapshots carry the player view; the opponent view hides hand, typed text and curse answers
+    ok 1 - snapshots carry the player view; the opponent view hides hand, typed text and curse answers
+      ---
+      duration_ms: 24.554541
+      type: 'test'
+      ...
+    # Subtest: a cast is a packet: nothing changes on the rival until it lands, then the server applies real damage
+    ok 2 - a cast is a packet: nothing changes on the rival until it lands, then the server applies real damage
+      ---
+      duration_ms: 63.103
+      type: 'test'
+      ...
+    # Subtest: a wrong key costs the typist real Spirit and charges the opponent Soulfire; Backspace repairs without refund
+    ok 3 - a wrong key costs the typist real Spirit and charges the opponent Soulfire; Backspace repairs without refund
+      ---
+      duration_ms: 32.826958
+      type: 'test'
+      ...
+    # Subtest: v7: the public pace is zero before input, then the derived recent WPM for both actors (no key log or typed text)
+    ok 4 - v7: the public pace is zero before input, then the derived recent WPM for both actors (no key log or typed text)
+      ---
+      duration_ms: 46.342083
+      type: 'test'
+      ...
+    # Subtest: typing the card correctly keeps accuracy at 100 and unrelated keys are ignored by the engine
+    ok 5 - typing the card correctly keeps accuracy at 100 and unrelated keys are ignored by the engine
+      ---
+      duration_ms: 19.2215
+      type: 'test'
+      ...
+    # Subtest: simultaneous casts clash in mid-air and the stronger packet carries the difference (strength clash)
+    ok 6 - simultaneous casts clash in mid-air and the stronger packet carries the difference (strength clash)
+      ---
+      duration_ms: 261.708416
+      type: 'test'
+      ...
+    # Subtest: a defender breaks a curse by typing the answer shown in their own snapshot; the attacker never sees it
+    ok 7 - a defender breaks a curse by typing the answer shown in their own snapshot; the attacker never sees it
+      ---
+      duration_ms: 147.16125
+      type: 'test'
+      ...
+    # Subtest: an unanswered curse costs real Spirit when its timer runs out
+    ok 8 - an unanswered curse costs real Spirit when its timer runs out
+      ---
+      duration_ms: 114.365584
+      type: 'test'
+      ...
+    # Subtest: the fourth cast sends a word jinx; it rewrites the unfinished word of the defender
+    ok 9 - the fourth cast sends a word jinx; it rewrites the unfinished word of the defender
+      ---
+      duration_ms: 161.209042
+      type: 'test'
+      ...
+    # Subtest: assisted Soulfire: a typist who keeps erring fills the rival Ultimate; the rival casts it, clears the lane and lands 25
+    ok 10 - assisted Soulfire: a typist who keeps erring fills the rival Ultimate; the rival casts it, clears the lane and lands 25
+      ---
+      duration_ms: 191.811833
+      type: 'test'
+      ...
+    # Subtest: v6: a choice reaches both players as a public prepare event with the spell name, and nothing private
+    ok 11 - v6: a choice reaches both players as a public prepare event with the spell name, and nothing private
+      ---
+      duration_ms: 13.850875
+      type: 'test'
+      ...
+    # Subtest: client input cannot fake a Soulfire, a seal or Spirit: the intent is ignored by the engine
+    ok 12 - client input cannot fake a Soulfire, a seal or Spirit: the intent is ignored by the engine
+      ---
+      duration_ms: 15.856583
+      type: 'test'
+      ...
+    # Subtest: plays to a finish: ward break, final seal, arrival with 94% accuracy, result for both players, then late actions are ignored
+    ok 13 - plays to a finish: ward break, final seal, arrival with 94% accuracy, result for both players, then late actions are ignored
+      ---
+      duration_ms: 500.288458
+      type: 'test'
+      ...
+    # Subtest: rematch: both ready again starts a fresh match with full Spirit; one ready does not
+    ok 14 - rematch: both ready again starts a fresh match with full Spirit; one ready does not
+      ---
+      duration_ms: 462.940292
+      type: 'test'
+      ...
+    # Subtest: the match never pauses: engine time advances with no input and there is no pause message
+    ok 15 - the match never pauses: engine time advances with no input and there is no pause message
+      ---
+      duration_ms: 19.229375
+      type: 'test'
+      ...
+    # Subtest: a stalled server clock cannot fast-forward the match beyond the catch-up cap
+    ok 16 - a stalled server clock cannot fast-forward the match beyond the catch-up cap
+      ---
+      duration_ms: 17.314834
+      type: 'test'
+      ...
+    # Subtest: same seed and same intents give the same hands, events and result (deterministic)
+    ok 17 - same seed and same intents give the same hands, events and result (deterministic)
+      ---
+      duration_ms: 71.693375
+      type: 'test'
+      ...
+    1..17
+ok 19 - a real duel on the shared engine
+  ---
+  duration_ms: 2164.421875
+  type: 'suite'
+  ...
+# Subtest: broken ward lockout (engine contract: canLaunchOrdinary)
+    # Subtest: a side whose ward is broken cannot launch ordinary spells or Soulfire, threats stay, and the final seal still resolves
+    ok 1 - a side whose ward is broken cannot launch ordinary spells or Soulfire, threats stay, and the final seal still resolves
+      ---
+      duration_ms: 896.418041
+      type: 'test'
+      ...
+    1..1
+ok 20 - broken ward lockout (engine contract: canLaunchOrdinary)
+  ---
+  duration_ms: 896.546875
+  type: 'suite'
+  ...
+# Subtest: leaving, disconnecting and expiry
+    # Subtest: a disconnect during the match ends it with a clear result for the other player; no reconnect
+    ok 1 - a disconnect during the match ends it with a clear result for the other player; no reconnect
+      ---
+      duration_ms: 19.580667
+      type: 'test'
+      ...
+    # Subtest: leave during the countdown ends it for the other player
+    ok 2 - leave during the countdown ends it for the other player
+      ---
+      duration_ms: 11.536667
+      type: 'test'
+      ...
+    # Subtest: leave after a finished match closes the room for the other player
+    ok 3 - leave after a finished match closes the room for the other player
+      ---
+      duration_ms: 491.732584
+      type: 'test'
+      ...
+    # Subtest: an idle lobby expires after 10 minutes and its sockets are closed
+    ok 4 - an idle lobby expires after 10 minutes and its sockets are closed
+      ---
+      duration_ms: 8.925375
+      type: 'test'
+      ...
+    # Subtest: activity keeps a room alive; a match with no input for 10 minutes ends with an idle result and no winner
+    ok 5 - activity keeps a room alive; a match with no input for 10 minutes ends with an idle result and no winner
+      ---
+      duration_ms: 42.5455
+      type: 'test'
+      ...
+    # Subtest: heartbeat drops a connection that stops answering pings, which ends the match for the other player
+    ok 6 - heartbeat drops a connection that stops answering pings, which ends the match for the other player
+      ---
+      duration_ms: 217.856417
+      type: 'test'
+      ...
+    1..6
+ok 21 - leaving, disconnecting and expiry
+  ---
+  duration_ms: 792.616458
+  type: 'suite'
+  ...
+# Subtest: privacy
+    # Subtest: lobby payloads hold only name and appearance enums; profile text is rejected and never echoed
+    ok 1 - lobby payloads hold only name and appearance enums; profile text is rejected and never echoed
+      ---
+      duration_ms: 5.259291
+      type: 'test'
+      ...
+    # Subtest: no match frame to either player contains profile fields, seeds or the other side hand; nothing typed remains after the room closes
+    ok 2 - no match frame to either player contains profile fields, seeds or the other side hand; nothing typed remains after the room closes
+      ---
+      duration_ms: 54.072625
+      type: 'test'
+      ...
+    1..2
+ok 22 - privacy
+  ---
+  duration_ms: 59.502583
+  type: 'suite'
+  ...
+# Subtest: cleanup
+    # Subtest: close() empties rooms and clients, closes sockets, removes the upgrade handler and stops the timer
+    ok 1 - close() empties rooms and clients, closes sockets, removes the upgrade handler and stops the timer
+      ---
+      duration_ms: 12.349458
+      type: 'test'
+      ...
+    # Subtest: with the real timer the server ticks by itself at about 20 Hz and a closed server stays silent
+    ok 2 - with the real timer the server ticks by itself at about 20 Hz and a closed server stays silent
+      ---
+      duration_ms: 1061.279125
+      type: 'test'
+      ...
+    1..2
+ok 23 - cleanup
+  ---
+  duration_ms: 1073.792875
+  type: 'suite'
+  ...
+# Subtest: hint events are shown by their title, never by an internal id (REQ-FDB-03)
+ok 24 - hint events are shown by their title, never by an internal id (REQ-FDB-03)
+  ---
+  duration_ms: 0.822459
+  type: 'test'
+  ...
+# Subtest: an urgent event is not replaced by a minor one within the hold time, but is after it
+ok 25 - an urgent event is not replaced by a minor one within the hold time, but is after it
+  ---
+  duration_ms: 0.244666
+  type: 'test'
+  ...
+# Subtest: keys on a focused button: activation keys stay with the button, letters go to the battle
+ok 26 - keys on a focused button: activation keys stay with the button, letters go to the battle
+  ---
+  duration_ms: 0.098208
+  type: 'test'
+  ...
+# Subtest: a finished card is one strip line: caster, spell, damage, target, pending arrival (and the heal)
+ok 27 - a finished card is one strip line: caster, spell, damage, target, pending arrival (and the heal)
+  ---
+  duration_ms: 0.179041
+  type: 'test'
+  ...
+# Subtest: v7 phase power-up
+    # Subtest: freezes every clock until Continue, once per phase change, with facts derived from the plan
+    ok 1 - freezes every clock until Continue, once per phase change, with facts derived from the plan
+      ---
+      duration_ms: 7.415333
+      type: 'test'
+      ...
+    # Subtest: the Devil Inferno power-up says typing speed is unchanged (tempo 1.0), and a skipped phase gives one notice
+    ok 2 - the Devil Inferno power-up says typing speed is unchanged (tempo 1.0), and a skipped phase gives one notice
+      ---
+      duration_ms: 0.533459
+      type: 'test'
+      ...
+    # Subtest: never after the rival is beaten: a ward-breaking hit shows no power-up
+    ok 3 - never after the rival is beaten: a ward-breaking hit shows no power-up
+      ---
+      duration_ms: 1.51475
+      type: 'test'
+      ...
+    1..3
+ok 28 - v7 phase power-up
+  ---
+  duration_ms: 10.166459
+  type: 'suite'
+  ...
+# Subtest: v7 enemy ultimates: real rules
+    # Subtest: each rival has its own named ultimate; windup is typed at its real pace; launching consumes 100 charge
+    ok 1 - each rival has its own named ultimate; windup is typed at its real pace; launching consumes 100 charge
+      ---
+      duration_ms: 16.788041
+      type: 'test'
+      ...
+    # Subtest: countered in the lane: no damage, no effect, no hit film; the rival staggers
+    ok 2 - countered in the lane: no damage, no effect, no hit film; the rival staggers
+      ---
+      duration_ms: 15.927375
+      type: 'test'
+      ...
+    # Subtest: Soulfire clears it (counted as a counter)
+    ok 3 - Soulfire clears it (counted as a counter)
+      ---
+      duration_ms: 13.488917
+      type: 'test'
+      ...
+    # Subtest: a nonlethal landing applies damage and its effect ONCE, then holds the clocks for the native film until Continue
+    ok 4 - a nonlethal landing applies damage and its effect ONCE, then holds the clocks for the native film until Continue
+      ---
+      duration_ms: 11.584417
+      type: 'test'
+      ...
+    # Subtest: Skip during the film (confirm before it ends) resumes at once; paused (no steps) keeps the time left
+    ok 5 - Skip during the film (confirm before it ends) resumes at once; paused (no steps) keeps the time left
+      ---
+      duration_ms: 11.416083
+      type: 'test'
+      ...
+    # Subtest: Last Bell heals the Pallbearer by the Spirit it took; Contract Eclipse drains 50 Soulfire; Mourning Choir jinxes
+    ok 6 - Last Bell heals the Pallbearer by the Spirit it took; Contract Eclipse drains 50 Soulfire; Mourning Choir jinxes
+      ---
+      duration_ms: 30.137458
+      type: 'test'
+      ...
+    # Subtest: a lethal landing applies its damage once, plays its film, and the loss follows only when it is closed
+    ok 7 - a lethal landing applies its damage once, plays its film, and the loss follows only when it is closed
+      ---
+      duration_ms: 10.997375
+      type: 'test'
+      ...
+    # Subtest: the player's seal arriving in the same engine step wins; no film is shown
+    ok 8 - the player's seal arriving in the same engine step wins; no film is shown
+      ---
+      duration_ms: 8.747
+      type: 'test'
+      ...
+    # Subtest: the four hit films are delivered, named for the ultimate, and only played from a landed hit (UI reads phase ult-hit)
+    ok 9 - the four hit films are delivered, named for the ultimate, and only played from a landed hit (UI reads phase ult-hit)
+      ---
+      duration_ms: 0.117625
+      type: 'test'
+      ...
+    1..9
+ok 29 - v7 enemy ultimates: real rules
+  ---
+  duration_ms: 119.901083
+  type: 'suite'
+  ...
+# Subtest: v7 rival typing errors
+    # Subtest: are seeded and deterministic, cost correction time and a 1 s panic, never Spirit, and never come before the first launch
+    ok 1 - are seeded and deterministic, cost correction time and a 1 s panic, never Spirit, and never come before the first launch
+      ---
+      duration_ms: 171.88525
+      type: 'test'
+      ...
+    # Subtest: the raw typing rate stays the configured WPM; harder rivals err less over the same characters
+    ok 2 - the raw typing rate stays the configured WPM; harder rivals err less over the same characters
+      ---
+      duration_ms: 720.4225
+      type: 'test'
+      ...
+    1..2
+ok 30 - v7 rival typing errors
+  ---
+  duration_ms: 892.4435
+  type: 'suite'
+  ...
+# Subtest: v7 announcements and focus
+    # Subtest: a prepare is announced once, only when nothing at the same instant names it; urgent notices are never replaced
+    ok 1 - a prepare is announced once, only when nothing at the same instant names it; urgent notices are never replaced
+      ---
+      duration_ms: 0.324291
+      type: 'test'
+      ...
+    # Subtest: tutorial focus keeps every region the current action needs sharp
+    ok 2 - tutorial focus keeps every region the current action needs sharp
+      ---
+      duration_ms: 0.874833
+      type: 'test'
+      ...
+    # Subtest: the boss lesson is real: one spell triggers the power-up, Curtain Call winds up, and it completes on a real hit or counter
+    ok 3 - the boss lesson is real: one spell triggers the power-up, Curtain Call winds up, and it completes on a real hit or counter
+      ---
+      duration_ms: 13.846833
+      type: 'test'
+      ...
+    1..3
+ok 31 - v7 announcements and focus
+  ---
+  duration_ms: 15.203833
+  type: 'suite'
+  ...
+# Subtest: v7 release anchors, pace view and audio
+    # Subtest: release-pose spells leave from inside the image, on the casting (left, pre-mirror) side
+    ok 1 - release-pose spells leave from inside the image, on the casting (left, pre-mirror) side
+      ---
+      duration_ms: 0.202375
+      type: 'test'
+      ...
+    # Subtest: a duel view takes the server pace aggregate; without it pace is derived from local keys
+    ok 2 - a duel view takes the server pace aggregate; without it pace is derived from local keys
+      ---
+      duration_ms: 0.290709
+      type: 'test'
+      ...
+    # Subtest: an ultimate windup sounds its sting and laugh; landing and counters use their existing impact/counter sounds
+    ok 3 - an ultimate windup sounds its sting and laugh; landing and counters use their existing impact/counter sounds
+      ---
+      duration_ms: 0.174417
+      type: 'test'
+      ...
+    1..3
+ok 32 - v7 release anchors, pace view and audio
+  ---
+  duration_ms: 0.885458
+  type: 'suite'
+  ...
+# Subtest: v7 empty arenas
+    # Subtest: every boss battle uses its hash-checked empty arena, never the old intro still with the enemy baked in
+    ok 1 - every boss battle uses its hash-checked empty arena, never the old intro still with the enemy baked in
+      ---
+      duration_ms: 3.698875
+      type: 'test'
+      ...
+    1..1
+ok 33 - v7 empty arenas
+  ---
+  duration_ms: 7.519625
+  type: 'suite'
+  ...
+# Subtest: v7 neutral defeat film
+    # Subtest: the non-Devil story death and both duel endings use the delivered neutral Wayfarer film (no Devil), self-contained, native length
+    ok 1 - the non-Devil story death and both duel endings use the delivered neutral Wayfarer film (no Devil), self-contained, native length
+      ---
+      duration_ms: 0.715208
+      type: 'test'
+      ...
+    # Subtest: the gallery thumbnail is the poster of the film that plays (legacy only as a missing-film fallback)
+    ok 2 - the gallery thumbnail is the poster of the film that plays (legacy only as a missing-film fallback)
+      ---
+      duration_ms: 0.259333
+      type: 'test'
+      ...
+    1..2
+ok 34 - v7 neutral defeat film
+  ---
+  duration_ms: 1.21175
+  type: 'suite'
+  ...
+# Subtest: v7 strip: a hint does not hide the outcome that triggered it
+    # Subtest: a same-instant hint keeps the urgent outcome on the strip (the hint has its own dialog)
+    ok 1 - a same-instant hint keeps the urgent outcome on the strip (the hint has its own dialog)
+      ---
+      duration_ms: 0.214875
+      type: 'test'
+      ...
+    1..1
+ok 35 - v7 strip: a hint does not hide the outcome that triggered it
+  ---
+  duration_ms: 0.270875
+  type: 'suite'
+  ...
+# Subtest: v7 lane label of an enemy ultimate
+    # Subtest: names the enemy ultimate; only the player's (or duel opponent's) Soulfire wave reads SOULFIRE
+    ok 1 - names the enemy ultimate; only the player's (or duel opponent's) Soulfire wave reads SOULFIRE
+      ---
+      duration_ms: 1.184041
+      type: 'test'
+      ...
+    1..1
+ok 36 - v7 lane label of an enemy ultimate
+  ---
+  duration_ms: 5.970209
+  type: 'suite'
+  ...
+1..36
+# tests 115
+# suites 22
+# pass 115
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 9227.942667
+exit 0

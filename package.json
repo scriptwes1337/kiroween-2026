@@ -1,0 +1,21 @@
+{
+  "name": "midnight-shelter-launcher",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Root launcher for The Midnight Shelter.",
+  "scripts": {
+    "install:game": "node scripts/game.mjs install",
+    "dev": "node scripts/game.mjs dev",
+    "build": "node scripts/game.mjs build",
+    "start": "node scripts/game.mjs start",
+    "typecheck": "node scripts/game.mjs typecheck",
+    "qa": "node scripts/game.mjs qa",
+    "verify:media": "node scripts/game.mjs verify:media",
+    "verify:provenance": "node scripts/game.mjs verify:provenance",
+    "test": "node scripts/game.mjs test && npm run test:launcher",
+    "test:launcher": "node --test test/midnight-shelter-hook.test.mjs test/launcher.test.mjs",
+    "hook:checks": "node scripts/midnight-shelter-hook.mjs"
+  },
+  "license": "MIT"
+}

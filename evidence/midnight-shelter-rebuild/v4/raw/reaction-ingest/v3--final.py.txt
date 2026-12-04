@@ -1,0 +1,79 @@
+# Finalise the v4 media set (only if all 54 reactions are accepted): evidence, 79-file manifest, provenance. Temporary helper.
+import json, subprocess, hashlib, os, re
+ROOT = '/Users/wellesley/hackathons/last-bus-teletext-v2/'
+APP = ROOT + 'midnight-shelter-kiro/'
+EV = ROOT + 'evidence/midnight-shelter-rebuild/'
+LOG = open('/tmp/kiro-repl.log', 'a')
+def log(s): print(s); LOG.write(s + '\n'); LOG.flush()
+sha = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
+def run(a, cwd=None): return subprocess.run(a, capture_output=True, text=True, errors='replace', cwd=cwd)
+log('--- finalise')
+for man in ['media-manifest.sha256', 'media-additions.sha256']:
+    log(f"{man}: {'OK' if run(['shasum', '-a', '256', '-c', EV + man, '--quiet'], cwd=APP + 'public').returncode == 0 else 'FAILED'}")
+story = json.load(open(EV + 'v4-story-source-jobs.json'))
+log(f"25 story files unchanged: {all(sha(APP + 'public/audio/voices-v4/' + r['key'] + '.m4a') == r['ingest']['sha256'] for r in story['records'])}")
+before = dict((l.split()[1], l.split()[0]) for l in open('/tmp/kiro-repl-before33.txt'))
+res = json.load(open('/tmp/kiro-repl-results.json'))
+replaced = set(res['selected'])
+unchanged_ok = all(sha(APP + 'public/' + p) == h for p, h in before.items() if os.path.basename(p)[:-4] not in replaced)
+log(f'earlier accepted files not selected for replacement unchanged: {unchanged_ok}')
+# The 54 required reaction files (static list from reactions.ts).
+out = run(['node', '-e', "import('./src/services/audio/reactions.ts').then(m=>console.log(JSON.stringify(m.REACTION_FILES)))"], cwd=APP).stdout
+REQ = json.loads(out)
+jobs = json.load(open(EV + 'v4-reaction-source-jobs.json'))
+byKey = {o['key']: (r, o) for r in jobs['records'] for o in r['outputs']}
+recs = json.load(open('/tmp/kiro-repl-records.json'))
+final = {}
+for key in REQ:
+    p = APP + 'public/audio/reactions-v4/' + key + '.m4a'
+    r, o = byKey[key]
+    if key in res['selected'] and res['selected'][key]['status'] == 'accepted':
+        c = res['selected'][key]
+        rec = next(x for x in recs if x['actor'] == r['actor'] and x['kind'] == r['kind'] and c['versionId'] in [y['versionId'] for y in x['outputs']])
+        o['ingestV3'] = {'policy': 'v2 (replacement)', 'status': 'accepted', 'sourceVersionId': c['versionId'], 'sourceTaskId': rec['taskId'], 'candidate': c['candidate'], 'sourceSha256': c['sourceSha256'],
+                         'how': c['how'], 'vocal': c['vocal'], 'vocalSeconds': c['vocalSeconds'], 'keep': c['keep'], 'edgeArtefacts': c['edgeArtefacts'], 'gainDb': c['gainDb'], 'lufs': c['lufs'],
+                         'samplePeakDbfs': c['samplePeakDbfs'], 'decodeErrors': c['decodeErrors'], 'finalSeconds': c['finalSeconds'], 'sha256': c['sha256'], 'previousSha256': c.get('previousSha256'),
+                         'aboveReportBound': c['aboveReportBound'], 'output': f'public/audio/reactions-v4/{key}.m4a', **({'note': c['note']} if c.get('note') else {}),
+                         **({'optionalQualityReplacement': True} if rec.get('optionalQualityReplacement') else {})}
+        final[key] = {'sourceVersionId': c['versionId'], 'taskId': rec['taskId'], 'durationSeconds': c['finalSeconds'], 'how': c['how'], 'lufs': c['lufs'], 'peak': c['samplePeakDbfs']}
+    else:
+        blocks = [o[k] for k in sorted(k for k in o if k.startswith('ingest')) if isinstance(o[k], dict) and o[k].get('status') == 'accepted' and isinstance(o[k].get('finalSeconds', o[k].get('durationSeconds')), (int, float))]
+        if not blocks or not os.path.exists(p):
+            log(f'NOT READY {key}'); continue
+        b = blocks[-1]
+        final[key] = {'sourceVersionId': o['versionId'], 'taskId': r['taskId'], 'durationSeconds': b.get('finalSeconds', b.get('durationSeconds')), 'how': b.get('how', 'whole performance (policy v1)'), 'lufs': b.get('lufs', b.get('integratedLufs')), 'peak': b.get('samplePeakDbfs', b.get('peakDbfs'))}
+    # format and decode of the file actually on disk
+    pr = run(['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_name,sample_rate,channels:format=duration', '-of', 'csv=p=0', p]).stdout.split()
+    derr = len(run(['ffmpeg', '-v', 'error', '-i', p, '-f', 'null', '-']).stderr.strip().splitlines())
+    final[key].update({'sha256': sha(p), 'probe': pr[0], 'probedSeconds': float(pr[1]), 'decodeErrors': derr})
+ready = len(final) == 54 and all(v['probe'] == 'aac,44100,1' and v['decodeErrors'] == 0 and abs(v['probedSeconds'] - v['durationSeconds']) <= 0.06 for v in final.values())
+dh = len({v['sha256'] for v in final.values()}); dv = len({v['sourceVersionId'] for v in final.values()})
+log(f'reactions ready: {len(final)} / 54, all mono AAC 44.1 kHz with 0 decode errors and recorded duration within 0.06 s: {ready}; distinct file hashes {dh}, distinct source versions {dv}')
+jobs['replacementJobs'] = {'date': '2026-12-03', 'by': 'Kiro CLI', 'policy': 'v2 classifier unchanged (whole natural performances)', 'records': recs,
+                           'candidates': res['candidates'], 'optional': res['optional'], 'unfilled': res['unfilled']}
+jobs['finalSelection'] = final
+jobs['summary'].update({'acceptedFinal': len(final), 'distinctFinalHashes': dh, 'distinctSourceVersions': dv})
+json.dump(jobs, open(EV + 'v4-reaction-source-jobs.json', 'w'), ensure_ascii=False, indent=1)
+if not (ready and dh == 54 and dv == 54):
+    log('NOT finalising: the 79-file manifest is not written'); raise SystemExit(0)
+lines = []; files = []
+for r in story['records']:
+    k = r['key']; path = f'audio/voices-v4/{k}.m4a'; h = sha(APP + 'public/' + path)
+    lines.append(f'{h}  {path}')
+    files.append({'path': path, 'sha256': h, 'kind': 'story-voice', 'durationSeconds': r['ingest']['durationSeconds'], 'format': 'AAC 128 kb/s, 44.1 kHz, mono',
+                  'source': {'tool': r['tool'], 'model': r['model'], 'provider': r['provider'], 'taskId': r['taskId'], 'versionId': r['versionId'], 'sourceSha256': r['ingest']['sourceSha256']}})
+for key in REQ:
+    v = final[key]; r, o = byKey[key]; path = f'audio/reactions-v4/{key}.m4a'
+    lines.append(f"{v['sha256']}  {path}")
+    files.append({'path': path, 'sha256': v['sha256'], 'kind': 'reaction', 'actor': r['actor'], 'reaction': r['kind'], 'durationSeconds': v['durationSeconds'], 'format': 'AAC 128 kb/s, 44.1 kHz, mono',
+                  'lufs': v['lufs'], 'samplePeakDbfs': v['peak'], 'how': v['how'], 'source': {'tool': 'MiniMax Design', 'model': 'generate_speech:seed-audio-1.0', 'provider': 'bytedance', 'taskId': v['taskId'], 'versionId': v['sourceVersionId']}})
+lines.sort(key=lambda l: l.split()[1])
+open(EV + 'media-voices-v4.sha256', 'w').write('\n'.join(lines) + '\n')
+prov = json.load(open(EV + 'media-voices-v4-provenance.json'))
+prov.update({'finalized': True, 'allSeventyNineReady': True, 'finalizedDate': '2026-12-03',
+             'description': 'Provenance for the 79 v4 voice files: 25 story lines in public/audio/voices-v4 and 54 nonverbal reactions in public/audio/reactions-v4. Baseline 101 and v3 22 files are unchanged and listed elsewhere.',
+             'reviewed': 'not human-reviewed for listening, likeness or emotion; story lines ASR-checked technically (v4-story-asr-verification.md); reactions ASR-screened on the raw reel only (v4-nonverbal-asr-screen.md); decode, duration, loudness and peak checks via ffmpeg/ffprobe; not decoded in Chrome by this step',
+             'counts': {'files': 79, 'story': 25, 'reactions': 54, 'distinctFileHashes': len({f['sha256'] for f in files}), 'distinctSourceVersions': len({f['source']['versionId'] for f in files})},
+             'finalFiles': files})
+json.dump(prov, open(EV + 'media-voices-v4-provenance.json', 'w'), ensure_ascii=False, indent=1)
+log(f"wrote media-voices-v4.sha256 ({len(lines)} entries) and finalized provenance; distinct file hashes {prov['counts']['distinctFileHashes']}, distinct source versions {prov['counts']['distinctSourceVersions']}")

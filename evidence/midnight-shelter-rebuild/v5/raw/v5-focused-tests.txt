@@ -1,0 +1,578 @@
+TAP version 13
+# Subtest: ward break and the final seal (REQ-BAT-10)
+    # Subtest: zero rival Spirit breaks the ward, opens the seal at once and stops new rival launches
+    ok 1 - zero rival Spirit breaks the ward, opens the seal at once and stops new rival launches
+      ---
+      duration_ms: 69.327792
+      type: 'test'
+      ...
+    # Subtest: existing rival packets and curses keep running after the break
+    ok 2 - existing rival packets and curses keep running after the break
+      ---
+      duration_ms: 3.71675
+      type: 'test'
+      ...
+    # Subtest: a cast in progress finishes first, then the seal opens
+    ok 3 - a cast in progress finishes first, then the seal opens
+      ---
+      duration_ms: 9.133083
+      type: 'test'
+      ...
+    # Subtest: victory needs the final packet to ARRIVE, not just be typed
+    ok 4 - victory needs the final packet to ARRIVE, not just be typed
+      ---
+      duration_ms: 10.837917
+      type: 'test'
+      ...
+    # Subtest: a rival spell weaker than the fragile seal does not counter it
+    ok 5 - a rival spell weaker than the fragile seal does not counter it
+      ---
+      duration_ms: 10.679334
+      type: 'test'
+      ...
+    # Subtest: a countered final seal returns to casting and must be recast
+    ok 6 - a countered final seal returns to casting and must be recast
+      ---
+      duration_ms: 9.699416
+      type: 'test'
+      ...
+    # Subtest: v5: a seal typed at very low accuracy wins on arrival in Story; no gate, no final-failed
+    ok 7 - v5: a seal typed at very low accuracy wins on arrival in Story; no gate, no final-failed
+      ---
+      duration_ms: 16.291334
+      type: 'test'
+      ...
+    # Subtest: v5: even a custom nonzero gate in the config is ignored by the seal arrival
+    ok 8 - v5: even a custom nonzero gate in the config is ignored by the seal arrival
+      ---
+      duration_ms: 4.689375
+      type: 'test'
+      ...
+    # Subtest: v5: the seal still needs its exact text; a wrong key costs Spirit, helps the rival and blocks progress until fixed
+    ok 9 - v5: the seal still needs its exact text; a wrong key costs Spirit, helps the rival and blocks progress until fixed
+      ---
+      duration_ms: 7.653375
+      type: 'test'
+      ...
+    # Subtest: practice has no accuracy gate
+    ok 10 - practice has no accuracy gate
+      ---
+      duration_ms: 5.195833
+      type: 'test'
+      ...
+    1..10
+ok 1 - ward break and the final seal (REQ-BAT-10)
+  ---
+  duration_ms: 148.923625
+  type: 'suite'
+  ...
+# Subtest: defeat
+    # Subtest: story and practice end in real defeat when Spirit reaches zero
+    ok 1 - story and practice end in real defeat when Spirit reaches zero
+      ---
+      duration_ms: 0.65275
+      type: 'test'
+      ...
+    # Subtest: only the Training Hall is nonfatal
+    ok 2 - only the Training Hall is nonfatal
+      ---
+      duration_ms: 14.401083
+      type: 'test'
+      ...
+    # Subtest: a rival packet can kill; the loss happens on arrival, not on launch
+    ok 3 - a rival packet can kill; the loss happens on arrival, not on launch
+      ---
+      duration_ms: 1.731209
+      type: 'test'
+      ...
+    1..3
+ok 2 - defeat
+  ---
+  duration_ms: 16.9195
+  type: 'suite'
+  ...
+# Subtest: memory banks
+    # Subtest: each rival has at least 20 distinct lowercase ASCII words, none shared between rivals
+    ok 1 - each rival has at least 20 distinct lowercase ASCII words, none shared between rivals
+      ---
+      duration_ms: 2.542083
+      type: 'test'
+      ...
+    # Subtest: includes each chapter authored memory word in its own bank
+    ok 2 - includes each chapter authored memory word in its own bank
+      ---
+      duration_ms: 0.307334
+      type: 'test'
+      ...
+    # Subtest: complexity grows from rival to rival (mean and longest word length increase)
+    ok 3 - complexity grows from rival to rival (mean and longest word length increase)
+      ---
+      duration_ms: 0.879375
+      type: 'test'
+      ...
+    1..3
+ok 3 - memory banks
+  ---
+  duration_ms: 5.765667
+  type: 'suite'
+  ...
+# Subtest: seeded draws
+    # Subtest: the first draw is seeded: different seeds give different first words, and it is not always the authored word
+    ok 1 - the first draw is seeded: different seeds give different first words, and it is not always the authored word
+      ---
+      duration_ms: 3.248292
+      type: 'test'
+      ...
+    # Subtest: is deterministic for the same seed, round and history
+    ok 2 - is deterministic for the same seed, round and history
+      ---
+      duration_ms: 0.136166
+      type: 'test'
+      ...
+    # Subtest: never repeats either of the previous 2 words, over long seeded runs, and never runs out
+    ok 3 - never repeats either of the previous 2 words, over long seeded runs, and never runs out
+      ---
+      duration_ms: 33.433667
+      type: 'test'
+      ...
+    # Subtest: in a battle the memory stages use the rival bank, record a bounded history and avoid the last two words
+    ok 4 - in a battle the memory stages use the rival bank, record a bounded history and avoid the last two words
+      ---
+      duration_ms: 137.534833
+      type: 'test'
+      ...
+    # Subtest: Practice uses the chosen rival bank and exposure
+    ok 5 - Practice uses the chosen rival bank and exposure
+      ---
+      duration_ms: 0.563625
+      type: 'test'
+      ...
+    1..5
+ok 4 - seeded draws
+  ---
+  duration_ms: 178.378333
+  type: 'suite'
+  ...
+# Subtest: fixed exposures and keyboard Peek
+    # Subtest: miso: reveal 3 s, Peek 2 s by Enter, Peek costs 4 Spirit in Story
+    ok 1 - miso: reveal 3 s, Peek 2 s by Enter, Peek costs 4 Spirit in Story
+      ---
+      duration_ms: 3.033792
+      type: 'test'
+      ...
+    # Subtest: rattle: reveal 2.6 s, Peek 1.7 s by Enter, Peek costs 4 Spirit in Story
+    ok 2 - rattle: reveal 2.6 s, Peek 1.7 s by Enter, Peek costs 4 Spirit in Story
+      ---
+      duration_ms: 2.996625
+      type: 'test'
+      ...
+    # Subtest: moth: reveal 2.2 s, Peek 1.5 s by Enter, Peek costs 4 Spirit in Story
+    ok 3 - moth: reveal 2.2 s, Peek 1.5 s by Enter, Peek costs 4 Spirit in Story
+      ---
+      duration_ms: 1.472708
+      type: 'test'
+      ...
+    # Subtest: devil: reveal 1.8 s, Peek 1.2 s by Enter, Peek costs 4 Spirit in Story
+    ok 4 - devil: reveal 1.8 s, Peek 1.2 s by Enter, Peek costs 4 Spirit in Story
+      ---
+      duration_ms: 1.627958
+      type: 'test'
+      ...
+    # Subtest: Peek is free in Practice and the exposures strictly shrink for harder rivals
+    ok 5 - Peek is free in Practice and the exposures strictly shrink for harder rivals
+      ---
+      duration_ms: 1.359917
+      type: 'test'
+      ...
+    # Subtest: the memory event text states the real reveal time; Training keeps the Grinwick 3 s
+    ok 6 - the memory event text states the real reveal time; Training keeps the Grinwick 3 s
+      ---
+      duration_ms: 0.30425
+      type: 'test'
+      ...
+    1..6
+ok 5 - fixed exposures and keyboard Peek
+  ---
+  duration_ms: 11.102
+  type: 'suite'
+  ...
+# Subtest: seal without an accuracy gate, in every mode (same engine the duel server runs)
+    # Subtest: Practice: a seal at 20 % lifetime accuracy wins on arrival
+    ok 1 - Practice: a seal at 20 % lifetime accuracy wins on arrival
+      ---
+      duration_ms: 4.373208
+      type: 'test'
+      ...
+    # Subtest: Duel: gate is 0 and a low-accuracy seal from either side wins on arrival
+    ok 2 - Duel: gate is 0 and a low-accuracy seal from either side wins on arrival
+      ---
+      duration_ms: 6.751833
+      type: 'test'
+      ...
+    # Subtest: ordinary spells keep exact typing and the typo penalties (Spirit, rival assist, Backspace)
+    ok 3 - ordinary spells keep exact typing and the typo penalties (Spirit, rival assist, Backspace)
+      ---
+      duration_ms: 1.522291
+      type: 'test'
+      ...
+    1..3
+ok 6 - seal without an accuracy gate, in every mode (same engine the duel server runs)
+  ---
+  duration_ms: 12.74575
+  type: 'suite'
+  ...
+# Subtest: memory ward (REQ-CHL-02)
+    # Subtest: starts locked and waiting: input is refused, the rival and the lane are frozen
+    ok 1 - starts locked and waiting: input is refused, the rival and the lane are frozen
+      ---
+      duration_ms: 23.106083
+      type: 'test'
+      ...
+    # Subtest: Enter starts a free 3-second study; the field stays locked until the word hides
+    ok 2 - Enter starts a free 3-second study; the field stays locked until the word hides
+      ---
+      duration_ms: 4.648958
+      type: 'test'
+      ...
+    # Subtest: after hiding, the word can be typed from memory and completes with a packet and charge
+    ok 3 - after hiding, the word can be typed from memory and completes with a packet and charge
+      ---
+      duration_ms: 6.616375
+      type: 'test'
+      ...
+    # Subtest: a peek (Enter or the peek intent) costs 4 Spirit in Story and shows the word for 2 seconds
+    ok 4 - a peek (Enter or the peek intent) costs 4 Spirit in Story and shows the word for 2 seconds
+      ---
+      duration_ms: 16.184625
+      type: 'test'
+      ...
+    # Subtest: practice peeks are free
+    ok 5 - practice peeks are free
+      ---
+      duration_ms: 3.311416
+      type: 'test'
+      ...
+    # Subtest: typed progress survives a peek
+    ok 6 - typed progress survives a peek
+      ---
+      duration_ms: 4.324167
+      type: 'test'
+      ...
+    # Subtest: refuses a peek that would kill the wizard
+    ok 7 - refuses a peek that would kill the wizard
+      ---
+      duration_ms: 6.83875
+      type: 'test'
+      ...
+    # Subtest: a wrong letter during recall is a normal typo (cost, assist, pending text)
+    ok 8 - a wrong letter during recall is a normal typo (cost, assist, pending text)
+      ---
+      duration_ms: 9.31975
+      type: 'test'
+      ...
+    # Subtest: a curse takes priority during recall and memory resumes afterwards
+    ok 9 - a curse takes priority during recall and memory resumes afterwards
+      ---
+      duration_ms: 8.906417
+      type: 'test'
+      ...
+    1..9
+ok 7 - memory ward (REQ-CHL-02)
+  ---
+  duration_ms: 86.865583
+  type: 'suite'
+  ...
+# Subtest: first-occurrence hints freeze the clock (REQ-INS-03)
+    # Subtest: the memory hint opens before the study, freezes everything and persists as seen
+    ok 1 - the memory hint opens before the study, freezes everything and persists as seen
+      ---
+      duration_ms: 3.839542
+      type: 'test'
+      ...
+    # Subtest: a hint already seen is not shown again
+    ok 2 - a hint already seen is not shown again
+      ---
+      duration_ms: 0.925375
+      type: 'test'
+      ...
+    # Subtest: a curse hint opens before the telegraph; the curse timer itself is never frozen by a hint
+    ok 3 - a curse hint opens before the telegraph; the curse timer itself is never frozen by a hint
+      ---
+      duration_ms: 2.821709
+      type: 'test'
+      ...
+    # Subtest: while a curse is active no hint dialog is pending for it
+    ok 4 - while a curse is active no hint dialog is pending for it
+      ---
+      duration_ms: 0.286584
+      type: 'test'
+      ...
+    1..4
+ok 8 - first-occurrence hints freeze the clock (REQ-INS-03)
+  ---
+  duration_ms: 8.247208
+  type: 'suite'
+  ...
+# Subtest: rival pace is real (REQ-BAT-01, REQ-BAT-09)
+    # Subtest: story rival windup grows at exactly 32/40/48/120 five-character words per minute (combat v3 character clock)
+    ok 1 - story rival windup grows at exactly 32/40/48/120 five-character words per minute (combat v3 character clock)
+      ---
+      duration_ms: 154.942834
+      type: 'test'
+      ...
+    # Subtest: the Devil casts far more often than the first rival, driven by the same virtual words
+    ok 2 - the Devil casts far more often than the first rival, driven by the same virtual words
+      ---
+      duration_ms: 118.778708
+      type: 'test'
+      ...
+    # Subtest: the rival never casts during the briefing, a hint, a pause or while the player is locked in memory
+    ok 3 - the rival never casts during the briefing, a hint, a pause or while the player is locked in memory
+      ---
+      duration_ms: 0.358667
+      type: 'test'
+      ...
+    # Subtest: story has no overall countdown: a long idle battle with a harmless rival never times out
+    ok 4 - story has no overall countdown: a long idle battle with a harmless rival never times out
+      ---
+      duration_ms: 86.966958
+      type: 'test'
+      ...
+    # Subtest: every typo adds 0.4 rival words, which makes the rival cast sooner
+    ok 5 - every typo adds 0.4 rival words, which makes the rival cast sooner
+      ---
+      duration_ms: 10.8165
+      type: 'test'
+      ...
+    # Subtest: the chapter table matches the requirements
+    ok 6 - the chapter table matches the requirements
+      ---
+      duration_ms: 0.914833
+      type: 'test'
+      ...
+    1..6
+ok 9 - rival pace is real (REQ-BAT-01, REQ-BAT-09)
+  ---
+  duration_ms: 373.67975
+  type: 'suite'
+  ...
+# Subtest: practice (REQ-BAT-12)
+    # Subtest: runs the real selected pace from 10 to 150 WPM, including 120
+    ok 1 - runs the real selected pace from 10 to 150 WPM, including 120
+      ---
+      duration_ms: 36.98625
+      type: 'test'
+      ...
+    # Subtest: clamps the pace into 10-150
+    ok 2 - clamps the pace into 10-150
+      ---
+      duration_ms: 0.365417
+      type: 'test'
+      ...
+    # Subtest: has no accuracy gate, free peeks and real damage
+    ok 3 - has no accuracy gate, free peeks and real damage
+      ---
+      duration_ms: 0.396916
+      type: 'test'
+      ...
+    1..3
+ok 10 - practice (REQ-BAT-12)
+  ---
+  duration_ms: 38.292541
+  type: 'suite'
+  ...
+# Subtest: training (nonfatal only here)
+    # Subtest: has a configuration for every step, all nonfatal, none using story or practice settings
+    ok 1 - has a configuration for every step, all nonfatal, none using story or practice settings
+      ---
+      duration_ms: 0.3125
+      type: 'test'
+      ...
+    # Subtest: the typo step has a slow visible rival, the heal step starts hurt, the ultimate step starts charged
+    ok 2 - the typo step has a slow visible rival, the heal step starts hurt, the ultimate step starts charged
+      ---
+      duration_ms: 0.329291
+      type: 'test'
+      ...
+    # Subtest: training can win the first lesson by typing a card, and heal lesson heals
+    ok 3 - training can win the first lesson by typing a card, and heal lesson heals
+      ---
+      duration_ms: 0.639459
+      type: 'test'
+      ...
+    1..3
+ok 11 - training (nonfatal only here)
+  ---
+  duration_ms: 1.377125
+  type: 'suite'
+  ...
+# Subtest: bounded input, events and time
+    # Subtest: step ignores non-finite, zero and negative dt and never advances more than 1 s per call
+    ok 1 - step ignores non-finite, zero and negative dt and never advances more than 1 s per call
+      ---
+      duration_ms: 0.209209
+      type: 'test'
+      ...
+    # Subtest: the event log and pending wrong text stay bounded under key spam
+    ok 2 - the event log and pending wrong text stay bounded under key spam
+      ---
+      duration_ms: 4.409209
+      type: 'test'
+      ...
+    # Subtest: is deterministic: the same seed and the same inputs give an identical battle
+    ok 3 - is deterministic: the same seed and the same inputs give an identical battle
+      ---
+      duration_ms: 48.711333
+      type: 'test'
+      ...
+    # Subtest: never mutates the state it is given
+    ok 4 - never mutates the state it is given
+      ---
+      duration_ms: 0.447583
+      type: 'test'
+      ...
+    # Subtest: malformed intents are no-ops that return the same object
+    ok 5 - malformed intents are no-ops that return the same object
+      ---
+      duration_ms: 0.296333
+      type: 'test'
+      ...
+    # Subtest: pause freezes everything and resume restores the same phase; story and practice may pause, duels may not
+    ok 6 - pause freezes everything and resume restores the same phase; story and practice may pause, duels may not
+      ---
+      duration_ms: 0.235834
+      type: 'test'
+      ...
+    # Subtest: panic lasts exactly one second of active time and is frozen by pause
+    ok 7 - panic lasts exactly one second of active time and is frozen by pause
+      ---
+      duration_ms: 0.831125
+      type: 'test'
+      ...
+    # Subtest: a duel is two human sides: both must confirm before it starts, and either may type
+    ok 8 - a duel is two human sides: both must confirm before it starts, and either may type
+      ---
+      duration_ms: 0.215458
+      type: 'test'
+      ...
+    1..8
+ok 12 - bounded input, events and time
+  ---
+  duration_ms: 55.552
+  type: 'suite'
+  ...
+# Subtest: story simulations: all four chapters can be WON by the controller
+    # Subtest: miso: the 40-WPM controller wins every sampled seed through cards, curses, memory and the final seal
+    ok 1 - miso: the 40-WPM controller wins every sampled seed through cards, curses, memory and the final seal
+      ---
+      duration_ms: 419.351959
+      type: 'test'
+      ...
+    # Subtest: rattle: the 50-WPM controller wins every sampled seed through cards, curses, memory and the final seal
+    ok 2 - rattle: the 50-WPM controller wins every sampled seed through cards, curses, memory and the final seal
+      ---
+      duration_ms: 392.191833
+      type: 'test'
+      ...
+    # Subtest: moth: the 60-WPM controller wins every sampled seed through cards, curses, memory and the final seal
+    ok 3 - moth: the 60-WPM controller wins every sampled seed through cards, curses, memory and the final seal
+      ---
+      duration_ms: 521.974125
+      type: 'test'
+      ...
+    # Subtest: devil: the 120-WPM controller wins every sampled seed through cards, curses, memory and the final seal
+    ok 4 - devil: the 120-WPM controller wins every sampled seed through cards, curses, memory and the final seal
+      ---
+      duration_ms: 695.230125
+      type: 'test'
+      ...
+    1..4
+ok 13 - story simulations: all four chapters can be WON by the controller
+  ---
+  duration_ms: 2030.242916
+  type: 'suite'
+  ...
+# Subtest: story simulations: all four chapters can be LOST
+    # Subtest: miso: the 4-WPM controller is defeated on every sampled seed
+    ok 1 - miso: the 4-WPM controller is defeated on every sampled seed
+      ---
+      duration_ms: 451.745542
+      type: 'test'
+      ...
+    # Subtest: rattle: the 8-WPM controller is defeated on every sampled seed
+    ok 2 - rattle: the 8-WPM controller is defeated on every sampled seed
+      ---
+      duration_ms: 393.908167
+      type: 'test'
+      ...
+    # Subtest: moth: the 15-WPM controller is defeated on every sampled seed
+    ok 3 - moth: the 15-WPM controller is defeated on every sampled seed
+      ---
+      duration_ms: 317.049667
+      type: 'test'
+      ...
+    # Subtest: devil: the 40-WPM controller is defeated on every sampled seed
+    ok 4 - devil: the 40-WPM controller is defeated on every sampled seed
+      ---
+      duration_ms: 259.951875
+      type: 'test'
+      ...
+    # Subtest: the Devil at 120 WPM is a real escalation: a 60-WPM controller has a clearly worse record than a 120-WPM one
+    ok 5 - the Devil at 120 WPM is a real escalation: a 60-WPM controller has a clearly worse record than a 120-WPM one
+      ---
+      duration_ms: 1704.376083
+      type: 'test'
+      ...
+    1..5
+ok 14 - story simulations: all four chapters can be LOST
+  ---
+  duration_ms: 3127.633792
+  type: 'suite'
+  ...
+# Subtest: mistakes still cost in a played battle (v5: no seal accuracy gate)
+    # Subtest: a fast but sloppy controller (85% key accuracy) pays for its typos: less Spirit left and a longer fight than a clean one
+    ok 1 - a fast but sloppy controller (85% key accuracy) pays for its typos: less Spirit left and a longer fight than a clean one
+      ---
+      duration_ms: 1182.67
+      type: 'test'
+      ...
+    1..1
+ok 15 - mistakes still cost in a played battle (v5: no seal accuracy gate)
+  ---
+  duration_ms: 1182.795209
+  type: 'suite'
+  ...
+# Subtest: practice and training simulations
+    # Subtest: practice at the real 120 WPM rival pace is winnable by a fast controller and has no accuracy gate
+    ok 1 - practice at the real 120 WPM rival pace is winnable by a fast controller and has no accuracy gate
+      ---
+      duration_ms: 58.099291
+      type: 'test'
+      ...
+    # Subtest: practice has real defeat: a 150-WPM rival beats a very slow controller
+    ok 2 - practice has real defeat: a 150-WPM rival beats a very slow controller
+      ---
+      duration_ms: 35.5265
+      type: 'test'
+      ...
+    # Subtest: training is nonfatal: even a hopeless controller never loses in 90 seconds
+    ok 3 - training is nonfatal: even a hopeless controller never loses in 90 seconds
+      ---
+      duration_ms: 178.69875
+      type: 'test'
+      ...
+    1..3
+ok 16 - practice and training simulations
+  ---
+  duration_ms: 272.486542
+  type: 'suite'
+  ...
+1..16
+# tests 76
+# suites 16
+# pass 76
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7030.554875

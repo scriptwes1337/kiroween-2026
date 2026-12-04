@@ -1,0 +1,23 @@
+# Local container run only (not a deployment). Publishes host port 4193 so the 4182 development/QA server is untouched.
+# Usage: MS_ALLOWED_HOSTS=192.168.1.20 docker compose up --build
+services:
+  duel:
+    build: .
+    image: midnight-shelter-kiro:local
+    ports:
+      - "4193:4182"
+    environment:
+      # Names friends type in the address bar (LAN IP, name.local). Loopback names are always allowed.
+      MS_ALLOWED_HOSTS: ${MS_ALLOWED_HOSTS:-}
+      # For an HTTPS reverse proxy in front: MS_PUBLIC_ORIGIN=https://duel.example.com
+      MS_PUBLIC_ORIGIN: ${MS_PUBLIC_ORIGIN:-}
+      # Literal proxy IPs whose X-Forwarded-For is believed (empty: never). No ranges.
+      MS_TRUSTED_PROXIES: ${MS_TRUSTED_PROXIES:-}
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    restart: unless-stopped

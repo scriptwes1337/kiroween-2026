@@ -1,0 +1,166 @@
+{
+  "name": "privacy",
+  "base": "http://127.0.0.1:4192",
+  "at": "2026-12-03T11:27:17.527Z",
+  "passed": 30,
+  "failed": 1,
+  "items": [
+    {
+      "label": "solo: wizard, prologue and training lesson 1 played with real keys",
+      "pass": true,
+      "detail": "25 keys, ended stopWhen"
+    },
+    {
+      "label": "solo: practice battle played with real typing",
+      "pass": true,
+      "detail": "95 keys, ended timeout, 8 distinct card/cast texts"
+    },
+    {
+      "label": "A: every HTTP(S) request goes to the app origin only",
+      "pass": true,
+      "detail": "origins: http://127.0.0.1:4192; 688 requests (Playwright 344, CDP 344); other schemes: none"
+    },
+    {
+      "label": "A: request path categories are only static app assets (+vite dev modules)",
+      "pass": true,
+      "detail": "{\"document\":6,\"vite-client\":12,\"vite-src\":522,\"vite-deps\":36,\"static-file\":42,\"video\":32,\"fonts\":18,\"assets\":20}"
+    },
+    {
+      "label": "A: every request is GET (no POST/PUT/beacon)",
+      "pass": true,
+      "detail": "{\"GET\":688}"
+    },
+    {
+      "label": "A: no request carries a body",
+      "pass": true,
+      "detail": "688 checked"
+    },
+    {
+      "label": "A: no Ping/beacon, Fetch-to-elsewhere or Preflight request types",
+      "pass": true,
+      "detail": "{\"Document\":3,\"Script\":306,\"Image\":24,\"Font\":9,\"Media\":2}"
+    },
+    {
+      "label": "A: no service worker registered or used",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: no request URL, body or header contains the markers (name, pronouns, bio)",
+      "pass": true,
+      "detail": "688 requests scanned"
+    },
+    {
+      "label": "A: no request contains any typed battle sentence",
+      "pass": true,
+      "detail": "8 texts checked"
+    },
+    {
+      "label": "A: solo play opens no game WebSocket (/ws)",
+      "pass": true,
+      "detail": "game sockets 0; other sockets: ws://127.0.0.1:4192/?token=…, ws://127.0.0.1:4192/?token=…, ws://127.0.0.1:4192/?token=…"
+    },
+    {
+      "label": "A: any other socket is only the same-origin Vite HMR channel and carries no marker or typed text",
+      "pass": true,
+      "detail": "3 Vite HMR socket(s) (dev server tooling, not in production)"
+    },
+    {
+      "label": "B: profile key holds the wizard name, pronouns and bio markers (local-only by design)",
+      "pass": true,
+      "detail": "{\"name\":\"PRIVMARK_NAME_7q\",\"pronouns\":\"PRIVMARK_PRONOUN_7q\",\"bio\":\"PRIVMARK_BIO_7q lamp-keeper of nowhere\",\"skin\":\"sand\",\"hairStyle\":\"short\",\"hairColor\":\"brown\""
+    },
+    {
+      "label": "B: documented shape: top keys v,wizard,settings,progress",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: wizard keys = name, pronouns, bio, voice + 8 look enums",
+      "pass": true,
+      "detail": "[\"bio\",\"build\",\"gear\",\"hairColor\",\"hairStyle\",\"height\",\"name\",\"pronouns\",\"robe\",\"skin\",\"staff\",\"voice\"]"
+    },
+    {
+      "label": "B: settings keys",
+      "pass": true,
+      "detail": "[\"effects\",\"master\",\"music\",\"muted\",\"reducedMotion\",\"typoAssist\",\"voice\"]"
+    },
+    {
+      "label": "B: progress keys",
+      "pass": true,
+      "detail": "[\"completed\",\"seenHints\",\"seenScenes\",\"trainingDone\",\"wizardSaved\"]"
+    },
+    {
+      "label": "B: localStorage has exactly the one profile key; nothing in sessionStorage, cookies, IndexedDB, CacheStorage or service workers",
+      "pass": true,
+      "detail": "{\"ls\":[\"midnightShelterKiro.profile.v1\"],\"ss\":[],\"cookies\":0,\"idb\":[],\"caches\":[],\"sw\":[]}"
+    },
+    {
+      "label": "B: no typed battle sentence or typed word (>= 4 chars) is stored anywhere",
+      "pass": true,
+      "detail": "8 texts, 16 distinct words checked; words equal to profile vocabulary (not typed text): none"
+    },
+    {
+      "label": "B: after a reload the saved profile is restored in the wizard",
+      "pass": true,
+      "detail": "[\"PRIVMARK_NAME_7q\",\"PRIVMARK_PRONOUN_7q\",\"PRIVMARK_BIO_7q lamp-keeper of nowhere\"]"
+    },
+    {
+      "label": "DEFERRED (not a pass): duel WebSocket not reachable on http://127.0.0.1:4192; rerun on production 4182",
+      "pass": false,
+      "detail": "create did not reach a lobby within 6 s; screen=menu, visible error=\"Could not reach the duel server. Is it running on this address?\", sockets seen: ws://127.0.0.1:4192/?token=x-Tzlv001DCf,ws://127.0.0.1:4192/?token=x-Tzlv001DCf,ws://127.0.0.1:4192/ws"
+    },
+    {
+      "label": "E: connection-failure message renders as plain text with no stack trace or internal path",
+      "pass": true,
+      "detail": "text=\"Could not reach the duel server. Is it running on this address?\""
+    },
+    {
+      "label": "C: the name input stops at 20 characters, both in the field and in the saved profile",
+      "pass": true,
+      "detail": "typed 46 chars -> field 20; saved name \"<b>x</b><img src=x>\" (19)"
+    },
+    {
+      "label": "C: markup in the wizard stays inside the fields; nothing injected, __pwned undefined",
+      "pass": true,
+      "detail": "{\"imgs\":0,\"bold\":0}"
+    },
+    {
+      "label": "C: the duel menu shows the markup name as literal text",
+      "pass": true,
+      "detail": "<b>x</b><img src=x>"
+    },
+    {
+      "label": "C: the battle HUD shows the markup name as literal text; no element injected",
+      "pass": true,
+      "detail": "{\"t\":\"<b>x</b><img src=x>\\nSpirit 100/100\\nRival casting 0/5 words\\nS\",\"imgs\":0}"
+    },
+    {
+      "label": "C: after more play (battle still running, no result screen yet) nothing was injected",
+      "pass": true,
+      "detail": "{\"imgs\":0}"
+    },
+    {
+      "label": "C: no stack trace or internal path anywhere in the visible DOM",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: window.__pwned is still undefined at the end",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no external requests (harness list)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no page errors (the /ws handshake failure is the DEFERRED duel item above, excluded here)",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "deferred": "DEFERRED (not a pass): duel WebSocket not reachable on http://127.0.0.1:4192; rerun on production 4182",
+  "wallSeconds": 52.4
+}

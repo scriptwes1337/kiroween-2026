@@ -1,0 +1,11 @@
+{"t":"2026-12-03T17:16:10.885Z","k":"url","v":"http://127.0.0.1:4182/?seed=100"}
+{"t":"2026-12-03T17:16:14.817Z","k":"briefing","v":"CHAPTER 1 OF 4 Grinwick, the Quill Clown Write Elias's true name back and break the first lock on the clock tower. Grinwick types 32 words a minute. A typo costs you 1 Spirit and speeds Grinwick up. Type the final seal exactly, then let it land. New here: ink and bone curses. Begin Chapter map"}
+{"t":"2026-12-03T17:16:49.432Z","k":"reached","v":{"ended":"stopWhen","keys":228,"wrongKeys":31}}
+{"t":"2026-12-03T17:16:49.439Z","k":"final-open","v":{"spirit":61,"seal":"Elias, your name is your own.","acc":"Accuracy 83.7%Pace 61 WPM (last 10s)","facts":"FINAL SEALFinal sealIt must arrive and your accuracy must pass.Elias, your name is your own.","body":"accuracy must pass"}}
+{"t":"2026-12-03T17:16:49.796Z","k":"wrong-key","v":{"spiritBefore":61,"spiritAfter":60,"wrong":"#","typed":"E"}}
+{"t":"2026-12-03T17:16:49.882Z","k":"correct-key-while-wrong-pending","v":{"typed":"E","wrong":"#l"}}
+{"t":"2026-12-03T17:16:51.686Z","k":"seal-typed","v":{"acc":"Accuracy 85.1%Pace 82 WPM (last 10s)","facts":null,"body":null,"sealFlight":1}}
+{"t":"2026-12-03T17:16:55.154Z","k":"result","v":{"screen":"finale","finale":{"kind":"finisher","outcome":"won","ended":false},"outcome":"won","lastStrip":""}}
+{"t":"2026-12-03T17:16:55.328Z","k":"errors","v":[]}
+{"t":"2026-12-03T17:16:55.328Z","k":"external","v":[]}
+{"t":"2026-12-03T17:16:55.328Z","k":"elapsed-s","v":46}

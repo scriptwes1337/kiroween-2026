@@ -1,0 +1,60 @@
+{
+  "revision": 7,
+  "changes": [
+    {
+      "request": "Use a unique player reply for Tomas",
+      "text": "You preyed on their kindness.",
+      "source": "assets/player-ember-defy.m4a",
+      "sourceStart": 0,
+      "sourceEnd": 2.75,
+      "startSeconds": 84.13333333333334,
+      "portrait": "hero-kindness",
+      "originalVoiceReused": true,
+      "timingReference": {
+        "versionId": "ver_db22d9fe8647",
+        "caveat": "ASR homophone 'prayed' corrected against the original authored line 'preyed'. First sentence ASR ends at 2.54; next sentence starts at 3.32."
+      }
+    },
+    {
+      "request": "Replace 2:31 still with video",
+      "shot": "reunion",
+      "timelineStart": 151.03333333333333,
+      "duration": 1.3,
+      "newFilmTaskId": "tsk_419fb243574f",
+      "newFilmPrompt": "Global baseline: A four-second final reunion film for The Midnight Shelter. @\u56fe\u72471 is the exact opening frame and locks every character's identity, placement, clothing, architecture and the painterly cinematic style. The rescued neighbours celebrate sunrise after the curse is broken. Natural even skin tone. Detailed distressed cloth, softly moving warm dawn light, gentle haze, restrained natural physical movement. Preserve the family-friendly emotional reunion and the original composition. No added people or props, no captions, no logos. Silent picture only; existing narration and score remain separate.\n\u3010\u955c\u59341\u3011 Wide shot at the same eye level as the reference, one continuous shot without cuts. Camera begins at the reference composition and slowly glides forward a small distance, easing naturally to its end. The father in the center gently tightens his embrace around his daughter; she lifts her head a little and smiles at him. On the left, the performer lowers his offered paper flower towards the waiting child's hands; on the right, the librarian turns slightly towards the smiling warden, keeping her book steady. Preserve faces and correct hands, with small believable body movement visible from the beginning. Clothing and loose hair move in a soft morning breeze; background neighbours shift quietly, and haze drifts through the sunlit square. Do not freeze the image or merely pan a still. No speech, no sound effects, no music; fully silent.",
+      "sourceImageVersionId": "ver_953594109d42",
+      "scope": "Demo-only animation; no game asset changes.",
+      "newFilmVersionId": "ver_803af5520882",
+      "selectedSourceRangeSeconds": [
+        1,
+        2.3
+      ]
+    }
+  ],
+  "unchanged": "All other shot timings, camera paths, narration, music/effects schedules, story films, gameplay capture and game source.",
+  "durationSeconds": 179.53333333333333,
+  "unchangedAudioStems": {
+    "music.wav": "aa83a0b44cef69c39214e1b9c7191b4f35a5675f5d0341404c44599179779f29",
+    "effects.wav": "6e87e4a4bc167acf2487353e26e41b0e23bd90c3afd85fce8eff094c9dbe46c0"
+  },
+  "unchangedBasePictureSegments": 32,
+  "encounterReplies": [
+    {
+      "encounter": "elias-intro-hero",
+      "text": "No soul left behind."
+    },
+    {
+      "encounter": "tomas-intro-hero",
+      "text": "You preyed on their kindness."
+    },
+    {
+      "encounter": "mara-intro-hero",
+      "text": "Then I will break his contracts."
+    },
+    {
+      "encounter": "devil-intro-hero",
+      "text": "Their debts end with me."
+    }
+  ],
+  "uniqueEncounterRepliesChecked": true
+}

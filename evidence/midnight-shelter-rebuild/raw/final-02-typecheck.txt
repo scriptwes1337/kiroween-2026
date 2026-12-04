@@ -1,0 +1,6 @@
+$ npm run typecheck (2026-12-03T11:47:52Z)
+
+> midnight-shelter-kiro@0.1.0 typecheck
+> tsc --noEmit
+
+exit=0

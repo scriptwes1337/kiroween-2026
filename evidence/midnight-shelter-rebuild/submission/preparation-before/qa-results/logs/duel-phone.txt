@@ -1,0 +1,18 @@
+PASS  phone 390x844, menu: no horizontal overflow, no overlap, nothing clipped or covered  ({"docW":390,"vw":390,"innerW":390,"wide":[],"docH":844,"vh":844,"overlaps":[],"clipped":[],"covered":[]})
+PASS  phone menu: targets are at least 44 px
+PASS  phone 390x844, lobby: no horizontal overflow, no overlap, nothing clipped or covered  ({"docW":390,"vw":390,"innerW":390,"wide":[],"docH":844,"vh":844,"overlaps":[],"clipped":[],"covered":[]})
+PASS  phone 390x844, countdown: no horizontal overflow, no overlap, nothing clipped or covered  ({"docW":390,"vw":390,"innerW":390,"wide":[],"docH":844,"vh":844,"overlaps":[],"clipped":[],"covered":[]})
+PASS  phone 390x844, battle (hand): no horizontal overflow, no overlap, nothing clipped or covered  ({"docW":390,"vw":390,"innerW":390,"wide":[],"docH":1396,"vh":844,"overlaps":[],"clipped":[],"covered":[]})
+PASS  phone battle: the hand shows and the text says typing needs a physical keyboard
+PASS  phone battle: controls are at least 44 px
+PASS  phone 390x844, battle (casting): no horizontal overflow, no overlap, nothing clipped or covered  ({"docW":390,"vw":390,"innerW":390,"wide":[],"docH":1088,"vh":844,"overlaps":[],"clipped":[],"covered":[]})
+PASS  phone opponent left: no finale for P (not a sealed result); the plain result shows  (null)
+PASS  phone 390x844, result: no horizontal overflow, no overlap, nothing clipped or covered  ({"docW":390,"vw":390,"innerW":390,"wide":[],"docH":844,"vh":844,"overlaps":[],"clipped":[],"covered":[]})
+PASS  the clients sent only create, join, ready, intent and leave  (create,ready,intent,join,leave)
+PASS  create and join carry only name and appearance enums
+PASS  intents carry only seq, kind and key/choice (no side, damage, Spirit or time)  (1 intents)
+PASS  pronouns and bio never appear in any frame sent or received
+PASS  all sockets were same-origin /ws  (ws://127.0.0.1:4182/ws ws://127.0.0.1:4182/ws)
+PASS  no request left the app origin
+PASS  the whole run finished inside the phone budget (60 s)  (6 s)
+duel-phone: 17 passed, 0 failed

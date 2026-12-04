@@ -1,0 +1,3 @@
+tests/storage.test.ts(151,35): error TS2353: Object literal may only specify known properties, and 'wizard' does not exist in type 'Wizard'.
+tsc exit=1
+qa syntax ok

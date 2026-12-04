@@ -1,0 +1,155 @@
+{
+  "name": "wizard",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T15:04:04.797Z",
+  "passed": 29,
+  "failed": 0,
+  "items": [
+    {
+      "label": "a fresh wizard starts in painted mode with the Ember portrait selected (v3 default)",
+      "pass": true,
+      "detail": "mode painted, ember checked 1"
+    },
+    {
+      "label": "painted mode hides the custom appearance options",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the drawn (custom) wizard is chosen explicitly before testing appearance options",
+      "pass": true,
+      "detail": "clicked button[data-mode=custom]: Custom is checked and the appearance options are shown"
+    },
+    {
+      "label": "the wizard fits one screen at 1280x720 (no scroll)",
+      "pass": true,
+      "detail": "{\"dh\":720,\"vh\":720,\"dw\":1280,\"vw\":1280}"
+    },
+    {
+      "label": "option counts: skin 6, hair style 5, hair colour 6, height 3, build 3, robe 4, staff 3, gear 4, voice 2",
+      "pass": true,
+      "detail": "{\"skin\":6,\"hairColor\":6,\"hairStyle\":5,\"robe\":4,\"height\":3,\"build\":3,\"staff\":3,\"gear\":4,\"voice\":2}"
+    },
+    {
+      "label": "picking a skin changes the live preview",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "choosing a voice does not change the look",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Preview voice plays the chosen voice (player-ash-promise)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the name stops at 20 characters",
+      "pass": true,
+      "detail": "20: <img src=x onerror=1"
+    },
+    {
+      "label": "the preview still shows the chosen look after text edits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "localStorage holds exactly one key, the versioned profile",
+      "pass": true,
+      "detail": "[\"midnightShelterKiro.profile.v1\"]"
+    },
+    {
+      "label": "the profile saves the look, voice, name, pronouns and bio locally",
+      "pass": true,
+      "detail": "{\"name\":\"<img src=x onerror=1\",\"pronouns\":\"zed/zir-QA\",\"bio\":\"Secret bio sentinel 7731 lamp-keeper of nowhere\",\"skin\":\"ebony\",\"hairStyle\":\"braids\",\"hairColor\":\"silver\",\"height\":\"tall\",\"build\":\"broad\",\"robe\":\"forest\",\"staff\":\"moon\",\"gear\":\"circlet\",\"voice\":\"ash\",\"avatarMode\":\"custom\",\"portrait\":\"ember\"}"
+    },
+    {
+      "label": "after Continue and a reload the profile is intact and the wizard is marked saved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the wizard reopens with every saved choice selected",
+      "pass": true,
+      "detail": "build=broad,gear=circlet,hairColor=silver,hairStyle=braids,height=tall,robe=forest,skin=ebony,staff=moon,voice=ash"
+    },
+    {
+      "label": "name, pronouns and bio are restored",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the preview after reload matches the one before",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the HTML-looking name appears as literal text in the HUD, and nothing was injected",
+      "pass": true,
+      "detail": "{\"t\":\"<img src=x onerror=1\\nSpirit 100/100\\nWINDUP · Custard Pie 0/12\\nSoulfire 0%\\nSoulfi\",\"i\":0}"
+    },
+    {
+      "label": "no alert or page error from the name",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "every request is a plain GET of an app file with no body",
+      "pass": true,
+      "detail": "28 requests, 0 suspicious"
+    },
+    {
+      "label": "no request URL carries the pronouns, the bio or the name",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "solo play opens no WebSocket",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "label": "no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "a corrupt saved profile falls back to defaults without a crash",
+      "pass": true,
+      "detail": "{\"skin\":\"sand\",\"voice\":\"ember\",\"name\":\"Wayfarer\"}"
+    },
+    {
+      "label": "the create frame is exactly {t, name, look}",
+      "pass": true,
+      "detail": "{\"t\":\"create\",\"name\":\"Wayfarer\",\"look\":{\"skin\":\"sand\",\"hairStyle\":\"short\",\"hairColor\":\"brown\",\"height\":\"average\",\"build\":\"average\",\"robe\":\"oxblood\",\"staff\":\"ember\",\"gear\":\"none\",\"avatarMode\":\"custom\",\"portrait\":\"ember\"}}"
+    },
+    {
+      "label": "look holds only the 10 whitelisted appearance enums (no voice, pronouns, bio, URLs)",
+      "pass": true,
+      "detail": "{\"skin\":\"sand\",\"hairStyle\":\"short\",\"hairColor\":\"brown\",\"height\":\"average\",\"build\":\"average\",\"robe\":\"oxblood\",\"staff\":\"ember\",\"gear\":\"none\",\"avatarMode\":\"custom\",\"portrait\":\"ember\"}"
+    },
+    {
+      "label": "no WebSocket frame contains the pronouns or the bio",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "only same-origin /ws sockets",
+      "pass": true,
+      "detail": "ws://127.0.0.1:4182/ws"
+    },
+    {
+      "label": "no external requests (whole run)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no page errors (whole run)",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "skipped": []
+}

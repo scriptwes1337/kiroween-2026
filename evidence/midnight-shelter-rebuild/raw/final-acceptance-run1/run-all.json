@@ -1,0 +1,315 @@
+{
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T12:02:17.923Z",
+  "scripts": 19,
+  "passed": 10,
+  "notPassed": 9,
+  "rows": [
+    {
+      "name": "media",
+      "file": "qa/media.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 9,
+      "passed": 20,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "wizard",
+      "file": "qa/wizard.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 5.6,
+      "passed": 26,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "cinematic",
+      "file": "qa/cinematic.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 35,
+      "passed": 75,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "first-use",
+      "file": "qa/first-use.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 18.9,
+      "passed": 25,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "tutorial",
+      "file": "qa/tutorial.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 40.4,
+      "passed": 38,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "battle-cards",
+      "file": "qa/battle-cards.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 7.6,
+      "passed": 16,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "feedback",
+      "file": "qa/feedback.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 18,
+      "passed": 138,
+      "failed": 2,
+      "failedChecks": [
+        "P: launch text names the caster, the damage and \"lands in 2.8 seconds\"",
+        "P: launch text damage matches the card"
+      ],
+      "skipped": []
+    },
+    {
+      "name": "memory-curses",
+      "file": "qa/memory-curses.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 59.3,
+      "passed": 56,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "counters",
+      "file": "qa/counters.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 10.2,
+      "passed": 16,
+      "failed": 4,
+      "failedChecks": [
+        "B: the event strip names the mid-air collision",
+        "B: my 20-damage spell counters the rival's 8 and carries on as 12",
+        "B: the rival loses exactly 12 Spirit on arrival and I lose none",
+        "B: the rival packet vanished at the clash and never arrived"
+      ],
+      "skipped": [
+        "Final seal countered then recast: not reachable by real input in Story/Practice (see header). Covered only by tests/engine-final.test.ts and, for real play, by a duel."
+      ]
+    },
+    {
+      "name": "practice",
+      "file": "qa/practice.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 16.1,
+      "passed": 19,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "layout",
+      "file": "qa/layout.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 61.2,
+      "passed": 83,
+      "failed": 19,
+      "failedChecks": [
+        "1366x768 lesson-cast: layout",
+        "touch390x844 lesson-cast: layout",
+        "1280x720 lesson-cast: layout",
+        "touch390x844 lesson-typo: layout",
+        "1366x768 lesson-typo: layout",
+        "1280x720 lesson-typo: layout",
+        "touch390x844 lesson-heal: layout",
+        "1366x768 lesson-heal: layout",
+        "1280x720 lesson-heal: layout",
+        "touch390x844 lesson-curse: layout",
+        "1366x768 lesson-curse: layout",
+        "1280x720 lesson-curse: layout",
+        "touch390x844 curse-bones: layout",
+        "touch390x844 lesson-ultimate: layout",
+        "1366x768 lesson-ultimate: layout",
+        "1280x720 lesson-ultimate: layout",
+        "touch390x844 battle-hand: layout",
+        "1366x768 battle-hand: layout",
+        "1280x720 battle-hand: layout"
+      ],
+      "skipped": []
+    },
+    {
+      "name": "keyboard-focus",
+      "file": "qa/keyboard-focus.mjs",
+      "args": [],
+      "capMs": 240000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 60.5,
+      "passed": 80,
+      "failed": 2,
+      "failedChecks": [
+        "1 settings: Tab reaches every control (10) inside the dialog",
+        "1 hint: typing works again (a real key shows up in the page)"
+      ],
+      "skipped": [
+        "2 blur: visibilitychange to hidden UNVERIFIED (not observed; headless Chrome keeps the tab \"visible\")",
+        "2 blur: duel \"you are away\" banner is covered by qa/duel, not here",
+        "6 retry: Story Retry -> Briefing (not an intro cinematic) is not exercised here (needs a full story run); see qa/loss-retry"
+      ]
+    },
+    {
+      "name": "privacy",
+      "file": "qa/privacy.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 73.9,
+      "passed": 20,
+      "failed": 1,
+      "failedChecks": [
+        "the privacy run completed without an exception"
+      ],
+      "skipped": []
+    },
+    {
+      "name": "loss-retry",
+      "file": "qa/loss-retry.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 44.3,
+      "passed": 37,
+      "failed": 4,
+      "failedChecks": [
+        "chapter 1: the result panel plays the wizard's death cry, then the boss laugh",
+        "chapter 2: the result panel plays the wizard's death cry, then the boss laugh",
+        "chapter 3: the result panel plays the wizard's death cry, then the boss laugh",
+        "chapter 4: the result panel plays the wizard's death cry, then the boss laugh"
+      ],
+      "skipped": []
+    },
+    {
+      "name": "story-wins",
+      "file": "qa/story-wins.mjs",
+      "args": [],
+      "capMs": 375000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 222,
+      "passed": 13,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "duel",
+      "file": "qa/duel.mjs",
+      "args": [
+        "core"
+      ],
+      "capMs": 170000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 32.8,
+      "passed": 51,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "duel-lockout",
+      "file": "qa/duel.mjs",
+      "args": [
+        "lockout"
+      ],
+      "capMs": 120000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 65.3,
+      "passed": 11,
+      "failed": 2,
+      "failedChecks": [
+        "L ward broke through W real damage",
+        "the final seal resolved: W won, L lost, reason is the seal"
+      ],
+      "skipped": []
+    },
+    {
+      "name": "duel-recast",
+      "file": "qa/duel.mjs",
+      "args": [
+        "recast"
+      ],
+      "capMs": 90000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 26.1,
+      "passed": 11,
+      "failed": 1,
+      "failedChecks": [
+        "the duel run completed without an exception"
+      ],
+      "skipped": []
+    },
+    {
+      "name": "duel-phone",
+      "file": "qa/duel.mjs",
+      "args": [
+        "phone"
+      ],
+      "capMs": 60000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 10.1,
+      "passed": 8,
+      "failed": 1,
+      "failedChecks": [
+        "the duel run completed without an exception"
+      ],
+      "skipped": []
+    }
+  ]
+}

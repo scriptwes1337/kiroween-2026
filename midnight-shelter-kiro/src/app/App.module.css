@@ -1,0 +1,3 @@
+.app { height: 100dvh; display: grid; grid-template-rows: 48px minmax(0, 1fr); overflow: hidden; background: var(--bg); }
+.main { min-height: 0; position: relative; }
+@media (max-width: 760px) { .app { height: auto; min-height: 100dvh; grid-template-rows: auto 1fr; overflow: visible; } }

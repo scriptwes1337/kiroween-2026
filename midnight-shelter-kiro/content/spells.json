@@ -1,0 +1,272 @@
+[
+  {
+    "id": "hex-bolt",
+    "name": "Hex Bolt",
+    "text": "hex",
+    "stars": 1,
+    "effect": "damage",
+    "power": 6,
+    "heal": 0
+  },
+  {
+    "id": "wraith-spark",
+    "name": "Wraith Spark",
+    "text": "wraith",
+    "stars": 1,
+    "effect": "damage",
+    "power": 6,
+    "heal": 0
+  },
+  {
+    "id": "crypt-flicker",
+    "name": "Crypt Flicker",
+    "text": "crypt",
+    "stars": 1,
+    "effect": "damage",
+    "power": 6,
+    "heal": 0
+  },
+  {
+    "id": "dirge-note",
+    "name": "Dirge Note",
+    "text": "dirge",
+    "stars": 1,
+    "effect": "damage",
+    "power": 6,
+    "heal": 0
+  },
+  {
+    "id": "ghoul-nip",
+    "name": "Ghoul Nip",
+    "text": "ghoul",
+    "stars": 1,
+    "effect": "damage",
+    "power": 6,
+    "heal": 0
+  },
+  {
+    "id": "omen-flash",
+    "name": "Omen Flash",
+    "text": "omen",
+    "stars": 1,
+    "effect": "damage",
+    "power": 6,
+    "heal": 0
+  },
+  {
+    "id": "shade-sting",
+    "name": "Shade Sting",
+    "text": "shade",
+    "stars": 1,
+    "effect": "damage",
+    "power": 6,
+    "heal": 0
+  },
+  {
+    "id": "sepulchral-bolt",
+    "name": "Sepulchral Bolt",
+    "text": "sepulchral",
+    "stars": 2,
+    "effect": "damage",
+    "power": 12,
+    "heal": 0
+  },
+  {
+    "id": "unquiet-grave",
+    "name": "Unquiet Grave",
+    "text": "unquiet grave",
+    "stars": 2,
+    "effect": "damage",
+    "power": 12,
+    "heal": 0
+  },
+  {
+    "id": "ashen-candle",
+    "name": "Ashen Candle",
+    "text": "ashen candle",
+    "stars": 2,
+    "effect": "damage",
+    "power": 12,
+    "heal": 0
+  },
+  {
+    "id": "hollow-lantern",
+    "name": "Hollow Lantern",
+    "text": "hollow lantern",
+    "stars": 2,
+    "effect": "damage",
+    "power": 12,
+    "heal": 0
+  },
+  {
+    "id": "whispering-bone",
+    "name": "Whispering Bone",
+    "text": "whispering bone",
+    "stars": 2,
+    "effect": "damage",
+    "power": 12,
+    "heal": 0
+  },
+  {
+    "id": "lantern-ward",
+    "name": "Lantern Ward",
+    "text": "lantern ward",
+    "stars": 2,
+    "effect": "ward",
+    "power": 7,
+    "heal": 8
+  },
+  {
+    "id": "candle-shroud",
+    "name": "Candle Shroud",
+    "text": "candle shroud",
+    "stars": 2,
+    "effect": "ward",
+    "power": 8,
+    "heal": 8
+  },
+  {
+    "id": "vigil-lamp",
+    "name": "Vigil Lamp",
+    "text": "Vigil of the Hollow Lamp.",
+    "stars": 3,
+    "effect": "ward",
+    "power": 12,
+    "heal": 8
+  },
+  {
+    "id": "hallowed-ward",
+    "name": "Hallowed Ward",
+    "text": "Hallowed Lantern Ward!",
+    "stars": 3,
+    "effect": "ward",
+    "power": 12,
+    "heal": 8
+  },
+  {
+    "id": "sanctum-light",
+    "name": "Sanctum Light",
+    "text": "Sanctum of Quiet Light.",
+    "stars": 3,
+    "effect": "ward",
+    "power": 12,
+    "heal": 8
+  },
+  {
+    "id": "sepulchral-apparition",
+    "name": "Sepulchral Apparition",
+    "text": "Sepulchral Apparition!",
+    "stars": 3,
+    "effect": "damage",
+    "power": 20,
+    "heal": 0
+  },
+  {
+    "id": "banish-unquiet",
+    "name": "Banish the Unquiet",
+    "text": "Banish the Unquiet Dead.",
+    "stars": 3,
+    "effect": "damage",
+    "power": 20,
+    "heal": 0
+  },
+  {
+    "id": "shatter-seal",
+    "name": "Shatter the Seal",
+    "text": "Shatter the Hollow Seal!",
+    "stars": 3,
+    "effect": "damage",
+    "power": 20,
+    "heal": 0
+  },
+  {
+    "id": "phantom-crypt",
+    "name": "Phantom of the Crypt",
+    "text": "Rise, Phantom of the Crypt.",
+    "stars": 3,
+    "effect": "damage",
+    "power": 20,
+    "heal": 0
+  },
+  {
+    "id": "black-candle",
+    "name": "Black Candle",
+    "text": "Cursed Candle, Burn Black!",
+    "stars": 3,
+    "effect": "damage",
+    "power": 20,
+    "heal": 0
+  },
+  {
+    "id": "phantasmagorical-fall",
+    "name": "Phantasmagorical Fall",
+    "text": "Phantasmagorical Excommunication Falls!",
+    "stars": 4,
+    "effect": "damage",
+    "power": 32,
+    "heal": 0
+  },
+  {
+    "id": "necromantic-rise",
+    "name": "Necromantic Rise",
+    "text": "Necromantic Transubstantiation: Rise!",
+    "stars": 4,
+    "effect": "damage",
+    "power": 32,
+    "heal": 0
+  },
+  {
+    "id": "chthonic-unravel",
+    "name": "Chthonic Unravel",
+    "text": "Chthonic Transfiguration: Unravel the Tomb!",
+    "stars": 4,
+    "effect": "damage",
+    "power": 32,
+    "heal": 0
+  },
+  {
+    "id": "spectral-covenant",
+    "name": "Spectral Covenant",
+    "text": "Shatter the Spectral Covenant, Revenant!",
+    "stars": 4,
+    "effect": "damage",
+    "power": 32,
+    "heal": 0
+  },
+  {
+    "id": "excommunication",
+    "name": "Excommunication",
+    "text": "Phantasmagorical Excommunication: Shatter the Sepulchral Covenant!",
+    "stars": 5,
+    "effect": "damage",
+    "power": 48,
+    "heal": 0
+  },
+  {
+    "id": "transubstantiation",
+    "name": "Transubstantiation",
+    "text": "Necromantic Transubstantiation: Annihilate the Spectral Covenant!",
+    "stars": 5,
+    "effect": "damage",
+    "power": 48,
+    "heal": 0
+  },
+  {
+    "id": "chthonic-sepulchre",
+    "name": "Chthonic Sepulchre",
+    "text": "Chthonic Transfiguration: Unravel the Sepulchre, Banish the Unquiet!",
+    "stars": 5,
+    "effect": "damage",
+    "power": 48,
+    "heal": 0
+  },
+  {
+    "id": "inexorable-revenant",
+    "name": "Inexorable Revenant",
+    "text": "Chthonic Phantasmagoria: Excommunicate the Inexorable Revenant!",
+    "stars": 5,
+    "effect": "damage",
+    "power": 48,
+    "heal": 0
+  }
+]

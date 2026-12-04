@@ -1,0 +1,30 @@
+chapter miso seeds 8 (controller: reaction 0.6 s, tactical counters, ultimate on, heal below 45, exact key timing, frame 1/60 s)
+pick   wpm  acc  | wins | mean s (wins) | mean s (all) | effective pace (median of 10 s samples) | rival dmg launched/landed | counters | staggers | phases | final failed | end Spirit you/rival
+strong  10 0.95 | 0/8 | - | 128 | 8.4 | 116/94 | 2.3 | 2.1 | 0.9 | 0.0 | 0/26
+strong  10 0.98 | 2/8 | 162 | 129 | 9.6 | 108/94 | 1.5 | 1.3 | 1.0 | 0.0 | 5/17
+strong  20 0.95 | 8/8 | 128 | 128 | 16.8 | 93/69 | 3.3 | 3.1 | 1.0 | 0.0 | 34/0
+strong  20 0.98 | 8/8 | 118 | 118 | 18.0 | 83/63 | 3.6 | 3.5 | 1.0 | 0.0 | 41/0
+strong  32 0.95 | 8/8 | 87 | 87 | 26.4 | 62/36 | 3.8 | 3.6 | 1.0 | 0.0 | 55/0
+strong  32 0.98 | 8/8 | 82 | 82 | 28.8 | 59/28 | 3.1 | 2.8 | 1.0 | 0.0 | 69/0
+strong  45 0.95 | 8/8 | 62 | 62 | 36.0 | 45/24 | 3.0 | 2.8 | 1.0 | 0.0 | 67/0
+strong  45 0.98 | 8/8 | 58 | 58 | 38.4 | 35/17 | 2.8 | 2.8 | 1.0 | 0.0 | 80/0
+chapter rattle seeds 8 (controller: reaction 0.6 s, tactical counters, ultimate on, heal below 45, exact key timing, frame 1/60 s)
+pick   wpm  acc  | wins | mean s (wins) | mean s (all) | effective pace (median of 10 s samples) | rival dmg launched/landed | counters | staggers | phases | final failed | end Spirit you/rival
+strong  20 0.95 | 0/8 | - | 103 | 16.8 | 115/87 | 2.8 | 2.0 | 0.6 | 0.0 | 0/41
+strong  20 0.98 | 6/8 | 177 | 162 | 18.0 | 166/115 | 5.5 | 3.4 | 1.0 | 0.0 | 12/5
+strong  30 0.95 | 8/8 | 120 | 120 | 24.0 | 113/69 | 4.9 | 3.9 | 1.0 | 0.1 | 31/0
+strong  30 0.98 | 8/8 | 113 | 113 | 26.4 | 100/66 | 3.8 | 3.1 | 1.0 | 0.0 | 37/0
+strong  45 0.95 | 8/8 | 103 | 103 | 36.0 | 85/47 | 3.8 | 3.5 | 1.0 | 0.9 | 38/0
+strong  45 0.98 | 8/8 | 81 | 81 | 38.4 | 73/41 | 3.4 | 3.4 | 1.0 | 0.0 | 54/0
+strong  60 0.95 | 8/8 | 66 | 66 | 50.4 | 67/33 | 3.1 | 3.1 | 1.0 | 0.1 | 47/0
+strong  60 0.98 | 8/8 | 64 | 64 | 51.6 | 58/25 | 3.6 | 3.5 | 1.0 | 0.0 | 66/0
+chapter moth seeds 8 (controller: reaction 0.6 s, tactical counters, ultimate on, heal below 45, exact key timing, frame 1/60 s)
+pick   wpm  acc  | wins | mean s (wins) | mean s (all) | effective pace (median of 10 s samples) | rival dmg launched/landed | counters | staggers | phases | final failed | end Spirit you/rival
+strong  30 0.97 | 1/8 | 206 | 139 | 25.2 | 216/130 | 9.6 | 6.1 | 0.9 | 0.0 | 3/31
+strong  30 0.98 | 2/8 | 150 | 134 | 25.2 | 195/125 | 8.5 | 6.4 | 1.0 | 0.0 | 4/18
+strong  45 0.97 | 8/8 | 143 | 143 | 38.4 | 141/89 | 6.5 | 5.3 | 1.0 | 2.0 | 33/0
+strong  45 0.98 | 8/8 | 106 | 106 | 38.4 | 124/77 | 5.3 | 4.6 | 1.0 | 0.1 | 38/0
+strong  60 0.97 | 8/8 | 134 | 134 | 51.6 | 103/52 | 4.5 | 4.1 | 1.0 | 3.0 | 39/0
+strong  60 0.98 | 8/8 | 89 | 89 | 50.4 | 112/57 | 5.0 | 4.8 | 1.0 | 0.0 | 40/0
+strong  75 0.97 | 8/8 | 102 | 102 | 63.6 | 85/39 | 4.5 | 4.5 | 1.0 | 2.3 | 47/0
+strong  75 0.98 | 8/8 | 70 | 70 | 63.6 | 78/34 | 4.3 | 4.3 | 1.0 | 0.1 | 56/0

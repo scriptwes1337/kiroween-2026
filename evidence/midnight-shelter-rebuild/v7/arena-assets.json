@@ -1,0 +1,48 @@
+{
+ "author": "Kiro CLI (ingest); sources are built-in OpenAI image_gen object-removal edits orchestrated by Codex (see empty-arena-source-handoff.md)",
+ "command": "cwebp -quiet -q 86 -m 6 -resize 1280 0 <source.png> -o public/v7/arenas/<boss>.webp",
+ "note": "Source 1659x948 RGB (1.75:1); output 1280x732, whole frame, aspect kept, no crop. The old public/video/<boss>-intro.webp edit targets are untouched.",
+ "files": [
+  {
+   "path": "v7/arenas/clown.webp",
+   "editTarget": "video/clown-intro.webp",
+   "editTargetSha256": "90e522addee88d926b67c93f430948128b33f8b7c775b65a79759ca08577cef0",
+   "sourcePath": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-2ccfbd61-255d-4644-97ff-11c8ae03c8ff.png",
+   "sourceSha256": "295c0d5da858be0986b2ea254b616d4d8af5964ae7b51da8fad36e0231304398",
+   "sha256": "0d530edb97b00ad0780165158b6500a030d5172513eaa36969b69d44e875155b",
+   "width": 1280,
+   "height": 732
+  },
+  {
+   "path": "v7/arenas/undertaker.webp",
+   "editTarget": "video/undertaker-intro.webp",
+   "editTargetSha256": "902ef6badb32fffa3fbe92e8a7f1df91d839d00b8d9b77f4c8c59d353bc332ed",
+   "sourcePath": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-b9713457-2831-470b-90e3-bc34a4630efa.png",
+   "sourceSha256": "03174d6c283d924a207374a1c0e658665daea472ebd7a6e904b5f22f61ba7b98",
+   "sha256": "235180c4b2a5ba89b2a4497817ff675dd80a781e822618133f47fabc96c9f7f6",
+   "width": 1280,
+   "height": 732
+  },
+  {
+   "path": "v7/arenas/revenant.webp",
+   "editTarget": "video/revenant-intro.webp",
+   "editTargetSha256": "bdfc9978a02a8bc858ef5fde2d299e4f9fef46846b925921edb3639ad4411c0b",
+   "sourcePath": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-a2152b22-e1e3-4b20-9f34-79c39c93797f.png",
+   "sourceSha256": "10d001b607f73c880b7149f0e46debbef15a0d3f994c164f996da85eef4c7ab6",
+   "sha256": "9157d82371a89eb387340ad5927440c4b5bbbd51323f418799ad1ae646c340b9",
+   "width": 1280,
+   "height": 732
+  },
+  {
+   "path": "v7/arenas/devil.webp",
+   "editTarget": "video/devil-intro.webp",
+   "editTargetSha256": "376f34b063b540d345f7b789d7978a9d61711fa16e373fa1e0b3527d1ed8eaf4",
+   "sourcePath": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-284939e9-a72d-487f-b99b-eca8f603cf23.png",
+   "sourceSha256": "79fbd693881328ab36d42d969bb7b98c449b922788b55a2d57c7ecce2f0d5479",
+   "sha256": "69d38c019185add7864c272d35c60b010bb1bb3736f2caf664683ee9d94fe09a",
+   "width": 1280,
+   "height": 732
+  }
+ ],
+ "visualQc": "contact-sheets/arenas-old-vs-empty.jpg viewed by Kiro: all four are empty (clown stage, graveyard, library lectern, throne hall); the architecture, props and lighting match the old frames."
+}

@@ -1,0 +1,106 @@
+# ARCHIVED COPY. Completed stdout log of the v4 root plan/prep session (copied exactly as found below this line).
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the v4 addendum.
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+READY, NOT FINAL. The root prep work is done. The full build, the 4182 restart and the full QA are waiting until the three other owners freeze their files. I launched no Chrome, ran no build or tests, and did not restart the server during this step. My only checks were `node --check` on the QA files I edited.
+
+**v3 status, as recorded in the new addendum**
+- **Passing on bundle `index-Bu85wc2l.js`:** typecheck, `npm test` 399/399, build, media 101 + 22, and provenance. Media and provenance last ran before the final runtime fix, so they need a re-run on the final build.
+- **Targeted Chrome run r2, 0 failures each:** wizard 29, battle-cards 16, feedback 140, layout 102, v3-combat 37, v3-media 70.
+- **duel-lockout** was cut off by your turn while it ran, and **duel-recast** never started. Neither counts as passing. I added a note file next to the raw log saying so.
+- **The full 21-suite run has never run on any v3 build.** The baseline record (823 checks) stays separate and historical.
+
+**What I wrote**
+1. `.kiro/specs/midnight-shelter-rebuild/v4-addendum.md` contains:
+   - the true v3 status;
+   - your v4 requests;
+   - requirements V4-FIN, ULT, AUD, MED, NET, QA and DOC, each with its acceptance check;
+   - the file-owner table and ordered tasks V4-T00 to T09, with only T00 (the plan itself) checked;
+   - a list of QA scripts the finisher and audio changes will affect;
+   - the voice snapshot procedure;
+   - the v3 obligations still open.
+
+   I also added a v4 row to `.kiro/README.md` and corrected the v3 row. The v3 manifest is now named correctly in the steering file, and the suite count reads 21.
+2. **Duel recast script** (`qa/duel.mjs`):
+   - It now detects the seal by B's own SEAL packet instead of the obsolete `seal-flight` stage.
+   - A new check asserts that the player whose ward is intact keeps a hand while their seal flies.
+   - The recast is proven by what B sees: the SEAL packet, then the clash, then the SEAL gone, then an empty final task. It no longer needs the "countered" strip line, which the engine overwrites in the same step. It logs what the strip actually says.
+   - Card damage is read from the new `data-damage` attribute. That fixes the "20" followed by "27 letters" being read as 2027.
+3. **Finisher helper** (`qa/lib/finisher.mjs`): it guesses no selectors and throws until the UI owner publishes the flow contract (selector, skip key, guard time, maximum duration). I have not added v4 entries to `qa/run-all.mjs`, because those scripts aren't written yet. The expected total is 23 suites.
+4. **Voice snapshot:** procedure only. It runs after the media owner reports done, it requires the story text digest to be unchanged, and `tests/content.test.ts` (which currently asserts 39 voices) changes in the same edit.
+
+**Housekeeping**
+- The completed stdout log is archived as `v3/kiro-v3-final-integration-part3-interrupted.txt`.
+- An earlier scratch feedback/recast run is kept as a raw log marked interrupted.
+- I deleted my temporary `qa/_tmp-ward.mjs`.
+- Nothing is staged.
+- The 4182 job is still running as PID 34071.
+
+**Still open:** all duel suites, story-wins, loss-retry, keyboard-focus and privacy on a stable final build; inspecting the screenshots by eye; the final v3/v4 docs; and the hidden-tab check, which remains unverified. The optional lighter-font styling from Codex's screenshot review is noted in the addendum but not done.

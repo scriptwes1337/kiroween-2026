@@ -1,0 +1,77 @@
+{
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T14:49:45.400Z",
+  "scripts": 5,
+  "passed": 4,
+  "notPassed": 1,
+  "rows": [
+    {
+      "name": "wizard",
+      "file": "qa/wizard.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 7,
+      "passed": 29,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "battle-cards",
+      "file": "qa/battle-cards.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 8.9,
+      "passed": 16,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "feedback",
+      "file": "qa/feedback.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 11.8,
+      "passed": 140,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "layout",
+      "file": "qa/layout.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 46.4,
+      "passed": 102,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "v4-cinematics",
+      "file": "qa/v4-cinematics.mjs",
+      "args": [],
+      "capMs": 255000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 56.9,
+      "passed": 18,
+      "failed": 2,
+      "failedChecks": [
+        "NOT REACHED (not a pass): a countered seal in this seeded run",
+        "script ran without an exception"
+      ],
+      "skipped": []
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Poll for map asset and read dimensions
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check App container overflow and asset folders
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read asset worker provenance for map image
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Move devil node clear of tower, add art constants, compact breakpoint
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Split fallback landscape from always-on route layer
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Add art layer styles and compact breakpoint at 1279
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Add landmark test, typecheck, run focused tests
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Append art integration record and copy logs
+[tool] status: InProgress
+[tool] status: InProgress

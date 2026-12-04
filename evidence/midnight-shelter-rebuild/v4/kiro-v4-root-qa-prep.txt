@@ -1,0 +1,229 @@
+# ARCHIVED COPY. Completed stdout log of the v4 root QA/profile prep session (copied exactly as found below this line). At archive time all source owners are frozen; new audio assets are still being generated outside the repo.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now story-wins, loss-retry and keyboard-focus loss/win paths.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now adapt v3-media to v4's nonverbal reactions (the old spoken bark assertions are obsolete).
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+READY. The profile, server-timing and QA prep is done against the published UI and media contracts. I ran no Chrome, full suite, app build or restart. I ran `node --check` on every edited QA file, and two focused Node tests: `tests/storage.test.ts` 15/15 and `tests/server.test.ts` 59/59.
+
+**1. Profile: the four `finale-death-<chapter>` keys**
+- **No source change was needed.** The current `seenScenes` rule already accepts `finale-death-miso`, `-rattle`, `-moth` and `-devil`: ids matching `/^[a-z0-9:_-]+$/i`, at most 48 characters, deduplicated, at most 32. I left that rule unchanged and added no new fields.
+- New regression tests in `tests/storage.test.ts`:
+  - the four keys survive a save and a fresh load, next to the v3 scene keys;
+  - a pre-v4 profile loads unchanged, so its next first loss still plays the death finale;
+  - look-alike junk keys are dropped;
+  - the duel payload carries no progress, pronouns or bio.
+
+**2. Server timing (`tests/server.test.ts`)**
+- The assisted Soulfire test now waits `cutinSeconds` × 1000 − 100 ms instead of a fixed 1.3 s. At that point it checks the battle is still in the cut-in, the incoming packet is still in the lane, and B's Spirit is still 50. After another 200 ms it checks that play has resumed and the lane is clear.
+- One long wait is exact because the server steps the engine in 1 s chunks. The server stays authoritative and the world still freezes during the cut-in.
+- I didn't touch any deploy-owned file.
+
+**3. QA helper and suite changes (syntax-checked only, not run in Chrome)**
+- **`qa/lib/finisher.mjs` now implements the real contract:**
+  - `readFinale` reads the finale without acting on it.
+  - `waitFinale` waits for it, with a time limit.
+  - `passFinale` leaves it in one of three ways: a Skip click (works at once), Escape after the 400 ms guard, or watching until it ends and clicking Continue.
+  - It always queries `section[data-screen-name="finale"]`, so a future finale inside the duel screen will work too.
+  - Outcome comes from `data-outcome`. Until the UI adds that, the helper derives it from the kind (finisher = won, death = lost) and reports which source it used.
+- **`qa/lib/bot.mjs`:** `readState` now reports the finale and the outcome, read only. A Story `playBattle` therefore ends with `ended: 'finale'`.
+- **`story-wins`:** each chapter win must show that boss's finisher before the Result. The Devil loss must show the death finale, with no soul-taken scene.
+- **`loss-retry`:**
+  - The first loss in each chapter must show the death finale. Chapter 1 watches it to the end; the other chapters skip it with Escape.
+  - The Result must not replay the death sounds.
+  - A repeat loss in chapter 1 must go straight to the Result.
+  - A won retry must show the finisher first.
+  - The old spoken death-cry → laugh check is removed. That order check now belongs in the media owner's `qa/v4-audio.mjs`.
+- **`v3-media`:**
+  - The spoken bark checks are replaced by "no spoken line starts in any battle", checked across the whole run.
+  - The cooldown check now uses the boss `cast` reaction, with the 6 s value read from the media source. The two launches are expected 5.5 s apart. The "no other voice playing at the second launch" check is kept.
+  - If no reaction take plays (files not delivered yet), the check fails as NOT REACHED; it never passes by default.
+  - The 10 effect sounds, 4 painted panic portraits, mute, and sound off/on checks are unchanged.
+- **`feedback`:** the cut-in timing reads `cutinSeconds` instead of the hard-coded 1.2 s.
+- **`run-all`:** adds `v4-cinematics` (240 s limit, runner cap 255 s). The full run is 22 entries now and becomes 23 when `qa/v4-audio.mjs` exists.
+- **Not changed, after checking:** `keyboard-focus`, `layout` and `privacy` use Practice, which has no finale; `cinematic` has no battle end; `duel` has no finale in the current source, and the contract says not to assert one yet.
+
+**Records**
+- Steering now states the new finale rule in place of the old "no automatic death" rule.
+- The v4 addendum has a status update covering the finale rule, owners, deploy frozen with the container unverified, and the UI's reported clips (not yet verified by root).
+- Details are in `evidence/midnight-shelter-rebuild/v4/root-qa-prep.md`. Before-copies of `loss-retry.mjs` and `v3-media.mjs` are in `v4/qa-before/`. I edited `story-wins.mjs` before taking a copy, so its earlier version is only described in the record.
+- The coordination log is archived as `v4/kiro-v4-root-coordination.txt`.
+- Nothing is staged, and the 4182 job is still running as PID 34071.
+
+**Still pending, not claimed**
+- Every Chrome run, on one final stable build.
+- The duel finale contract, and `data-outcome` on the finale.
+- `qa/v4-audio.mjs`, and the delivered reaction and voice files.
+- The voice snapshot and the 39-voice test update, after media freezes.
+- The new `devil-taunt` clip. No emotional or listening review is claimed.
+- Layout and contrast checks of the new finale screens.

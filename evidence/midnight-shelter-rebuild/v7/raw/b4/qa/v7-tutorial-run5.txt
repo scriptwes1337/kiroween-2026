@@ -1,0 +1,94 @@
+PASS  the tutorial has the 14 interactive lessons (count read from the screen)  (14)
+PASS  1 cast: brief first; Start (Enter) begins practice, completes and types nothing, focus goes to typing  ({"brief":"brief","stage0":"choose","stage":"choose","done":false,"focusAfterStart":true})
+PASS  1 cast: completed by the real action  (stopWhen)
+PASS  1 cast: computed focus keeps every needed region sharp, blurs the rest, outlines a target, arrows inside and unclipped  (start:primary typing:hand | typing:cast:primary typing:cast typing | end:null:null)
+PASS  1 cast: while typing, the words and the typing feedback are sharp  ({"hud":"blur(2px) brightness(0.6)","stage":"blur(2px) brightness(0.6)","primary":"none","typing":"none","footer":"none"})
+PASS  1 cast: the instruction (brief, task, done) is fully visible in its own column, clear of the controls
+PASS  1 cast: Continue is explicit and guarded (an immediate Enter stays, the next goes one step)  (done cast -> typo)
+PASS  2 typo: brief first; Start (Enter) begins practice, completes and types nothing, focus goes to typing  ({"brief":"brief","stage0":"choose","stage":"choose","done":false,"focusAfterStart":true})
+PASS  2 typo: completed by the real action  (stopWhen)
+PASS  2 typo: computed focus keeps every needed region sharp, blurs the rest, outlines a target, arrows inside and unclipped  (start:primary typing:hand | typing:cast:primary typing:cast typing | end:null:null)
+PASS  2 typo: while typing, the words and the typing feedback are sharp  ({"hud":"blur(2px) brightness(0.6)","stage":"blur(2px) brightness(0.6)","primary":"none","typing":"none","footer":"none"})
+PASS  2 typo: the instruction (brief, task, done) is fully visible in its own column, clear of the controls
+PASS  2 typo: Continue is explicit and guarded (an immediate Enter stays, the next goes one step)  (done typo -> heal)
+PASS  3 heal: brief first; Start (Enter) begins practice, completes and types nothing, focus goes to typing  ({"brief":"brief","stage0":"choose","stage":"choose","done":false,"focusAfterStart":true})
+PASS  3 heal: completed by the real action  (stopWhen)
+PASS  3 heal: computed focus keeps every needed region sharp, blurs the rest, outlines a target, arrows inside and unclipped  (start:primary typing:ward | typing:cast:primary typing:cast typing | end:null:null)
+PASS  3 heal: while typing, the words and the typing feedback are sharp  ({"hud":"blur(2px) brightness(0.6)","stage":"blur(2px) brightness(0.6)","primary":"none","typing":"none","footer":"none"})
+PASS  3 heal: the instruction (brief, task, done) is fully visible in its own column, clear of the controls
+PASS  3 heal: Continue is explicit and guarded (an immediate Enter stays, the next goes one step)  (done heal -> long)
+PASS  4 long: brief first; Start (Enter) begins practice, completes and types nothing, focus goes to typing  ({"brief":"brief","stage0":"choose","stage":"choose","done":false,"focusAfterStart":true})
+PASS  4 long: completed by the real action  (stopWhen)
+PASS  4 long: computed focus keeps every needed region sharp, blurs the rest, outlines a target, arrows inside and unclipped  (start:primary typing:long | typing:cast:primary typing:cast typing | end:null:null)
+PASS  4 long: while typing, the words and the typing feedback are sharp  ({"hud":"blur(2px) brightness(0.6)","stage":"blur(2px) brightness(0.6)","primary":"none","typing":"none","footer":"none"})
+PASS  4 long: the instruction (brief, task, done) is fully visible in its own column, clear of the controls
+PASS  4 long: Continue is explicit and guarded (an immediate Enter stays, the next goes one step)  (done long -> counter)
+PASS  5 counter: brief first; Start (Enter) begins practice, completes and types nothing, focus goes to typing  ({"brief":"brief","stage0":"choose","stage":"choose","done":false,"focusAfterStart":true})
+PASS  5 counter: completed by the real action  (stopWhen)
+PASS  5 counter: computed focus keeps every needed region sharp, blurs the rest, outlines a target, arrows inside and unclipped  (start:primary typing stage:hand lane | typing:cast:primary typing stage:cast typing lane | end:null:null)
+PASS  5 counter: while typing, the words and the typing feedback are sharp  ({"hud":"blur(2px) brightness(0.6)","stage":"none","primary":"none","typing":"none","footer":"none"})
+PASS  5 counter: the instruction (brief, task, done) is fully visible in its own column, clear of the controls
+PASS  5 counter: Continue is explicit and guarded (an immediate Enter stays, the next goes one step)  (done counter -> curse)
+PASS  6 curse: brief first; Start (Enter) begins practice, completes and types nothing, focus goes to typing  ({"brief":"brief","stage0":"choose","stage":"choose","done":false,"focusAfterStart":true})
+PASS  6 curse: completed by the real action  (stopWhen)
+PASS  6 curse: computed focus keeps every needed region sharp, blurs the rest, outlines a target, arrows inside and unclipped  (start:primary typing stage:lane | typing:cast:primary typing stage:lane | end:null:null)
+PASS  6 curse: while typing, the words and the typing feedback are sharp  ({"hud":"blur(2px) brightness(0.6)","stage":"none","primary":"none","typing":"none","footer":"none"})
+PASS  6 curse: the instruction (brief, task, done) is fully visible in its own column, clear of the controls
+PASS  6 curse: Continue is explicit and guarded (an immediate Enter stays, the next goes one step)  (done curse -> curse-bones)
+PASS  7 curse-bones: brief first; Start (Enter) begins practice, completes and types nothing, focus goes to typing  ({"brief":"brief","stage0":"choose","stage":"choose","done":false,"focusAfterStart":true})
+PASS  7 curse-bones: completed by the real action  (stopWhen)
+PASS  7 curse-bones: computed focus keeps every needed region sharp, blurs the rest, outlines a target, arrows inside and unclipped  (start:primary typing stage:lane | typing:cast:primary typing stage:lane | end:null:null)
+PASS  7 curse-bones: while typing, the words and the typing feedback are sharp  ({"hud":"blur(2px) brightness(0.6)","stage":"none","primary":"none","typing":"none","footer":"none"})
+PASS  7 curse-bones: the instruction (brief, task, done) is fully visible in its own column, clear of the controls
+PASS  7 curse-bones: Continue is explicit and guarded (an immediate Enter stays, the next goes one step)  (done curse-bones -> curse-swarm)
+PASS  8 curse-swarm: brief first; Start (Enter) begins practice, completes and types nothing, focus goes to typing  ({"brief":"brief","stage0":"choose","stage":"choose","done":false,"focusAfterStart":true})
+PASS  8 curse-swarm: completed by the real action  (stopWhen)
+PASS  8 curse-swarm: computed focus keeps every needed region sharp, blurs the rest, outlines a target, arrows inside and unclipped  (start:primary typing stage:lane | typing:cast:primary typing stage:lane | end:null:null)
+PASS  8 curse-swarm: while typing, the words and the typing feedback are sharp  ({"hud":"blur(2px) brightness(0.6)","stage":"none","primary":"none","typing":"none","footer":"none"})
+PASS  8 curse-swarm: the instruction (brief, task, done) is fully visible in its own column, clear of the controls
+PASS  8 curse-swarm: Continue is explicit and guarded (an immediate Enter stays, the next goes one step)  (done curse-swarm -> curse-mirror)
+PASS  9 curse-mirror: brief first; Start (Enter) begins practice, completes and types nothing, focus goes to typing  ({"brief":"brief","stage0":"choose","stage":"choose","done":false,"focusAfterStart":true})
+PASS  9 curse-mirror: completed by the real action  (stopWhen)
+PASS  9 curse-mirror: computed focus keeps every needed region sharp, blurs the rest, outlines a target, arrows inside and unclipped  (start:primary typing stage:lane | typing:cast:primary typing stage:lane | end:null:null)
+PASS  9 curse-mirror: while typing, the words and the typing feedback are sharp  ({"hud":"blur(2px) brightness(0.6)","stage":"none","primary":"none","typing":"none","footer":"none"})
+PASS  9 curse-mirror: the instruction (brief, task, done) is fully visible in its own column, clear of the controls
+PASS  9 curse-mirror: Continue is explicit and guarded (an immediate Enter stays, the next goes one step)  (done curse-mirror -> curse-storm)
+PASS  10 curse-storm: brief first; Start (Enter) begins practice, completes and types nothing, focus goes to typing  ({"brief":"brief","stage0":"choose","stage":"choose","done":false,"focusAfterStart":true})
+PASS  10 curse-storm: completed by the real action  (stopWhen)
+PASS  10 curse-storm: computed focus keeps every needed region sharp, blurs the rest, outlines a target, arrows inside and unclipped  (start:primary typing stage:lane | typing:cast:primary typing stage:lane | end:null:null)
+PASS  10 curse-storm: while typing, the words and the typing feedback are sharp  ({"hud":"blur(2px) brightness(0.6)","stage":"none","primary":"none","typing":"none","footer":"none"})
+PASS  10 curse-storm: the instruction (brief, task, done) is fully visible in its own column, clear of the controls
+PASS  10 curse-storm: Continue is explicit and guarded (an immediate Enter stays, the next goes one step)  (done curse-storm -> memory)
+PASS  11 memory: brief first; Start (Enter) begins practice, completes and types nothing, focus goes to typing  ({"brief":"brief","stage0":"memory-ready","stage":"memory-ready","done":false,"focusAfterStart":true})
+PASS  11 memory: completed by the real action  (stopWhen)
+PASS  11 memory: computed focus keeps every needed region sharp, blurs the rest, outlines a target, arrows inside and unclipped  (start:primary typing:memory typing | end:null:null)
+PASS  11 memory: Enter hides the word early (one step, no instant peek), a later Enter peeks once  ({"word":"balloon","hid":true,"peeked":true,"hideCheck":"memory-hidden","notes":["memory-study"]})
+PASS  11 memory: the instruction (brief, task, done) is fully visible in its own column, clear of the controls
+PASS  11 memory: Continue is explicit and guarded (an immediate Enter stays, the next goes one step)  (done memory -> final)
+PASS  12 final: brief first; Start (Enter) begins practice, completes and types nothing, focus goes to typing  ({"brief":"brief","stage0":"choose","stage":"choose","done":false,"focusAfterStart":true})
+PASS  12 final: completed by the real action  (stopWhen)
+PASS  12 final: computed focus keeps every needed region sharp, blurs the rest, outlines a target, arrows inside and unclipped  (start:primary typing stage hud:hand | typing:cast:primary typing stage hud:cast typing | typing:cast:primary typing stage hud:cast typing | end:null:null)
+PASS  12 final: while typing, the words and the typing feedback are sharp  ({"hud":"none","stage":"none","primary":"none","typing":"none","footer":"none"} | {"hud":"none","stage":"none","primary":"none","typing":"none","footer":"none"})
+PASS  12 final: the instruction (brief, task, done) is fully visible in its own column, clear of the controls
+PASS  12 final: Continue is explicit and guarded (an immediate Enter stays, the next goes one step)  (done final -> ultimate)
+PASS  13 ultimate: brief first; Start (Enter) begins practice, completes and types nothing, focus goes to typing  ({"brief":"brief","stage0":"choose","stage":"choose","done":false,"focusAfterStart":true})
+PASS  13 ultimate: completed by the real action  (stopWhen)
+PASS  13 ultimate: computed focus keeps every needed region sharp, blurs the rest, outlines a target, arrows inside and unclipped  (start:hud stage:ultimate | end:null:null)
+PASS  13 ultimate: the Soulfire cut-in has no "Show still image" button
+PASS  13 ultimate: the instruction (brief, task, done) is fully visible in its own column, clear of the controls
+PASS  13 ultimate: Continue is explicit and guarded (an immediate Enter stays, the next goes one step)  (done ultimate -> boss)
+PASS  14 boss: brief first; Start (Enter) begins practice, completes and types nothing, focus goes to typing  ({"brief":"brief","stage0":"choose","stage":"choose","done":false,"focusAfterStart":true})
+PASS  14 boss: completed by the real action  (stopWhen)
+PASS  14 boss: computed focus keeps every needed region sharp, blurs the rest, outlines a target, arrows inside and unclipped  (start:hud stage primary typing:hand rival lane | typing:cast:hud stage primary typing:cast typing rival lane | typing:cast:hud stage primary typing:cast typing rival lane | end:null:null)
+PASS  14 boss: while typing, the words and the typing feedback are sharp  ({"hud":"none","stage":"none","primary":"none","typing":"none","footer":"none"} | {"hud":"none","stage":"none","primary":"none","typing":"none","footer":"none"})
+PASS  14 boss: the real power-up states its facts and unlocks Curtain Call  (Typing speed unchanged: 30 WPM.
+New move order: Practice Jab.
+Unlocks Curtain Call: its charge is full now, so it comes after the current move. 14 damage and an ink curse (unless you are already cursed or defending). Counter it with a spell of 14 or more, or clear it with Soulfire.)
+PASS  14 boss: while held nothing moves (lane, rival meter, Spirit); a held Enter does not close it; focus returns to typing  ({"facts":"Typing speed unchanged: 30 WPM.\nNew move order: Practice Jab.\nUnlocks Curtain Call: its charge is full now, so it comes after the current move. 14 damage and an ink curse (unless you are already cursed or defending). Counter it with a spell of 14 or more, or clear it with Soulfire.","frozen":"frozen","heldEnter":"powerup","focusBack":true,"film":{"src":"/v7/video/ultimate-clown.mp4","t":1.5309,"d":6.583333,"paused":false,"ended":false,"loop":false,"err":null,"w":1344,"h":768,"fit":"contain"},"windupSeen":true,"idle":true})
+PASS  14 boss: Curtain Call landed for real and its hit film played  ({"src":"/v7/video/ultimate-clown.mp4","t":1.5309,"d":6.583333,"paused":false,"ended":false,"loop":false,"err":null,"w":1344,"h":768,"fit":"contain"})
+PASS  14 boss: the done text explains the outcome  (Lesson 14 of 14 · Power-ups and ultimates. You met a real power-up and a real ultimate. It landed: Curtain Call hits The Wayfarer: -14 Spirit. An ink curse takes hold. Next time, meet it in the lane. The map is next.)
+PASS  14 boss: the instruction (brief, task, done) is fully visible in its own column, clear of the controls
+PASS  14 boss: Continue is explicit and guarded (an immediate Enter stays, the next goes one step)  (done boss -> map)
+PASS  the tutorial ends on the map, no scroll at 1280x720  ({"docH":720,"vh":720,"docW":1280,"vw":1280,"nested":[]})
+PASS  no page errors
+v7-tutorial: 91 passed, 0 failed

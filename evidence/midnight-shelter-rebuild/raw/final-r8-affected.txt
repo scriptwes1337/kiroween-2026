@@ -1,0 +1,129 @@
+QA against http://127.0.0.1:4182, 3 scripts, sequential.
+
+=== counters (watchdog 180 s, hard kill 185 s) ===
+PASS  A: a rival damage packet was in flight when my spell launched  ({"from":"b","kind":"damage","pos":0.749,"dmg":8,"label":"◀ Grinwick: 8 dmg · 2.1s"})
+PASS  A: my 6-damage spell and the rival's 8 met in mid-air (CLASH marker shown in the lane)  (clash id 6)
+PASS  A: the first counter opened its one-time hint with every clock frozen
+PASS  A: the rival spell carries on weakened to 2 (label changes in flight)  (◀ Grinwick: 2 dmg · 0.1s | ◀ Grinwick: 2 dmg · 0.1s | ◀ Grinwick: 2 dmg · 0.0s)
+PASS  A: on arrival I lose exactly 2 Spirit, not 8; the rival loses none  ({"before":{"me":100,"foe":60},"after":{"me":98,"foe":60}})
+PASS  A: no Spirit changes while any packet is still in flight (impact only on arrival)
+PASS  B: the event strip names the mid-air collision  (Wayfarer's spell and Grinwick's spell collide in mid-air. Wayfarer's spell carries on with 12.)
+PASS  B: my 20-damage spell counters the rival's 8 and carries on as 12  (▶ 12 dmg | ▶ 12 dmg | ▶ 12 dmg)
+PASS  B: the rival loses exactly 12 Spirit on arrival and I lose none  ({"before":{"me":98,"foe":60},"after":{"me":98,"foe":48}})
+PASS  B: the rival packet vanished at the clash and never arrived
+PASS  B: no Spirit changes while packets are in flight
+PASS  C: the bot brings the rival to zero Spirit and the final seal opens  (ended=stopWhen)
+PASS  C: the HUD says the ward is broken and the seal must be cast
+PASS  C (premise of the solo limit): no rival packet is in flight once the ward is broken  ([])
+PASS  C: the seal visibly travels the lane  (55 samples, 0.034 -> 1)
+PASS  C: the battle is still on while the seal is in flight (no win before arrival)
+PASS  C: the rival launches nothing after its ward breaks
+PASS  C: the seal arrives and the practice is won
+PASS  no external requests
+PASS  no page errors
+NOT REACHED  Final seal countered then recast: not reachable by real input in Story/Practice (see header). Covered only by tests/engine-final.test.ts and, for real play, by a duel.
+counters: 20 passed, 0 failed
+=== counters: passed (7.4 s)
+
+=== privacy (watchdog 180 s, hard kill 185 s) ===
+PASS  solo: wizard, prologue and training lesson 1 played with real keys  (25 keys, ended stopWhen)
+PASS  solo: practice battle played with real typing  (103 keys, ended timeout, 11 distinct card/cast texts)
+PASS  A: every HTTP(S) request goes to the app origin only  (origins: http://127.0.0.1:4182; 78 requests (Playwright 39, CDP 39); other schemes: none)
+request categories: {"document":6,"assets":24,"video":30,"fonts":18}
+PASS  A: request path categories are only static app assets (+vite dev modules)  ({"document":6,"assets":24,"video":30,"fonts":18})
+PASS  A: every request is GET (no POST/PUT/beacon)  ({"GET":78})
+PASS  A: no request carries a body  (78 checked)
+PASS  A: no Ping/beacon, Fetch-to-elsewhere or Preflight request types  ({"Document":3,"Script":3,"Stylesheet":3,"Image":20,"Font":9,"Media":1})
+PASS  A: no service worker registered or used
+PASS  A: no request URL, body or header contains the markers (name, pronouns, bio)  (78 requests scanned)
+PASS  A: no request contains any typed battle sentence  (11 texts checked)
+PASS  A: solo play opens no game WebSocket (/ws)  (game sockets 0; other sockets: none)
+PASS  A: any other socket is only the same-origin Vite HMR channel and carries no marker or typed text  (no sockets at all)
+PASS  B: profile key holds the wizard name, pronouns and bio markers (local-only by design)  ({"name":"PRIVMARK_NAME_7q","pronouns":"PRIVMARK_PRONOUN_7q","bio":"PRIVMARK_BIO_7q lamp-keeper of nowhere","skin":"sand","hairStyle":"short","hairColor":"brown")
+PASS  B: documented shape: top keys v,wizard,settings,progress
+PASS  B: wizard keys = name, pronouns, bio, voice + 8 look enums  (["bio","build","gear","hairColor","hairStyle","height","name","pronouns","robe","skin","staff","voice"])
+PASS  B: settings keys  (["effects","master","music","muted","reducedMotion","typoAssist","voice"])
+PASS  B: progress keys  (["completed","seenHints","seenScenes","trainingDone","wizardSaved"])
+PASS  B: localStorage has exactly the one profile key; nothing in sessionStorage, cookies, IndexedDB, CacheStorage or service workers  ({"ls":["midnightShelterKiro.profile.v1"],"ss":[],"cookies":0,"idb":[],"caches":[],"sw":[]})
+PASS  B: no typed battle sentence or typed word (>= 4 chars) is stored anywhere  (11 texts, 22 distinct words checked; words equal to profile vocabulary (not typed text): none)
+PASS  B: after a reload the saved profile is restored in the wizard  (["PRIVMARK_NAME_7q","PRIVMARK_PRONOUN_7q","PRIVMARK_BIO_7q lamp-keeper of nowhere"])
+PASS  E: wrong room code shows a plain-text message, no HTML, stack trace or internal path  (text="No room has that code. Check it with your friend.")
+FAIL  the privacy run completed without an exception  (locator.click: Timeout 10000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-action=duel-leave]')[22m
+[2m    - locator resolved to <button type="button" data-action="duel-leave" class="_btn_285h4_1 _danger_285h4_12">Leave duel</button>[22m
+[2m  - attempting click action[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is visible, enabled and stable[22m
+[2m      - scrolling into view if needed[22m
+[2m      - done scrolling[22m
+[2m )
+wall time 55.1 s
+privacy: 21 passed, 1 failed
+=== privacy: failed (55.6 s)
+
+=== loss-retry (watchdog 180 s, hard kill 185 s) ===
+PASS  chapter 1: lost once, the result panel says why and shows accuracy  (Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 90%) / 100 typos · pace 0 WPM / Your Spirit left: 0 · Grinwick's Spirit left: 60 of 60 / Retry chapter / Chapter map / Title)
+PASS  chapter 1: Retry chapter has focus; Chapter map and Title are offered
+PASS  chapter 1: the defeat cue plays
+PASS  chapter 1: the result panel plays the wizard's death cry, then the boss laugh  ({"death":true,"laugh":true,"since":["clown-attack","player-ember-death","clown-laugh"],"last":["clown-attack","player-ember-death","clown-laugh"],"attrs":{"sound":"on","voice":"clown-laugh","ducked":"true"}})
+PASS  chapter 1: nothing restarts by itself (still on the result panel after 2.5 s)
+PASS  chapter 1: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice  ({"screen":"briefing","sound":"on","music":"menu","voice":"","ducked":"false","motion":"full"})
+PASS  chapter 1: the retry can be won (167 keys)  (won)
+PASS  chapter 1: the victory cue plays on the result panel
+{"chapter":1,"id":"miso","loseSeconds":2,"panel":"Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 90%) / 100 typos · pace 0 WPM / Your Spirit left: 0 · Grinwick's Spirit left: 60 of 60 / Retry chapter / Chapter map / Title","defeatCue":true,"death":true,"laugh":true,"retryWon":true,"winKeys":167}
+PASS  chapter 1: after the release scene the player is on the map  (map)
+PASS  chapter 2: lost once, the result panel says why and shows accuracy  (Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 94%) / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Pallbearer's Spirit left: 90 of 90 / Retry chapter / Chapter map / )
+PASS  chapter 2: Retry chapter has focus; Chapter map and Title are offered
+PASS  chapter 2: the defeat cue plays
+PASS  chapter 2: the result panel plays the wizard's death cry, then the boss laugh  ({"death":true,"laugh":true,"since":["undertaker-attack","player-ember-death","undertaker-laugh"],"last":["undertaker-attack","player-ember-death","undertaker-laugh"],"attrs":{"sound":"on","voice":"undertaker-laugh","ducked":"true"}})
+PASS  chapter 2: nothing restarts by itself (still on the result panel after 2.5 s)
+PASS  chapter 2: a held Enter on Retry goes to the briefing and stops there (does not start the battle)  (briefing)
+PASS  chapter 2: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice  ({"screen":"briefing","sound":"on","music":"menu","voice":"","ducked":"false","motion":"full"})
+PASS  chapter 2: the retry can be won (237 keys)  (won)
+PASS  chapter 2: the victory cue plays on the result panel
+{"chapter":2,"id":"rattle","loseSeconds":1,"panel":"Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 94%) / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Pallbearer's Spirit left: 90 of 90 / Retry chapter / Chapter map / ","defeatCue":true,"death":true,"laugh":true,"retryWon":true,"winKeys":237}
+PASS  chapter 2: after the release scene the player is on the map  (map)
+PASS  chapter 3: lost once, the result panel says why and shows accuracy  (Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 97%) / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Black Veil's Spirit left: 130 of 130 / Retry chapter / Chapter map )
+PASS  chapter 3: Retry chapter has focus; Chapter map and Title are offered
+PASS  chapter 3: the defeat cue plays
+PASS  chapter 3: the result panel plays the wizard's death cry, then the boss laugh  ({"death":true,"laugh":true,"since":["revenant-attack","player-ember-death","revenant-laugh"],"last":["revenant-attack","player-ember-death","revenant-laugh"],"attrs":{"sound":"on","voice":"revenant-laugh","ducked":"true"}})
+PASS  chapter 3: nothing restarts by itself (still on the result panel after 2.5 s)
+PASS  chapter 3: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice  ({"screen":"briefing","sound":"on","music":"menu","voice":"","ducked":"false","motion":"full"})
+PASS  chapter 3: the retry can be won (314 keys)  (won)
+PASS  chapter 3: the victory cue plays on the result panel
+{"chapter":3,"id":"moth","loseSeconds":1,"panel":"Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 97%) / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Black Veil's Spirit left: 130 of 130 / Retry chapter / Chapter map ","defeatCue":true,"death":true,"laugh":true,"retryWon":true,"winKeys":314}
+PASS  chapter 3: after the release scene the player is on the map  (map)
+PASS  Devil loss: the soul-taken scene plays first, and it is skippable  (cinematic)
+PASS  chapter 4: lost once, the result panel says why and shows accuracy  (Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 97%) / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Devil's Spirit left: 220 of 220 / Retry chapter / Watch the town fa)
+PASS  chapter 4: Retry chapter has focus; Chapter map and Title are offered
+PASS  Devil: "Watch the town fall" is offered
+PASS  chapter 4: the defeat cue plays
+PASS  chapter 4: the result panel plays the wizard's death cry, then the boss laugh  ({"death":true,"laugh":true,"since":["devil-attack","player-ember-death","devil-laugh"],"last":["devil-attack","player-ember-death","devil-laugh"],"attrs":{"sound":"on","voice":"devil-laugh","ducked":"true"}})
+PASS  chapter 4: nothing restarts by itself (still on the result panel after 2.5 s)
+PASS  Watch the town fall replays the soul-taken scene
+PASS  Esc from the replay returns to the same result panel (no loop)
+PASS  chapter 4: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice  ({"screen":"briefing","sound":"on","music":"menu","voice":"","ducked":"false","motion":"full"})
+PASS  no external requests
+PASS  no page errors
+beforeBegin1:on:briefing:begin-battle
+afterResult1:on:result:retry
+afterRetry1:on:briefing:begin-battle
+beforeBegin2:on:briefing:begin-battle
+afterResult2:on:result:retry
+afterRetry2:on:briefing:begin-battle
+beforeBegin3:on:briefing:begin-battle
+afterResult3:on:result:retry
+afterRetry3:on:briefing:begin-battle
+beforeBegin4:on:briefing:begin-battle
+afterResult4:on:result:retry
+afterRetry4:on:briefing:begin-battle
+PASS  sound stayed on for the whole journey (only the player toggles it; an Enter meant for the game never hits the Sound button)  (all on)
+loss-retry: 41 passed, 0 failed
+=== loss-retry: passed (33.3 s)
+
+Summary
+passed         counters          20 pass   0 fail  7.4 s
+failed         privacy           21 pass   1 fail  55.6 s
+passed         loss-retry        41 pass   0 fail  33.3 s
+2/3 scripts passed.

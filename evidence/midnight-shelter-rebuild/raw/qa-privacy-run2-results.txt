@@ -1,0 +1,26 @@
+{
+  "name": "privacy",
+  "base": "http://127.0.0.1:4192",
+  "at": "2026-12-03T11:19:12.156Z",
+  "passed": 2,
+  "failed": 1,
+  "items": [
+    {
+      "label": "solo: wizard, prologue and training lesson 1 played with real keys",
+      "pass": true,
+      "detail": "25 keys, ended stopWhen"
+    },
+    {
+      "label": "solo: practice battle played with real typing",
+      "pass": true,
+      "detail": "70 keys, ended timeout, 6 distinct card/cast texts"
+    },
+    {
+      "label": "the privacy run completed without an exception",
+      "pass": false,
+      "detail": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-action=leave]')\u001b[22m\n\n    at /Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/privacy.mjs:92:44"
+    }
+  ],
+  "deferred": null,
+  "wallSeconds": 69.8
+}

@@ -1,0 +1,31 @@
+{
+ "author": "Kiro CLI (ingest and frame QC); generation by MiniMax H3, orchestrated by Codex (neutral-defeat-correction.md)",
+ "source": {
+  "versionId": "ver_8d88698680c7",
+  "path": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_8d88698680c7.mp4",
+  "sha256": "2fa8e7fd217a502c42f5c6335733abd51453b53eaefe86747f5a1a3e6233e6d6",
+  "record": "ver_7e19e6428557.json",
+  "recordSha256": "ed5eb3d0b0113a8ca223ddc6b4d74fe50fda4967d574ffb3774e3d96d921a566",
+  "taskId": "tsk_7fda78776f0d",
+  "reference": "ver_70547180a736 (Ember)"
+ },
+ "outputs": [
+  {
+   "path": "v7/video/defeat-neutral.mp4",
+   "sha256": "954585dd1758ce45e78a99b36d2371ae300bc0357cf77007b64be2a6a7fa7b83",
+   "method": "lossless remux (-c:v copy -an -map_metadata -1 -movflags +faststart); video packet MD5 identical to source",
+   "codec": "h264 High 1344x768 24 fps",
+   "frames": 158,
+   "seconds": 6.583333,
+   "atoms": "ftyp moov free mdat",
+   "decodeErrors": 0
+  },
+  {
+   "path": "v7/video/defeat-neutral.webp",
+   "sha256": "5f3fc938714f46bc11907d47ea3e73e6a4b8f59d056b1e75dd1c5011abb29392",
+   "method": "frame 86 -> cwebp -q 90",
+   "size": "1344x768"
+  }
+ ],
+ "frameQc": "contact-sheets/defeat-neutral-ver_8d88698680c7.jpg (12 frames, viewed by Kiro): exactly one person, Ember (face, curls, oxblood robe, ember staff match ember.webp); the occult ring closes, a soul flame leaves the chest, the staff drops dark, the Wayfarer collapses motionless; no enemy, Devil, second wizard or NPC. The old v4 death.webp beside it does show the Devil, confirming the correction."
+}

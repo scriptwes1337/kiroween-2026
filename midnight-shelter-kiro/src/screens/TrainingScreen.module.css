@@ -1,0 +1,37 @@
+/* The tutorial instruction panel (rendered by BattleView in its own row below the HUD). The current action is the
+   largest text; the lesson label is secondary. It never sits over gameplay and is never blurred. */
+.panel { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; align-self: center; gap: 12px; width: 100%; min-width: 0; }
+.text { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.label { margin: 0; font-size: 14px; line-height: 18px; font-weight: 600; letter-spacing: 0.02em; color: var(--muted); overflow-wrap: anywhere; }
+.ack { color: var(--gold); margin-left: 8px; }
+.action { margin: 0; font-family: var(--font-display); font-size: 22px; line-height: 26px; font-weight: 700; color: var(--ink);
+  padding-left: 10px; border-left: 4px solid var(--gold); overflow-wrap: anywhere; white-space: normal; }
+/* A result or hint is read, not acted on: smaller, so a long outcome still fits the panel. */
+.text[data-lesson-phase='done'] .action, .text[data-lesson-phase='failed'] .action { font-size: 18px; line-height: 22px; font-weight: 600; }
+/* Worked example: label plus 2-3 ordered beats (input, then effect). Every beat is always visible; the highlight only
+   moves a soft background across them in order. Static with reduced motion. Fixed line height keeps the layout stable. */
+.example { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; margin: 0; font-size: 14px; line-height: 18px; color: var(--muted); }
+.example b { color: var(--gold); }
+.beats { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 4px; margin: 0; padding: 0; list-style: none; }
+.beat { padding: 0 6px; border-radius: 3px; border: 1px solid var(--line); color: var(--ink); animation: beat 3.6s infinite; animation-delay: calc(var(--i) * 1.2s); }
+.beat + .beat::before { content: '\2192'; margin-right: 6px; color: var(--muted); }
+@keyframes beat { 0%, 30% { background: rgba(240, 200, 90, 0.22); } 34%, 100% { background: transparent; } }
+:global([data-motion='reduce']) .beat { animation: none; }
+@media (prefers-reduced-motion: reduce) { .beat { animation: none; } }
+.controlGroup { display: flex; flex-direction: row; align-items: center; gap: 6px; }
+.replay { min-width: 44px; min-height: 44px; width: 44px; padding: 0; display: inline-flex; align-items: center; justify-content: center; flex: 0 0 44px; }
+.controls { display: flex; flex-direction: column; gap: 4px; align-items: stretch; }
+@media (max-width: 760px) {
+  .panel { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .action { font-size: 20px; line-height: 24px; }
+  .controlGroup { flex-wrap: wrap; }
+  .controls { flex-direction: row; flex-wrap: wrap; flex: 1 1 auto; }
+  .controls > * { flex: 1 1 140px; }
+}
+
+/* Success: one large gold action that says Enter and where it goes (Next lesson, or Return to map after the last). It sits in the
+   panel's control column on desktop and takes a full row on a phone. Native button: click, tap and Enter all work. */
+.controls .next { min-height: 56px; padding: 0 16px; gap: 10px; display: inline-flex; align-items: center; justify-content: center; white-space: nowrap;
+  font-size: 22px; line-height: 26px; font-weight: 800; background: var(--gold); color: #1a1205; border: 3px solid #fff3c4; }
+.enterKey { padding: 1px 8px; border: 2px solid #1a1205; border-radius: 6px; font-size: 18px; font-weight: 800; letter-spacing: 0.02em; background: rgba(255, 255, 255, 0.35); }
+@media (max-width: 760px) { .controls .next { flex: 1 1 100%; min-height: 60px; } }

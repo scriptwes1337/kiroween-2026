@@ -1,0 +1,40 @@
+/* Design tokens. Every colour pair used for text is at least 4.5:1 on its background (checked in qa/layout.mjs). */
+@font-face { font-family: 'IM Fell English'; src: url('/fonts/im-fell-english/IMFeENrm28P.ttf') format('truetype'); font-display: swap; }
+@font-face { font-family: 'Courier Prime'; src: url('/fonts/courier-prime/CourierPrime-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Courier Prime'; src: url('/fonts/courier-prime/CourierPrime-Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+
+:root {
+  /* v3 palette: original dark fantasy (ruined stone, candlelight, tarnished gold, worn cloth); Souls-like mood, no copied art.
+     Every text colour below is at least 6.3:1 on --bg, --bg-2, --panel and --panel-2 (computed); --line is at least 3:1 on the
+     two backgrounds and 3.1:1 on --panel. Variable names are unchanged so every component keeps working. */
+  --bg: #0b0a08;        /* soot-black stone */
+  --bg-2: #13110d;      /* shadowed flagstone */
+  --panel: #1b1813;     /* worn slate */
+  --panel-2: #262118;   /* candlelit stone */
+  --line: #7a684d;      /* tarnished bronze edge */
+  --ink: #ece2cc;       /* bone parchment */
+  --muted: #bfb39a;     /* faded vellum */
+  --gold: #d4b06a;      /* tarnished gold */
+  --gold-ink: #16100a;
+  --blood: #a83a2c;     /* dried oxblood */
+  --blood-text: #f0937f;
+  --teal: #8cc7b0;      /* verdigris (defence) */
+  --violet: #c2b0e0;    /* ashen lilac (curses) */
+  --good: #a9d99a;      /* moss */
+  --candle: #e8a54b;    /* warm accent for glows and embers, not for body text */
+  --vignette: #1e1a14;  /* lit centre of the backdrop (ink on it is 13:1) */
+
+  --font-display: 'IM Fell English', Georgia, 'Times New Roman', serif;
+  --font-mono: 'Courier Prime', 'Courier New', monospace;
+
+  --fs-label: 14px;
+  --fs-body: 18px;
+  --fs-type: 22px;
+  --fs-lead: 24px;
+  --fs-title: 52px;
+
+  --target: 44px;
+  --gap: 12px;
+  --radius: 6px;
+  --focus-ring: 0 0 0 3px var(--bg), 0 0 0 6px var(--gold);
+}

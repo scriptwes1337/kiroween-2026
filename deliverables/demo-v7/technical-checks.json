@@ -1,0 +1,85 @@
+{
+  "stemSamples": {
+    "dialogue.wav": 8617600,
+    "effects.wav": 8617600,
+    "music.wav": 8617600,
+    "mix.wav": 8617600
+  },
+  "midnight-shelter-demo-v7.mp4": {
+    "sha256": "5bf3ab729fef6ad81f9831638b95655d966f2436e4981b89311b65671fac706e",
+    "bytes": 115304059,
+    "videoFrames": 5386,
+    "duration": 179.533333,
+    "audioDuration": 179.533,
+    "fullDecodePassed": true
+  },
+  "midnight-shelter-demo-v7-clean.mp4": {
+    "sha256": "6f9aeaa5fe8646f8c0baa794b1b2d76c0151d17499ce51509eab03cab8ff78a2",
+    "bytes": 114904218,
+    "videoFrames": 5386,
+    "duration": 179.533333,
+    "audioDuration": 179.533,
+    "fullDecodePassed": true
+  },
+  "originalAssetFilesHashMatched": 60,
+  "originAndReunionFilms": [
+    {
+      "character": "elias",
+      "path": "/Users/wellesley/Movies/Midnight Shelter Demo v7/films/elias-origin.mp4",
+      "sha256": "a8d238e0ac979b182d2b8cc5c58bb28a44c3d97b05cdba05e730d52d3f65ea24",
+      "nativeDuration": 6.583333,
+      "selectedDuration": 6,
+      "speed": 1,
+      "sourceAudioPresent": false,
+      "decodePassed": true,
+      "decodeEvidence": "v6 technical-checks.json, unchanged source hash"
+    },
+    {
+      "character": "tomas",
+      "path": "/Users/wellesley/Movies/Midnight Shelter Demo v7/films/tomas-origin.mp4",
+      "sha256": "b8e70afc9ec89884da1f1a4dfe65d607498d3597631cc8ae195292309d28fe57",
+      "nativeDuration": 6.583333,
+      "selectedDuration": 6,
+      "speed": 1,
+      "sourceAudioPresent": false,
+      "decodePassed": true,
+      "decodeEvidence": "v6 technical-checks.json, unchanged source hash"
+    },
+    {
+      "character": "mara",
+      "path": "/Users/wellesley/Movies/Midnight Shelter Demo v7/films/mara-origin.mp4",
+      "sha256": "0c8bfa823b2d6de1ba6882b69e6676d7d1e8f5a12b6983f0e1179a3f99320aca",
+      "nativeDuration": 6.583333,
+      "selectedDuration": 6,
+      "speed": 1,
+      "sourceAudioPresent": false,
+      "decodePassed": true,
+      "decodeEvidence": "v6 technical-checks.json, unchanged source hash"
+    },
+    {
+      "character": "dawn",
+      "path": "/Users/wellesley/Movies/Midnight Shelter Demo v7/films/dawn-reunion.mp4",
+      "sha256": "3b3693f7e9b0cbfac857b93e48802385a90eee972ec35fab3e4a4c4336383539",
+      "nativeDuration": 4.458333,
+      "selectedDuration": 1.3,
+      "speed": 1,
+      "sourceAudioPresent": false,
+      "decodePassed": true,
+      "decodeEvidence": "fresh v7 decode"
+    }
+  ],
+  "sourceProject": "/Users/wellesley/Movies/Midnight Shelter Demo v7",
+  "editInputsSha256": {
+    "timeline.json": "66748df7d267d210b8d26c5c8b694a8786bdb39022454bc2d1f91387080227af",
+    "edit/camera.json": "e3af59a1d2e6010b69923734c1eef72b305605e017c73d2a0b6388d0a1f71dd4",
+    "edit/camera-seal.json": "fc21fcdb94d9e41d1a583096d6aa995d99af3535db8c316229ca88bc066ccb13",
+    "edit/render_v7.py": "b2bcc154bc48fa0fe2dc0b0ab6ae91c25042cf58b9881a27f1254ba4281afb2b",
+    "edit/audio_v7.py": "a4f1570f851b0d5ee3867f9d8eac6b0cdf3af6cf64b4353a0de128b9104393b4",
+    "edit/export_v7.py": "b19c6fbd2e1a3ab149969a357b37858b87c32e62f992c8b1486f2d284bd421b3",
+    "edit/mix.wav": "b1123f850ed8e1af59b33dfc95a5d8cac873f9a3efca953b1fbc8785f08e310f",
+    "edit/verify_v7.py": "aae6e680828b12cae02b63bd44354368b3bebf7f2ca4c1896c85f6dbfeba1b98"
+  },
+  "decodeResumeRecord": "completed-decodes.json",
+  "exportBoundarySamples": 15,
+  "criticalFrames": 4
+}

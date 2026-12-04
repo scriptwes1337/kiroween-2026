@@ -1,0 +1,19 @@
+{
+  "start": 2036.6000000238419,
+  "frames": 5384,
+  "lastWall": 181488.3,
+  "maxGap": 50.10000000000582,
+  "mediaErrors": [],
+  "lastMediaTime": 179.5,
+  "wallSeconds": 179.55539999997615,
+  "duration": 179.533333,
+  "ended": true,
+  "error": null,
+  "quality": {
+    "totalVideoFrames": 5740,
+    "droppedVideoFrames": 0,
+    "corruptedVideoFrames": 0
+  },
+  "candidateSha256": "5bf3ab729fef6ad81f9831638b95655d966f2436e4981b89311b65671fac706e",
+  "candidateFile": "midnight-shelter-demo-v7.mp4"
+}

@@ -1,0 +1,46 @@
+PASS  M: an old stored name, pronouns and bio are discarded on load; the saved wizard is the fixed hero  ({"name":"The Wayfarer","pronouns":"","bio":"","voice":"ember","skin":"umber","hairStyle":"curls","hairColor":"black","height":"average","build":"average","robe":"oxblood","staff":"ember","gear":"none","avatarMode":"painted","portrait":"ember"})
+PASS  M: no marker anywhere in the title DOM; no customization control  (none)
+PASS  A: opening, story intro and training entry reached the map with real clicks and keys
+PASS  A: no marker in the DOM during the journey
+PASS  A: the battle HUD names the fixed hero and no marker  (The Wayfarer Spirit 100/100 WINDUP · Custard Pie 0/12 Soulfire 0% Soulfire Shift)
+PASS  A: practice battle played with real typing  (101 keys, ended timeout, 8 distinct card/cast texts)
+PASS  A: every HTTP(S) request goes to the app origin only  (origins: http://127.0.0.1:4182; 140 requests (Playwright 70, CDP 70); other schemes: none)
+request categories: {"document":8,"assets":48,"video":8,"fonts":24,"v7-media":34,"v5-media":4,"static-file":14}
+PASS  A: request path categories are only static app assets and media (+vite dev modules)  ({"document":8,"assets":48,"video":8,"fonts":24,"v7-media":34,"v5-media":4,"static-file":14})
+PASS  A: every request is GET (no POST/PUT/beacon)  ({"GET":140})
+PASS  A: no request carries a body  (140 checked)
+PASS  A: no Ping/beacon, Fetch-to-elsewhere or Preflight request types  ({"Document":4,"Script":4,"Stylesheet":4,"Image":44,"Font":12,"Media":2})
+PASS  A: no service worker registered or used
+PASS  A: no request URL, body or header contains the old stored markers (name, pronouns, bio)  (140 requests scanned)
+PASS  A: no request contains any typed battle sentence  (8 texts checked)
+PASS  A: solo play opens no game WebSocket (/ws)  (game sockets 0; other sockets: none)
+PASS  A: any other socket is only the same-origin Vite HMR channel and carries no marker or typed text  (no sockets at all)
+PASS  B: after play the saved wizard is still the fixed hero; no old marker was saved again  ({"name":"The Wayfarer","pronouns":"","bio":"","voice":"ember","skin":"umber","hairStyle":"curls","hairColor":"black","height":"average","build":"average","robe":"oxblood","staff":"ember","gear":"none")
+PASS  B: documented shape: top keys v,wizard,settings,progress
+PASS  B: wizard keys = name, pronouns, bio, voice + 10 look enums (compatible shape; values fixed)  (["avatarMode","bio","build","gear","hairColor","hairStyle","height","name","portrait","pronouns","robe","skin","staff","voice"])
+PASS  B: settings kept from the old save  ({"master":61,"music":12,"effects":44,"voice":77,"muted":false,"reducedMotion":"off","typoAssist":true})
+PASS  B: progress keys  (["completed","seenHints","seenScenes","trainingDone","wizardSaved"])
+PASS  B: localStorage has exactly the one profile key; nothing in sessionStorage, cookies, IndexedDB, CacheStorage or service workers  ({"ls":["midnightShelterKiro.profile.v1"],"ss":[],"cookies":0,"idb":[],"caches":[],"sw":[]})
+PASS  B: no typed battle sentence or typed word (>= 4 chars) is stored anywhere  (8 texts, 15 distinct words checked; words equal to profile vocabulary (not typed text): none)
+PASS  B: after a reload the profile is still the fixed hero, no marker in storage or DOM, no identity control  ({"name":"The Wayfarer","pronouns":"","bio":"","voice":"ember","skin":"umber","hairStyle":"curls","hairColor":"black","he)
+PASS  E: wrong room code shows a plain-text message, no HTML, stack trace or internal path  (text="No room has that code. Check it with your friend.")
+PASS  D: no stored marker appears in either duel screen  ([false,false])
+PASS  D: both clients opened a same-origin ws(s)://host/ws socket  (A:ws://127.0.0.1:4182/ws B:ws://127.0.0.1:4182/ws B:ws://127.0.0.1:4182/ws)
+PASS  D: create/join frames carry only t, (code), the seat name and the 10 whitelisted look enums of the fixed hero  (A:{"t":"create","name":"East Wayfarer","look":{"skin":"umber","hairStyle":"curls","hairColor":"black","height":"average","build":"average","ro || B:{"t":"join","code":"ZZZZZZ","name":"West Wayfarer","look":{"skin":"umber","hairStyle":"curls","hairColor":"black","height":"average","build" || B:{"t":"join","code":"UV2DTG","name":"West Wayfarer","look":{"skin":"umber","hairStyle":"curls","hairColor":"black","height":"average","build")
+PASS  D: no outgoing frame contains a stored marker, pronouns, bio, voice, progress or settings  (17 outgoing frames)
+PASS  D: no received frame contains a stored marker, pronouns, bio, voice, progress or settings  (60 received frames)
+PASS  D: after ready, outgoing frames are only create/join/ready/intent/leave; intents carry only seq, kind, key/n  ({"create":1,"ready":2,"intent":11,"leave":1,"join":2})
+PASS  D: duel phase made no cross-origin HTTP request, and no request body or marker  (44 requests)
+PASS  D: after leaving, A's storage has no typed duel text and no marker (9 key intents were sent, none stored)  (6 card/cast texts checked)
+PASS  D: after leaving, B's storage has no typed duel text and no marker (9 key intents were sent, none stored)  (6 card/cast texts checked)
+PASS  C: a stored markup name/pronouns/bio is discarded on load (fixed hero saved)  ({"name":"The Wayfarer","pronouns":"","bio":"","voice":"ember","skin":"umber","hairStyle":"curls","hairColor":"black","he)
+PASS  C: the title injects nothing and shows no stored markup  ({"imgs":0,"bold":0,"literal":false})
+PASS  C: the duel menu shows the fixed hero name, not the stored markup; nothing injected  (The Wayfarer {"imgs":0,"bold":0,"literal":false})
+PASS  C: the battle HUD shows the fixed hero name; no stored markup, nothing injected  ({"t":"The Wayfarer\nSpirit 100/100\nWINDUP · Custard Pie 0/12\nSoulfi","imgs":0})
+PASS  C: after more play (battle, timeout) nothing was injected and no stored markup shown  ({"imgs":0,"bold":0,"literal":false})
+PASS  C: no stack trace or internal path anywhere in the visible DOM
+PASS  C: window.__pwned is still undefined at the end
+PASS  no external requests (harness list)
+PASS  no page errors
+wall time 48.4 s
+privacy: 43 passed, 0 failed

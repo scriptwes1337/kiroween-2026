@@ -1,0 +1,201 @@
+{
+  "name": "privacy",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T12:35:20.556Z",
+  "passed": 38,
+  "failed": 0,
+  "items": [
+    {
+      "label": "solo: wizard, prologue and training lesson 1 played with real keys",
+      "pass": true,
+      "detail": "25 keys, ended stopWhen"
+    },
+    {
+      "label": "solo: practice battle played with real typing",
+      "pass": true,
+      "detail": "105 keys, ended timeout, 11 distinct card/cast texts"
+    },
+    {
+      "label": "A: every HTTP(S) request goes to the app origin only",
+      "pass": true,
+      "detail": "origins: http://127.0.0.1:4182; 78 requests (Playwright 39, CDP 39); other schemes: none"
+    },
+    {
+      "label": "A: request path categories are only static app assets (+vite dev modules)",
+      "pass": true,
+      "detail": "{\"document\":6,\"assets\":24,\"video\":30,\"fonts\":18}"
+    },
+    {
+      "label": "A: every request is GET (no POST/PUT/beacon)",
+      "pass": true,
+      "detail": "{\"GET\":78}"
+    },
+    {
+      "label": "A: no request carries a body",
+      "pass": true,
+      "detail": "78 checked"
+    },
+    {
+      "label": "A: no Ping/beacon, Fetch-to-elsewhere or Preflight request types",
+      "pass": true,
+      "detail": "{\"Document\":3,\"Script\":3,\"Stylesheet\":3,\"Image\":20,\"Font\":9,\"Media\":1}"
+    },
+    {
+      "label": "A: no service worker registered or used",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: no request URL, body or header contains the markers (name, pronouns, bio)",
+      "pass": true,
+      "detail": "78 requests scanned"
+    },
+    {
+      "label": "A: no request contains any typed battle sentence",
+      "pass": true,
+      "detail": "11 texts checked"
+    },
+    {
+      "label": "A: solo play opens no game WebSocket (/ws)",
+      "pass": true,
+      "detail": "game sockets 0; other sockets: none"
+    },
+    {
+      "label": "A: any other socket is only the same-origin Vite HMR channel and carries no marker or typed text",
+      "pass": true,
+      "detail": "no sockets at all"
+    },
+    {
+      "label": "B: profile key holds the wizard name, pronouns and bio markers (local-only by design)",
+      "pass": true,
+      "detail": "{\"name\":\"PRIVMARK_NAME_7q\",\"pronouns\":\"PRIVMARK_PRONOUN_7q\",\"bio\":\"PRIVMARK_BIO_7q lamp-keeper of nowhere\",\"skin\":\"sand\",\"hairStyle\":\"short\",\"hairColor\":\"brown\""
+    },
+    {
+      "label": "B: documented shape: top keys v,wizard,settings,progress",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: wizard keys = name, pronouns, bio, voice + 8 look enums",
+      "pass": true,
+      "detail": "[\"bio\",\"build\",\"gear\",\"hairColor\",\"hairStyle\",\"height\",\"name\",\"pronouns\",\"robe\",\"skin\",\"staff\",\"voice\"]"
+    },
+    {
+      "label": "B: settings keys",
+      "pass": true,
+      "detail": "[\"effects\",\"master\",\"music\",\"muted\",\"reducedMotion\",\"typoAssist\",\"voice\"]"
+    },
+    {
+      "label": "B: progress keys",
+      "pass": true,
+      "detail": "[\"completed\",\"seenHints\",\"seenScenes\",\"trainingDone\",\"wizardSaved\"]"
+    },
+    {
+      "label": "B: localStorage has exactly the one profile key; nothing in sessionStorage, cookies, IndexedDB, CacheStorage or service workers",
+      "pass": true,
+      "detail": "{\"ls\":[\"midnightShelterKiro.profile.v1\"],\"ss\":[],\"cookies\":0,\"idb\":[],\"caches\":[],\"sw\":[]}"
+    },
+    {
+      "label": "B: no typed battle sentence or typed word (>= 4 chars) is stored anywhere",
+      "pass": true,
+      "detail": "11 texts, 26 distinct words checked; words equal to profile vocabulary (not typed text): lamp"
+    },
+    {
+      "label": "B: after a reload the saved profile is restored in the wizard",
+      "pass": true,
+      "detail": "[\"PRIVMARK_NAME_7q\",\"PRIVMARK_PRONOUN_7q\",\"PRIVMARK_BIO_7q lamp-keeper of nowhere\"]"
+    },
+    {
+      "label": "E: wrong room code shows a plain-text message, no HTML, stack trace or internal path",
+      "pass": true,
+      "detail": "text=\"No room has that code. Check it with your friend.\""
+    },
+    {
+      "label": "D: both clients opened a same-origin ws(s)://host/ws socket",
+      "pass": true,
+      "detail": "A:ws://127.0.0.1:4182/ws B:ws://127.0.0.1:4182/ws B:ws://127.0.0.1:4182/ws"
+    },
+    {
+      "label": "D: create/join frames carry only t, (code), name and look with the 8 appearance keys",
+      "pass": true,
+      "detail": "A:{\"t\":\"create\",\"name\":\"PRIVMARK_NAME_7q\",\"look\":{\"skin\":\"sand\",\"hairStyle\":\"short\",\"hairColor\":\"brown\",\"height\":\"average\",\"build\":\"average\",\" || B:{\"t\":\"join\",\"code\":\"YYYYYY\",\"name\":\"PRIVB\",\"look\":{\"skin\":\"sand\",\"hairStyle\":\"short\",\"hairColor\":\"brown\",\"height\":\"average\",\"build\":\"average || B:{\"t\":\"join\",\"code\":\"ZU38BY\",\"name\":\"PRIVB\",\"look\":{\"skin\":\"sand\",\"hairStyle\":\"short\",\"hairColor\":\"brown\",\"height\":\"average\",\"build\":\"average"
+    },
+    {
+      "label": "D: no outgoing frame contains pronouns, bio, voice, progress or settings",
+      "pass": true,
+      "detail": "19 outgoing frames"
+    },
+    {
+      "label": "D: no received frame contains pronouns, bio, voice, progress or settings",
+      "pass": true,
+      "detail": "89 received frames"
+    },
+    {
+      "label": "D: after ready, outgoing frames are only create/join/ready/intent/leave; intents carry only seq, kind, key/n",
+      "pass": true,
+      "detail": "{\"create\":1,\"ready\":2,\"intent\":13,\"leave\":1,\"join\":2}"
+    },
+    {
+      "label": "D: duel phase made no cross-origin HTTP request, and no request body or marker",
+      "pass": true,
+      "detail": "32 requests"
+    },
+    {
+      "label": "D: after leaving, A's storage has no typed duel text (11 key intents were sent, none stored)",
+      "pass": true,
+      "detail": "5 card/cast texts checked"
+    },
+    {
+      "label": "D: after leaving, B's storage has no typed duel text (11 key intents were sent, none stored)",
+      "pass": true,
+      "detail": "5 card/cast texts checked"
+    },
+    {
+      "label": "C: the name input stops at 20 characters, both in the field and in the saved profile",
+      "pass": true,
+      "detail": "typed 46 chars -> field 20; saved name \"<b>x</b><img src=x>\" (19)"
+    },
+    {
+      "label": "C: markup in the wizard stays inside the fields; nothing injected, __pwned undefined",
+      "pass": true,
+      "detail": "{\"imgs\":0,\"bold\":0}"
+    },
+    {
+      "label": "C: the duel menu shows the markup name as literal text",
+      "pass": true,
+      "detail": "<b>x</b><img src=x>"
+    },
+    {
+      "label": "C: the battle HUD shows the markup name as literal text; no element injected",
+      "pass": true,
+      "detail": "{\"t\":\"<b>x</b><img src=x>\\nSpirit 100/100\\nRival casting 0/5 words\\nS\",\"imgs\":0}"
+    },
+    {
+      "label": "C: after more play (battle still running, no result screen yet) nothing was injected",
+      "pass": true,
+      "detail": "{\"imgs\":0}"
+    },
+    {
+      "label": "C: no stack trace or internal path anywhere in the visible DOM",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: window.__pwned is still undefined at the end",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no external requests (harness list)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "deferred": null,
+  "wallSeconds": 55.8
+}

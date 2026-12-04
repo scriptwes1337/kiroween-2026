@@ -1,0 +1,184 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+Next I'm checking whether the four PNGs actually contain transparency:
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+All four PNGs have a real alpha channel with values from 0 to 254–255. Next I'm checking that the corners are actually transparent:
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Failed: Read File
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+Now the painted renderer and its stylesheet:
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+Next, `WizardSvg` becomes a dispatcher with the same exports and props, plus the optional `pose`:
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Typecheck passes. Now the audio side: the director mapping and the controller fallback.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Typecheck still passes. Now I'll update the director tests for the new mapping.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+The old director expectations are gone. Next, the controller fallback tests and a new avatar test:
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Failed: Read File
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+The Ash thumbnail cuts the face off at the right edge, so its face centre is about 0.46, not 0.34. I'll correct it and regenerate that thumbnail.
+[tool] Run Command
+[tool] Read File
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Read File
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Failed: Read File
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+The Ash thumbnail now shows the face. Next, the focused Node tests and the typecheck:
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Typecheck passes, and the focused tests give 63 pass, 0 fail and 2 skipped. The skips are the files not delivered yet. Last, the evidence record:
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+I've built the painted-wizard and attack/hit-sound code, and the four normal portraits plus face thumbnails are now in the app. The stress portraits, the 10 sound effects and the new-media manifest are still waiting on files. The focused Node tests give 63 pass, 0 fail and 2 skipped; the skips are those missing files and aren't counted as passes. Typecheck passes. Nothing has been decoded or played in Chrome yet.
+
+**Alpha check:** all four PNGs have a genuine alpha channel. Alpha runs from 0 to 254–255. The 40 px corners average 0, except two bottom corners at 21 and 47 where the robe or staff reaches the edge. The head areas average 193–246. I removed no background.
+
+**New media**, at new paths only:
+- `public/assets/wizard/{ember,rowan,ash,morrow}.webp`: scaled to 1024 px high like the boss stills (682 wide, Ash 800), with alpha kept.
+- `{id}-thumb.webp`: 256 px face crops, which I checked by eye. The first Ash crop cut the face off at the edge, so I re-cropped it.
+- The 101 original files matched their manifest hashes before and after.
+
+**Code** (only files I own):
+- `src/ui/avatar/painted.ts`: `PAINTED_PORTRAITS`, `PaintedPortraitId`, plus:
+  - `resolveAvatar`: painted only when the look explicitly says so with a known portrait, otherwise the drawn wizard.
+  - `usesStress`: true for panic and hit poses.
+- `src/ui/avatar/anchors.ts`:
+  - `WIZARD_ANCHORS`: staff tip (98, 42) and chest (60, 105) in the old viewBox `0 0 120 200`, also as fractions.
+  - `BOSS_ANCHORS`: hand and chest for each boss.
+  - `wizardAnchors(look)`: per portrait, or adjusted for the drawn wizard's height.
+  - `mirror`: flips x for mirrored actors.
+
+  I read the painted and boss points off grid previews, so they're accurate to about ±2 % of the image.
+- `src/ui/avatar/PaintedWizard.tsx` and its stylesheet:
+  - Draws the real image, with a face crop for the head-and-shoulders view.
+  - Panic or a hit shows the stress image. Until that file exists it shows the normal image, and if the normal image fails it shows the drawn wizard.
+  - Casting is only a CSS lean and glow, with no filter on the face and no new attack art.
+- `WizardSvg` keeps its export and props and gains an optional `pose` (idle, cast, hit, panic). It renders the painted wizard for painted looks and the unchanged drawn wizard otherwise. `WizardFace` passes `pose` through.
+- Sound mapping:
+
+| Event | Sound |
+|---|---|
+| Player launches | player attack |
+| Boss launches | that boss's attack, plus the existing voice line |
+| Player hit, damage above 0 | player hit, plus the existing hurt line |
+| Boss hit, damage above 0 | that boss's hit |
+| Damage 0 (countered or blocked) | silent |
+
+  A missing effect file falls back to the generic `cast` or `hit` sound. A duel opponent uses the player sounds and no boss voice lines once the duel screen passes `foe: 'wizard'`.
+
+While writing the tests I found that the root had already made a new profile default to painted Ember. My first test run failed twice because I'd assumed the default was the drawn wizard. I fixed the tests to use an old-style look with no avatar fields, and added a check of the new default.
+
+**Needed from others:**
+- **UI owner:** the portrait chooser, using each portrait's thumbnail and name. Also passing `pose="cast"` for about 0.5 s after the player launches, and `pose="hit"` when the player is hit, in the stage and the HUD. Panic already swaps the image.
+- **Duel owner:** pass `foe: 'wizard'` when the duel battle picks sounds.
+- **Orchestrator:** the four stress portraits and the 10 sound effects. When they arrive I'll convert them, write the new-media manifest and provenance, and re-run the focused tests. Real decoding in Chrome stays with root's browser run.
+
+Everything is recorded in `evidence/midnight-shelter-rebuild/avatar-audio-implementation.md`, with raw logs, test output and file hashes in its `raw/` folder.

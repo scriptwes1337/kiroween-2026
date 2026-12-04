@@ -1,0 +1,41 @@
+{
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T13:56:05.649Z",
+  "scripts": 2,
+  "passed": 0,
+  "notPassed": 2,
+  "rows": [
+    {
+      "name": "v3-combat",
+      "file": "qa/v3-combat.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 18.9,
+      "passed": 33,
+      "failed": 3,
+      "failedChecks": [
+        "D: the order seen is windup, then flight, then recovery",
+        "D: a lethal incoming packet did not lock typing",
+        "E: measured over 20.4 s of windup (402 samples) the rival types 10 chars/s (CHAPTER_BALANCE.devil.wpm 120 x 5 / 60) within 10 %"
+      ],
+      "skipped": []
+    },
+    {
+      "name": "v3-media",
+      "file": "qa/v3-media.mjs",
+      "args": [],
+      "capMs": 240000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 24.2,
+      "passed": 67,
+      "failed": 1,
+      "failedChecks": [
+        "bark cooldown: two rival launches 4-7 s apart (page time) play the attack effect twice but the clown bark only once"
+      ],
+      "skipped": []
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "name": "v4-cinematics",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T16:07:55.669Z",
+  "passed": 56,
+  "failed": 0,
+  "items": [
+    {
+      "label": "A: after the real winning seal the finisher opens (story)",
+      "pass": true,
+      "detail": "finale after 243 keys"
+    },
+    {
+      "label": "A: the finale says the outcome is a win",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: the finisher followed the real winning seal arrival, not a forecast",
+      "pass": true,
+      "detail": "last battle line: \"Wayfarer's final seal arrives. The contract breaks.\""
+    },
+    {
+      "label": "A: a low-accuracy seal (below 85 %, reached by real wrong keys, then typed exactly) wins on its first arrival: no \"Cast it again\", finisher after the arrival",
+      "pass": true,
+      "detail": "accuracy when the seal was typed: 84.6; seal failures seen: 0; sabotage done"
+    },
+    {
+      "label": "A: in the real flow the clown finisher video actually plays (no error, readyState >= 2, not paused, currentTime +0.3 s over 0.5 s wall)",
+      "pass": true,
+      "detail": "{\"status\":\"delivered\",\"ok\":true,\"a\":{\"src\":\"/v4/video/clown.mp4\",\"paused\":false,\"readyState\":4,\"t\":0.0305,\"dur\":8,\"w\":1344,\"h\":768,\"error\":null},\"b\":{\"src\":\"/v4/video/clown.mp4\",\"paused\":false,\"readyState\":4,\"t\":0.5334,\"dur\":8,\"w\":1344,\"h\":768,\"error\":null}}"
+    },
+    {
+      "label": "A: a custom (drawn) wizard gets no baked film: no seal-break prefix, the identity-neutral clip, and its avatar only in the separate framed dock portrait (nothing composited into the film)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: during the beam the wizard casts",
+      "pass": true,
+      "detail": "beam"
+    },
+    {
+      "label": "A: Space pauses the finale timeline",
+      "pass": true,
+      "detail": "3.5 -> 3.5"
+    },
+    {
+      "label": "A: Enter skips to the won result, and a held Enter does not go further",
+      "pass": true,
+      "detail": "result"
+    },
+    {
+      "label": "B: the first real story loss of the chapter opens the death finale",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: the defeated wizard is shown in the death finale in its own frame (not composited into the film)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: in the real flow the death video actually plays (no error, readyState >= 2, not paused, currentTime advancing)",
+      "pass": true,
+      "detail": "{\"ok\":true,\"a\":{\"src\":\"/v4/video/death.mp4\",\"paused\":false,\"readyState\":4,\"t\":0.0097,\"dur\":6,\"w\":1344,\"h\":768,\"error\":null},\"b\":{\"src\":\"/v4/video/death.mp4\",\"paused\":false,\"readyState\":4,\"t\":0.512,\"dur\":6,\"w\":1344,\"h\":768,\"error\":null}}"
+    },
+    {
+      "label": "B: skip goes to the lost result, with Retry focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: Retry goes straight to the briefing (no cinematic, no second death finale)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: a repeated loss goes straight to the result (no automatic death)",
+      "pass": true,
+      "detail": "result"
+    },
+    {
+      "label": "B: Replay the death opens it on request",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: Esc returns to the same lost result",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A+B: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: the Training Hall Soulfire lesson is reached",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: the delivered 3.0 s ultimate clip is used (or an honest still if Chrome refuses it)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: the painted Ember wizard's own ultimate film actually plays in the cut-in (no error, readyState >= 2, not paused, currentTime advancing)",
+      "pass": true,
+      "detail": "{\"ok\":true,\"a\":{\"src\":\"/v5/video/ember-ultimate.mp4\",\"paused\":false,\"readyState\":0,\"t\":0,\"dur\":null,\"w\":0,\"h\":0,\"error\":null},\"b\":{\"src\":\"/v5/video/ember-ultimate.mp4\",\"paused\":false,\"readyState\":4,\"t\":0.5176,\"dur\":3,\"w\":1280,\"h\":720,\"error\":null}}"
+    },
+    {
+      "label": "C: with the baked preset film there is no extra drawn figure in the cut-in",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: pausing during the cut-in holds its clock (engine and clip together)",
+      "pass": true,
+      "detail": "2.2 -> 2.2"
+    },
+    {
+      "label": "C: while paused the native video is paused and its currentTime does not move",
+      "pass": true,
+      "detail": "{\"v1\":{\"src\":\"/v5/video/ember-ultimate.mp4\",\"paused\":true,\"readyState\":4,\"t\":0.826,\"dur\":3,\"w\":1280,\"h\":720,\"error\":null},\"v2\":{\"src\":\"/v5/video/ember-ultimate.mp4\",\"paused\":true,\"readyState\":4,\"t\":0.826,\"dur\":3,\"w\":1280,\"h\":720,\"error\":null}}"
+    },
+    {
+      "label": "C: the clip time matches the engine cut-in elapsed time (3.0 - data-cutin-left, within 0.25 s)",
+      "pass": true,
+      "detail": "video 0.83 s, engine elapsed 0.80 s"
+    },
+    {
+      "label": "C: the cut-in lasted at least 3.0 s of play plus the pause",
+      "pass": true,
+      "detail": "4.97 s wall"
+    },
+    {
+      "label": "C: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "D: reduced motion shows a still and no video",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "D: the painted Ember wizard's finisher opens on its own seal-break poster (segment seal-film) with the seal caption",
+      "pass": true,
+      "detail": "/v5/video/ember-seal.webp"
+    },
+    {
+      "label": "D: every caption can be stepped with Enter and the title appears",
+      "pass": true,
+      "detail": "You channel the final seal and release it. | The final seal strikes home. | An occult circle closes around the cursed shell. | Soulfire pours through your staff. | The possessed shell cracks and shatters into ash. | The paint falls away. Elias breathes again. | A soul walks free."
+    },
+    {
+      "label": "D: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "G: after the real winning seal arrival the finisher opens with Ember's own seal-break film, actually playing",
+      "pass": true,
+      "detail": "{\"last\":\"Wayfarer's final seal arrives. The contract breaks.\",\"gSeg\":\"seal-film\",\"ok\":true,\"a\":{\"src\":\"/v5/video/ember-seal.mp4\",\"paused\":false,\"readyState\":4,\"t\":0.0183,\"dur\":3,\"w\":1280,\"h\":720,\"error\":null},\"b\":{\"src\":\"/v5/video/ember-seal.mp4\",\"paused\":false,\"readyState\":4,\"t\":0.5197,\"dur\":3,\"w\":1280,\"h\":720,\"error\":null}}"
+    },
+    {
+      "label": "G: no drawn wizard is composited into the film; the framed dock portrait shows the painted wizard",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "G: Space pauses the seal-break film (native video paused, currentTime held)",
+      "pass": true,
+      "detail": "{\"sp1\":{\"src\":\"/v5/video/ember-seal.mp4\",\"paused\":true,\"readyState\":4,\"t\":0.6549,\"dur\":3,\"w\":1280,\"h\":720,\"error\":null},\"sp2\":{\"src\":\"/v5/video/ember-seal.mp4\",\"paused\":true,\"readyState\":4,\"t\":0.6549,\"dur\":3,\"w\":1280,\"h\":720,\"error\":null}}"
+    },
+    {
+      "label": "G: after the 3 s seal film the boss finisher clip takes over and actually plays",
+      "pass": true,
+      "detail": "{\"seg\":\"main\",\"ok\":true,\"a\":{\"src\":\"/v4/video/clown.mp4\",\"paused\":false,\"readyState\":4,\"t\":0.0716,\"dur\":8,\"w\":1344,\"h\":768,\"error\":null},\"b\":{\"src\":\"/v4/video/clown.mp4\",\"paused\":false,\"readyState\":4,\"t\":0.5752,\"dur\":8,\"w\":1344,\"h\":768,\"error\":null}}"
+    },
+    {
+      "label": "G: Skip leads to the won result",
+      "pass": true,
+      "detail": "result"
+    },
+    {
+      "label": "G: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "H: a custom wizard's Soulfire uses the identity-neutral v4 clip (actually playing) and shows the drawn avatar in its own framed medallion",
+      "pass": true,
+      "detail": "{\"ok\":true,\"a\":{\"src\":\"/v4/video/ultimate.mp4\",\"paused\":false,\"readyState\":0,\"t\":0,\"dur\":null,\"w\":0,\"h\":0,\"error\":null},\"b\":{\"src\":\"/v4/video/ultimate.mp4\",\"paused\":false,\"readyState\":4,\"t\":0.511,\"dur\":3,\"w\":1344,\"h\":768,\"error\":null}}"
+    },
+    {
+      "label": "H: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "E: /v4/video/clown.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1344x768, 8 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1344,\"h\":768,\"dur\":8,\"paused\":false,\"advanced\":0.5018,\"wallMs\":502,\"frames\":13}"
+    },
+    {
+      "label": "E: /v4/video/undertaker.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1344x768, 8 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1344,\"h\":768,\"dur\":8,\"paused\":false,\"advanced\":0.5017,\"wallMs\":502,\"frames\":13}"
+    },
+    {
+      "label": "E: /v4/video/revenant.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1344x768, 8 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1344,\"h\":768,\"dur\":8,\"paused\":false,\"advanced\":0.5018,\"wallMs\":502,\"frames\":13}"
+    },
+    {
+      "label": "E: /v4/video/devil.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1344x768, 8 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1344,\"h\":768,\"dur\":8,\"paused\":false,\"advanced\":0.502,\"wallMs\":502,\"frames\":13}"
+    },
+    {
+      "label": "E: /v4/video/death.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1344x768, 6 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1344,\"h\":768,\"dur\":6,\"paused\":false,\"advanced\":0.5003,\"wallMs\":500,\"frames\":13}"
+    },
+    {
+      "label": "E: /v4/video/ultimate.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1344x768, 3 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1344,\"h\":768,\"dur\":3,\"paused\":false,\"advanced\":0.502,\"wallMs\":502,\"frames\":13}"
+    },
+    {
+      "label": "E: /v5/video/ember-ultimate.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1280x720, 3 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1280,\"h\":720,\"dur\":3,\"paused\":false,\"advanced\":0.5017,\"wallMs\":502,\"frames\":13}"
+    },
+    {
+      "label": "E: /v5/video/ember-seal.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1280x720, 3 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1280,\"h\":720,\"dur\":3,\"paused\":false,\"advanced\":0.5018,\"wallMs\":502,\"frames\":13}"
+    },
+    {
+      "label": "E: /v5/video/rowan-ultimate.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1280x720, 3 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1280,\"h\":720,\"dur\":3,\"paused\":false,\"advanced\":0.5016,\"wallMs\":502,\"frames\":13}"
+    },
+    {
+      "label": "E: /v5/video/rowan-seal.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1280x720, 3 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1280,\"h\":720,\"dur\":3,\"paused\":false,\"advanced\":0.5007,\"wallMs\":501,\"frames\":13}"
+    },
+    {
+      "label": "E: /v5/video/ash-ultimate.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1280x720, 3 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1280,\"h\":720,\"dur\":3,\"paused\":false,\"advanced\":0.5009,\"wallMs\":501,\"frames\":13}"
+    },
+    {
+      "label": "E: /v5/video/ash-seal.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1280x720, 3 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1280,\"h\":720,\"dur\":3,\"paused\":false,\"advanced\":0.5016,\"wallMs\":502,\"frames\":12}"
+    },
+    {
+      "label": "E: /v5/video/morrow-ultimate.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1280x720, 3 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1280,\"h\":720,\"dur\":3,\"paused\":false,\"advanced\":0.5002,\"wallMs\":500,\"frames\":13}"
+    },
+    {
+      "label": "E: /v5/video/morrow-seal.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1280x720, 3 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented",
+      "pass": true,
+      "detail": "{\"played\":\"resolved\",\"error\":null,\"readyState\":4,\"w\":1280,\"h\":720,\"dur\":3,\"paused\":false,\"advanced\":0.5012,\"wallMs\":501,\"frames\":12}"
+    },
+    {
+      "label": "E: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "F: with death.mp4 aborted, the death finale shows a loaded still (no video), status failed, an honest still label and its caption",
+      "pass": true,
+      "detail": "{\"kind\":\"death\",\"media\":\"still\",\"status\":\"failed\",\"video\":false,\"poster\":\"/video/soul-taken.webp\",\"posterLoaded\":true,\"label\":\"Still image with authored effects: the video could not be played.\",\"caption\":\"Your Spirit gives out.\"}"
+    },
+    {
+      "label": "F: Skip still works in the fallback and leads to the lost result",
+      "pass": true,
+      "detail": "result"
+    }
+  ],
+  "wallSeconds": 163
+}

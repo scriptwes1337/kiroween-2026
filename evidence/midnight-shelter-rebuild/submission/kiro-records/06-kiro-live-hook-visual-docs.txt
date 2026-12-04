@@ -1,0 +1,49 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Zsh didn't word-split the variable and I deleted the script; I'll redo the link check.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The live hook verification is in the docs, and the root README now has two actual screenshots. I changed no app code or QA files and ran no tests or browser. The main owner's final aggregate stays pending.
+
+**Live hook**
+- **Evidence:** `submission/live-hook-observation.json` is an unedited copy of the sanitized summary.
+- **New section:** `hook-verification.md` has a separate "Live workspace observation" section, with fingerprints unchanged. The isolated negative fixtures and source-copy results stay in their own earlier sections. I reworded the two sentences in the historical part that implied the hook was still paused or the live probe unrecorded.
+- **Facts recorded:** a fresh tool-free Kiro 3.8.1 session had 0 tool calls and exit 0. The log grew from 4 to 5 lines, and the new `Stop` at 2026-12-03T16:42:30.956Z shows typecheck passed and 53/53 focused tests.
+- **Extra log line:** the log also has an automatic `Stop` at 16:41:12.963Z from the end of my previous turn, also 53/53. I listed it as separate from Codex's independent observation.
+- **Docs updated:** the hook doc, `.kiro/README.md`, `KIRO_USAGE.md`, `SUBMISSION.md`, `SUBMISSION_CHECKLIST.md`, `HACKATHON_AUDIT.md` and the submission index mark the live probe complete and the hook active. The pending-probe wording is gone.
+
+**README and demo**
+- **README:** the first paragraph now calls only the other application iterations legacy reference. It describes `docs/` as current notes plus an archive.
+- **Screenshots:** both are embedded by relative path with alt text and a caption saying they are automated 1280×720 Chrome captures that QA may refresh. The checklist suggests attaching them to Devpost and re-picking after the final run.
+- **Demo opening:** it is now "We turned typing practice into a Gothic card battle. Every word casts a spell; every typo gives the enemy an opening. This is The Midnight Shelter, a desktop keyboard game." That row now runs 0:00–0:12. The rest of the script is unchanged: 2:55 target, real gameplay with skip labels, a public YouTube video under three minutes, and no recording.
+
+**Third-party notices:** `THIRD_PARTY_NOTICES.md` no longer has the "to be reconciled" aside and links `TEXT-SOURCES.md` directly. I replaced the "no real person's voice cloned / likeness" line with what CREDITS.md actually records, which is stock voices without cloning and no recorded use of a real person's voice or likeness.
+
+**Links:** I checked 166 relative links across the current root docs, hook docs, archive indexes and submission records, with 0 broken. The count and date are recorded in `local-preparation-verification.md`.

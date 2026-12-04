@@ -1,0 +1,26 @@
+{
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T12:45:15.699Z",
+  "scripts": 1,
+  "passed": 1,
+  "notPassed": 0,
+  "rows": [
+    {
+      "name": "keyboard-focus",
+      "file": "qa/keyboard-focus.mjs",
+      "args": [],
+      "capMs": 240000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 64.2,
+      "passed": 83,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": [
+        "2 blur: visibilitychange to hidden UNVERIFIED (not observed; headless Chrome keeps the tab \"visible\")",
+        "2 blur: duel \"you are away\" banner is covered by qa/duel, not here",
+        "6 retry: Story Retry -> Briefing (not an intro cinematic) is not exercised here (needs a full story run); see qa/loss-retry"
+      ]
+    }
+  ]
+}

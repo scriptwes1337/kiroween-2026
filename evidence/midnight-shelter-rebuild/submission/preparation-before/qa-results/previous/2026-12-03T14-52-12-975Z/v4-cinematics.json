@@ -1,0 +1,110 @@
+{
+  "name": "v4-cinematics",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T14:49:45.392Z",
+  "passed": 18,
+  "failed": 2,
+  "items": [
+    {
+      "label": "A: after the real winning seal the finisher opens (story)",
+      "pass": true,
+      "detail": "finale after 195 keys"
+    },
+    {
+      "label": "A: the finale says the outcome is a win",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: the finisher followed the real winning seal arrival, not a forecast",
+      "pass": true,
+      "detail": "last battle line: \"Wayfarer's final seal arrives. The contract breaks.\""
+    },
+    {
+      "label": "NOT REACHED (not a pass): a countered seal in this seeded run",
+      "pass": false,
+      "detail": "countered events seen: 0"
+    },
+    {
+      "label": "A: the delivered finisher clip plays (or, if Chrome refuses playback, the poster with an honest label)",
+      "pass": true,
+      "detail": "delivered"
+    },
+    {
+      "label": "A: the live custom wizard is drawn over the finale (no baked face)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: during the beam the wizard casts",
+      "pass": true,
+      "detail": "beam"
+    },
+    {
+      "label": "A: Space pauses the finale timeline",
+      "pass": true,
+      "detail": "3.0 -> 3.0"
+    },
+    {
+      "label": "A: Enter skips to the won result, and a held Enter does not go further",
+      "pass": true,
+      "detail": "result"
+    },
+    {
+      "label": "B: the first real story loss of the chapter opens the death finale",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: the live wizard is drawn in the death finale",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: skip goes to the lost result, with Retry focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: Retry goes straight to the briefing (no cinematic, no second death finale)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: a repeated loss goes straight to the result (no automatic death)",
+      "pass": true,
+      "detail": "result"
+    },
+    {
+      "label": "B: Replay the death opens it on request",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: Esc returns to the same lost result",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A+B: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: the Training Hall Soulfire lesson is reached",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: the delivered 3.0 s ultimate clip is used (or an honest still if Chrome refuses it)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "script ran without an exception",
+      "pass": false,
+      "detail": "TimeoutError: page.waitForSelector: Timeout 2000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('dialog[data-dialog=pause][open]') to be visible\u001b[22m\n"
+    }
+  ],
+  "wallSeconds": 57
+}

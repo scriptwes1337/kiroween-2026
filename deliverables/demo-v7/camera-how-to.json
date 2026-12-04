@@ -1,0 +1,89 @@
+{
+  "points": [
+    [
+      0,
+      1,
+      800,
+      450
+    ],
+    [
+      1.55,
+      1.38,
+      440,
+      650
+    ],
+    [
+      2.7,
+      1.46,
+      440,
+      690
+    ],
+    [
+      4.15,
+      1.46,
+      440,
+      690
+    ],
+    [
+      6.0,
+      1.5,
+      260,
+      100
+    ],
+    [
+      8.75,
+      1.5,
+      260,
+      100
+    ],
+    [
+      10.95,
+      1.46,
+      440,
+      805
+    ],
+    [
+      12.9,
+      1.4,
+      440,
+      735
+    ],
+    [
+      15.6,
+      1.2,
+      800,
+      360
+    ],
+    [
+      18.75,
+      1.2,
+      800,
+      360
+    ],
+    [
+      20.45,
+      1.46,
+      800,
+      110
+    ],
+    [
+      21.5,
+      1.46,
+      800,
+      110
+    ],
+    [
+      23,
+      1,
+      800,
+      450
+    ]
+  ],
+  "units": "seconds; zoom; center x/y in 1600x900 source",
+  "purpose": "Card selection \u2192 typed words \u2192 Spirit/health \u2192 Backspace \u2192 cast/impact \u2192 Soulfire meter. Timed against actual narration ASR and recorded UI events.",
+  "narrationVersion": "ver_40bf8b581bed",
+  "narrationASR": "ver_1dd9266d5b4a",
+  "interpolation": "quintic smootherstep",
+  "supersample": 3,
+  "interpolationSpace": "Valid normalized crop positions, not unclamped focal centers. This avoids a velocity kink when a pan reaches a source boundary."
+}

@@ -1,0 +1,8 @@
+node --check qa/v3-media.mjs OK
+typecheck exit 0
+ℹ tests 73
+ℹ pass 73
+ℹ fail 0
+ℹ skipped 0
+101 originals byte-identical
+22 additions unchanged

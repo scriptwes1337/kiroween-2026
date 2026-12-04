@@ -1,0 +1,46 @@
+.duel { height: 100%; min-height: 0; display: flex; flex-direction: column; }
+.menu { height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 16px 48px; max-width: 900px; min-height: 0; }
+.h1 { font-size: 40px; font-weight: 400; color: var(--gold); line-height: 1.1; }
+.lead { font-size: 22px; line-height: 1.3; }
+.sub { font-size: 18px; color: var(--muted); }
+.privacy { font-size: 16px; line-height: 1.35; color: var(--muted); border-left: 3px solid var(--line); padding-left: 10px; }
+.row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.who { display: flex; align-items: center; gap: 12px; font-size: 20px; }
+.whoFace { width: 56px; height: 56px; flex: none; border: 2px solid var(--line); border-radius: 50%; overflow: hidden; background: #0f0a10; }
+.codeLabel { font-size: 18px; }
+.code { width: 10ch; min-height: var(--target); font-family: var(--font-mono); font-size: 28px; letter-spacing: 0.2em; text-transform: uppercase; text-align: center; background: var(--panel); color: var(--ink); border: 2px solid var(--line); border-radius: var(--radius); }
+.code:focus-visible { outline: none; box-shadow: var(--focus-ring); }
+.error { min-height: 24px; font-size: 18px; color: var(--blood-text); }
+.roomCode { font-family: var(--font-mono); letter-spacing: 0.25em; color: var(--ink); }
+.players { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.player { display: flex; align-items: center; gap: 10px; padding: 8px 12px; background: var(--panel); border: 2px solid var(--line); border-radius: var(--radius); min-height: 72px; }
+.pface { width: 56px; height: 56px; flex: none; border: 2px solid var(--line); border-radius: 50%; overflow: hidden; background: #0f0a10; }
+.pname { font-size: 20px; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ready { font-family: var(--font-mono); font-weight: 700; color: var(--good); }
+.notReady { font-family: var(--font-mono); color: var(--muted); }
+.waiting { color: var(--muted); font-size: 18px; }
+.big { font-size: 64px; color: var(--gold); line-height: 1; }
+.briefing { margin: 0; padding-left: 22px; font-size: 20px; line-height: 1.3; display: flex; flex-direction: column; gap: 4px; }
+.stats { border-collapse: collapse; font-size: 18px; }
+.stats th, .stats td { padding: 4px 14px 4px 0; text-align: left; font-weight: 400; }
+.stats thead th { color: var(--gold); }
+
+.battle { position: relative; display: grid; grid-template-rows: 72px minmax(160px, 1fr) 232px 84px 44px; height: 100%; min-height: 0; background: var(--bg); overflow: hidden; }
+.stage { background-image: linear-gradient(180deg, rgb(10 7 9 / 0.55), rgb(10 7 9 / 0.85)), url(/v7/arenas/revenant.webp); }
+.primary { padding: 6px 16px; min-height: 0; overflow: hidden; background: var(--bg); border-bottom: 2px solid var(--line); }
+.cutinWrap { position: absolute; left: 0; right: 0; top: 72px; bottom: 128px; z-index: 5; }
+.footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 16px; font-family: var(--font-mono); font-size: 14px; color: var(--muted); background: var(--bg-2); border-top: 1px solid var(--line); min-height: 0; overflow: hidden; }
+/* width: 0 + flex-grow: the nowrap hint must not add its full text width to the page's min-content width (it made a 390 px phone lay out 906 px wide). */
+.footText { flex: 1 1 0; width: 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.footer button { min-height: 44px; padding: 0 10px; font-size: 14px; }
+.flight { height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; font-size: 26px; gap: 6px; }
+.away { position: absolute; top: 76px; left: 50%; translate: -50% 0; z-index: 6; margin: 0; padding: 4px 14px; background: var(--panel-2); border: 2px solid var(--gold); border-radius: var(--radius); font-size: 18px; }
+@media (max-width: 760px) {
+  .menu { padding: 12px 16px; justify-content: flex-start; overflow-y: auto; }
+  .players { grid-template-columns: 1fr; }
+  .h1 { font-size: 30px; }
+  .battle { display: flex; flex-direction: column; height: auto; min-height: 100%; overflow: visible; }
+  .primary { min-height: 260px; overflow: visible; }
+  .cutinWrap { top: 0; bottom: auto; height: 100%; position: fixed; inset: 0; }
+  .footer { min-height: 36px; padding: 4px 10px; }
+}

@@ -1,0 +1,26 @@
+PASS  title shows "Begin the story" focused
+PASS  held Enter from the title reaches the wizard and stops there  (wizard)
+PASS  Back: wizard -> title  (title)
+PASS  Back: still on the app origin  (http://127.0.0.1:4192/)
+PASS  a click straight after a keyboard transition works
+PASS  held Enter advances one prologue line, not all three  (0 -> 1)
+PASS  Back: cinematic goes to the previous line  (line 0)
+PASS  prologue leads to the Training Hall (not straight to a battle)
+PASS  training screen has no scroll at 1280x720  ({"docH":720,"vh":720,"docW":1280,"vw":1280,"nested":[]})
+PASS  Back: training opens the pause dialog and stays in the lesson  (pause training)
+PASS  Resume returns to the same lesson  (cast)
+PASS  lesson 1 completes by casting a real spell  (25 keys)
+PASS  Enter continues to lesson 2
+PASS  skip training goes to the chapter 1 intro cinematic
+PASS  briefing shows at most three lines and a Begin button
+PASS  Back: briefing -> chapter map  (map)
+PASS  the map reopens the chapter 1 briefing without replaying the intro
+PASS  battle starts at the card choice  (choose)
+PASS  Back: battle opens the pause dialog (still in the battle)  (pause battle)
+PASS  the battle clocks are stopped while paused by Back  (|0 vs |0)
+PASS  Leave battle asks for confirmation
+PASS  Back: the quit confirmation stays open (no leave, no result)  (quit quit)
+PASS  Stay and fight returns to the same battle, nothing recorded  (battle dialog=null)
+PASS  no external requests
+PASS  no page errors
+first-use: 25 passed, 0 failed

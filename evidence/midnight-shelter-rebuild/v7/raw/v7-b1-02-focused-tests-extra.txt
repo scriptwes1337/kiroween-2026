@@ -1,0 +1,212 @@
+TAP version 13
+# Subtest: painted portraits
+    # Subtest: four portraits, ember rowan ash morrow, with the agreed paths
+    ok 1 - four portraits, ember rowan ash morrow, with the agreed paths
+      ---
+      duration_ms: 2.69775
+      type: 'test'
+      ...
+    # Subtest: old profiles without avatarMode, and unknown portraits, stay on the drawn custom wizard
+    ok 2 - old profiles without avatarMode, and unknown portraits, stay on the drawn custom wizard
+      ---
+      duration_ms: 0.352292
+      type: 'test'
+      ...
+    # Subtest: a fresh default profile is the painted Ember portrait (profile owner's default)
+    ok 3 - a fresh default profile is the painted Ember portrait (profile owner's default)
+      ---
+      duration_ms: 0.33625
+      type: 'test'
+      ...
+    # Subtest: painted only when explicit; a painted look without a portrait uses ember
+    ok 4 - painted only when explicit; a painted look without a portrait uses ember
+      ---
+      duration_ms: 0.482209
+      type: 'test'
+      ...
+    # Subtest: the stress image is used for panic and hit poses, never for idle or cast
+    ok 5 - the stress image is used for panic and hit poses, never for idle or cast
+      ---
+      duration_ms: 0.116833
+      type: 'test'
+      ...
+    # Subtest: the four normal portrait files exist in public/assets/wizard (decoding is not claimed here)
+    ok 6 - the four normal portrait files exist in public/assets/wizard (decoding is not claimed here)
+      ---
+      duration_ms: 0.193125
+      type: 'test'
+      ...
+    # Subtest: the four stress portraits exist
+    ok 7 - the four stress portraits exist
+      ---
+      duration_ms: 0.337959
+      type: 'test'
+      ...
+    1..7
+ok 1 - painted portraits
+  ---
+  duration_ms: 7.0405
+  type: 'suite'
+  ...
+# Subtest: anchors
+    # Subtest: drawn wizard: staff tip and chest from the real SVG geometry (viewBox 0 0 120 200)
+    ok 1 - drawn wizard: staff tip and chest from the real SVG geometry (viewBox 0 0 120 200)
+      ---
+      duration_ms: 0.255
+      type: 'test'
+      ...
+    # Subtest: painted wizard: the portrait's own anchors
+    ok 2 - painted wizard: the portrait's own anchors
+      ---
+      duration_ms: 0.310875
+      type: 'test'
+      ...
+    # Subtest: every boss has a hand and chest anchor in range; mirror flips x only
+    ok 3 - every boss has a hand and chest anchor in range; mirror flips x only
+      ---
+      duration_ms: 0.303583
+      type: 'test'
+      ...
+    1..3
+ok 2 - anchors
+  ---
+  duration_ms: 1.167333
+  type: 'suite'
+  ...
+# Subtest: keyboard mapping (REQ-INP-01..03)
+    # Subtest: 1, 2, 3 choose a card only while choosing; elsewhere they are ordinary characters
+    ok 1 - 1, 2, 3 choose a card only while choosing; elsewhere they are ordinary characters
+      ---
+      duration_ms: 11.450333
+      type: 'test'
+      ...
+    # Subtest: Enter confirms, Shift+Enter casts the ultimate, Escape is reported to the UI
+    ok 2 - Enter confirms, Shift+Enter casts the ultimate, Escape is reported to the UI
+      ---
+      duration_ms: 0.47525
+      type: 'test'
+      ...
+    # Subtest: letters, space, punctuation, Backspace and arrows become key intents with the right side
+    ok 3 - letters, space, punctuation, Backspace and arrows become key intents with the right side
+      ---
+      duration_ms: 0.236708
+      type: 'test'
+      ...
+    # Subtest: held keys do not repeat, except Backspace
+    ok 4 - held keys do not repeat, except Backspace
+      ---
+      duration_ms: 0.181083
+      type: 'test'
+      ...
+    # Subtest: ignores chords, IME composition, modifiers, function keys and multi-character key names
+    ok 5 - ignores chords, IME composition, modifiers, function keys and multi-character key names
+      ---
+      duration_ms: 0.10725
+      type: 'test'
+      ...
+    # Subtest: paste, drop, cut and composition DOM events are on the always-cancel list
+    ok 6 - paste, drop, cut and composition DOM events are on the always-cancel list
+      ---
+      duration_ms: 0.164834
+      type: 'test'
+      ...
+    1..6
+ok 3 - keyboard mapping (REQ-INP-01..03)
+  ---
+  duration_ms: 14.542292
+  type: 'suite'
+  ...
+# Subtest: duel protocol validation
+    # Subtest: accepts every well-formed client message
+    ok 1 - accepts every well-formed client message
+      ---
+      duration_ms: 4.750375
+      type: 'test'
+      ...
+    # Subtest: the appearance enums match the saved-profile enums exactly
+    ok 2 - the appearance enums match the saved-profile enums exactly
+      ---
+      duration_ms: 0.1335
+      type: 'test'
+      ...
+    # Subtest: rejects broken JSON, non-objects and a missing type
+    ok 3 - rejects broken JSON, non-objects and a missing type
+      ---
+      duration_ms: 0.267333
+      type: 'test'
+      ...
+    # Subtest: rejects oversize frames before parsing them
+    ok 4 - rejects oversize frames before parsing them
+      ---
+      duration_ms: 0.096084
+      type: 'test'
+      ...
+    # Subtest: rejects every extra field, including side, damage and profile text
+    ok 5 - rejects every extra field, including side, damage and profile text
+      ---
+      duration_ms: 0.237417
+      type: 'test'
+      ...
+    # Subtest: rejects missing fields
+    ok 6 - rejects missing fields
+      ---
+      duration_ms: 0.232042
+      type: 'test'
+      ...
+    # Subtest: validates appearance strictly: unknown values, extra and missing properties, wrong types
+    ok 7 - validates appearance strictly: unknown values, extra and missing properties, wrong types
+      ---
+      duration_ms: 0.173
+      type: 'test'
+      ...
+    # Subtest: validates names: length, type and control characters
+    ok 8 - validates names: length, type and control characters
+      ---
+      duration_ms: 0.24825
+      type: 'test'
+      ...
+    # Subtest: validates room codes against the unambiguous alphabet
+    ok 9 - validates room codes against the unambiguous alphabet
+      ---
+      duration_ms: 0.364542
+      type: 'test'
+      ...
+    # Subtest: accepts only real keys in key intents
+    ok 10 - accepts only real keys in key intents
+      ---
+      duration_ms: 0.435917
+      type: 'test'
+      ...
+    # Subtest: validates seq and choose numbers
+    ok 11 - validates seq and choose numbers
+      ---
+      duration_ms: 0.212167
+      type: 'test'
+      ...
+    # Subtest: ready needs a real boolean
+    ok 12 - ready needs a real boolean
+      ---
+      duration_ms: 0.065958
+      type: 'test'
+      ...
+    # Subtest: parseServerFrame only passes known server types
+    ok 13 - parseServerFrame only passes known server types
+      ---
+      duration_ms: 1.602917
+      type: 'test'
+      ...
+    1..13
+ok 4 - duel protocol validation
+  ---
+  duration_ms: 10.736958
+  type: 'suite'
+  ...
+1..4
+# tests 29
+# suites 4
+# pass 29
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 265.157792

@@ -1,0 +1,71 @@
+/* Spell card frames. Solid fills only (no gradients); rarity is shown by frame craft AND printed stars. */
+.card {
+  /* Engraved spell card: worn stone body, a parchment strip for the incantation, metal frame by rarity. Solid fills only. */
+  --frame: #6b665e;
+  position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto auto auto auto;
+  grid-template-areas: 'plate head' 'text text' 'chips chips' 'facts facts';
+  column-gap: 10px; row-gap: 4px; align-content: start; text-align: left; padding: 8px 12px 8px 10px; min-width: 0;
+  background: var(--panel-2); color: var(--ink); border: 2px solid var(--frame); border-radius: 4px; cursor: pointer;
+  box-shadow: inset 0 0 0 2px var(--panel-2), inset 0 0 0 3px var(--frame-inner, transparent), 0 3px 0 #050403;
+  transition: translate 0.12s ease-out, border-color 0.12s;
+  animation: deal 0.24s ease-out both; animation-delay: calc(var(--i, 0) * 60ms);
+}
+.card:hover, .card:focus-visible { translate: 0 -4px; }
+/* iron, bronze, worn silver, tarnished gold, ember-gilt */
+.card[data-stars='2'] { --frame: #9a6b3c; --frame-inner: #9a6b3c; }
+.card[data-stars='3'] { --frame: #a9aaa3; --frame-inner: #6f706a; }
+.card[data-stars='4'] { --frame: var(--gold); --frame-inner: #7a5f2a; }
+.card[data-stars='5'] { --frame: #c9822f; --frame-inner: #7a4a1a; }
+.card[data-effect='ward'] { --frame-inner: var(--teal); }
+.card[data-full='true'] { border-style: dashed; }
+.card[data-stars='5']::after {
+  content: ''; position: absolute; top: -2px; left: 8%; width: 14%; height: 2px; background: var(--candle); pointer-events: none;
+  animation: glint 7s linear infinite; opacity: 0.8;
+}
+.ribbon { position: absolute; top: -2px; right: 12px; font-family: var(--font-mono); font-weight: 700; font-size: 14px; line-height: 20px; padding: 0 8px; border-radius: 0 0 3px 3px; background: var(--teal); color: #0e1a15; }
+.ribbonFull { background: var(--panel); color: var(--ink); border: 1px solid var(--line); }
+
+.plate { grid-area: plate; display: grid; place-items: center; background: var(--bg); border: 2px solid var(--frame); border-radius: 3px; position: relative; box-shadow: inset 0 0 0 2px #050403; }
+.plateCard { width: 56px; height: 56px; }
+.plateCast { width: 52px; height: 52px; }
+.platePhone { width: 44px; height: 44px; }
+.motif { width: 82%; height: 82%; }
+.head { grid-area: head; display: flex; flex-direction: column; justify-content: center; gap: 2px; min-width: 0; }
+.keyRow { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.key { font-family: var(--font-mono); font-weight: 700; font-size: 16px; background: var(--gold); color: var(--gold-ink); border-radius: 2px; padding: 0 7px; line-height: 22px; flex: none; }
+.nameBlock { display: flex; flex-direction: column; min-width: 0; }
+.name { font-size: 20px; line-height: 23px; overflow-wrap: anywhere; }
+.stars { font-size: 14px; line-height: 18px; }
+/* Parchment strip: dark ink on vellum (about 13:1). */
+.text { grid-area: text; font-family: var(--font-mono); font-size: 18px; line-height: 22px; overflow-wrap: anywhere; color: #1f160d; background: #e2d4b1; padding: 1px 6px; border-radius: 2px; box-shadow: inset 0 0 0 1px #9c8a63; }
+.chips { grid-area: chips; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.dmg, .heal { display: inline-flex; align-items: center; gap: 4px; font-family: var(--font-mono); font-weight: 700; font-size: 18px; line-height: 24px; padding: 0 8px; border-radius: 4px; border: 2px solid; }
+.dmg svg, .heal svg { width: 16px; height: 16px; }
+.dmg { color: #f1dfb4; background: #241a0c; border-color: #7a5f2a; }
+.heal { color: #d4efe4; background: #142520; border-color: #5d8f7c; }
+.pips { display: inline-flex; gap: 3px; margin-left: 2px; }
+.pips i { width: 8px; height: 16px; border-radius: 2px; border: 2px solid var(--muted); }
+.pipOn { background: var(--muted); }
+.pipOff { background: transparent; }
+.facts { grid-area: facts; font-family: var(--font-mono); font-size: 14px; line-height: 18px; color: var(--muted); }
+
+/* Ornaments */
+.studs i { position: absolute; width: 6px; height: 6px; border-radius: 50%; background: var(--frame); }
+.studs i:nth-child(1) { top: 4px; left: 4px; } .studs i:nth-child(2) { top: 4px; right: 4px; }
+.studs i:nth-child(3) { bottom: 4px; left: 4px; } .studs i:nth-child(4) { bottom: 4px; right: 4px; }
+.filigree svg { position: absolute; width: 22px; height: 22px; color: var(--frame); pointer-events: none; }
+.tl { top: 2px; left: 2px; } .tr { top: 2px; right: 2px; transform: scaleX(-1); }
+.bl { bottom: 2px; left: 2px; transform: scaleY(-1); } .br { bottom: 2px; right: 2px; transform: scale(-1, -1); }
+
+/* A dealt card is fully opaque from its first frame (readable while it settles) and only grows from 96 %, so it never
+   pushes past its panel while dealing (a translate made the duel hand panel overflow by 14 px for about 0.36 s). */
+@keyframes deal { from { scale: 0.96; } to { scale: 1; } }
+@keyframes glint { 0% { left: 6%; opacity: 0; } 10% { opacity: 0.9; } 40% { left: 76%; opacity: 0.9; } 50%, 100% { left: 76%; opacity: 0; } }
+
+@media (max-width: 760px) {
+  .plateCard { width: 44px; height: 44px; }
+  .card { padding: 8px 10px; }
+}
+:global([data-motion='reduce']) .card:hover, :global([data-motion='reduce']) .card:focus-visible { translate: none; }
+.card:focus-visible { box-shadow: var(--focus-ring), inset 0 0 0 2px var(--panel-2); }
+:global([data-motion='reduce']) .card::after { display: none; }

@@ -1,0 +1,7 @@
+.grid { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; font-size: 18px; }
+.row { display: grid; grid-template-columns: 210px 1fr; align-items: center; gap: 10px; min-height: 44px; }
+.row input[type='range'] { min-height: 44px; width: 100%; accent-color: var(--gold); }
+.row select { min-width: 0; max-width: 100%; min-height: 44px; background: var(--panel-2); border: 2px solid var(--line); border-radius: 6px; padding: 0 8px; font-size: 16px; }
+.check { display: flex; align-items: center; gap: 10px; min-height: 44px; }
+.check input { width: 24px; height: 24px; accent-color: var(--gold); }
+@media (max-width: 760px) { .row { grid-template-columns: minmax(0, 1fr); gap: 2px; } .row select { width: 100%; min-width: 0; } }

@@ -1,0 +1,69 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Check leftover processes, log tail, correction note
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check own QA processes and partial miso debug
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Probe neutral defeat source and record
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Contact sheet of the neutral defeat film
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Ingest neutral defeat film and poster with manifest
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Provenance, verifier count, inspect gallery and death clip
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Back up and read death/duel specs
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Switch death and duel finales to the neutral film
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read Gallery source
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Gallery thumbnails from the delivered films
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Add neutral-defeat unit tests; read affected test
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Adapt cinematics test; run affected unit tests
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Detail remaining unit failures
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Fix total; read the three cinematics tests
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Adapt cinematics expectations; rerun
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Hold true last frame; rebuild; debug miso run
+[tool] status: InProgress
+[tool] status: InProgress

@@ -1,0 +1,47 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The runner now lists 19 entries and passes `node --check`. Next I'll update my evidence file and copy the logs.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+OWNED SOURCE FROZEN. `qa/run-all.mjs` now runs 19 child processes one at a time: the 15 other scripts plus `qa/duel.mjs` once per mode. `node --check qa/run-all.mjs` passes, and I ran nothing else.
+
+| Run id | Command | Result file | Watchdog (`QA_MAX_MS`) | Runner hard kill |
+|---|---|---|---|---|
+| duel | `qa/duel.mjs core` | `duel.json` | 170 s | 175 s |
+| duel-lockout | `qa/duel.mjs lockout` | `duel-lockout.json` | 120 s | 125 s |
+| duel-recast | `qa/duel.mjs recast` | `duel-recast.json` | 90 s | 95 s |
+| duel-phone | `qa/duel.mjs phone` | `duel-phone.json` | 60 s | 65 s |
+
+I read `qa/duel.mjs` and did not edit it. It calls `new Checks(...)` with no explicit cap, so the watchdog comes from `QA_MAX_MS` and the 180 s default does not apply. Each mode's watchdog equals that mode's own budget, as you asked. If the script's internal budget handling runs right up to its limit, the watchdog may fire at the same moment. Story-wins keeps a 15 s margin for that reason.
+
+Each mode has its own id, result file and log. There is no all-modes wrapper and nothing runs in parallel. `--only` and `--from` accept the new ids.
+
+The other caps are unchanged:
+
+| Script | Watchdog | Runner hard kill |
+|---|---|---|
+| story-wins | 375 s (its own 360 s journey watchdog via `MS_QA_TIMEOUT_MS=360000`) | 380 s |
+| keyboard-focus | 240 s | 245 s |
+| layout, feedback, privacy | 180 s | 185 s |
+| everything else | 180 s | 185 s |
+
+Cleanup is unchanged:
+- The runner sends SIGTERM to the process group, then SIGKILL 3 s later, and kills the group after every exit.
+- A script killed without saving a result gets a failed timeout result.
+- Only results written during the run count.
+- Chrome still uses its default autoplay policy.
+
+The runner-contract section of `evidence/midnight-shelter-rebuild/qa-completion.md` now covers the 19 entries and the duel budgets. All seven `/tmp/midnight-kiro-rebuild-qa*.log` files are copied there as `kiro-*-duelmodes-turn-20261203T2010.txt`.
+
+Test results haven't changed since my last report. The browser re-runs are still waiting on root's browser token and a fresh production build.

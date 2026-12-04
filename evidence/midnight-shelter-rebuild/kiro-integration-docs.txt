@@ -1,0 +1,103 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now write CREDITS.md.
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The documentation sync is done and the docs are frozen. I ran no build, server or test. The only command beyond reading and copying files was one read-only media hash check at the end: 101/101 files match, no media file was touched, and I did not save that output. The only runtime or QA files I touched were none; the writes below are all docs and evidence. I made no staging, commit or account change.
+
+- **Engine log:** `kiro-integration-engine.txt` is an identical copy of `/tmp/midnight-kiro-rebuild-integration-engine.log`.
+- **`CREDITS.md`** (new in `midnight-shelter-kiro/`):
+  - It credits MiniMax Design for the music, sound effects, 35 spoken lines, 4 laughs, 2 crowd cues, Devil score and 10 silent videos.
+  - Boss stills are credited to the built-in image generator. Earlier stills are kept but unused, and their origin is taken from the legacy docs, not re-checked.
+  - The SVG/CSS art is credited as new Kiro code.
+  - It also covers the OFL fonts, the public-domain passages, and what was retained from the legacy app as data and media bytes. It states all rebuild code is Kiro CLI and lists what is not claimed.
+- **`README.md`:** now says in progress and lists only commands that exist. It says `npm run qa` is still a stub that exits 2, and that the Chrome QA scripts are run one at a time. It also covers ports 4182 (rebuild) and 4181 (legacy), the intended player sequence, the architecture, and the clash rule versus the original. It states that fresh code, retained data and media are kept separate, and that nothing imports from the legacy app.
+- **Specs and steering:**
+  - `requirements.md`: status header corrected, the planning-only wording marked as historical. `REQ-FLW-03` now covers key-origin and battle-end transitions. `REQ-DUE-03` has the exact broken-ward contract. `REQ-QUA-03` now describes working-tree results with failures preserved first. `REQ-PRV-04` names the existing `CREDITS.md`.
+  - `design.md`: §§1–12 are marked as the historical plan, a new §14 records the broken-ward implementation, and layout, flow and duel each have one active description.
+  - `tasks.md`: header corrected, T00–T05 checked, T06–T18 left unchecked, and a status table added that is explicitly not acceptance.
+  - `steering/midnight-shelter-rebuild.md`: new rules and guidance added for the broken-ward duel rule, the keyboard-origin guard (including battle-end events), the optional defeat cinematic, the QA stub, credits wording, and preserving failed result files before overwriting.
+  - `.kiro/README.md`: index updated, status still "in progress, not complete".
+- **Evidence:**
+  - `activity.md` has a dated integration entry with the actual counts: 161 focused engine tests and 57 adjacent tests, all passing. No full-suite total is claimed.
+  - New `integration-docs.md` records what changed, the unresolved rules, the release prerequisites and the final verification plan.
+
+## Unresolved rules and findings
+- Two seals launched within 2.8 s clash and both players recast. There is no tiebreak, so that is a product decision.
+- The duel server's rate limit versus the design target of 30 intents/s is for the server owner to align.
+- The UI defects in `integration-checklist.md` are still open and owned by the UI session. The last saved QA results include failures in `memory-curses`, `cinematic` and `duel`.
+- Name, pronouns and bio are stored on the device by design, so the docs say "stays on this device".
+
+## Release prerequisites (owner decisions, none done)
+- Release and licence choice.
+- Legal clearance of media and fonts.
+- Human playtests and listening review.
+- Safari, Firefox, screen-reader and physical-phone testing.
+- Internet multiplayer testing.
+- Demo recording, publishing and submission.
+
+## Final verification
+These steps wait for your explicit instruction, with all sessions idle. They are written out in `integration-docs.md`. The order is:
+1. Run typecheck, test, build and the media and provenance checks.
+2. Copy failing QA results to `raw/` first.
+3. Start the production server on 4182.
+4. Run each `qa/*.mjs` script.
+5. Log every command's raw output.
+6. Tick only tasks whose acceptance result is green.

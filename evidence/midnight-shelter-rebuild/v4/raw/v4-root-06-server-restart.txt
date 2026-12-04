@@ -1,0 +1,22 @@
+2026-12-03T14:47:15Z
+old pid 34071
+new pid 62199
+  PID  PPID COMMAND
+62199     1 /opt/homebrew/opt/node@22/bin/node --experimental-strip-types server/index.ts
+n/Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro
+node    62199 wellesley   14u  IPv4 0x21d2501c7e992f93      0t0  TCP 127.0.0.1:4182 (LISTEN)
+index-B-CilY8T.js
+index-qyi0ykhU.css
+content-security-policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' ws://127.0.0.1:4182 wss://127.0.0.1:4182; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
+x-content-type-options: nosniff
+/assets/wizard/ember.webp 200 image/webp 196236
+/audio/sfx/player-attack.m4a 200 audio/mp4 20785
+/v4/video/clown.mp4 200 video/mp4 2846414
+/v4/video/clown.webp 200 image/webp 82660
+/audio/voices-v4/devil-taunt.m4a 200 audio/mp4 175416
+HTTP/1.1 206 Partial Content
+accept-ranges: bytes
+content-length: 100
+content-range: bytes 0-99/2846414
+ok
+WS first message t=room code length 6 {"t":"room","v":1,"code":"UWY449","you":"a","phase":"lobby","players":[{"side":"a","name":"Smoke","look":{"skin":"sand","hairStyle":"short","hairColor":"brown",

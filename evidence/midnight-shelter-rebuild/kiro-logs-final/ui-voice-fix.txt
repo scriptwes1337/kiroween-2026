@@ -1,0 +1,38 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+I fixed the defeat voice bug in `src/app/App.tsx` and the timeout setting in `qa/story-wins.mjs`. Typecheck passes and `npm test` passes all 341 tests, but the voice fix has not been heard in a browser yet. The 110 Chrome checks that passed earlier ran before this change.
+
+**Voice fix.** On every defeat, the result screen starts the wizard's death cry and then the boss laugh. App used to cancel any voice when the new screen appeared, and that cancel always ran after the result screen had started its voices, so it killed them. App now cancels the voice when you *leave* a screen instead. React runs all leave-time cleanups before the next screen's start-up code, so the old screen's voice stops and the defeat cry and laugh then play untouched.
+- Pause, settings and skip work as before.
+- Cinematics still stop their voice on a new line, skip, pause or leaving.
+- The result screen still stops its cry and laugh when you leave it.
+- In the dev-only StrictMode double mount the chain is cancelled and started again. The audio service already discards the earlier load, so no stale voice plays.
+
+**No regression test.** Checking effect order needs a DOM test renderer, which is not a dependency and I can't add packages. A test that just greps the source would only mirror the code. The real check is your serialized run of `qa/loss-retry.mjs`: death cry then laugh on all four defeats, cut off when you leave.
+
+**`story-wins.mjs` timeout.** The limit is now `Number(process.env.QA_MAX_MS ?? process.env.MS_QA_TIMEOUT_MS ?? 360000)`. The shared watchdog gets that limit plus 15 seconds of cleanup time, and the script keeps its own close-and-fail timer and cleanup. I only syntax-checked it with `node --check` and did not run it.
+
+**Dev server to stop.** PID **56583**, the Vite process listening on 127.0.0.1:4192. Its parent is `npm exec vite` with PID 56510; stop both. Working directory: `/Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro`.
+
+I appended these details to `ui-completion.md` and copied both logs into evidence as `kiro-ui-final-qa.txt` and `kiro-ui-voice-fix.txt`. The typecheck and test outputs are in `raw/ui/phase3-ui-voicefix-*.txt`. My source is frozen, with no further UI, media or source edits planned.

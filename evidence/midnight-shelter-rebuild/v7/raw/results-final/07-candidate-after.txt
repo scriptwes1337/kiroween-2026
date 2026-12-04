@@ -1,0 +1,13 @@
+candidate 2 after the release runs, 2026-12-03T23:36:15Z
+source tree: 7ec3a5eb1f4585be5225f96f6eb27a49b6b7f9ec5a71d2f3f0326187ea99b60a
+tests: e6dec662b3f58eeccf8d664bec0c661b466f94f399b8633e011dc4980a52fe17
+qa scripts: 925aea11d79d48a933b75e62fc328747f5f7c5337b6a1e9ebc97d1996492a554
+qa/practice.mjs a41ab39aab74920825364d0f9781db830f8e88913d6dc1ffc5166ef72d319c1f
+c7f6ee8a59f3c030464cbc890f4d5309dcb0edf1725b874dc59629990a969230  dist/index.html
+dd074798a122caf86c9ff18a2c3d1a7e49a37692967c1d1dab04dd09ed24459e  dist/assets/index-B2dZBKql.js
+bc364e313a3058231b0194a711411ef8c9f375e8bb7003f1b84c7e389ac83f2d  dist/assets/index-Cl7Lgv7I.css
+listeners on 4182: node 2773 127.0.0.1:4182
+4182 index references: index-B2dZBKql.js index-Cl7Lgv7I.css 
+served index.html c7f6ee8a59f3c030464cbc890f4d5309dcb0edf1725b874dc59629990a969230
+served /assets/index-B2dZBKql.js dd074798a122caf86c9ff18a2c3d1a7e49a37692967c1d1dab04dd09ed24459e
+served /assets/index-Cl7Lgv7I.css bc364e313a3058231b0194a711411ef8c9f375e8bb7003f1b84c7e389ac83f2d

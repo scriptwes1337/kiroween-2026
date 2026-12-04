@@ -1,0 +1,4 @@
+{"name":"warden-rowan","borderMaxAlpha":2,"faintHazePct":1.41,"nearOpaque240Pct":44.46}
+{"name":"elias","borderMaxAlpha":3,"faintHazePct":2.74,"nearOpaque240Pct":39.06}
+{"name":"tomas","borderMaxAlpha":12,"faintHazePct":1.4,"nearOpaque240Pct":40.14}
+{"name":"mara","borderMaxAlpha":7,"faintHazePct":1.41,"nearOpaque240Pct":41.53}

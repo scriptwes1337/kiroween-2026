@@ -1,0 +1,562 @@
+[
+  {
+    "pose": "ember-prepare",
+    "source": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-23d946dc-63de-4958-978c-c23b3b71055f.png",
+    "sha256": "d9967ca476700fb749b5a23b05267b8770608df8d9080eb6f3fc9062cff7e00b",
+    "bytes": 2540482,
+    "width": 1024,
+    "height": 1536,
+    "colourType": "RGBA",
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "transparentPct": 47.53,
+    "opaque255Pct": 0,
+    "solid224Pct": 49.5,
+    "hazeAlpha1to32Pct": 2.1,
+    "borderOver128Pct": 0,
+    "borderMaxAlpha": 1,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bboxAlphaOver32": [
+      94,
+      15,
+      923,
+      1518
+    ],
+    "marginPct": {
+      "left": 9.2,
+      "right": 9.8,
+      "top": 1,
+      "bottom": 1.1
+    }
+  },
+  {
+    "pose": "ember-release",
+    "source": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-37e1ffc9-84da-48e8-9230-c1e52befdf56.png",
+    "sha256": "7d59a5b2053f01bd261ad9378f8c798198ea843c0ed92aa30bd9b2b428a51570",
+    "bytes": 2595366,
+    "width": 1024,
+    "height": 1536,
+    "colourType": "RGBA",
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "transparentPct": 45.08,
+    "opaque255Pct": 0,
+    "solid224Pct": 49.28,
+    "hazeAlpha1to32Pct": 4.27,
+    "borderOver128Pct": 0,
+    "borderMaxAlpha": 1,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bboxAlphaOver32": [
+      23,
+      102,
+      998,
+      1509
+    ],
+    "marginPct": {
+      "left": 2.2,
+      "right": 2.4,
+      "top": 6.6,
+      "bottom": 1.7
+    }
+  },
+  {
+    "pose": "rowan-prepare",
+    "source": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-635e3ff4-1746-40d9-b359-239fb5c6edbf.png",
+    "sha256": "7796b3868810ab50110a7f56eea94ca591fb888c004dd381a683e99cfb949386",
+    "bytes": 2484903,
+    "width": 1024,
+    "height": 1536,
+    "colourType": "RGBA",
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "transparentPct": 46.21,
+    "opaque255Pct": 0,
+    "solid224Pct": 50.91,
+    "hazeAlpha1to32Pct": 2.01,
+    "borderOver128Pct": 0,
+    "borderMaxAlpha": 1,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bboxAlphaOver32": [
+      88,
+      13,
+      930,
+      1521
+    ],
+    "marginPct": {
+      "left": 8.6,
+      "right": 9.1,
+      "top": 0.8,
+      "bottom": 0.9
+    }
+  },
+  {
+    "pose": "rowan-release",
+    "source": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-4f8ccb9d-2d2f-460b-9b52-23d9072a2e3f.png",
+    "sha256": "49f669c584587e4b1e3850b1ad41e5366e8102c368457bea1aca376a170a8bcb",
+    "bytes": 2455729,
+    "width": 1024,
+    "height": 1536,
+    "colourType": "RGBA",
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "transparentPct": 46.7,
+    "opaque255Pct": 0,
+    "solid224Pct": 48.11,
+    "hazeAlpha1to32Pct": 3.92,
+    "borderOver128Pct": 0,
+    "borderMaxAlpha": 17,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bboxAlphaOver32": [
+      2,
+      140,
+      1019,
+      1496
+    ],
+    "marginPct": {
+      "left": 0.2,
+      "right": 0.4,
+      "top": 9.1,
+      "bottom": 2.5
+    }
+  },
+  {
+    "pose": "ash-prepare",
+    "source": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-377861fa-b0b8-4f8e-9de8-d0803f980c99.png",
+    "sha256": "267e5e36c50e0c9f0a332286ca55b754ca4e2672c885d6436832509ff39e7fa9",
+    "bytes": 2661864,
+    "width": 1024,
+    "height": 1536,
+    "colourType": "RGBA",
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "transparentPct": 40.41,
+    "opaque255Pct": 0,
+    "solid224Pct": 56,
+    "hazeAlpha1to32Pct": 2.51,
+    "borderOver128Pct": 0,
+    "borderMaxAlpha": 1,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bboxAlphaOver32": [
+      59,
+      9,
+      959,
+      1517
+    ],
+    "marginPct": {
+      "left": 5.8,
+      "right": 6.3,
+      "top": 0.6,
+      "bottom": 1.2
+    }
+  },
+  {
+    "pose": "ash-release",
+    "source": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-8fada72a-7dad-41f9-a04b-d48e0d347094.png",
+    "sha256": "4e4578d5df4488075765b91a9e1f6ce1d9aee2b6258c7a8d5aa103c11ee0e639",
+    "bytes": 1902541,
+    "width": 1108,
+    "height": 1419,
+    "colourType": "RGBA",
+    "minAlpha": 0,
+    "maxAlpha": 255,
+    "transparentPct": 50.46,
+    "opaque255Pct": 0.04,
+    "solid224Pct": 44.03,
+    "hazeAlpha1to32Pct": 4.02,
+    "borderOver128Pct": 0,
+    "borderMaxAlpha": 1,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bboxAlphaOver32": [
+      12,
+      60,
+      1087,
+      1378
+    ],
+    "marginPct": {
+      "left": 1.1,
+      "right": 1.8,
+      "top": 4.2,
+      "bottom": 2.8
+    }
+  },
+  {
+    "pose": "morrow-prepare",
+    "source": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-b4e02d20-ddc1-49b3-8d43-c377be5d41fa.png",
+    "sha256": "e140b5add0abaeaea79c588b3a329b7eb51314f8cdb4aa332871d1ef41536e96",
+    "bytes": 2721018,
+    "width": 1024,
+    "height": 1536,
+    "colourType": "RGBA",
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "transparentPct": 40.24,
+    "opaque255Pct": 0,
+    "solid224Pct": 55.77,
+    "hazeAlpha1to32Pct": 2.87,
+    "borderOver128Pct": 0,
+    "borderMaxAlpha": 1,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bboxAlphaOver32": [
+      66,
+      16,
+      954,
+      1519
+    ],
+    "marginPct": {
+      "left": 6.4,
+      "right": 6.7,
+      "top": 1,
+      "bottom": 1
+    }
+  },
+  {
+    "pose": "morrow-release",
+    "source": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-06644420-ec3e-46ff-818a-84aa400f94a6.png",
+    "sha256": "dde5a74e04ea6ef53e8c9a094ede84d51f67b8cb2652274e2c8f31aefeb9256f",
+    "bytes": 2399734,
+    "width": 1024,
+    "height": 1536,
+    "colourType": "RGBA",
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "transparentPct": 54.08,
+    "opaque255Pct": 0,
+    "solid224Pct": 41.25,
+    "hazeAlpha1to32Pct": 3.36,
+    "borderOver128Pct": 0,
+    "borderMaxAlpha": 3,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bboxAlphaOver32": [
+      17,
+      146,
+      1007,
+      1434
+    ],
+    "marginPct": {
+      "left": 1.7,
+      "right": 1.6,
+      "top": 9.5,
+      "bottom": 6.6
+    }
+  },
+  {
+    "pose": "clown-prepare",
+    "source": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-a6b27340-b41d-4e44-b745-6c268913b85f.png",
+    "sha256": "9e769a074b6cf503767334e1ffa43e3c25e099262dcb3e9fe0d9509edae1c1b3",
+    "bytes": 2147912,
+    "width": 1024,
+    "height": 1535,
+    "colourType": "RGBA",
+    "minAlpha": 0,
+    "maxAlpha": 255,
+    "transparentPct": 48.43,
+    "opaque255Pct": 0.01,
+    "solid224Pct": 46.21,
+    "hazeAlpha1to32Pct": 4.11,
+    "borderOver128Pct": 0,
+    "borderMaxAlpha": 1,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bboxAlphaOver32": [
+      70,
+      40,
+      956,
+      1505
+    ],
+    "marginPct": {
+      "left": 6.8,
+      "right": 6.5,
+      "top": 2.6,
+      "bottom": 1.9
+    }
+  },
+  {
+    "pose": "clown-release",
+    "source": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-5b68441a-0243-4260-8412-efee067d0239.png",
+    "sha256": "06a1d8045381f4bb662f186294815eda086eef8176eb61e8dbfe476ddf8e6564",
+    "bytes": 1834024,
+    "width": 1024,
+    "height": 1535,
+    "colourType": "RGBA",
+    "minAlpha": 0,
+    "maxAlpha": 255,
+    "transparentPct": 56.79,
+    "opaque255Pct": 0.01,
+    "solid224Pct": 34.4,
+    "hazeAlpha1to32Pct": 6.87,
+    "borderOver128Pct": 0,
+    "borderMaxAlpha": 7,
+    "cornerAlpha": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "bboxAlphaOver32": [
+      10,
+      152,
+      1000,
+      1419
+    ],
+    "marginPct": {
+      "left": 1,
+      "right": 2.2,
+      "top": 9.9,
+      "bottom": 7.5
+    }
+  },
+  {
+    "pose": "undertaker-prepare",
+    "source": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-1493020d-2e0e-410c-906e-a676dedb18ab.png",
+    "sha256": "e4856075d1c7bd4e685b77f5a09c86e2199c9c6980aa8265c66053460e5957ba",
+    "bytes": 1696981,
+    "width": 1024,
+    "height": 1535,
+    "colourType": "RGBA",
+    "minAlpha": 0,
+    "maxAlpha": 255,
+    "transparentPct": 50.64,
+    "opaque255Pct": 0,
+    "solid224Pct": 46.61,
+    "hazeAlpha1to32Pct": 2.11,
+    "borderOver128Pct": 0,
+    "borderMaxAlpha": 1,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bboxAlphaOver32": [
+      57,
+      46,
+      967,
+      1491
+    ],
+    "marginPct": {
+      "left": 5.6,
+      "right": 5.5,
+      "top": 3,
+      "bottom": 2.8
+    }
+  },
+  {
+    "pose": "undertaker-release",
+    "source": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-34adadcb-6e32-46db-8131-828e2007e037.png",
+    "sha256": "0f25d042d8dbee271602606d2378a685ce3f6db3a9fefabef62ab2745c2a7cda",
+    "bytes": 2210278,
+    "width": 1024,
+    "height": 1536,
+    "colourType": "RGBA",
+    "minAlpha": 0,
+    "maxAlpha": 254,
+    "transparentPct": 52.24,
+    "opaque255Pct": 0,
+    "solid224Pct": 43.64,
+    "hazeAlpha1to32Pct": 2.81,
+    "borderOver128Pct": 0,
+    "borderMaxAlpha": 1,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bboxAlphaOver32": [
+      18,
+      162,
+      996,
+      1428
+    ],
+    "marginPct": {
+      "left": 1.8,
+      "right": 2.6,
+      "top": 10.5,
+      "bottom": 7
+    }
+  },
+  {
+    "pose": "revenant-prepare",
+    "source": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-13b9858a-68f7-4408-85f6-a62500844da9.png",
+    "sha256": "cd6efffa6b953a53712b73268ed2ff2c4038d9855e204df3bdb89d5c74a87c6c",
+    "bytes": 1969229,
+    "width": 1025,
+    "height": 1535,
+    "colourType": "RGBA",
+    "minAlpha": 0,
+    "maxAlpha": 255,
+    "transparentPct": 47.16,
+    "opaque255Pct": 0.02,
+    "solid224Pct": 47.47,
+    "hazeAlpha1to32Pct": 3.73,
+    "borderOver128Pct": 0,
+    "borderMaxAlpha": 1,
+    "cornerAlpha": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "bboxAlphaOver32": [
+      68,
+      30,
+      953,
+      1502
+    ],
+    "marginPct": {
+      "left": 6.6,
+      "right": 6.9,
+      "top": 2,
+      "bottom": 2.1
+    }
+  },
+  {
+    "pose": "revenant-release",
+    "source": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-8060cbcf-2a20-4597-94d6-5750aeb1386f.png",
+    "sha256": "e7221f74348f5839d56c49b9a01532e588c21b1be8ef219224745192e6755da8",
+    "bytes": 2046480,
+    "width": 1024,
+    "height": 1535,
+    "colourType": "RGBA",
+    "minAlpha": 0,
+    "maxAlpha": 255,
+    "transparentPct": 48.01,
+    "opaque255Pct": 0.01,
+    "solid224Pct": 41.7,
+    "hazeAlpha1to32Pct": 7.71,
+    "borderOver128Pct": 0,
+    "borderMaxAlpha": 2,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "bboxAlphaOver32": [
+      13,
+      208,
+      1002,
+      1435
+    ],
+    "marginPct": {
+      "left": 1.3,
+      "right": 2.1,
+      "top": 13.6,
+      "bottom": 6.4
+    }
+  },
+  {
+    "pose": "devil-prepare",
+    "source": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-b8bb6ceb-8dd6-45b7-a60d-7eb7b30383f8.png",
+    "sha256": "c983d87a569070ac5f1dfb9ea34902f751a43749c4a03d8dd9c08d9e2807aebe",
+    "bytes": 2365185,
+    "width": 1024,
+    "height": 1535,
+    "colourType": "RGBA",
+    "minAlpha": 0,
+    "maxAlpha": 255,
+    "transparentPct": 43.08,
+    "opaque255Pct": 0,
+    "solid224Pct": 50.88,
+    "hazeAlpha1to32Pct": 4.45,
+    "borderOver128Pct": 0,
+    "borderMaxAlpha": 1,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bboxAlphaOver32": [
+      33,
+      41,
+      1000,
+      1509
+    ],
+    "marginPct": {
+      "left": 3.2,
+      "right": 2.2,
+      "top": 2.7,
+      "bottom": 1.6
+    }
+  },
+  {
+    "pose": "devil-release",
+    "source": "/Users/wellesley/.codex/generated_images/01a23691-f961-7e82-aacb-3ce12345ef62/exec-f1b69f2e-52a1-40b9-8e3b-f33637bcc9fb.png",
+    "sha256": "e32aa0dec3014638493cfb40348e0f0868c2ed6f80177ef71b2e934e75482df2",
+    "bytes": 2005944,
+    "width": 1024,
+    "height": 1535,
+    "colourType": "RGBA",
+    "minAlpha": 0,
+    "maxAlpha": 255,
+    "transparentPct": 53.4,
+    "opaque255Pct": 0.02,
+    "solid224Pct": 38.2,
+    "hazeAlpha1to32Pct": 6.39,
+    "borderOver128Pct": 0,
+    "borderMaxAlpha": 1,
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bboxAlphaOver32": [
+      22,
+      164,
+      988,
+      1401
+    ],
+    "marginPct": {
+      "left": 2.1,
+      "right": 3.4,
+      "top": 10.7,
+      "bottom": 8.7
+    }
+  }
+]

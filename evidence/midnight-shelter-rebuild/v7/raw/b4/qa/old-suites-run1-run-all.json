@@ -1,0 +1,110 @@
+{
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T21:12:05.285Z",
+  "scripts": 7,
+  "passed": 3,
+  "notPassed": 4,
+  "rows": [
+    {
+      "name": "media",
+      "file": "qa/media.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 8,
+      "passed": 20,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "cinematic",
+      "file": "qa/cinematic.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 38.4,
+      "passed": 74,
+      "failed": 1,
+      "failedChecks": [
+        "a video that fails to load falls back to the poster with the subtitle intact"
+      ],
+      "skipped": []
+    },
+    {
+      "name": "battle-cards",
+      "file": "qa/battle-cards.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 8.5,
+      "passed": 16,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "feedback",
+      "file": "qa/feedback.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 9.5,
+      "passed": 139,
+      "failed": 1,
+      "failedChecks": [
+        "C: sweep: no visible text in the battle below 14 px"
+      ],
+      "skipped": []
+    },
+    {
+      "name": "memory-curses",
+      "file": "qa/memory-curses.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 56.9,
+      "passed": 55,
+      "failed": 1,
+      "failedChecks": [
+        "A: the event strip names the hint in words, not an internal id"
+      ],
+      "skipped": []
+    },
+    {
+      "name": "counters",
+      "file": "qa/counters.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 6.9,
+      "passed": 20,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": [
+        "Final seal countered then recast: not reachable by real input in Story/Practice (see header). Covered only by tests/engine-final.test.ts and, for real play, by a duel."
+      ]
+    },
+    {
+      "name": "practice",
+      "file": "qa/practice.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 16.7,
+      "passed": 18,
+      "failed": 1,
+      "failedChecks": [
+        "Peek (Enter) re-shows the word and costs no Spirit in practice"
+      ],
+      "skipped": []
+    }
+  ]
+}

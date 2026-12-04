@@ -1,0 +1,112 @@
+/* Journey map. Laptop budget at 1280x720 (App row 672 px): padding 24 + head 48 + body 532 + foot 48 + gaps 20 = 672.
+   Body = board (1280 - 48 - 16 - 340 = 876 px wide) + 340 px panel. The board keeps the 1000:600 viewBox ratio, so the
+   stage is 876 x 526 px (1366x768: 962 x 577). Node cards are 232 x 128 px; positions are in map/journey.ts. */
+.map { height: 100%; min-height: 0; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: 10px; padding: 12px 24px;
+  background: linear-gradient(rgb(10 7 9 / 0.88), rgb(10 7 9 / 0.94)), url('/video/town-night.webp') center / cover; }
+.head { display: flex; align-items: baseline; gap: 16px; min-width: 0; }
+.h1 { font-size: 40px; line-height: 44px; font-weight: 400; color: var(--gold); flex: none; }
+.sub { font-size: 18px; line-height: 24px; color: var(--muted); min-width: 0; }
+.body { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 16px; min-height: 0; }
+
+/* ---- board ---- */
+.board { container-type: size; min-width: 0; min-height: 0; display: grid; place-items: center; }
+.stage { position: relative; width: min(100cqw, calc(100cqh * 1000 / 600)); aspect-ratio: 1000 / 600; border-radius: 10px; background: var(--bg-2); }
+/* painted map (1600 x 960, same 5:3 ratio as the board, so it is not cropped or stretched) */
+.art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 10px; }
+/* fallback landscape (only when the image fails) and the always-on route layer */
+.terrain, .route { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.nodes { position: absolute; inset: 0; margin: 0; padding: 0; list-style: none; pointer-events: none; }
+.node { position: absolute; z-index: 2; translate: -50% -50%; width: 232px; display: flex; flex-direction: column; gap: 6px;
+  padding: 6px 8px; border: 2px solid var(--line); border-radius: 8px; background: var(--panel); pointer-events: auto; }
+.node[data-selected='true']::before { content: ''; position: absolute; left: -2px; top: 12px; bottom: 12px; width: 5px; border-radius: 3px; background: var(--candle); }
+.nodeRow { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 8px; align-items: center; }
+.medal { position: relative; width: 44px; height: 44px; }
+.nodeFace { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--line); }
+.badge { position: absolute; right: -6px; bottom: -6px; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%;
+  background: var(--bg); border: 1px solid var(--line); color: var(--muted); }
+.nodeText { display: flex; flex-direction: column; min-width: 0; }
+.who { line-height: 18px; white-space: nowrap; }
+.nodeName { font-size: 18px; line-height: 22px; color: var(--ink); white-space: nowrap; }
+.nodeStatus { font-size: 18px; line-height: 22px; color: var(--muted); white-space: nowrap; }
+.go { width: 100%; padding: 8px 10px; }
+
+/* states: border style + glyph + words, never colour alone */
+.completed { border-color: var(--gold); }
+.completed .badge, .completed .nodeStatus { color: var(--gold); }
+.completed .nodeFace { border-color: var(--gold); }
+.next { border-color: var(--gold); box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--gold), 0 0 22px rgb(232 165 75 / 0.35); }
+.next .badge { color: var(--candle); border-color: var(--gold); }
+.next .nodeStatus { color: var(--gold); }
+.open { border-color: var(--line); }
+.locked { border-style: dashed; background: var(--bg-2); }
+
+.town { position: absolute; z-index: 2; translate: -50% -50%; width: 140px; height: 58px; display: flex; align-items: center; gap: 8px;
+  padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
+.town > span > span { display: block; }
+.townName { font-size: 18px; line-height: 22px; color: var(--ink); white-space: nowrap; }
+.townIcon { width: 40px; height: 32px; flex: none; }
+
+/* the player's wizard on the road: under the cards (z 1) so a walk never covers a label or button */
+.token { position: absolute; z-index: 1; translate: -50% -50%; width: 56px; height: 56px; border-radius: 50%; overflow: hidden;
+  border: 3px solid var(--gold); background: var(--bg-2); box-shadow: 0 0 0 2px var(--bg), 0 4px 10px rgb(0 0 0 / 0.7); pointer-events: none; }
+.tokenFace { display: block; width: 100%; height: 100%; }
+
+/* road states (pathLength = 1) */
+.road_done { stroke: var(--gold); stroke-width: 5; }
+.road_next { stroke: var(--gold); stroke-width: 4; stroke-dasharray: 0.018 0.022; animation: drift 8s linear infinite; }
+.road_locked { stroke: var(--muted); stroke-width: 3; stroke-dasharray: 0.006 0.02; }
+.road_walking { stroke: var(--gold); stroke-width: 5; stroke-dasharray: 1 1; stroke-dashoffset: 1; animation: walk 1s ease-in-out forwards; }
+@keyframes drift { to { stroke-dashoffset: -0.2; } }
+@keyframes walk { to { stroke-dashoffset: 0; } }
+.map[data-reduced='true'] .road_next, .map[data-reduced='true'] .road_walking { animation: none; stroke-dashoffset: 0; }
+@media (prefers-reduced-motion: reduce) { .road_next, .road_walking { animation: none; stroke-dashoffset: 0; } }
+
+/* ---- destination panel ---- */
+.panel { min-height: 0; display: flex; flex-direction: column; gap: 10px; padding: 12px 14px; border: 2px solid var(--line); border-radius: 10px; background: var(--panel); }
+.here { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 10px; align-items: center; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.here > span > span { display: block; }
+.hereFace { display: block; width: 56px; height: 56px; border-radius: 50%; overflow: hidden; border: 3px solid var(--gold); background: var(--bg-2); }
+.wizName { font-size: 18px; line-height: 22px; color: var(--ink); overflow-wrap: anywhere; }
+.place { font-size: 18px; line-height: 22px; color: var(--muted); }
+.dest { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.destHead { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 10px; align-items: center; }
+.destFace { width: 64px; height: 64px; border-radius: 50%; border: 2px solid var(--line); }
+.dest[data-map-dest-role='completed'] .destFace, .dest[data-map-dest-role='next'] .destFace { border-color: var(--gold); }
+.destTitle { font-size: 22px; line-height: 26px; font-weight: 400; color: var(--gold); }
+.subtitle { font-size: 18px; line-height: 22px; color: var(--ink); font-style: italic; }
+.objective { font-size: 18px; line-height: 22px; color: var(--muted); }
+.state { font-size: 18px; line-height: 22px; color: var(--ink); }
+.freed { margin-top: auto; padding-top: 8px; border-top: 1px solid var(--line); font-size: 18px; line-height: 22px; color: var(--muted); }
+
+.foot { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.status { flex: 1; min-width: 0; font-size: 18px; line-height: 22px; color: var(--muted); text-align: right; }
+
+/* ---- compact (below 1280 px): a vertical route. The board needs 1280 px; narrower desktop windows would overlap
+   the fixed-size cards. Nothing is wider than the screen; the painted map becomes a short banner. ---- */
+@media (max-width: 1279px) {
+  .map { display: flex; flex-direction: column; gap: 12px; padding: 14px 16px; }
+  .body { display: flex; flex-direction: column; gap: 12px; }
+  .panel { order: -1; }
+  .board { container-type: normal; display: block; }
+  .stage { width: auto; aspect-ratio: auto; display: flex; flex-direction: column; gap: 12px; background: none; }
+  .terrain, .route, .token { display: none; }
+  .art { position: static; height: auto; aspect-ratio: 5 / 3; max-height: 260px; }
+  .nodes { max-width: 760px; }
+  .town { position: static; translate: none; width: auto; height: auto; }
+  .nodes { position: static; display: flex; flex-direction: column; gap: 12px; margin: 0 0 0 8px; padding: 0 0 0 14px; border-left: 4px solid var(--line); pointer-events: auto; }
+  .node { position: static; translate: none; width: auto; }
+  .nodeName, .nodeStatus, .who, .townName { white-space: normal; overflow-wrap: anywhere; }
+  .foot { flex-wrap: wrap; }
+  .status { flex-basis: 100%; text-align: left; }
+}
+/* 761-1279 px: the App keeps a fixed-height, overflow-hidden frame there, so the compact map scrolls itself
+   (vertical only) instead of being clipped. At 1280 px and up this rule does not apply: no scroll. */
+@media (min-width: 761px) and (max-width: 1279px) {
+  .map { height: 100%; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; }
+}
+/* phone: the App lets the document grow, so the page scrolls vertically. */
+@media (max-width: 760px) {
+  .map { height: auto; padding: 14px 12px; }
+  .head { flex-direction: column; gap: 4px; }
+  .h1 { font-size: 34px; line-height: 40px; }
+}

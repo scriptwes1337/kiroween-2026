@@ -1,0 +1,1127 @@
+{
+ "version": 1,
+ "author": "Kiro CLI",
+ "date": "2026-12-03",
+ "status": "PLAN ONLY. No generation was run. Root approves the plan and the gaps, then runs the 40 MiniMax jobs.",
+ "model": "MiniMax H3, reference-guided (mode reference), 16:9, audio false, 768p",
+ "audio": "No new spoken text, music or audio. The existing 25 v4 story voices are reused unchanged; the films are silent.",
+ "processing": {
+  "output": "public/v6/story/{preset}-{scene}.mp4 + .webp (additive, new paths)",
+  "video": "H.264 yuv420p, 24 fps, 1280x720 by centre crop of the 1344x768 source to 1344x756 then scale; faststart; no audio; keep the actual source duration (no retime unless root instructs)",
+  "poster": "one representative output frame, cwebp -q 90 -m 6, 1280x720"
+ },
+ "presets": {
+  "ember": {
+   "ref": "wizard-ember",
+   "visualPresentation": "androgynous: short dark coily hair with small clips, strong jaw, small earrings, deep brown skin; not clearly masculine or feminine",
+   "costume": "oxblood layered robe with gold sun/moon embroidery, star pendant, twisted iron staff with an amber crown"
+  },
+  "rowan": {
+   "ref": "wizard-rowan",
+   "visualPresentation": "feminine-presenting adult: dark hair in a low bun with loose strands",
+   "costume": "charcoal hooded layered robe, blue under-layer, leather satchel, twisted wood staff with a clear crystal",
+   "note": "Shares the name Rowan with the elderly male Warden Rowan (npc-warden-rowan). Prompts must name them as two different people."
+  },
+  "ash": {
+   "ref": "wizard-ash",
+   "visualPresentation": "masculine-presenting older adult: grey hair in a ponytail, short grey beard",
+   "costume": "black hooded robe with gold embroidery, book at the hip, crook staff with a hanging lantern"
+  },
+  "morrow": {
+   "ref": "wizard-morrow",
+   "visualPresentation": "feminine-presenting older adult: dark wavy shoulder-length hair with a grey streak",
+   "costume": "purple layered robe with gold trim, chains with a star medallion, cloth-wrapped staff with an amethyst",
+   "note": "In the v5 morrow-seal clip H3 drifted the face toward a younger, more angular look. Review face resemblance closely."
+  }
+ },
+ "references": {
+  "wizard-ember": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-wizard-ember.webp",
+   "source": "midnight-shelter-kiro/public/assets/wizard/ember.webp",
+   "sha256": "5f8a796c062faaaceb328bc6b4ce9df6367f852f61c2528920c7bfe94d88e2d4",
+   "bytes": 196236,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "682x1024",
+   "role": "player identity (@图片1 in every job)"
+  },
+  "wizard-rowan": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-wizard-rowan.webp",
+   "source": "midnight-shelter-kiro/public/assets/wizard/rowan.webp",
+   "sha256": "10e41ec268f926181f832ed24db252517930f75e734277b6a53066aa8a7ebb00",
+   "bytes": 183940,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "682x1024",
+   "role": "player identity (@图片1 in every job)"
+  },
+  "wizard-ash": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-wizard-ash.webp",
+   "source": "midnight-shelter-kiro/public/assets/wizard/ash.webp",
+   "sha256": "32c1c1c00b14897cdcadd5d57c3970c82846ab8c7f0659ff84c32796a5ec3616",
+   "bytes": 241616,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "800x1024",
+   "role": "player identity (@图片1 in every job)"
+  },
+  "wizard-morrow": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-wizard-morrow.webp",
+   "source": "midnight-shelter-kiro/public/assets/wizard/morrow.webp",
+   "sha256": "d407189e0bb8745c77d1b085cf9ff3ba0470e93dc4b6b1759c99804cecc55e2b",
+   "bytes": 219570,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "682x1024",
+   "role": "player identity (@图片1 in every job)"
+  },
+  "npc-warden-rowan": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-npc-warden-rowan.webp",
+   "source": "midnight-shelter-kiro/public/v5/npc/warden-rowan.webp",
+   "sha256": "87f2887d037f4f4159cfdf5d2ff1f7e1317e58bf65e2ac50186a15535bf75ac0",
+   "bytes": 127724,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "684x1024",
+   "role": "living freed/ally human identity"
+  },
+  "npc-elias-freed": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-npc-elias-freed.webp",
+   "source": "midnight-shelter-kiro/public/v5/npc/elias.webp",
+   "sha256": "ccb6c32ddd4928aae02faeab10b5270441d94495df95ec440517e3ae84b38dbf",
+   "bytes": 158166,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "684x1024",
+   "role": "living freed/ally human identity"
+  },
+  "npc-tomas-freed": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-npc-tomas-freed.webp",
+   "source": "midnight-shelter-kiro/public/v5/npc/tomas.webp",
+   "sha256": "bbe8b959c6c057696cf50cc66a5a378754822d2ae2ca4f779693a2964eb97fe2",
+   "bytes": 115456,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "683x1024",
+   "role": "living freed/ally human identity"
+  },
+  "npc-mara-freed": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-npc-mara-freed.webp",
+   "source": "midnight-shelter-kiro/public/v5/npc/mara.webp",
+   "sha256": "cf2caedd8928ae202a077e410bc43b34152d0989db27c681ae639ce8936058c5",
+   "bytes": 141724,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "683x1024",
+   "role": "living freed/ally human identity"
+  },
+  "boss-clown-grinwick": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-boss-clown-grinwick.webp",
+   "source": "midnight-shelter-kiro/public/assets/clown.webp",
+   "sha256": "9c683225a51ec548ed072b7678e5f68e49a0a46779e9415629a5124121039dbc",
+   "bytes": 216970,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "683x1024",
+   "role": "cursed or Devil identity"
+  },
+  "boss-undertaker-pallbearer": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-boss-undertaker-pallbearer.webp",
+   "source": "midnight-shelter-kiro/public/assets/undertaker.webp",
+   "sha256": "2079767bc4dbf2384badc060d4c2145a3809e6c4e6dd81301103f967d6081642",
+   "bytes": 105458,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "683x1024",
+   "role": "cursed or Devil identity"
+  },
+  "boss-revenant-black-veil": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-boss-revenant-black-veil.webp",
+   "source": "midnight-shelter-kiro/public/assets/revenant.webp",
+   "sha256": "e95d2bea027dc66161ed8038deed745b97893d0fec932e9a8619f702b8cb6bf8",
+   "bytes": 173536,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "683x1024",
+   "role": "cursed or Devil identity"
+  },
+  "boss-devil": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-boss-devil.webp",
+   "source": "midnight-shelter-kiro/public/assets/devil.webp",
+   "sha256": "a862865bf968697d5e327d0122253bafd4f370bb92cb24b13ca69ffb6db47f75",
+   "bytes": 251188,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "683x1024",
+   "role": "cursed or Devil identity"
+  },
+  "scene-dawn-reunion-group-nell": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-scene-dawn-reunion-group-nell.webp",
+   "source": "midnight-shelter-kiro/public/v5/scenes/dawn-reunion.webp",
+   "sha256": "19c16022d8f3430b5ed850f8f8b2f63c11b61684f34b28ad8c85acde6bb91c82",
+   "bytes": 389332,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "1600x901",
+   "role": "group composition + only existing depiction of Nell"
+  },
+  "backdrop-story-intro-town-night": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-backdrop-story-intro-town-night.webp",
+   "source": "midnight-shelter-kiro/public/video/town-night.webp",
+   "sha256": "0f75fcbbae77fd77305dd00ee0b84ab667ad99b8a68cb789754d44ae651ff9c1",
+   "bytes": 59190,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "1280x732",
+   "role": "environment/style continuity only (poster frame of the existing v1 story film); not an identity reference"
+  },
+  "backdrop-miso-intro-clown-intro": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-backdrop-miso-intro-clown-intro.webp",
+   "source": "midnight-shelter-kiro/public/video/clown-intro.webp",
+   "sha256": "90e522addee88d926b67c93f430948128b33f8b7c775b65a79759ca08577cef0",
+   "bytes": 92940,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "1280x732",
+   "role": "environment/style continuity only (poster frame of the existing v1 story film); not an identity reference"
+  },
+  "backdrop-miso-release-clown-release": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-backdrop-miso-release-clown-release.webp",
+   "source": "midnight-shelter-kiro/public/video/clown-release.webp",
+   "sha256": "ce61d899853d00a6759cc15f12e4b728b3697ddae469d9bbc238e5878c790760",
+   "bytes": 49460,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "1280x732",
+   "role": "environment/style continuity only (poster frame of the existing v1 story film); not an identity reference"
+  },
+  "backdrop-rattle-intro-undertaker-intro": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-backdrop-rattle-intro-undertaker-intro.webp",
+   "source": "midnight-shelter-kiro/public/video/undertaker-intro.webp",
+   "sha256": "902ef6badb32fffa3fbe92e8a7f1df91d839d00b8d9b77f4c8c59d353bc332ed",
+   "bytes": 91734,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "1280x732",
+   "role": "environment/style continuity only (poster frame of the existing v1 story film); not an identity reference"
+  },
+  "backdrop-rattle-release-undertaker-release": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-backdrop-rattle-release-undertaker-release.webp",
+   "source": "midnight-shelter-kiro/public/video/undertaker-release.webp",
+   "sha256": "c19f0f9aec219e4d78660546639c3dfd2d9a0e3979d3e8107cdf2329253a6a7a",
+   "bytes": 46676,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "1280x732",
+   "role": "environment/style continuity only (poster frame of the existing v1 story film); not an identity reference"
+  },
+  "backdrop-moth-intro-revenant-intro": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-backdrop-moth-intro-revenant-intro.webp",
+   "source": "midnight-shelter-kiro/public/video/revenant-intro.webp",
+   "sha256": "bdfc9978a02a8bc858ef5fde2d299e4f9fef46846b925921edb3639ad4411c0b",
+   "bytes": 75644,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "1280x732",
+   "role": "environment/style continuity only (poster frame of the existing v1 story film); not an identity reference"
+  },
+  "backdrop-moth-release-revenant-release": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-backdrop-moth-release-revenant-release.webp",
+   "source": "midnight-shelter-kiro/public/video/revenant-release.webp",
+   "sha256": "8b81013a0d0e3e0351485ac2de92c86541de4ec2c20fefab1db99d552901968d",
+   "bytes": 50884,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "1280x732",
+   "role": "environment/style continuity only (poster frame of the existing v1 story film); not an identity reference"
+  },
+  "backdrop-devil-intro-devil-intro": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-backdrop-devil-intro-devil-intro.webp",
+   "source": "midnight-shelter-kiro/public/video/devil-intro.webp",
+   "sha256": "376f34b063b540d345f7b789d7978a9d61711fa16e373fa1e0b3527d1ed8eaf4",
+   "bytes": 72686,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "1280x732",
+   "role": "environment/style continuity only (poster frame of the existing v1 story film); not an identity reference"
+  },
+  "backdrop-victory-town-dawn": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-backdrop-victory-town-dawn.webp",
+   "source": "midnight-shelter-kiro/public/video/town-dawn.webp",
+   "sha256": "8b87019622370d85f0b22550318b58ffd171cba15251c73a031ad73959bcfebf",
+   "bytes": 88666,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "1280x732",
+   "role": "environment/style continuity only (poster frame of the existing v1 story film); not an identity reference"
+  },
+  "backdrop-defeat-soul-taken": {
+   "externalPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/input/midnight-v6-backdrop-defeat-soul-taken.webp",
+   "source": "midnight-shelter-kiro/public/video/soul-taken.webp",
+   "sha256": "64f28744e4f2c9aeda9e76913a659b173ff354ca7dfb842d6757a160657b8c11",
+   "bytes": 64874,
+   "sourceBefore": "unchanged",
+   "destinationMatches": true,
+   "status": "copied",
+   "pixels": "1280x732",
+   "role": "environment/style continuity only (poster frame of the existing v1 story film); not an identity reference"
+  }
+ },
+ "scenes": [
+  {
+   "sceneId": "story-intro",
+   "title": "The town that forgot dawn",
+   "v1Video": "town-night",
+   "v1DurationS": 8.0,
+   "voices": [
+    "warden-warning",
+    "warden-curse",
+    "player-{voice}-promise"
+   ],
+   "speakers": [
+    "warden",
+    "narrator",
+    "player"
+   ],
+   "request": 6,
+   "beat": "Night street outside the Shelter. Warden Rowan (elderly, silver beard, lantern) greets the arriving player wizard and holds up the copied First Contract notice; the clock tower looms behind. The player studies it and grips the staff in resolve (the promise line).",
+   "referenceSet": {
+    "player": "wizard-{preset}",
+    "characters": [
+     "npc-warden-rowan"
+    ],
+    "optionalCharacters": [],
+    "environment": "backdrop-story-intro-town-night"
+   },
+   "referenceCount": 3,
+   "requestedDurationS": 6,
+   "durationRule": "Keep the actual source duration (H3 returned 4.458333 s for 4 s requests in v5). No retime unless root instructs. Finite film; the runtime owner holds the last frame."
+  },
+  {
+   "sceneId": "miso-intro",
+   "title": "The laughter that would not stop",
+   "v1Video": "clown-intro",
+   "v1DurationS": 6.583333,
+   "voices": [
+    "clown-taunt",
+    "clown-memory"
+   ],
+   "speakers": [
+    "clown",
+    "narrator"
+   ],
+   "request": 6,
+   "beat": "Cursed carnival. Grinwick looms and taunts the player; a flicker of paper flowers and children's memory crosses his face. The player stands their ground, staff raised. No fight yet.",
+   "referenceSet": {
+    "player": "wizard-{preset}",
+    "characters": [
+     "boss-clown-grinwick"
+    ],
+    "optionalCharacters": [],
+    "environment": "backdrop-miso-intro-clown-intro"
+   },
+   "referenceCount": 3,
+   "requestedDurationS": 6,
+   "durationRule": "Keep the actual source duration (H3 returned 4.458333 s for 4 s requests in v5). No retime unless root instructs. Finite film; the runtime owner holds the last frame."
+  },
+  {
+   "sceneId": "miso-release",
+   "title": "A name beneath the paint",
+   "v1Video": "clown-release",
+   "v1DurationS": 5.166667,
+   "voices": [
+    "clown-release",
+    "warden-clown"
+   ],
+   "speakers": [
+    "clown",
+    "narrator",
+    "warden"
+   ],
+   "request": 5,
+   "beat": "The paint and curse fall away; Elias, human again, kneels; the player lowers the staff and helps him up; a lamp relights. Warden is voice-only here (heard, not required on screen).",
+   "referenceSet": {
+    "player": "wizard-{preset}",
+    "characters": [
+     "npc-elias-freed"
+    ],
+    "optionalCharacters": [],
+    "environment": "backdrop-miso-release-clown-release"
+   },
+   "referenceCount": 3,
+   "requestedDurationS": 5,
+   "durationRule": "Keep the actual source duration (H3 returned 4.458333 s for 4 s requests in v5). No retime unless root instructs. Finite film; the runtime owner holds the last frame."
+  },
+  {
+   "sceneId": "rattle-intro",
+   "title": "A father at the last grave",
+   "v1Video": "undertaker-intro",
+   "v1DurationS": 6.583333,
+   "voices": [
+    "undertaker-taunt",
+    "undertaker-memory",
+    "player-{voice}-defy"
+   ],
+   "speakers": [
+    "undertaker",
+    "player"
+   ],
+   "request": 6,
+   "beat": "Graveyard under the funeral bell. The Pallbearer stands at an open grave; the player faces him and plants the staff in defiance.",
+   "referenceSet": {
+    "player": "wizard-{preset}",
+    "characters": [
+     "boss-undertaker-pallbearer"
+    ],
+    "optionalCharacters": [],
+    "environment": "backdrop-rattle-intro-undertaker-intro"
+   },
+   "referenceCount": 3,
+   "requestedDurationS": 6,
+   "durationRule": "Keep the actual source duration (H3 returned 4.458333 s for 4 s requests in v5). No retime unless root instructs. Finite film; the runtime owner holds the last frame."
+  },
+  {
+   "sceneId": "rattle-release",
+   "title": "The bell falls silent",
+   "v1Video": "undertaker-release",
+   "v1DurationS": 5.166667,
+   "voices": [
+    "undertaker-release",
+    "warden-undertaker"
+   ],
+   "speakers": [
+    "undertaker",
+    "narrator",
+    "warden"
+   ],
+   "request": 5,
+   "beat": "The bell stops. Tomas, human, sets down the shovel; the player rests a hand on his shoulder as he looks toward town for his daughter. Nell does not appear yet.",
+   "referenceSet": {
+    "player": "wizard-{preset}",
+    "characters": [
+     "npc-tomas-freed"
+    ],
+    "optionalCharacters": [],
+    "environment": "backdrop-rattle-release-undertaker-release"
+   },
+   "referenceCount": 3,
+   "requestedDurationS": 5,
+   "durationRule": "Keep the actual source duration (H3 returned 4.458333 s for 4 s requests in v5). No retime unless root instructs. Finite film; the runtime owner holds the last frame."
+  },
+  {
+   "sceneId": "moth-intro",
+   "title": "Every name was someone",
+   "v1Video": "revenant-intro",
+   "v1DurationS": 6.583333,
+   "voices": [
+    "revenant-taunt",
+    "revenant-memory"
+   ],
+   "speakers": [
+    "revenant",
+    "narrator"
+   ],
+   "request": 6,
+   "beat": "Forbidden library. The Black Veil opens her ledger toward the player; candles and shelves; the player steps forward with the staff alight.",
+   "referenceSet": {
+    "player": "wizard-{preset}",
+    "characters": [
+     "boss-revenant-black-veil"
+    ],
+    "optionalCharacters": [],
+    "environment": "backdrop-moth-intro-revenant-intro"
+   },
+   "referenceCount": 3,
+   "requestedDurationS": 6,
+   "durationRule": "Keep the actual source duration (H3 returned 4.458333 s for 4 s requests in v5). No retime unless root instructs. Finite film; the runtime owner holds the last frame."
+  },
+  {
+   "sceneId": "moth-release",
+   "title": "The promise and the person",
+   "v1Video": "revenant-release",
+   "v1DurationS": 5.166667,
+   "voices": [
+    "revenant-release",
+    "warden-revenant"
+   ],
+   "speakers": [
+    "revenant",
+    "narrator",
+    "warden"
+   ],
+   "request": 5,
+   "beat": "Mara, human, closes the ledger and points the player toward the clock tower; library doors unlock behind them.",
+   "referenceSet": {
+    "player": "wizard-{preset}",
+    "characters": [
+     "npc-mara-freed"
+    ],
+    "optionalCharacters": [],
+    "environment": "backdrop-moth-release-revenant-release"
+   },
+   "referenceCount": 3,
+   "requestedDurationS": 5,
+   "durationRule": "Keep the actual source duration (H3 returned 4.458333 s for 4 s requests in v5). No retime unless root instructs. Finite film; the runtime owner holds the last frame."
+  },
+  {
+   "sceneId": "devil-intro",
+   "title": "The first contract",
+   "v1Video": "devil-intro",
+   "v1DurationS": 6.583333,
+   "voices": [
+    "devil-taunt"
+   ],
+   "speakers": [
+    "devil",
+    "narrator"
+   ],
+   "request": 6,
+   "beat": "Clock tower throne room. Three promise lanterns burn above the throne; the Devil rises with the First Contract; the player enters and readies the staff.",
+   "referenceSet": {
+    "player": "wizard-{preset}",
+    "characters": [
+     "boss-devil"
+    ],
+    "optionalCharacters": [],
+    "environment": "backdrop-devil-intro-devil-intro"
+   },
+   "referenceCount": 3,
+   "requestedDurationS": 6,
+   "durationRule": "Keep the actual source duration (H3 returned 4.458333 s for 4 s requests in v5). No retime unless root instructs. Finite film; the runtime owner holds the last frame."
+  },
+  {
+   "sceneId": "victory",
+   "title": "No soul left behind",
+   "v1Video": "town-dawn",
+   "v1DurationS": 8.0,
+   "voices": [
+    "devil-break",
+    "warden-dawn"
+   ],
+   "speakers": [
+    "devil",
+    "narrator",
+    "warden"
+   ],
+   "request": 8,
+   "durationJustification": "Ending: three sequential beats in the narration (lanterns fly free; Tomas finds Nell; Elias flowers, Mara ledger) plus the Warden greeting the sun. The v1 film is 8 s.",
+   "beat": "Dawn in the town square. The player stands among the freed: Tomas embraces Nell, Elias gives paper flowers, Mara reads the ledger, Warden Rowan lifts his lantern to the sun. Living humans only, no Devil on screen (devil-break is voice-only).",
+   "referenceSet": {
+    "player": "wizard-{preset}",
+    "characters": [
+     "npc-warden-rowan",
+     "npc-elias-freed",
+     "npc-tomas-freed",
+     "npc-mara-freed",
+     "scene-dawn-reunion-group-nell"
+    ],
+    "optionalCharacters": [],
+    "environment": "backdrop-victory-town-dawn"
+   },
+   "referenceCount": 7,
+   "requestedDurationS": 8,
+   "durationRule": "Keep the actual source duration (H3 returned 4.458333 s for 4 s requests in v5). No retime unless root instructs. Finite film; the runtime owner holds the last frame."
+  },
+  {
+   "sceneId": "defeat",
+   "title": "Another soul in the collection",
+   "v1Video": "soul-taken",
+   "v1DurationS": 10.125,
+   "voices": [
+    "player-{voice}-death",
+    "devil-soul",
+    "devil-march"
+   ],
+   "speakers": [
+    "player",
+    "devil",
+    "narrator"
+   ],
+   "optionalOthers": [
+    "boss-clown-grinwick",
+    "boss-undertaker-pallbearer",
+    "boss-revenant-black-veil"
+   ],
+   "request": 8,
+   "durationJustification": "Ending with two beats: the soul claim, then the rebinding and march. The v1 film is 10.1 s.",
+   "beat": "The player collapses to their knees; a pale soul-light is drawn from the chest into the Devil's ledger (no blood, no wound, no gore); the three lanterns flare; the restored servants rise behind him. Tragic, not graphic. Tip: the player's body stays whole and is shown falling or slumped, never mutilated.",
+   "referenceSet": {
+    "player": "wizard-{preset}",
+    "characters": [
+     "boss-devil"
+    ],
+    "optionalCharacters": [
+     "boss-clown-grinwick",
+     "boss-undertaker-pallbearer",
+     "boss-revenant-black-veil"
+    ],
+    "environment": "backdrop-defeat-soul-taken"
+   },
+   "referenceCount": 3,
+   "requestedDurationS": 8,
+   "durationRule": "Keep the actual source duration (H3 returned 4.458333 s for 4 s requests in v5). No retime unless root instructs. Finite film; the runtime owner holds the last frame."
+  }
+ ],
+ "films": [
+  {
+   "id": "ember-story-intro",
+   "preset": "ember",
+   "sceneId": "story-intro",
+   "mp4": "public/v6/story/ember-story-intro.mp4",
+   "poster": "public/v6/story/ember-story-intro.webp",
+   "references": [
+    "wizard-ember",
+    "npc-warden-rowan",
+    "backdrop-story-intro-town-night"
+   ]
+  },
+  {
+   "id": "ember-miso-intro",
+   "preset": "ember",
+   "sceneId": "miso-intro",
+   "mp4": "public/v6/story/ember-miso-intro.mp4",
+   "poster": "public/v6/story/ember-miso-intro.webp",
+   "references": [
+    "wizard-ember",
+    "boss-clown-grinwick",
+    "backdrop-miso-intro-clown-intro"
+   ]
+  },
+  {
+   "id": "ember-miso-release",
+   "preset": "ember",
+   "sceneId": "miso-release",
+   "mp4": "public/v6/story/ember-miso-release.mp4",
+   "poster": "public/v6/story/ember-miso-release.webp",
+   "references": [
+    "wizard-ember",
+    "npc-elias-freed",
+    "backdrop-miso-release-clown-release"
+   ]
+  },
+  {
+   "id": "ember-rattle-intro",
+   "preset": "ember",
+   "sceneId": "rattle-intro",
+   "mp4": "public/v6/story/ember-rattle-intro.mp4",
+   "poster": "public/v6/story/ember-rattle-intro.webp",
+   "references": [
+    "wizard-ember",
+    "boss-undertaker-pallbearer",
+    "backdrop-rattle-intro-undertaker-intro"
+   ]
+  },
+  {
+   "id": "ember-rattle-release",
+   "preset": "ember",
+   "sceneId": "rattle-release",
+   "mp4": "public/v6/story/ember-rattle-release.mp4",
+   "poster": "public/v6/story/ember-rattle-release.webp",
+   "references": [
+    "wizard-ember",
+    "npc-tomas-freed",
+    "backdrop-rattle-release-undertaker-release"
+   ]
+  },
+  {
+   "id": "ember-moth-intro",
+   "preset": "ember",
+   "sceneId": "moth-intro",
+   "mp4": "public/v6/story/ember-moth-intro.mp4",
+   "poster": "public/v6/story/ember-moth-intro.webp",
+   "references": [
+    "wizard-ember",
+    "boss-revenant-black-veil",
+    "backdrop-moth-intro-revenant-intro"
+   ]
+  },
+  {
+   "id": "ember-moth-release",
+   "preset": "ember",
+   "sceneId": "moth-release",
+   "mp4": "public/v6/story/ember-moth-release.mp4",
+   "poster": "public/v6/story/ember-moth-release.webp",
+   "references": [
+    "wizard-ember",
+    "npc-mara-freed",
+    "backdrop-moth-release-revenant-release"
+   ]
+  },
+  {
+   "id": "ember-devil-intro",
+   "preset": "ember",
+   "sceneId": "devil-intro",
+   "mp4": "public/v6/story/ember-devil-intro.mp4",
+   "poster": "public/v6/story/ember-devil-intro.webp",
+   "references": [
+    "wizard-ember",
+    "boss-devil",
+    "backdrop-devil-intro-devil-intro"
+   ]
+  },
+  {
+   "id": "ember-victory",
+   "preset": "ember",
+   "sceneId": "victory",
+   "mp4": "public/v6/story/ember-victory.mp4",
+   "poster": "public/v6/story/ember-victory.webp",
+   "references": [
+    "wizard-ember",
+    "npc-warden-rowan",
+    "npc-elias-freed",
+    "npc-tomas-freed",
+    "npc-mara-freed",
+    "scene-dawn-reunion-group-nell",
+    "backdrop-victory-town-dawn"
+   ]
+  },
+  {
+   "id": "ember-defeat",
+   "preset": "ember",
+   "sceneId": "defeat",
+   "mp4": "public/v6/story/ember-defeat.mp4",
+   "poster": "public/v6/story/ember-defeat.webp",
+   "references": [
+    "wizard-ember",
+    "boss-devil",
+    "backdrop-defeat-soul-taken"
+   ]
+  },
+  {
+   "id": "rowan-story-intro",
+   "preset": "rowan",
+   "sceneId": "story-intro",
+   "mp4": "public/v6/story/rowan-story-intro.mp4",
+   "poster": "public/v6/story/rowan-story-intro.webp",
+   "references": [
+    "wizard-rowan",
+    "npc-warden-rowan",
+    "backdrop-story-intro-town-night"
+   ]
+  },
+  {
+   "id": "rowan-miso-intro",
+   "preset": "rowan",
+   "sceneId": "miso-intro",
+   "mp4": "public/v6/story/rowan-miso-intro.mp4",
+   "poster": "public/v6/story/rowan-miso-intro.webp",
+   "references": [
+    "wizard-rowan",
+    "boss-clown-grinwick",
+    "backdrop-miso-intro-clown-intro"
+   ]
+  },
+  {
+   "id": "rowan-miso-release",
+   "preset": "rowan",
+   "sceneId": "miso-release",
+   "mp4": "public/v6/story/rowan-miso-release.mp4",
+   "poster": "public/v6/story/rowan-miso-release.webp",
+   "references": [
+    "wizard-rowan",
+    "npc-elias-freed",
+    "backdrop-miso-release-clown-release"
+   ]
+  },
+  {
+   "id": "rowan-rattle-intro",
+   "preset": "rowan",
+   "sceneId": "rattle-intro",
+   "mp4": "public/v6/story/rowan-rattle-intro.mp4",
+   "poster": "public/v6/story/rowan-rattle-intro.webp",
+   "references": [
+    "wizard-rowan",
+    "boss-undertaker-pallbearer",
+    "backdrop-rattle-intro-undertaker-intro"
+   ]
+  },
+  {
+   "id": "rowan-rattle-release",
+   "preset": "rowan",
+   "sceneId": "rattle-release",
+   "mp4": "public/v6/story/rowan-rattle-release.mp4",
+   "poster": "public/v6/story/rowan-rattle-release.webp",
+   "references": [
+    "wizard-rowan",
+    "npc-tomas-freed",
+    "backdrop-rattle-release-undertaker-release"
+   ]
+  },
+  {
+   "id": "rowan-moth-intro",
+   "preset": "rowan",
+   "sceneId": "moth-intro",
+   "mp4": "public/v6/story/rowan-moth-intro.mp4",
+   "poster": "public/v6/story/rowan-moth-intro.webp",
+   "references": [
+    "wizard-rowan",
+    "boss-revenant-black-veil",
+    "backdrop-moth-intro-revenant-intro"
+   ]
+  },
+  {
+   "id": "rowan-moth-release",
+   "preset": "rowan",
+   "sceneId": "moth-release",
+   "mp4": "public/v6/story/rowan-moth-release.mp4",
+   "poster": "public/v6/story/rowan-moth-release.webp",
+   "references": [
+    "wizard-rowan",
+    "npc-mara-freed",
+    "backdrop-moth-release-revenant-release"
+   ]
+  },
+  {
+   "id": "rowan-devil-intro",
+   "preset": "rowan",
+   "sceneId": "devil-intro",
+   "mp4": "public/v6/story/rowan-devil-intro.mp4",
+   "poster": "public/v6/story/rowan-devil-intro.webp",
+   "references": [
+    "wizard-rowan",
+    "boss-devil",
+    "backdrop-devil-intro-devil-intro"
+   ]
+  },
+  {
+   "id": "rowan-victory",
+   "preset": "rowan",
+   "sceneId": "victory",
+   "mp4": "public/v6/story/rowan-victory.mp4",
+   "poster": "public/v6/story/rowan-victory.webp",
+   "references": [
+    "wizard-rowan",
+    "npc-warden-rowan",
+    "npc-elias-freed",
+    "npc-tomas-freed",
+    "npc-mara-freed",
+    "scene-dawn-reunion-group-nell",
+    "backdrop-victory-town-dawn"
+   ]
+  },
+  {
+   "id": "rowan-defeat",
+   "preset": "rowan",
+   "sceneId": "defeat",
+   "mp4": "public/v6/story/rowan-defeat.mp4",
+   "poster": "public/v6/story/rowan-defeat.webp",
+   "references": [
+    "wizard-rowan",
+    "boss-devil",
+    "backdrop-defeat-soul-taken"
+   ]
+  },
+  {
+   "id": "ash-story-intro",
+   "preset": "ash",
+   "sceneId": "story-intro",
+   "mp4": "public/v6/story/ash-story-intro.mp4",
+   "poster": "public/v6/story/ash-story-intro.webp",
+   "references": [
+    "wizard-ash",
+    "npc-warden-rowan",
+    "backdrop-story-intro-town-night"
+   ]
+  },
+  {
+   "id": "ash-miso-intro",
+   "preset": "ash",
+   "sceneId": "miso-intro",
+   "mp4": "public/v6/story/ash-miso-intro.mp4",
+   "poster": "public/v6/story/ash-miso-intro.webp",
+   "references": [
+    "wizard-ash",
+    "boss-clown-grinwick",
+    "backdrop-miso-intro-clown-intro"
+   ]
+  },
+  {
+   "id": "ash-miso-release",
+   "preset": "ash",
+   "sceneId": "miso-release",
+   "mp4": "public/v6/story/ash-miso-release.mp4",
+   "poster": "public/v6/story/ash-miso-release.webp",
+   "references": [
+    "wizard-ash",
+    "npc-elias-freed",
+    "backdrop-miso-release-clown-release"
+   ]
+  },
+  {
+   "id": "ash-rattle-intro",
+   "preset": "ash",
+   "sceneId": "rattle-intro",
+   "mp4": "public/v6/story/ash-rattle-intro.mp4",
+   "poster": "public/v6/story/ash-rattle-intro.webp",
+   "references": [
+    "wizard-ash",
+    "boss-undertaker-pallbearer",
+    "backdrop-rattle-intro-undertaker-intro"
+   ]
+  },
+  {
+   "id": "ash-rattle-release",
+   "preset": "ash",
+   "sceneId": "rattle-release",
+   "mp4": "public/v6/story/ash-rattle-release.mp4",
+   "poster": "public/v6/story/ash-rattle-release.webp",
+   "references": [
+    "wizard-ash",
+    "npc-tomas-freed",
+    "backdrop-rattle-release-undertaker-release"
+   ]
+  },
+  {
+   "id": "ash-moth-intro",
+   "preset": "ash",
+   "sceneId": "moth-intro",
+   "mp4": "public/v6/story/ash-moth-intro.mp4",
+   "poster": "public/v6/story/ash-moth-intro.webp",
+   "references": [
+    "wizard-ash",
+    "boss-revenant-black-veil",
+    "backdrop-moth-intro-revenant-intro"
+   ]
+  },
+  {
+   "id": "ash-moth-release",
+   "preset": "ash",
+   "sceneId": "moth-release",
+   "mp4": "public/v6/story/ash-moth-release.mp4",
+   "poster": "public/v6/story/ash-moth-release.webp",
+   "references": [
+    "wizard-ash",
+    "npc-mara-freed",
+    "backdrop-moth-release-revenant-release"
+   ]
+  },
+  {
+   "id": "ash-devil-intro",
+   "preset": "ash",
+   "sceneId": "devil-intro",
+   "mp4": "public/v6/story/ash-devil-intro.mp4",
+   "poster": "public/v6/story/ash-devil-intro.webp",
+   "references": [
+    "wizard-ash",
+    "boss-devil",
+    "backdrop-devil-intro-devil-intro"
+   ]
+  },
+  {
+   "id": "ash-victory",
+   "preset": "ash",
+   "sceneId": "victory",
+   "mp4": "public/v6/story/ash-victory.mp4",
+   "poster": "public/v6/story/ash-victory.webp",
+   "references": [
+    "wizard-ash",
+    "npc-warden-rowan",
+    "npc-elias-freed",
+    "npc-tomas-freed",
+    "npc-mara-freed",
+    "scene-dawn-reunion-group-nell",
+    "backdrop-victory-town-dawn"
+   ]
+  },
+  {
+   "id": "ash-defeat",
+   "preset": "ash",
+   "sceneId": "defeat",
+   "mp4": "public/v6/story/ash-defeat.mp4",
+   "poster": "public/v6/story/ash-defeat.webp",
+   "references": [
+    "wizard-ash",
+    "boss-devil",
+    "backdrop-defeat-soul-taken"
+   ]
+  },
+  {
+   "id": "morrow-story-intro",
+   "preset": "morrow",
+   "sceneId": "story-intro",
+   "mp4": "public/v6/story/morrow-story-intro.mp4",
+   "poster": "public/v6/story/morrow-story-intro.webp",
+   "references": [
+    "wizard-morrow",
+    "npc-warden-rowan",
+    "backdrop-story-intro-town-night"
+   ]
+  },
+  {
+   "id": "morrow-miso-intro",
+   "preset": "morrow",
+   "sceneId": "miso-intro",
+   "mp4": "public/v6/story/morrow-miso-intro.mp4",
+   "poster": "public/v6/story/morrow-miso-intro.webp",
+   "references": [
+    "wizard-morrow",
+    "boss-clown-grinwick",
+    "backdrop-miso-intro-clown-intro"
+   ]
+  },
+  {
+   "id": "morrow-miso-release",
+   "preset": "morrow",
+   "sceneId": "miso-release",
+   "mp4": "public/v6/story/morrow-miso-release.mp4",
+   "poster": "public/v6/story/morrow-miso-release.webp",
+   "references": [
+    "wizard-morrow",
+    "npc-elias-freed",
+    "backdrop-miso-release-clown-release"
+   ]
+  },
+  {
+   "id": "morrow-rattle-intro",
+   "preset": "morrow",
+   "sceneId": "rattle-intro",
+   "mp4": "public/v6/story/morrow-rattle-intro.mp4",
+   "poster": "public/v6/story/morrow-rattle-intro.webp",
+   "references": [
+    "wizard-morrow",
+    "boss-undertaker-pallbearer",
+    "backdrop-rattle-intro-undertaker-intro"
+   ]
+  },
+  {
+   "id": "morrow-rattle-release",
+   "preset": "morrow",
+   "sceneId": "rattle-release",
+   "mp4": "public/v6/story/morrow-rattle-release.mp4",
+   "poster": "public/v6/story/morrow-rattle-release.webp",
+   "references": [
+    "wizard-morrow",
+    "npc-tomas-freed",
+    "backdrop-rattle-release-undertaker-release"
+   ]
+  },
+  {
+   "id": "morrow-moth-intro",
+   "preset": "morrow",
+   "sceneId": "moth-intro",
+   "mp4": "public/v6/story/morrow-moth-intro.mp4",
+   "poster": "public/v6/story/morrow-moth-intro.webp",
+   "references": [
+    "wizard-morrow",
+    "boss-revenant-black-veil",
+    "backdrop-moth-intro-revenant-intro"
+   ]
+  },
+  {
+   "id": "morrow-moth-release",
+   "preset": "morrow",
+   "sceneId": "moth-release",
+   "mp4": "public/v6/story/morrow-moth-release.mp4",
+   "poster": "public/v6/story/morrow-moth-release.webp",
+   "references": [
+    "wizard-morrow",
+    "npc-mara-freed",
+    "backdrop-moth-release-revenant-release"
+   ]
+  },
+  {
+   "id": "morrow-devil-intro",
+   "preset": "morrow",
+   "sceneId": "devil-intro",
+   "mp4": "public/v6/story/morrow-devil-intro.mp4",
+   "poster": "public/v6/story/morrow-devil-intro.webp",
+   "references": [
+    "wizard-morrow",
+    "boss-devil",
+    "backdrop-devil-intro-devil-intro"
+   ]
+  },
+  {
+   "id": "morrow-victory",
+   "preset": "morrow",
+   "sceneId": "victory",
+   "mp4": "public/v6/story/morrow-victory.mp4",
+   "poster": "public/v6/story/morrow-victory.webp",
+   "references": [
+    "wizard-morrow",
+    "npc-warden-rowan",
+    "npc-elias-freed",
+    "npc-tomas-freed",
+    "npc-mara-freed",
+    "scene-dawn-reunion-group-nell",
+    "backdrop-victory-town-dawn"
+   ]
+  },
+  {
+   "id": "morrow-defeat",
+   "preset": "morrow",
+   "sceneId": "defeat",
+   "mp4": "public/v6/story/morrow-defeat.mp4",
+   "poster": "public/v6/story/morrow-defeat.webp",
+   "references": [
+    "wizard-morrow",
+    "boss-devil",
+    "backdrop-defeat-soul-taken"
+   ]
+  }
+ ],
+ "filmCount": 40,
+ "gaps": [
+  {
+   "gap": "Nell has no standalone identity reference",
+   "detail": "She exists only inside the composite v5/scenes/dawn-reunion.webp (hugging Tomas). Use that composite for the victory scene only; do not present it as an isolated Nell reference. If root wants a consistent Nell, an approved standalone reference is needed first."
+  },
+  {
+   "gap": "Townsfolk, children and the town crowd have no references",
+   "detail": "Generic background figures are allowed. They must not be presented as named characters."
+  },
+  {
+   "gap": "No reference shows the cursed-to-human transition",
+   "detail": "Release scenes reference the freed NPC art plus the v1 release poster as environment. If root wants the monster visibly turning human on screen, the boss still must be added as a fourth reference; whether H3 can do that change from two identity references is untested."
+  },
+  {
+   "gap": "The H3 reference-image limit and the effect of 5-7 references are unverified here",
+   "detail": "The victory scene uses 7 references (wizard, 4 NPCs, reunion composite, backdrop). If H3 caps references, drop the separate NPC refs and keep wizard + reunion composite + backdrop."
+  },
+  {
+   "gap": "Presentation coverage",
+   "detail": "Clearly masculine-presenting: ash. Clearly feminine-presenting: rowan, morrow. Androgynous: ember. This describes the painted art only and never the user. A custom SVG wizard cannot be matched by any film; root plans an honest neutral fallback."
+  },
+  {
+   "gap": "Backdrop posters were not re-inspected in this pass",
+   "detail": "They are the poster frames of the 10 existing v1 films (1280x732) and may contain bosses or figures; they serve as environment and style continuity only."
+  },
+  {
+   "gap": "Voice and preset are independent",
+   "detail": "Player lines use player-{voice} (ember|ash) over any preset, so films must not show the player lip-syncing words. Use closed-mouth or reaction framing."
+  }
+ ],
+ "existingMediaVerified": {
+  "media-manifest": 101,
+  "media-additions": 22,
+  "v4/finisher-assets": 12,
+  "media-voices-v4": 79,
+  "v5/npc-art-assets": 4,
+  "v5/scene-art-assets": 2,
+  "v5/wizard-video-assets": 16,
+  "total": 236,
+  "result": "all OK, 0 not OK, read-only check after the copies"
+ }
+}

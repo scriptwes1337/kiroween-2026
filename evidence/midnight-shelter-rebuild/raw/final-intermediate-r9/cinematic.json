@@ -1,0 +1,767 @@
+{
+  "name": "cinematic",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T11:49:31.143Z",
+  "passed": 75,
+  "failed": 0,
+  "items": [
+    {
+      "label": "story has 10 scenes",
+      "pass": true,
+      "detail": "story-intro,miso-intro,miso-release,rattle-intro,rattle-release,moth-intro,moth-release,devil-intro,victory,defeat"
+    },
+    {
+      "label": "sound is off on first load",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the gallery lists all 10 scenes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "with sound off no AudioContext is created",
+      "pass": true,
+      "detail": "contexts=0"
+    },
+    {
+      "label": "with sound off no audio file is requested",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the dialogue text is complete without sound",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Sound on creates exactly one context wired buses -> master -> limiter",
+      "pass": true,
+      "detail": "{\"ctx\":1,\"lim\":true,\"buses\":true}"
+    },
+    {
+      "label": "menu music loops on the music bus and ambience loops on the effects bus",
+      "pass": true,
+      "detail": "[[\"effects\",true],[\"music\",true]]"
+    },
+    {
+      "label": "music bus is at the saved level (35%) when no voice plays",
+      "pass": true,
+      "detail": "0.35"
+    },
+    {
+      "label": "story-intro: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)",
+      "pass": true,
+      "detail": "{\"v\":{\"playing\":true,\"muted\":true,\"loop\":true,\"w\":1280},\"d\":{\"bottom\":720,\"h\":168,\"vh\":720,\"left\":0,\"right\":1280,\"vw\":1280}}"
+    },
+    {
+      "label": "story-intro: line 1 voice \"warden-warning\" plays and music ducks to 35% of its level",
+      "pass": true,
+      "detail": "{\"v\":true,\"d\":true,\"l\":0.12249999999999998}"
+    },
+    {
+      "label": "story-intro: Space pauses video (no drift) and cancels voice; Space resumes the video",
+      "pass": true,
+      "detail": "{\"p\":{\"videoPaused\":true,\"drift\":0,\"voice\":\"\",\"ducked\":\"false\",\"tag\":1},\"r\":{\"playing\":true}}"
+    },
+    {
+      "label": "story-intro: Next shows line 2 and replaces the voice with \"warden-curse\"",
+      "pass": true,
+      "detail": "{\"line\":1,\"v\":true}"
+    },
+    {
+      "label": "story-intro: Esc leaves at once, no video element remains, voice cancelled, music restored",
+      "pass": true,
+      "detail": "{\"after\":{\"gallery\":true,\"videos\":0,\"voice\":\"\",\"ducked\":\"false\"},\"music\":0.35}"
+    },
+    {
+      "label": "miso-intro: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)",
+      "pass": true,
+      "detail": "{\"v\":{\"playing\":true,\"muted\":true,\"loop\":true,\"w\":1280},\"d\":{\"bottom\":720,\"h\":168,\"vh\":720,\"left\":0,\"right\":1280,\"vw\":1280}}"
+    },
+    {
+      "label": "miso-intro: line 1 voice \"clown-taunt\" plays and music ducks to 35% of its level",
+      "pass": true,
+      "detail": "{\"v\":true,\"d\":true,\"l\":0.12249999999999998}"
+    },
+    {
+      "label": "miso-intro: Space pauses video (no drift) and cancels voice; Space resumes the video",
+      "pass": true,
+      "detail": "{\"p\":{\"videoPaused\":true,\"drift\":0,\"voice\":\"\",\"ducked\":\"false\",\"tag\":1},\"r\":{\"playing\":true}}"
+    },
+    {
+      "label": "miso-intro: Next shows line 2 and replaces the voice with \"clown-memory\"",
+      "pass": true,
+      "detail": "{\"line\":1,\"v\":true}"
+    },
+    {
+      "label": "miso-intro: Esc leaves at once, no video element remains, voice cancelled, music restored",
+      "pass": true,
+      "detail": "{\"after\":{\"gallery\":true,\"videos\":0,\"voice\":\"\",\"ducked\":\"false\"},\"music\":0.35}"
+    },
+    {
+      "label": "miso-release: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)",
+      "pass": true,
+      "detail": "{\"v\":{\"playing\":true,\"muted\":true,\"loop\":true,\"w\":1280},\"d\":{\"bottom\":720,\"h\":168,\"vh\":720,\"left\":0,\"right\":1280,\"vw\":1280}}"
+    },
+    {
+      "label": "miso-release: line 1 voice \"clown-release\" plays and music ducks to 35% of its level",
+      "pass": true,
+      "detail": "{\"v\":true,\"d\":true,\"l\":0.12249999999999998}"
+    },
+    {
+      "label": "miso-release: Space pauses video (no drift) and cancels voice; Space resumes the video",
+      "pass": true,
+      "detail": "{\"p\":{\"videoPaused\":true,\"drift\":0,\"voice\":\"\",\"ducked\":\"false\",\"tag\":1},\"r\":{\"playing\":true}}"
+    },
+    {
+      "label": "miso-release: Next shows line 2 and replaces the voice with \"warden-clown\"",
+      "pass": true,
+      "detail": "{\"line\":1,\"v\":true}"
+    },
+    {
+      "label": "miso-release: Esc leaves at once, no video element remains, voice cancelled, music restored",
+      "pass": true,
+      "detail": "{\"after\":{\"gallery\":true,\"videos\":0,\"voice\":\"\",\"ducked\":\"false\"},\"music\":0.35}"
+    },
+    {
+      "label": "rattle-intro: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)",
+      "pass": true,
+      "detail": "{\"v\":{\"playing\":true,\"muted\":true,\"loop\":true,\"w\":1280},\"d\":{\"bottom\":720,\"h\":168,\"vh\":720,\"left\":0,\"right\":1280,\"vw\":1280}}"
+    },
+    {
+      "label": "rattle-intro: line 1 voice \"undertaker-taunt\" plays and music ducks to 35% of its level",
+      "pass": true,
+      "detail": "{\"v\":true,\"d\":true,\"l\":0.12249999999999998}"
+    },
+    {
+      "label": "rattle-intro: Space pauses video (no drift) and cancels voice; Space resumes the video",
+      "pass": true,
+      "detail": "{\"p\":{\"videoPaused\":true,\"drift\":0,\"voice\":\"\",\"ducked\":\"false\",\"tag\":1},\"r\":{\"playing\":true}}"
+    },
+    {
+      "label": "rattle-intro: Next shows line 2 and replaces the voice with \"undertaker-memory\"",
+      "pass": true,
+      "detail": "{\"line\":1,\"v\":true}"
+    },
+    {
+      "label": "rattle-intro: Esc leaves at once, no video element remains, voice cancelled, music restored",
+      "pass": true,
+      "detail": "{\"after\":{\"gallery\":true,\"videos\":0,\"voice\":\"\",\"ducked\":\"false\"},\"music\":0.35}"
+    },
+    {
+      "label": "rattle-release: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)",
+      "pass": true,
+      "detail": "{\"v\":{\"playing\":true,\"muted\":true,\"loop\":true,\"w\":1280},\"d\":{\"bottom\":720,\"h\":168,\"vh\":720,\"left\":0,\"right\":1280,\"vw\":1280}}"
+    },
+    {
+      "label": "rattle-release: line 1 voice \"undertaker-release\" plays and music ducks to 35% of its level",
+      "pass": true,
+      "detail": "{\"v\":true,\"d\":true,\"l\":0.12249999999999998}"
+    },
+    {
+      "label": "rattle-release: Space pauses video (no drift) and cancels voice; Space resumes the video",
+      "pass": true,
+      "detail": "{\"p\":{\"videoPaused\":true,\"drift\":0,\"voice\":\"\",\"ducked\":\"false\",\"tag\":1},\"r\":{\"playing\":true}}"
+    },
+    {
+      "label": "rattle-release: Next shows line 2 and replaces the voice with \"warden-undertaker\"",
+      "pass": true,
+      "detail": "{\"line\":1,\"v\":true}"
+    },
+    {
+      "label": "rattle-release: Esc leaves at once, no video element remains, voice cancelled, music restored",
+      "pass": true,
+      "detail": "{\"after\":{\"gallery\":true,\"videos\":0,\"voice\":\"\",\"ducked\":\"false\"},\"music\":0.35}"
+    },
+    {
+      "label": "moth-intro: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)",
+      "pass": true,
+      "detail": "{\"v\":{\"playing\":true,\"muted\":true,\"loop\":true,\"w\":1280},\"d\":{\"bottom\":720,\"h\":168,\"vh\":720,\"left\":0,\"right\":1280,\"vw\":1280}}"
+    },
+    {
+      "label": "moth-intro: line 1 voice \"revenant-taunt\" plays and music ducks to 35% of its level",
+      "pass": true,
+      "detail": "{\"v\":true,\"d\":true,\"l\":0.12249999999999998}"
+    },
+    {
+      "label": "moth-intro: Space pauses video (no drift) and cancels voice; Space resumes the video",
+      "pass": true,
+      "detail": "{\"p\":{\"videoPaused\":true,\"drift\":0,\"voice\":\"\",\"ducked\":\"false\",\"tag\":1},\"r\":{\"playing\":true}}"
+    },
+    {
+      "label": "moth-intro: Next shows line 2 and replaces the voice with \"revenant-memory\"",
+      "pass": true,
+      "detail": "{\"line\":1,\"v\":true}"
+    },
+    {
+      "label": "moth-intro: Esc leaves at once, no video element remains, voice cancelled, music restored",
+      "pass": true,
+      "detail": "{\"after\":{\"gallery\":true,\"videos\":0,\"voice\":\"\",\"ducked\":\"false\"},\"music\":0.35}"
+    },
+    {
+      "label": "moth-release: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)",
+      "pass": true,
+      "detail": "{\"v\":{\"playing\":true,\"muted\":true,\"loop\":true,\"w\":1280},\"d\":{\"bottom\":720,\"h\":168,\"vh\":720,\"left\":0,\"right\":1280,\"vw\":1280}}"
+    },
+    {
+      "label": "moth-release: line 1 voice \"revenant-release\" plays and music ducks to 35% of its level",
+      "pass": true,
+      "detail": "{\"v\":true,\"d\":true,\"l\":0.12249999999999998}"
+    },
+    {
+      "label": "moth-release: Space pauses video (no drift) and cancels voice; Space resumes the video",
+      "pass": true,
+      "detail": "{\"p\":{\"videoPaused\":true,\"drift\":0,\"voice\":\"\",\"ducked\":\"false\",\"tag\":1},\"r\":{\"playing\":true}}"
+    },
+    {
+      "label": "moth-release: Next shows line 2 and replaces the voice with \"warden-revenant\"",
+      "pass": true,
+      "detail": "{\"line\":1,\"v\":true}"
+    },
+    {
+      "label": "moth-release: Esc leaves at once, no video element remains, voice cancelled, music restored",
+      "pass": true,
+      "detail": "{\"after\":{\"gallery\":true,\"videos\":0,\"voice\":\"\",\"ducked\":\"false\"},\"music\":0.35}"
+    },
+    {
+      "label": "devil-intro: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)",
+      "pass": true,
+      "detail": "{\"v\":{\"playing\":true,\"muted\":true,\"loop\":true,\"w\":1280},\"d\":{\"bottom\":720,\"h\":168,\"vh\":720,\"left\":0,\"right\":1280,\"vw\":1280}}"
+    },
+    {
+      "label": "devil-intro: line 1 voice \"devil-taunt\" plays and music ducks to 35% of its level",
+      "pass": true,
+      "detail": "{\"v\":true,\"d\":true,\"l\":0.12249999999999998}"
+    },
+    {
+      "label": "devil-intro: Space pauses video (no drift) and cancels voice; Space resumes the video",
+      "pass": true,
+      "detail": "{\"p\":{\"videoPaused\":true,\"drift\":0,\"voice\":\"\",\"ducked\":\"false\",\"tag\":1},\"r\":{\"playing\":true}}"
+    },
+    {
+      "label": "devil-intro: Next shows line 2 and replaces the voice with \"player-ember-defy\"",
+      "pass": true,
+      "detail": "{\"line\":1,\"v\":true}"
+    },
+    {
+      "label": "devil-intro: Esc leaves at once, no video element remains, voice cancelled, music restored",
+      "pass": true,
+      "detail": "{\"after\":{\"gallery\":true,\"videos\":0,\"voice\":\"\",\"ducked\":\"false\"},\"music\":0.35}"
+    },
+    {
+      "label": "victory: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)",
+      "pass": true,
+      "detail": "{\"v\":{\"playing\":true,\"muted\":true,\"loop\":true,\"w\":1280},\"d\":{\"bottom\":720,\"h\":168,\"vh\":720,\"left\":0,\"right\":1280,\"vw\":1280}}"
+    },
+    {
+      "label": "victory: line 1 voice \"devil-break\" plays and music ducks to 35% of its level",
+      "pass": true,
+      "detail": "{\"v\":true,\"d\":true,\"l\":0.12249999999999998}"
+    },
+    {
+      "label": "victory: Space pauses video (no drift) and cancels voice; Space resumes the video",
+      "pass": true,
+      "detail": "{\"p\":{\"videoPaused\":true,\"drift\":0,\"voice\":\"\",\"ducked\":\"false\",\"tag\":1},\"r\":{\"playing\":true}}"
+    },
+    {
+      "label": "victory: Next shows line 2 and replaces the voice with silence",
+      "pass": true,
+      "detail": "{\"line\":1,\"v\":true}"
+    },
+    {
+      "label": "victory: Esc leaves at once, no video element remains, voice cancelled, music restored",
+      "pass": true,
+      "detail": "{\"after\":{\"gallery\":true,\"videos\":0,\"voice\":\"\",\"ducked\":\"false\"},\"music\":0.35}"
+    },
+    {
+      "label": "defeat: video plays muted and advances; the bottom dock sits at the viewport bottom (168 px)",
+      "pass": true,
+      "detail": "{\"v\":{\"playing\":true,\"muted\":true,\"loop\":true,\"w\":1280},\"d\":{\"bottom\":720,\"h\":168,\"vh\":720,\"left\":0,\"right\":1280,\"vw\":1280}}"
+    },
+    {
+      "label": "defeat: line 1 voice \"player-ember-death\" plays and music ducks to 35% of its level",
+      "pass": true,
+      "detail": "{\"v\":true,\"d\":true,\"l\":0.12249999999999998}"
+    },
+    {
+      "label": "defeat: Space pauses video (no drift) and cancels voice; Space resumes the video",
+      "pass": true,
+      "detail": "{\"p\":{\"videoPaused\":true,\"drift\":0,\"voice\":\"\",\"ducked\":\"false\",\"tag\":1},\"r\":{\"playing\":true}}"
+    },
+    {
+      "label": "defeat: Next shows line 2 and replaces the voice with \"devil-soul\"",
+      "pass": true,
+      "detail": "{\"line\":1,\"v\":true}"
+    },
+    {
+      "label": "defeat: Esc leaves at once, no video element remains, voice cancelled, music restored",
+      "pass": true,
+      "detail": "{\"after\":{\"gallery\":true,\"videos\":0,\"voice\":\"\",\"ducked\":\"false\"},\"music\":0.35}"
+    },
+    {
+      "label": "all 10 scene videos were exercised through the app",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "rapid Enter on the last line ends the scene and does not also leave the Gallery",
+      "pass": true,
+      "detail": "gallery"
+    },
+    {
+      "label": "two rapid Enter presses inside a scene never leave the scene early (3-line prologue)",
+      "pass": true,
+      "detail": "line 1"
+    },
+    {
+      "label": "a voice line that finishes by itself releases the duck and the music returns to its level",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Mute: the warden voice is cancelled, master gain is 0",
+      "pass": true,
+      "detail": "voice= master=0"
+    },
+    {
+      "label": "Mute: the cancelled voice source was stopped",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Unmute restores the master gain (70%)",
+      "pass": true,
+      "detail": "0.7"
+    },
+    {
+      "label": "Master slider to 0: master gain 0 while music, effects and voice buses keep their own levels",
+      "pass": true,
+      "detail": "{\"m\":0,\"mu\":0.35,\"e\":0.65,\"v\":0.75}"
+    },
+    {
+      "label": "Master slider to 100: master gain 1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "label": "Voice slider to 0 silences only the voice bus",
+      "pass": true,
+      "detail": "{\"v\":0,\"m\":1}"
+    },
+    {
+      "label": "Sound off: voice cancelled, music and ambience stopped, context closed",
+      "pass": true,
+      "detail": "{\"at\":{\"screen\":\"cinematic\",\"sound\":\"off\",\"music\":\"\",\"voice\":\"\",\"ducked\":\"false\",\"motion\":\"full\"},\"closed\":1}"
+    },
+    {
+      "label": "no page errors during audio lifecycle",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "reduced motion: poster still only, no video element, text complete",
+      "pass": true,
+      "detail": "{\"videos\":0,\"still\":true,\"motion\":\"reduce\",\"text\":123}"
+    },
+    {
+      "label": "reduced motion: Space still toggles the paused state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "a video that fails to load falls back to the poster with the subtitle intact",
+      "pass": true,
+      "detail": "{\"videos\":0,\"still\":true,\"note\":true,\"text\":29}"
+    }
+  ],
+  "rows": [
+    {
+      "id": "story-intro",
+      "voice0": true,
+      "duckedWhileVoice": true,
+      "duckLevel": 0.12249999999999998,
+      "video": {
+        "playing": true,
+        "muted": true,
+        "loop": true,
+        "w": 1280
+      },
+      "dock": {
+        "bottom": 720,
+        "h": 168,
+        "vh": 720,
+        "left": 0,
+        "right": 1280,
+        "vw": 1280
+      },
+      "pause": {
+        "videoPaused": true,
+        "drift": 0,
+        "voice": "",
+        "ducked": "false",
+        "tag": 1
+      },
+      "resume": {
+        "playing": true
+      },
+      "line": 1,
+      "voice1": true,
+      "skip": {
+        "gallery": true,
+        "videos": 0,
+        "voice": "",
+        "ducked": "false"
+      }
+    },
+    {
+      "id": "miso-intro",
+      "voice0": true,
+      "duckedWhileVoice": true,
+      "duckLevel": 0.12249999999999998,
+      "video": {
+        "playing": true,
+        "muted": true,
+        "loop": true,
+        "w": 1280
+      },
+      "dock": {
+        "bottom": 720,
+        "h": 168,
+        "vh": 720,
+        "left": 0,
+        "right": 1280,
+        "vw": 1280
+      },
+      "pause": {
+        "videoPaused": true,
+        "drift": 0,
+        "voice": "",
+        "ducked": "false",
+        "tag": 1
+      },
+      "resume": {
+        "playing": true
+      },
+      "line": 1,
+      "voice1": true,
+      "skip": {
+        "gallery": true,
+        "videos": 0,
+        "voice": "",
+        "ducked": "false"
+      }
+    },
+    {
+      "id": "miso-release",
+      "voice0": true,
+      "duckedWhileVoice": true,
+      "duckLevel": 0.12249999999999998,
+      "video": {
+        "playing": true,
+        "muted": true,
+        "loop": true,
+        "w": 1280
+      },
+      "dock": {
+        "bottom": 720,
+        "h": 168,
+        "vh": 720,
+        "left": 0,
+        "right": 1280,
+        "vw": 1280
+      },
+      "pause": {
+        "videoPaused": true,
+        "drift": 0,
+        "voice": "",
+        "ducked": "false",
+        "tag": 1
+      },
+      "resume": {
+        "playing": true
+      },
+      "line": 1,
+      "voice1": true,
+      "skip": {
+        "gallery": true,
+        "videos": 0,
+        "voice": "",
+        "ducked": "false"
+      }
+    },
+    {
+      "id": "rattle-intro",
+      "voice0": true,
+      "duckedWhileVoice": true,
+      "duckLevel": 0.12249999999999998,
+      "video": {
+        "playing": true,
+        "muted": true,
+        "loop": true,
+        "w": 1280
+      },
+      "dock": {
+        "bottom": 720,
+        "h": 168,
+        "vh": 720,
+        "left": 0,
+        "right": 1280,
+        "vw": 1280
+      },
+      "pause": {
+        "videoPaused": true,
+        "drift": 0,
+        "voice": "",
+        "ducked": "false",
+        "tag": 1
+      },
+      "resume": {
+        "playing": true
+      },
+      "line": 1,
+      "voice1": true,
+      "skip": {
+        "gallery": true,
+        "videos": 0,
+        "voice": "",
+        "ducked": "false"
+      }
+    },
+    {
+      "id": "rattle-release",
+      "voice0": true,
+      "duckedWhileVoice": true,
+      "duckLevel": 0.12249999999999998,
+      "video": {
+        "playing": true,
+        "muted": true,
+        "loop": true,
+        "w": 1280
+      },
+      "dock": {
+        "bottom": 720,
+        "h": 168,
+        "vh": 720,
+        "left": 0,
+        "right": 1280,
+        "vw": 1280
+      },
+      "pause": {
+        "videoPaused": true,
+        "drift": 0,
+        "voice": "",
+        "ducked": "false",
+        "tag": 1
+      },
+      "resume": {
+        "playing": true
+      },
+      "line": 1,
+      "voice1": true,
+      "skip": {
+        "gallery": true,
+        "videos": 0,
+        "voice": "",
+        "ducked": "false"
+      }
+    },
+    {
+      "id": "moth-intro",
+      "voice0": true,
+      "duckedWhileVoice": true,
+      "duckLevel": 0.12249999999999998,
+      "video": {
+        "playing": true,
+        "muted": true,
+        "loop": true,
+        "w": 1280
+      },
+      "dock": {
+        "bottom": 720,
+        "h": 168,
+        "vh": 720,
+        "left": 0,
+        "right": 1280,
+        "vw": 1280
+      },
+      "pause": {
+        "videoPaused": true,
+        "drift": 0,
+        "voice": "",
+        "ducked": "false",
+        "tag": 1
+      },
+      "resume": {
+        "playing": true
+      },
+      "line": 1,
+      "voice1": true,
+      "skip": {
+        "gallery": true,
+        "videos": 0,
+        "voice": "",
+        "ducked": "false"
+      }
+    },
+    {
+      "id": "moth-release",
+      "voice0": true,
+      "duckedWhileVoice": true,
+      "duckLevel": 0.12249999999999998,
+      "video": {
+        "playing": true,
+        "muted": true,
+        "loop": true,
+        "w": 1280
+      },
+      "dock": {
+        "bottom": 720,
+        "h": 168,
+        "vh": 720,
+        "left": 0,
+        "right": 1280,
+        "vw": 1280
+      },
+      "pause": {
+        "videoPaused": true,
+        "drift": 0,
+        "voice": "",
+        "ducked": "false",
+        "tag": 1
+      },
+      "resume": {
+        "playing": true
+      },
+      "line": 1,
+      "voice1": true,
+      "skip": {
+        "gallery": true,
+        "videos": 0,
+        "voice": "",
+        "ducked": "false"
+      }
+    },
+    {
+      "id": "devil-intro",
+      "voice0": true,
+      "duckedWhileVoice": true,
+      "duckLevel": 0.12249999999999998,
+      "video": {
+        "playing": true,
+        "muted": true,
+        "loop": true,
+        "w": 1280
+      },
+      "dock": {
+        "bottom": 720,
+        "h": 168,
+        "vh": 720,
+        "left": 0,
+        "right": 1280,
+        "vw": 1280
+      },
+      "pause": {
+        "videoPaused": true,
+        "drift": 0,
+        "voice": "",
+        "ducked": "false",
+        "tag": 1
+      },
+      "resume": {
+        "playing": true
+      },
+      "line": 1,
+      "voice1": true,
+      "skip": {
+        "gallery": true,
+        "videos": 0,
+        "voice": "",
+        "ducked": "false"
+      }
+    },
+    {
+      "id": "victory",
+      "voice0": true,
+      "duckedWhileVoice": true,
+      "duckLevel": 0.12249999999999998,
+      "video": {
+        "playing": true,
+        "muted": true,
+        "loop": true,
+        "w": 1280
+      },
+      "dock": {
+        "bottom": 720,
+        "h": 168,
+        "vh": 720,
+        "left": 0,
+        "right": 1280,
+        "vw": 1280
+      },
+      "pause": {
+        "videoPaused": true,
+        "drift": 0,
+        "voice": "",
+        "ducked": "false",
+        "tag": 1
+      },
+      "resume": {
+        "playing": true
+      },
+      "line": 1,
+      "voice1": true,
+      "skip": {
+        "gallery": true,
+        "videos": 0,
+        "voice": "",
+        "ducked": "false"
+      }
+    },
+    {
+      "id": "defeat",
+      "voice0": true,
+      "duckedWhileVoice": true,
+      "duckLevel": 0.12249999999999998,
+      "video": {
+        "playing": true,
+        "muted": true,
+        "loop": true,
+        "w": 1280
+      },
+      "dock": {
+        "bottom": 720,
+        "h": 168,
+        "vh": 720,
+        "left": 0,
+        "right": 1280,
+        "vw": 1280
+      },
+      "pause": {
+        "videoPaused": true,
+        "drift": 0,
+        "voice": "",
+        "ducked": "false",
+        "tag": 1
+      },
+      "resume": {
+        "playing": true
+      },
+      "line": 1,
+      "voice1": true,
+      "skip": {
+        "gallery": true,
+        "videos": 0,
+        "voice": "",
+        "ducked": "false"
+      }
+    }
+  ],
+  "rapidLines": 1
+}

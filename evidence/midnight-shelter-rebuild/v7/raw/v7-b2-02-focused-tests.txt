@@ -1,0 +1,1495 @@
+TAP version 13
+# Subtest: audio director v4: effects and nonverbal reactions
+    # Subtest: your launch: player attack effect plus a sparse player cast reaction in YOUR profile voice
+    ok 1 - your launch: player attack effect plus a sparse player cast reaction in YOUR profile voice
+      ---
+      duration_ms: 2.572375
+      type: 'test'
+      ...
+    # Subtest: each boss launch: that boss's attack effect plus its own cast reaction (no spoken attack line)
+    ok 2 - each boss launch: that boss's attack effect plus its own cast reaction (no spoken attack line)
+      ---
+      duration_ms: 0.241584
+      type: 'test'
+      ...
+    # Subtest: a real hit (amount > 0, on arrival) plays the target's hit effect and the target's pain reaction
+    ok 3 - a real hit (amount > 0, on arrival) plays the target's hit effect and the target's pain reaction
+      ---
+      duration_ms: 0.108375
+      type: 'test'
+      ...
+    # Subtest: countered, blocked or zero-damage arrivals are completely silent, for every context
+    ok 4 - countered, blocked or zero-damage arrivals are completely silent, for every context
+      ---
+      duration_ms: 0.382292
+      type: 'test'
+      ...
+    # Subtest: no spoken battle line is ever emitted: every bark is a nonverbal reaction key, and there is no voice action
+    ok 5 - no spoken battle line is ever emitted: every bark is a nonverbal reaction key, and there is no voice action
+      ---
+      duration_ms: 1.765708
+      type: 'test'
+      ...
+    # Subtest: typing stays silent; a typo can only make the boss laugh (sparse), and the old memory/defy/cast barks are gone
+    ok 6 - typing stays silent; a typo can only make the boss laugh (sparse), and the old memory/defy/cast barks are gone
+      ---
+      duration_ms: 0.249584
+      type: 'test'
+      ...
+    # Subtest: curses: the cue for curse and jinx; a failed curse is a hit plus a boss laugh; a broken curse is your defiant laugh
+    ok 7 - curses: the cue for curse and jinx; a failed curse is a hit plus a boss laugh; a broken curse is your defiant laugh
+      ---
+      duration_ms: 0.101167
+      type: 'test'
+      ...
+    # Subtest: boss phase change laughs, a stagger hurts, and a won battle (side a) plays the boss death cry; a lost one is left to the Result screen
+    ok 8 - boss phase change laughs, a stagger hurts, and a won battle (side a) plays the boss death cry; a lost one is left to the Result screen
+      ---
+      duration_ms: 5.011
+      type: 'test'
+      ...
+    # Subtest: Soulfire: yours plays the cue and your exertion cry; anyone else's is the cue only
+    ok 9 - Soulfire: yours plays the cue and your exertion cry; anyone else's is the cue only
+      ---
+      duration_ms: 0.75675
+      type: 'test'
+      ...
+    # Subtest: unknown duel opponent: effects only, never a reaction of theirs and never your voice for them
+    ok 10 - unknown duel opponent: effects only, never a reaction of theirs and never your voice for them
+      ---
+      duration_ms: 1.033834
+      type: 'test'
+      ...
+    # Subtest: playerActor maps the profile voice
+    ok 11 - playerActor maps the profile voice
+      ---
+      duration_ms: 0.238292
+      type: 'test'
+      ...
+    # Subtest: there are exactly 10 effect keys, all files exist, and every emitted effect has a generic fallback
+    ok 12 - there are exactly 10 effect keys, all files exist, and every emitted effect has a generic fallback
+      ---
+      duration_ms: 0.978083
+      type: 'test'
+      ...
+    1..12
+ok 1 - audio director v4: effects and nonverbal reactions
+  ---
+  duration_ms: 15.710666
+  type: 'suite'
+  ...
+# Subtest: story voices
+    # Subtest: resolveVoice substitutes the wizard voice and passes through nothing
+    ok 1 - resolveVoice substitutes the wizard voice and passes through nothing
+      ---
+      duration_ms: 0.3505
+      type: 'test'
+      ...
+    # Subtest: there are 25 story voice keys (both wizard voices), each with a baseline file for fallback
+    ok 2 - there are 25 story voice keys (both wizard voices), each with a baseline file for fallback
+      ---
+      duration_ms: 0.412792
+      type: 'test'
+      ...
+    # Subtest: the 39-file baseline voice catalog is unchanged
+    ok 3 - the 39-file baseline voice catalog is unchanged
+      ---
+      duration_ms: 0.173375
+      type: 'test'
+      ...
+    # Subtest: screen music: battle uses the boss score, cinematics use the menu theme with ambience, the defeat scene has none
+    ok 4 - screen music: battle uses the boss score, cinematics use the menu theme with ambience, the defeat scene has none
+      ---
+      duration_ms: 0.167042
+      type: 'test'
+      ...
+    1..4
+ok 2 - story voices
+  ---
+  duration_ms: 1.545875
+  type: 'suite'
+  ...
+# Subtest: voice effect profiles
+    # Subtest: maps players, the Warden and the four enemies; cues and others get none
+    ok 1 - maps players, the Warden and the four enemies; cues and others get none
+      ---
+      duration_ms: 4.007541
+      type: 'test'
+      ...
+    # Subtest: profiles are conservative: wet <= 0.2, player shortest and brightest, enemy darkest and longest
+    ok 2 - profiles are conservative: wet <= 0.2, player shortest and brightest, enemy darkest and longest
+      ---
+      duration_ms: 2.185792
+      type: 'test'
+      ...
+    1..2
+ok 3 - voice effect profiles
+  ---
+  duration_ms: 8.165125
+  type: 'suite'
+  ...
+# Subtest: graph routing
+    # Subtest: a story line keeps its dry path to the voice bus and adds a parallel wet send with the Warden profile
+    ok 1 - a story line keeps its dry path to the voice bus and adds a parallel wet send with the Warden profile
+      ---
+      duration_ms: 600.641458
+      type: 'test'
+      ...
+    # Subtest: an enemy reaction uses the darker, longer enemy profile; a player reaction the short chamber
+    ok 2 - an enemy reaction uses the darker, longer enemy profile; a player reaction the short chamber
+      ---
+      duration_ms: 109.38575
+      type: 'test'
+      ...
+    # Subtest: music and effect cues are never routed through a voice effect
+    ok 3 - music and effect cues are never routed through a voice effect
+      ---
+      duration_ms: 0.810167
+      type: 'test'
+      ...
+    1..3
+ok 4 - graph routing
+  ---
+  duration_ms: 711.639291
+  type: 'suite'
+  ...
+# Subtest: dry fallback
+    # Subtest: a context without a convolver plays the line dry, and then() still runs once
+    ok 1 - a context without a convolver plays the line dry, and then() still runs once
+      ---
+      duration_ms: 0.92375
+      type: 'test'
+      ...
+    # Subtest: a node that throws while building falls back to dry without an error
+    ok 2 - a node that throws while building falls back to dry without an error
+      ---
+      duration_ms: 11.548042
+      type: 'test'
+      ...
+    # Subtest: voiceEffects = false plays every line dry
+    ok 3 - voiceEffects = false plays every line dry
+      ---
+      duration_ms: 0.507083
+      type: 'test'
+      ...
+    1..3
+ok 5 - dry fallback
+  ---
+  duration_ms: 13.267666
+  type: 'suite'
+  ...
+# Subtest: tail lifecycle
+    # Subtest: cancelVoice cuts the dry line and its wet tail at once (nodes disconnected, wet gain 0)
+    ok 1 - cancelVoice cuts the dry line and its wet tail at once (nodes disconnected, wet gain 0)
+      ---
+      duration_ms: 14.755042
+      type: 'test'
+      ...
+    # Subtest: mute cuts the dry line and its wet tail at once (nodes disconnected, wet gain 0)
+    ok 2 - mute cuts the dry line and its wet tail at once (nodes disconnected, wet gain 0)
+      ---
+      duration_ms: 9.098917
+      type: 'test'
+      ...
+    # Subtest: pause cuts the dry line and its wet tail at once (nodes disconnected, wet gain 0)
+    ok 3 - pause cuts the dry line and its wet tail at once (nodes disconnected, wet gain 0)
+      ---
+      duration_ms: 9.378083
+      type: 'test'
+      ...
+    # Subtest: sound off cuts the dry line and its wet tail at once (nodes disconnected, wet gain 0)
+    ok 4 - sound off cuts the dry line and its wet tail at once (nodes disconnected, wet gain 0)
+      ---
+      duration_ms: 6.606
+      type: 'test'
+      ...
+    # Subtest: a natural end calls then() once, lets the tail ring out briefly, then frees it
+    ok 5 - a natural end calls then() once, lets the tail ring out briefly, then frees it
+      ---
+      duration_ms: 776.309
+      type: 'test'
+      ...
+    # Subtest: a ringing tail is cleared at once by cancel, mute or pause
+    ok 6 - a ringing tail is cleared at once by cancel, mute or pause
+      ---
+      duration_ms: 6.068792
+      type: 'test'
+      ...
+    # Subtest: no stacked tails: the next line fades the previous tail out (15 ms) and frees it
+    ok 7 - no stacked tails: the next line fades the previous tail out (15 ms) and frees it
+      ---
+      duration_ms: 144.648875
+      type: 'test'
+      ...
+    # Subtest: no stale async effect: a line cancelled while loading never builds a chain
+    ok 8 - no stale async effect: a line cancelled while loading never builds a chain
+      ---
+      duration_ms: 0.798125
+      type: 'test'
+      ...
+    # Subtest: a sequence (death -> laugh via playVoiceSequence) gives each line its own chain
+    ok 9 - a sequence (death -> laugh via playVoiceSequence) gives each line its own chain
+      ---
+      duration_ms: 8.748958
+      type: 'test'
+      ...
+    1..9
+ok 6 - tail lifecycle
+  ---
+  duration_ms: 977.658125
+  type: 'suite'
+  ...
+# Subtest: priority and duck composition with effects
+    # Subtest: a higher-priority reaction kills the lower one's tail; a story line kills a reaction's tail
+    ok 1 - a higher-priority reaction kills the lower one's tail; a story line kills a reaction's tail
+      ---
+      duration_ms: 8.819666
+      type: 'test'
+      ...
+    # Subtest: story dialogue still blocks reactions while it speaks (with effects on)
+    ok 2 - story dialogue still blocks reactions while it speaks (with effects on)
+      ---
+      duration_ms: 3.796041
+      type: 'test'
+      ...
+    # Subtest: the cinematic duck and the dialogue duck still compose to one duck with effects active
+    ok 3 - the cinematic duck and the dialogue duck still compose to one duck with effects active
+      ---
+      duration_ms: 6.823459
+      type: 'test'
+      ...
+    1..3
+ok 7 - priority and duck composition with effects
+  ---
+  duration_ms: 20.103625
+  type: 'suite'
+  ...
+# Subtest: sound is off until the player turns it on (REQ-AUD-01)
+    # Subtest: nothing loads or plays before enable()
+    ok 1 - nothing loads or plays before enable()
+      ---
+      duration_ms: 306.67475
+      type: 'test'
+      ...
+    # Subtest: enable() builds buses -> master -> limiter -> destination and resumes the context
+    ok 2 - enable() builds buses -> master -> limiter -> destination and resumes the context
+      ---
+      duration_ms: 0.376958
+      type: 'test'
+      ...
+    # Subtest: a context that cannot be created leaves sound off and does not throw
+    ok 3 - a context that cannot be created leaves sound off and does not throw
+      ---
+      duration_ms: 0.174959
+      type: 'test'
+      ...
+    # Subtest: disable() stops everything, closes the context and drops the cache
+    ok 4 - disable() stops everything, closes the context and drops the cache
+      ---
+      duration_ms: 13.882958
+      type: 'test'
+      ...
+    1..4
+ok 8 - sound is off until the player turns it on (REQ-AUD-01)
+  ---
+  duration_ms: 322.677083
+  type: 'suite'
+  ...
+# Subtest: master, mute and per-bus levels (REQ-AUD-01)
+    # Subtest: four levels map to gains 0..1 and clamp
+    ok 1 - four levels map to gains 0..1 and clamp
+      ---
+      duration_ms: 0.17
+      type: 'test'
+      ...
+    # Subtest: master 0 silences the master gain while the buses keep their own levels
+    ok 2 - master 0 silences the master gain while the buses keep their own levels
+      ---
+      duration_ms: 0.146083
+      type: 'test'
+      ...
+    # Subtest: mute sets master to 0, cancels the voice, and unmute restores the master level
+    ok 3 - mute sets master to 0, cancels the voice, and unmute restores the master level
+      ---
+      duration_ms: 15.808541
+      type: 'test'
+      ...
+    # Subtest: a voice asked for while muted never starts and does not duck
+    ok 4 - a voice asked for while muted never starts and does not duck
+      ---
+      duration_ms: 16.79375
+      type: 'test'
+      ...
+    1..4
+ok 9 - master, mute and per-bus levels (REQ-AUD-01)
+  ---
+  duration_ms: 35.766458
+  type: 'suite'
+  ...
+# Subtest: dialogue is exclusive, ducks music and cancels cleanly (REQ-AUD-02)
+    # Subtest: duck on start, restore when the line ends, then() runs once
+    ok 1 - duck on start, restore when the line ends, then() runs once
+      ---
+      duration_ms: 1.756792
+      type: 'test'
+      ...
+    # Subtest: a new line stops the previous one, and the old line never calls then()
+    ok 2 - a new line stops the previous one, and the old line never calls then()
+      ---
+      duration_ms: 1.32325
+      type: 'test'
+      ...
+    # Subtest: late-start guard: a line cancelled while still loading never starts
+    ok 3 - late-start guard: a line cancelled while still loading never starts
+      ---
+      duration_ms: 0.439709
+      type: 'test'
+      ...
+    # Subtest: late-start guard: a second line replaces a still-loading first line
+    ok 4 - late-start guard: a second line replaces a still-loading first line
+      ---
+      duration_ms: 5.656875
+      type: 'test'
+      ...
+    # Subtest: leaving (cancelVoice) mid-line stops the source and releases the duck
+    ok 5 - leaving (cancelVoice) mid-line stops the source and releases the duck
+      ---
+      duration_ms: 2.54525
+      type: 'test'
+      ...
+    # Subtest: a missing or undecodable voice file fails silent and releases the duck
+    ok 6 - a missing or undecodable voice file fails silent and releases the duck
+      ---
+      duration_ms: 0.920167
+      type: 'test'
+      ...
+    # Subtest: a sequence plays in order; a cancel in the middle ends the chain
+    ok 7 - a sequence plays in order; a cancel in the middle ends the chain
+      ---
+      duration_ms: 0.928125
+      type: 'test'
+      ...
+    # Subtest: a complete sequence ends with the duck released
+    ok 8 - a complete sequence ends with the duck released
+      ---
+      duration_ms: 2.08275
+      type: 'test'
+      ...
+    # Subtest: barks respect their cooldown and never interrupt a playing voice
+    ok 9 - barks respect their cooldown and never interrupt a playing voice
+      ---
+      duration_ms: 0.793
+      type: 'test'
+      ...
+    1..9
+ok 10 - dialogue is exclusive, ducks music and cancels cleanly (REQ-AUD-02)
+  ---
+  duration_ms: 16.929542
+  type: 'suite'
+  ...
+# Subtest: cues (REQ-AUD-02 late guard, REQ-AUD-03 silent failure)
+    # Subtest: plays on the effects bus
+    ok 1 - plays on the effects bus
+      ---
+      duration_ms: 0.483917
+      type: 'test'
+      ...
+    # Subtest: is dropped if it could only start more than 450 ms after it was asked for
+    ok 2 - is dropped if it could only start more than 450 ms after it was asked for
+      ---
+      duration_ms: 0.313292
+      type: 'test'
+      ...
+    # Subtest: is kept at exactly the limit
+    ok 3 - is kept at exactly the limit
+      ---
+      duration_ms: 0.347625
+      type: 'test'
+      ...
+    # Subtest: a failed file is remembered, not retried, and never throws
+    ok 4 - a failed file is remembered, not retried, and never throws
+      ---
+      duration_ms: 1.858709
+      type: 'test'
+      ...
+    # Subtest: is dropped while paused and after disable
+    ok 5 - is dropped while paused and after disable
+      ---
+      duration_ms: 3.425833
+      type: 'test'
+      ...
+    1..5
+ok 11 - cues (REQ-AUD-02 late guard, REQ-AUD-03 silent failure)
+  ---
+  duration_ms: 6.907167
+  type: 'suite'
+  ...
+# Subtest: specific attack/hit effects fall back to the generic cue
+    # Subtest: maps sfx/<who>-attack to cast and sfx/<who>-hit to hit; other keys have no fallback
+    ok 1 - maps sfx/<who>-attack to cast and sfx/<who>-hit to hit; other keys have no fallback
+      ---
+      duration_ms: 0.523792
+      type: 'test'
+      ...
+    # Subtest: a present effect file plays itself, with no fallback fetch
+    ok 2 - a present effect file plays itself, with no fallback fetch
+      ---
+      duration_ms: 2.678084
+      type: 'test'
+      ...
+    # Subtest: a missing effect file plays the generic cue instead, on the effects bus
+    ok 3 - a missing effect file plays the generic cue instead, on the effects bus
+      ---
+      duration_ms: 0.708625
+      type: 'test'
+      ...
+    # Subtest: the fallback obeys the late-cue guard too
+    ok 4 - the fallback obeys the late-cue guard too
+      ---
+      duration_ms: 0.742916
+      type: 'test'
+      ...
+    # Subtest: when both the effect and the generic cue are missing, nothing plays and nothing throws
+    ok 5 - when both the effect and the generic cue are missing, nothing plays and nothing throws
+      ---
+      duration_ms: 0.482416
+      type: 'test'
+      ...
+    1..5
+ok 12 - specific attack/hit effects fall back to the generic cue
+  ---
+  duration_ms: 6.168916
+  type: 'suite'
+  ...
+# Subtest: loading is bounded and deduplicated (REQ-AUD-03)
+    # Subtest: never more than 3 fetches at once, and all complete
+    ok 1 - never more than 3 fetches at once, and all complete
+      ---
+      duration_ms: 1.242583
+      type: 'test'
+      ...
+    # Subtest: the same key asked twice is one fetch
+    ok 2 - the same key asked twice is one fetch
+      ---
+      duration_ms: 2.075583
+      type: 'test'
+      ...
+    # Subtest: cues use /audio/<key>.m4a and voices /audio/voices/<key>.m4a
+    ok 3 - cues use /audio/<key>.m4a and voices /audio/voices/<key>.m4a
+      ---
+      duration_ms: 0.070541
+      type: 'test'
+      ...
+    1..3
+ok 13 - loading is bounded and deduplicated (REQ-AUD-03)
+  ---
+  duration_ms: 3.47425
+  type: 'suite'
+  ...
+# Subtest: pause and resume (REQ-AUD-02, REQ-AUD-05)
+    # Subtest: pause cancels dialogue, suspends the context, and resume resumes it (not mid-line)
+    ok 1 - pause cancels dialogue, suspends the context, and resume resumes it (not mid-line)
+      ---
+      duration_ms: 0.757417
+      type: 'test'
+      ...
+    # Subtest: pause twice suspends once; resume without pause does nothing
+    ok 2 - pause twice suspends once; resume without pause does nothing
+      ---
+      duration_ms: 0.135416
+      type: 'test'
+      ...
+    # Subtest: a voice asked for while paused does not start
+    ok 3 - a voice asked for while paused does not start
+      ---
+      duration_ms: 1.492167
+      type: 'test'
+      ...
+    # Subtest: music that finishes loading during a pause starts when play resumes
+    ok 4 - music that finishes loading during a pause starts when play resumes
+      ---
+      duration_ms: 0.733458
+      type: 'test'
+      ...
+    # Subtest: music chosen while paused starts on resume, and a later choice wins
+    ok 5 - music chosen while paused starts on resume, and a later choice wins
+      ---
+      duration_ms: 0.84175
+      type: 'test'
+      ...
+    1..5
+ok 14 - pause and resume (REQ-AUD-02, REQ-AUD-05)
+  ---
+  duration_ms: 4.103875
+  type: 'suite'
+  ...
+# Subtest: music and ambience
+    # Subtest: loops, is a no-op for the same key, and crossfades on a new key
+    ok 1 - loops, is a no-op for the same key, and crossfades on a new key
+      ---
+      duration_ms: 2.457416
+      type: 'test'
+      ...
+    # Subtest: a stale music load never replaces a newer choice
+    ok 2 - a stale music load never replaces a newer choice
+      ---
+      duration_ms: 0.48675
+      type: 'test'
+      ...
+    # Subtest: stopMusic clears it; ambience is independent
+    ok 3 - stopMusic clears it; ambience is independent
+      ---
+      duration_ms: 0.487542
+      type: 'test'
+      ...
+    # Subtest: music is ducked to 35% of its level while a voice plays
+    ok 4 - music is ducked to 35% of its level while a voice plays
+      ---
+      duration_ms: 0.312459
+      type: 'test'
+      ...
+    # Subtest: subscribers are told about changes and can unsubscribe
+    ok 5 - subscribers are told about changes and can unsubscribe
+      ---
+      duration_ms: 0.099709
+      type: 'test'
+      ...
+    1..5
+ok 15 - music and ambience
+  ---
+  duration_ms: 4.027292
+  type: 'suite'
+  ...
+# Subtest: v4 nonverbal reactions
+    # Subtest: play one take on the voice bus from /audio/reactions-v4, and then() runs once at the natural end
+    ok 1 - play one take on the voice bus from /audio/reactions-v4, and then() runs once at the natural end
+      ---
+      duration_ms: 2.058333
+      type: 'test'
+      ...
+    # Subtest: anti-repeat: the same actor and kind never plays the same take twice in a row
+    ok 2 - anti-repeat: the same actor and kind never plays the same take twice in a row
+      ---
+      duration_ms: 3.429334
+      type: 'test'
+      ...
+    # Subtest: priority: pain/ultimate/death pre-empt a cast, a cast pre-empts a laugh, and equal or lower never stacks
+    ok 3 - priority: pain/ultimate/death pre-empt a cast, a cast pre-empts a laugh, and equal or lower never stacks
+      ---
+      duration_ms: 0.907084
+      type: 'test'
+      ...
+    # Subtest: priority also applies while the current reaction is still loading
+    ok 4 - priority also applies while the current reaction is still loading
+      ---
+      duration_ms: 0.422916
+      type: 'test'
+      ...
+    # Subtest: story dialogue always wins: no reaction while a story line is loading or playing, and a story line stops a reaction
+    ok 5 - story dialogue always wins: no reaction while a story line is loading or playing, and a story line stops a reaction
+      ---
+      duration_ms: 0.959125
+      type: 'test'
+      ...
+    # Subtest: sparse cooldown through the director bark path (nv:<actor>:<kind>), per actor and kind
+    ok 6 - sparse cooldown through the director bark path (nv:<actor>:<kind>), per actor and kind
+      ---
+      duration_ms: 0.294125
+      type: 'test'
+      ...
+    # Subtest: a missing reaction take is skipped silently: no speech fallback, no generic cue, nothing plays
+    ok 7 - a missing reaction take is skipped silently: no speech fallback, no generic cue, nothing plays
+      ---
+      duration_ms: 0.254875
+      type: 'test'
+      ...
+    # Subtest: muted, paused or sound off: no reaction; pause, mute and cancelVoice stop a playing one
+    ok 8 - muted, paused or sound off: no reaction; pause, mute and cancelVoice stop a playing one
+      ---
+      duration_ms: 0.747416
+      type: 'test'
+      ...
+    # Subtest: a late reaction is dropped (same 450 ms guard as cues)
+    ok 9 - a late reaction is dropped (same 450 ms guard as cues)
+      ---
+      duration_ms: 0.261917
+      type: 'test'
+      ...
+    # Subtest: Result chain: death then the boss laugh via then(); leaving cancels the chain
+    ok 10 - Result chain: death then the boss laugh via then(); leaving cancels the chain
+      ---
+      duration_ms: 4.892292
+      type: 'test'
+      ...
+    1..10
+ok 16 - v4 nonverbal reactions
+  ---
+  duration_ms: 14.54575
+  type: 'suite'
+  ...
+# Subtest: cancelCues()
+    # Subtest: stops playing one-shot effects only; music, ambience and the story voice keep playing
+    ok 1 - stops playing one-shot effects only; music, ambience and the story voice keep playing
+      ---
+      duration_ms: 0.856625
+      type: 'test'
+      ...
+    # Subtest: race: an effect still loading when cancelCues() is called never starts; a new cue afterwards does
+    ok 2 - race: an effect still loading when cancelCues() is called never starts; a new cue afterwards does
+      ---
+      duration_ms: 0.24575
+      type: 'test'
+      ...
+    # Subtest: a cue that already ended is forgotten (no stop on a finished source)
+    ok 3 - a cue that already ended is forgotten (no stop on a finished source)
+      ---
+      duration_ms: 0.230959
+      type: 'test'
+      ...
+    1..3
+ok 17 - cancelCues()
+  ---
+  duration_ms: 1.436459
+  type: 'suite'
+  ...
+# Subtest: v4 story voice paths
+    # Subtest: a story key loads /audio/voices-v4/<key> first
+    ok 1 - a story key loads /audio/voices-v4/<key> first
+      ---
+      duration_ms: 0.50425
+      type: 'test'
+      ...
+    # Subtest: a missing v4 story file falls back to the baseline file of the same key, once
+    ok 2 - a missing v4 story file falls back to the baseline file of the same key, once
+      ---
+      duration_ms: 0.399125
+      type: 'test'
+      ...
+    # Subtest: non-story voice keys (old battle barks, laughs) never use the v4 folder
+    ok 3 - non-story voice keys (old battle barks, laughs) never use the v4 folder
+      ---
+      duration_ms: 0.229
+      type: 'test'
+      ...
+    1..3
+ok 18 - v4 story voice paths
+  ---
+  duration_ms: 1.20375
+  type: 'suite'
+  ...
+# Subtest: setCinematicDuck()
+    # Subtest: true holds the music at 35% of its configured level; false restores it; music is never stopped
+    ok 1 - true holds the music at 35% of its configured level; false restores it; music is never stopped
+      ---
+      duration_ms: 0.62
+      type: 'test'
+      ...
+    # Subtest: overlapping with dialogue: one duck, not 35% of 35%; ending either keeps the duck while the other still holds it
+    ok 2 - overlapping with dialogue: one duck, not 35% of 35%; ending either keeps the duck while the other still holds it
+      ---
+      duration_ms: 0.972709
+      type: 'test'
+      ...
+    # Subtest: changing the music volume while ducked keeps 35% of the new level; master and mute stay independent
+    ok 3 - changing the music volume while ducked keeps 35% of the new level; master and mute stay independent
+      ---
+      duration_ms: 0.082875
+      type: 'test'
+      ...
+    # Subtest: pause and resume keep the duck state and do not stop the music
+    ok 4 - pause and resume keep the duck state and do not stop the music
+      ---
+      duration_ms: 0.304
+      type: 'test'
+      ...
+    # Subtest: sound off clears it; a request made while sound is off applies when sound is turned on
+    ok 5 - sound off clears it; a request made while sound is off applies when sound is turned on
+      ---
+      duration_ms: 0.193084
+      type: 'test'
+      ...
+    # Subtest: reactions and cancelCues do not change it
+    ok 6 - reactions and cancelCues do not change it
+      ---
+      duration_ms: 0.399334
+      type: 'test'
+      ...
+    1..6
+ok 19 - setCinematicDuck()
+  ---
+  duration_ms: 2.670041
+  type: 'suite'
+  ...
+# Subtest: v7 final-seal recitation (its own slot; launch-only; survives screen changes; stops on pause, mute, sound off)
+    # Subtest: loads /v7/audio/<stem>.m4a once and plays it once; a repeat while it plays is ignored
+    ok 1 - loads /v7/audio/<stem>.m4a once and plays it once; a repeat while it plays is ignored
+      ---
+      duration_ms: 0.593458
+      type: 'test'
+      ...
+    # Subtest: cancelVoice (a screen change, a new story line) does NOT stop it; cancelSeal does, and a late load never speaks
+    ok 2 - cancelVoice (a screen change, a new story line) does NOT stop it; cancelSeal does, and a late load never speaks
+      ---
+      duration_ms: 0.605125
+      type: 'test'
+      ...
+    # Subtest: pause, mute and sound off stop it
+    ok 3 - pause, mute and sound off stop it
+      ---
+      duration_ms: 0.887125
+      type: 'test'
+      ...
+    # Subtest: has priority: while it loads or plays, nonverbal reactions and barks are refused (no laugh over it)
+    ok 4 - has priority: while it loads or plays, nonverbal reactions and barks are refused (no laugh over it)
+      ---
+      duration_ms: 0.214458
+      type: 'test'
+      ...
+    # Subtest: is dropped when it could only start long after the launch; nothing plays with sound off
+    ok 5 - is dropped when it could only start long after the launch; nothing plays with sound off
+      ---
+      duration_ms: 0.664042
+      type: 'test'
+      ...
+    # Subtest: preloadVoice fetches the file early, so the launch reuses the decoded buffer (one request)
+    ok 6 - preloadVoice fetches the file early, so the launch reuses the decoded buffer (one request)
+      ---
+      duration_ms: 0.493542
+      type: 'test'
+      ...
+    # Subtest: the opening narration (v:v7:<stem>) is an ordinary exclusive story voice from /v7/audio/
+    ok 7 - the opening narration (v:v7:<stem>) is an ordinary exclusive story voice from /v7/audio/
+      ---
+      duration_ms: 0.225208
+      type: 'test'
+      ...
+    1..7
+ok 20 - v7 final-seal recitation (its own slot; launch-only; survives screen changes; stops on pause, mute, sound off)
+  ---
+  duration_ms: 3.941334
+  type: 'suite'
+  ...
+# Subtest: four boss finishers, one per chapter, 6-10 s; death 6 s; the ultimate clip IS the engine cut-in (3.0 s)
+ok 21 - four boss finishers, one per chapter, 6-10 s; death 6 s; the ultimate clip IS the engine cut-in (3.0 s)
+  ---
+  duration_ms: 20.936625
+  type: 'test'
+  ...
+# Subtest: timelines start at 0, are strictly increasing, end before the clip ends, and every beat has a caption
+ok 22 - timelines start at 0, are strictly increasing, end before the clip ends, and every beat has a caption
+  ---
+  duration_ms: 0.287958
+  type: 'test'
+  ...
+# Subtest: flash budget: at most 2 local brightness changes per finale and never more than 3 in any second
+ok 23 - flash budget: at most 2 local brightness changes per finale and never more than 3 in any second
+  ---
+  duration_ms: 0.112333
+  type: 'test'
+  ...
+# Subtest: innocent bosses are released; the Devil is slain and not redeemed; duels have no story rescue
+ok 24 - innocent bosses are released; the Devil is slain and not redeemed; duels have no story rescue
+  ---
+  duration_ms: 0.193041
+  type: 'test'
+  ...
+# Subtest: the delivered v4 clips in use (death, ultimate): actual names under /v4/video/, hashes equal the delivery record; the 4 old boss films stay
+ok 25 - the delivered v4 clips in use (death, ultimate): actual names under /v4/video/, hashes equal the delivery record; the 4 old boss films stay
+  ---
+  duration_ms: 15.819208
+  type: 'test'
+  ...
+# Subtest: finale cue keys are the confirmed existing effect keys; the death and duel finales leave vocals to the reaction API
+ok 26 - finale cue keys are the confirmed existing effect keys; the death and duel finales leave vocals to the reaction API
+  ---
+  duration_ms: 0.216208
+  type: 'test'
+  ...
+# Subtest: duel finale only for a server seal result with a winner; both perspectives; captions name the defeated wizard
+ok 27 - duel finale only for a server seal result with a winner; both perspectives; captions name the defeated wizard
+  ---
+  duration_ms: 0.209291
+  type: 'test'
+  ...
+# Subtest: result audio after a finale is quiet; otherwise a win cue or one death reaction then a laugh; actor ids
+ok 28 - result audio after a finale is quiet; otherwise a win cue or one death reaction then a laugh; actor ids
+  ---
+  duration_ms: 0.084042
+  type: 'test'
+  ...
+# Subtest: pending clips are never requested; reduced motion and failures use stills
+ok 29 - pending clips are never requested; reduced motion and failures use stills
+  ---
+  duration_ms: 0.308583
+  type: 'test'
+  ...
+# Subtest: finale keys: held or early keys never skip; buttons handle their own Enter; Space pauses; reduced motion steps
+ok 30 - finale keys: held or early keys never skip; buttons handle their own Enter; Space pauses; reduced motion steps
+  ---
+  duration_ms: 0.415209
+  type: 'test'
+  ...
+# Subtest: preserved content matches the frozen baseline snapshot (REQ-PRV-03)
+    # Subtest: has 30 spells, 10 videos, 39 voices and 4 bosses
+    ok 1 - has 30 spells, 10 videos, 39 voices and 4 bosses
+      ---
+      duration_ms: 1.378209
+      type: 'test'
+      ...
+    # Subtest: keeps the star distribution, the five wards and stable digests
+    ok 2 - keeps the star distribution, the five wards and stable digests
+      ---
+      duration_ms: 6.972834
+      type: 'test'
+      ...
+    # Subtest: spells have unique ids, non-empty ASCII text and a heal only on wards
+    ok 3 - spells have unique ids, non-empty ASCII text and a heal only on wards
+      ---
+      duration_ms: 0.610875
+      type: 'test'
+      ...
+    # Subtest: keeps the four bosses with their stable internal ids and people
+    ok 4 - keeps the four bosses with their stable internal ids and people
+      ---
+      duration_ms: 6.868584
+      type: 'test'
+      ...
+    1..4
+ok 31 - preserved content matches the frozen baseline snapshot (REQ-PRV-03)
+  ---
+  duration_ms: 17.767167
+  type: 'suite'
+  ...
+# Subtest: content points at real media files
+    # Subtest: every video and poster exists in public/video
+    ok 1 - every video and poster exists in public/video
+      ---
+      duration_ms: 0.709542
+      type: 'test'
+      ...
+    # Subtest: every voice key has an .m4a file and there are no extra files
+    ok 2 - every voice key has an .m4a file and there are no extra files
+      ---
+      duration_ms: 0.658167
+      type: 'test'
+      ...
+    # Subtest: every scene uses a known video and every voice line resolves for both player voices
+    ok 3 - every scene uses a known video and every voice line resolves for both player voices
+      ---
+      duration_ms: 1.197791
+      type: 'test'
+      ...
+    # Subtest: boss art, fonts and music exist
+    ok 4 - boss art, fonts and music exist
+      ---
+      duration_ms: 7.467084
+      type: 'test'
+      ...
+    # Subtest: every chapter intro and release scene exists
+    ok 5 - every chapter intro and release scene exists
+      ---
+      duration_ms: 11.372375
+      type: 'test'
+      ...
+    1..5
+ok 32 - content points at real media files
+  ---
+  duration_ms: 22.4075
+  type: 'suite'
+  ...
+# Subtest: credits are accurate and distinct (REQ-PRV-04)
+    # Subtest: credits MiniMax Design for music, voices, laughs, crowds and video, separately from built-in image generation and code art
+    ok 1 - credits MiniMax Design for music, voices, laughs, crowds and video, separately from built-in image generation and code art
+      ---
+      duration_ms: 1.160959
+      type: 'test'
+      ...
+    # Subtest: states the honest limits and who wrote the code
+    ok 2 - states the honest limits and who wrote the code
+      ---
+      duration_ms: 0.094667
+      type: 'test'
+      ...
+    1..2
+ok 33 - credits are accurate and distinct (REQ-PRV-04)
+  ---
+  duration_ms: 1.359916
+  type: 'suite'
+  ...
+# Subtest: first use (REQ-FLW-01, REQ-FLW-02)
+    # Subtest: v7 Play game: title, opening, story intro, every tutorial lesson (count from the list), then the MAP; a node plays the intro, then briefing and battle
+    ok 1 - v7 Play game: title, opening, story intro, every tutorial lesson (count from the list), then the MAP; a node plays the intro, then briefing and battle
+      ---
+      duration_ms: 2.309709
+      type: 'test'
+      ...
+    # Subtest: skipping the opening, the story intro and the training lands in the same places as finishing them
+    ok 2 - skipping the opening, the story intro and the training lands in the same places as finishing them
+      ---
+      duration_ms: 1.2595
+      type: 'test'
+      ...
+    # Subtest: a returning player resumes on the map with progress intact: no opening, intro or training again; the old wizard editor is unreachable
+    ok 3 - a returning player resumes on the map with progress intact: no opening, intro or training again; the old wizard editor is unreachable
+      ---
+      duration_ms: 5.927709
+      type: 'test'
+      ...
+    # Subtest: when every chapter is won, Play game goes to the map
+    ok 4 - when every chapter is won, Play game goes to the map
+      ---
+      duration_ms: 0.354584
+      type: 'test'
+      ...
+    # Subtest: events that do not belong to the current screen are ignored (same object)
+    ok 5 - events that do not belong to the current screen are ignored (same object)
+      ---
+      duration_ms: 1.032166
+      type: 'test'
+      ...
+    1..5
+ok 34 - first use (REQ-FLW-01, REQ-FLW-02)
+  ---
+  duration_ms: 65.625959
+  type: 'suite'
+  ...
+# Subtest: chapters: unlock, win, release (REQ-FLW-04, REQ-FLW-05)
+    # Subtest: chapters unlock in order after a win
+    ok 1 - chapters unlock in order after a win
+      ---
+      duration_ms: 0.522625
+      type: 'test'
+      ...
+    # Subtest: a win continues to the release scene and then the map; the Devil ends at the credits
+    ok 2 - a win continues to the release scene and then the map; the Devil ends at the credits
+      ---
+      duration_ms: 0.790167
+      type: 'test'
+      ...
+    # Subtest: winning a chapter twice does not duplicate progress, and gallery replays never record wins
+    ok 3 - winning a chapter twice does not duplicate progress, and gallery replays never record wins
+      ---
+      duration_ms: 7.325917
+      type: 'test'
+      ...
+    # Subtest: practice results never touch story progress
+    ok 4 - practice results never touch story progress
+      ---
+      duration_ms: 0.580333
+      type: 'test'
+      ...
+    1..4
+ok 35 - chapters: unlock, win, release (REQ-FLW-04, REQ-FLW-05)
+  ---
+  duration_ms: 10.338292
+  type: 'suite'
+  ...
+# Subtest: defeat, retry and quit (REQ-FLW-06, REQ-FLW-07)
+    # Subtest: a loss shows the result panel; Retry goes to the briefing and never replays a cinematic, however often
+    ok 1 - a loss shows the result panel; Retry goes to the briefing and never replays a cinematic, however often
+      ---
+      duration_ms: 0.441834
+      type: 'test'
+      ...
+    # Subtest: a Devil defeat plays the death finale (not also the soul-taken scene), then the panel; the original ending stays optional
+    ok 2 - a Devil defeat plays the death finale (not also the soul-taken scene), then the panel; the original ending stays optional
+      ---
+      duration_ms: 0.1725
+      type: 'test'
+      ...
+    # Subtest: Retry only exists after a loss
+    ok 3 - Retry only exists after a loss
+      ---
+      duration_ms: 0.099083
+      type: 'test'
+      ...
+    # Subtest: practice retry goes back into the battle with the same pace
+    ok 4 - practice retry goes back into the battle with the same pace
+      ---
+      duration_ms: 0.110625
+      type: 'test'
+      ...
+    # Subtest: quit asks first: cancel returns to the same battle, confirm leaves without a win or loss
+    ok 5 - quit asks first: cancel returns to the same battle, confirm leaves without a win or loss
+      ---
+      duration_ms: 3.007459
+      type: 'test'
+      ...
+    # Subtest: opening other screens is impossible mid-battle, mid-scene or while the quit dialog is open
+    ok 6 - opening other screens is impossible mid-battle, mid-scene or while the quit dialog is open
+      ---
+      duration_ms: 0.984166
+      type: 'test'
+      ...
+    1..6
+ok 36 - defeat, retry and quit (REQ-FLW-06, REQ-FLW-07)
+  ---
+  duration_ms: 5.305708
+  type: 'suite'
+  ...
+# Subtest: keyboard guard (REQ-FLW-03)
+    # Subtest: a held Enter (key repeat) advances at most one screen
+    ok 1 - a held Enter (key repeat) advances at most one screen
+      ---
+      duration_ms: 0.406292
+      type: 'test'
+      ...
+    # Subtest: a fresh key press inside the guard window is dropped; after the window it works
+    ok 2 - a fresh key press inside the guard window is dropped; after the window it works
+      ---
+      duration_ms: 0.186
+      type: 'test'
+      ...
+    # Subtest: mouse and touch are never delayed: a click right after a key transition works at once
+    ok 3 - mouse and touch are never delayed: a click right after a key transition works at once
+      ---
+      duration_ms: 0.45775
+      type: 'test'
+      ...
+    # Subtest: a click transition does not start a guard, so a key press right after it works
+    ok 4 - a click transition does not start a guard, so a key press right after it works
+      ---
+      duration_ms: 0.141917
+      type: 'test'
+      ...
+    # Subtest: system events (battle end from the last typed key) start the guard so typing cannot press the result button
+    ok 5 - system events (battle end from the last typed key) start the guard so typing cannot press the result button
+      ---
+      duration_ms: 0.124292
+      type: 'test'
+      ...
+    1..5
+ok 37 - keyboard guard (REQ-FLW-03)
+  ---
+  duration_ms: 1.750375
+  type: 'suite'
+  ...
+# Subtest: no traps and no loops
+    # Subtest: from every reachable state the title can be reached again, and every state has a way out
+    ok 1 - from every reachable state the title can be reached again, and every state has a way out
+      ---
+      duration_ms: 21.666041
+      type: 'test'
+      ...
+    # Subtest: reducing with no events changes nothing: there are no timer-driven transitions
+    ok 2 - reducing with no events changes nothing: there are no timer-driven transitions
+      ---
+      duration_ms: 0.209625
+      type: 'test'
+      ...
+    # Subtest: the screen union covers every name the UI will render
+    ok 3 - the screen union covers every name the UI will render
+      ---
+      duration_ms: 0.126541
+      type: 'test'
+      ...
+    1..3
+ok 38 - no traps and no loops
+  ---
+  duration_ms: 22.250542
+  type: 'suite'
+  ...
+# Subtest: v4 finale (finisher and death)
+    # Subtest: a story win goes battle -> finisher -> result exactly once; finale-done twice does nothing more
+    ok 1 - a story win goes battle -> finisher -> result exactly once; finale-done twice does nothing more
+      ---
+      duration_ms: 0.244875
+      type: 'test'
+      ...
+    # Subtest: practice wins and losses go straight to the result (fast); a replay is optional and records nothing
+    ok 2 - practice wins and losses go straight to the result (fast); a replay is optional and records nothing
+      ---
+      duration_ms: 0.251
+      type: 'test'
+      ...
+    # Subtest: gallery replay of a finisher returns to the gallery and records nothing
+    ok 3 - gallery replay of a finisher returns to the gallery and records nothing
+      ---
+      duration_ms: 0.097583
+      type: 'test'
+      ...
+    # Subtest: a held key cannot skip the finale; a click can at once; other screens cannot be opened from it
+    ok 4 - a held key cannot skip the finale; a click can at once; other screens cannot be opened from it
+      ---
+      duration_ms: 0.30825
+      type: 'test'
+      ...
+    1..4
+ok 39 - v4 finale (finisher and death)
+  ---
+  duration_ms: 1.081459
+  type: 'suite'
+  ...
+# Subtest: v4 first and repeated story death
+    # Subtest: only the first real loss of a chapter plays the death automatically; the flag is per chapter
+    ok 1 - only the first real loss of a chapter plays the death automatically; the flag is per chapter
+      ---
+      duration_ms: 0.299458
+      type: 'test'
+      ...
+    # Subtest: Replay the death goes back to the same result, records nothing, and the result stays quiet afterwards
+    ok 2 - Replay the death goes back to the same result, records nothing, and the result stays quiet afterwards
+      ---
+      duration_ms: 0.186833
+      type: 'test'
+      ...
+    # Subtest: the first-death flag survives the saved-profile validation (reload)
+    ok 3 - the first-death flag survives the saved-profile validation (reload)
+      ---
+      duration_ms: 0.642417
+      type: 'test'
+      ...
+    # Subtest: practice is always a fast result, won or lost, with no flag
+    ok 4 - practice is always a fast result, won or lost, with no flag
+      ---
+      duration_ms: 0.158708
+      type: 'test'
+      ...
+    # Subtest: a story win: finisher, then a quiet result (the finisher played the win audio)
+    ok 5 - a story win: finisher, then a quiet result (the finisher played the win audio)
+      ---
+      duration_ms: 0.172375
+      type: 'test'
+      ...
+    1..5
+ok 40 - v4 first and repeated story death
+  ---
+  duration_ms: 1.673041
+  type: 'suite'
+  ...
+# Subtest: media integrity (REQ-PRV-02)
+    # Subtest: the manifest lists 101 files: 22 assets, 54 audio (39 voices), 20 video, 5 fonts
+    ok 1 - the manifest lists 101 files: 22 assets, 54 audio (39 voices), 20 video, 5 fonts
+      ---
+      duration_ms: 2.58925
+      type: 'test'
+      ...
+    # Subtest: every file in public/ is byte-identical to the baseline hashes
+    ok 2 - every file in public/ is byte-identical to the baseline hashes
+      ---
+      duration_ms: 142.072417
+      type: 'test'
+      ...
+    # Subtest: the verifier detects a changed copy and a missing copy (working on temporary copies only)
+    ok 3 - the verifier detects a changed copy and a missing copy (working on temporary copies only)
+      ---
+      duration_ms: 10.849041
+      type: 'test'
+      ...
+    1..3
+ok 41 - media integrity (REQ-PRV-02)
+  ---
+  duration_ms: 337.681625
+  type: 'suite'
+  ...
+# Subtest: v5 NPC portraits in cinematics
+    # Subtest: Warden Rowan uses the painted NPC portrait in every scene; it is not the player preset "rowan"
+    ok 1 - Warden Rowan uses the painted NPC portrait in every scene; it is not the player preset "rowan"
+      ---
+      duration_ms: 0.630667
+      type: 'test'
+      ...
+    # Subtest: a freed person is shown only in their own release scene; their intro keeps the monster art
+    ok 2 - a freed person is shown only in their own release scene; their intro keeps the monster art
+      ---
+      duration_ms: 0.17375
+      type: 'test'
+      ...
+    # Subtest: every NPC line keeps its voice key (pictures and labels only; 22 voiced keys unchanged)
+    ok 3 - every NPC line keeps its voice key (pictures and labels only; 22 voiced keys unchanged)
+      ---
+      duration_ms: 0.110792
+      type: 'test'
+      ...
+    # Subtest: the four delivered NPC files match evidence/midnight-shelter-rebuild/v5/npc-art-assets.sha256
+    ok 4 - the four delivered NPC files match evidence/midnight-shelter-rebuild/v5/npc-art-assets.sha256
+      ---
+      duration_ms: 6.330833
+      type: 'test'
+      ...
+    1..4
+ok 42 - v5 NPC portraits in cinematics
+  ---
+  duration_ms: 8.331833
+  type: 'suite'
+  ...
+# Subtest: v5 player-wizard films
+    # Subtest: a painted preset selects its own ultimate and seal films; a custom or unknown look selects none
+    ok 1 - a painted preset selects its own ultimate and seal films; a custom or unknown look selects none
+      ---
+      duration_ms: 0.401583
+      type: 'test'
+      ...
+    # Subtest: the ultimate film lasts exactly the engine cut-in; the seal film is 3.0 s
+    ok 2 - the ultimate film lasts exactly the engine cut-in; the seal film is 3.0 s
+      ---
+      duration_ms: 0.080917
+      type: 'test'
+      ...
+    # Subtest: withSealPrefix puts the 3 s seal film before a boss finisher and shifts every beat by 3 s
+    ok 3 - withSealPrefix puts the 3 s seal film before a boss finisher and shifts every beat by 3 s
+      ---
+      duration_ms: 1.080541
+      type: 'test'
+      ...
+    # Subtest: no prefix without a film (custom wizard) and never on death or duel endings
+    ok 4 - no prefix without a film (custom wizard) and never on death or duel endings
+      ---
+      duration_ms: 0.248333
+      type: 'test'
+      ...
+    1..4
+ok 43 - v5 player-wizard films
+  ---
+  duration_ms: 2.06975
+  type: 'suite'
+  ...
+# Subtest: v6 player preparation and release (engine events)
+    # Subtest: choosing a card emits exactly one prepare (side a, the card name); typing keys and time add none
+    ok 1 - choosing a card emits exactly one prepare (side a, the card name); typing keys and time add none
+      ---
+      duration_ms: 52.399042
+      type: 'test'
+      ...
+    # Subtest: the finished card emits one launch with its spell name, and the release pose lasts RELEASE_SECONDS of engine time
+    ok 2 - the finished card emits one launch with its spell name, and the release pose lasts RELEASE_SECONDS of engine time
+      ---
+      duration_ms: 19.880917
+      type: 'test'
+      ...
+    # Subtest: panic (a typo) wins over preparing for its 1 s, then the underlying prepare returns
+    ok 3 - panic (a typo) wins over preparing for its 1 s, then the underlying prepare returns
+      ---
+      duration_ms: 1.2445
+      type: 'test'
+      ...
+    # Subtest: opening the final seal and hiding a memory word each emit one prepare
+    ok 4 - opening the final seal and hiding a memory word each emit one prepare
+      ---
+      duration_ms: 17.290708
+      type: 'test'
+      ...
+    # Subtest: no accuracy gate came back: a wrong key still costs Spirit and is never progress
+    ok 5 - no accuracy gate came back: a wrong key still costs Spirit and is never progress
+      ---
+      duration_ms: 0.416125
+      type: 'test'
+      ...
+    1..5
+ok 44 - v6 player preparation and release (engine events)
+  ---
+  duration_ms: 93.146167
+  type: 'suite'
+  ...
+# Subtest: v6 rival windup preparation (bot)
+    # Subtest: each windup start emits one prepare and each launch one release; the cadence is the same pace as before
+    ok 1 - each windup start emits one prepare and each launch one release; the cadence is the same pace as before
+      ---
+      duration_ms: 23.904125
+      type: 'test'
+      ...
+    # Subtest: the strip never announces a prepare (the caster pop-up shows it; one live event, not two)
+    ok 2 - the strip never announces a prepare (the caster pop-up shows it; one live event, not two)
+      ---
+      duration_ms: 0.457
+      type: 'test'
+      ...
+    1..2
+ok 45 - v6 rival windup preparation (bot)
+  ---
+  duration_ms: 24.702042
+  type: 'suite'
+  ...
+# Subtest: v6 PvP: both sides prepare and release from public events
+    # Subtest: a duel side choosing a card emits a prepare for that side with the public spell name
+    ok 1 - a duel side choosing a card emits a prepare for that side with the public spell name
+      ---
+      duration_ms: 0.375875
+      type: 'test'
+      ...
+    1..1
+ok 46 - v6 PvP: both sides prepare and release from public events
+  ---
+  duration_ms: 0.448709
+  type: 'suite'
+  ...
+# Subtest: v6 audio and pose art
+    # Subtest: a prepare plays the existing charged cue once, distinct from every release (attack) effect; no voice or bark
+    ok 1 - a prepare plays the existing charged cue once, distinct from every release (attack) effect; no voice or bark
+      ---
+      duration_ms: 0.276375
+      type: 'test'
+      ...
+    # Subtest: v7: exactly the 10 shipped pose images are delivered (Ember and the four enemies); the 6 preset images are unused, never requested
+    ok 2 - v7: exactly the 10 shipped pose images are delivered (Ember and the four enemies); the 6 preset images are unused, never requested
+      ---
+      duration_ms: 1.517209
+      type: 'test'
+      ...
+    1..2
+ok 47 - v6 audio and pose art
+  ---
+  duration_ms: 1.877333
+  type: 'suite'
+  ...
+# Subtest: v6: no player-facing copy promises an accuracy requirement (the gate is gone since v5)
+    # Subtest: no UI source or content string says the seal needs accuracy
+    ok 1 - no UI source or content string says the seal needs accuracy
+      ---
+      duration_ms: 9.884792
+      type: 'test'
+      ...
+    1..1
+ok 48 - v6: no player-facing copy promises an accuracy requirement (the gate is gone since v5)
+  ---
+  duration_ms: 10.04725
+  type: 'suite'
+  ...
+# Subtest: v7 fixed hero
+    # Subtest: is the painted Ember Wayfarer with the Ember voice and no private text; seat labels fit the protocol
+    ok 1 - is the painted Ember Wayfarer with the Ember voice and no private text; seat labels fit the protocol
+      ---
+      duration_ms: 4.108666
+      type: 'test'
+      ...
+    1..1
+ok 49 - v7 fixed hero
+  ---
+  duration_ms: 12.541667
+  type: 'suite'
+  ...
+# Subtest: v7 opening (batch 2: three film passages)
+    # Subtest: replaces the storyboard: three passages, each one delivered film and one narration line whose text is the script
+    ok 1 - replaces the storyboard: three passages, each one delivered film and one narration line whose text is the script
+      ---
+      duration_ms: 2.081167
+      type: 'test'
+      ...
+    1..1
+ok 50 - v7 opening (batch 2: three film passages)
+  ---
+  duration_ms: 2.263792
+  type: 'suite'
+  ...
+# Subtest: v7 guided tutorial
+    # Subtest: has a lesson for every step (more than six), each with brief, task and done text
+    ok 1 - has a lesson for every step (more than six), each with brief, task and done text
+      ---
+      duration_ms: 0.9535
+      type: 'test'
+      ...
+    # Subtest: a lesson is not done before the real action (no step completes by itself), and is done after it
+    ok 2 - a lesson is not done before the real action (no step completes by itself), and is done after it
+      ---
+      duration_ms: 40.1215
+      type: 'test'
+      ...
+    # Subtest: a curse lesson fails (Retry) when the curse wins, and is done when it is broken
+    ok 3 - a curse lesson fails (Retry) when the curse wins, and is done when it is broken
+      ---
+      duration_ms: 77.628209
+      type: 'test'
+      ...
+    # Subtest: memory: done only after hiding early with Enter, one peek and typing the word; typing without practising asks for a retry
+    ok 4 - memory: done only after hiding early with Enter, one peek and typing the word; typing without practising asks for a retry
+      ---
+      duration_ms: 29.42575
+      type: 'test'
+      ...
+    1..4
+ok 51 - v7 guided tutorial
+  ---
+  duration_ms: 150.448875
+  type: 'suite'
+  ...
+# Subtest: v7 memory early hide (engine)
+    # Subtest: Enter during the reveal hides the word at once with one event and one prepare; the reveal maximum is unchanged
+    ok 1 - Enter during the reveal hides the word at once with one event and one prepare; the reveal maximum is unchanged
+      ---
+      duration_ms: 1.580708
+      type: 'test'
+      ...
+    # Subtest: the old timeout path still hides the word by itself
+    ok 2 - the old timeout path still hides the word by itself
+      ---
+      duration_ms: 5.667833
+      type: 'test'
+      ...
+    1..2
+ok 52 - v7 memory early hide (engine)
+  ---
+  duration_ms: 7.406625
+  type: 'suite'
+  ...
+# Subtest: v7 story films (the fixed Ember hero)
+    # Subtest: covers every story scene with a delivered Ember film file at native length (the defeat film is the replacement)
+    ok 1 - covers every story scene with a delivered Ember film file at native length (the defeat film is the replacement)
+      ---
+      duration_ms: 1.622708
+      type: 'test'
+      ...
+    1..1
+ok 53 - v7 story films (the fixed Ember hero)
+  ---
+  duration_ms: 2.357
+  type: 'suite'
+  ...
+# Subtest: v7 opening, seal voices, finishers and enemy ultimates
+    # Subtest: each seal recitation is the chapter's exact final seal text, and its file exists
+    ok 1 - each seal recitation is the chapter's exact final seal text, and its file exists
+      ---
+      duration_ms: 2.2905
+      type: 'test'
+      ...
+    # Subtest: every boss finisher is its v7 film (hero + boss) at native length, with no seal prefix and captions inside it
+    ok 2 - every boss finisher is its v7 film (hero + boss) at native length, with no seal prefix and captions inside it
+      ---
+      duration_ms: 2.480333
+      type: 'test'
+      ...
+    # Subtest: the four enemy ultimates are registered (files exist) but not wired to play yet
+    ok 3 - the four enemy ultimates are registered (files exist) but not wired to play yet
+      ---
+      duration_ms: 0.26025
+      type: 'test'
+      ...
+    # Subtest: every registered v7 path is listed in a v7 hash manifest, and the manifests have the exact counts
+    ok 4 - every registered v7 path is listed in a v7 hash manifest, and the manifests have the exact counts
+      ---
+      duration_ms: 2.577125
+      type: 'test'
+      ...
+    1..4
+ok 54 - v7 opening, seal voices, finishers and enemy ultimates
+  ---
+  duration_ms: 8.194041
+  type: 'suite'
+  ...
+# Subtest: v7 seal recitation at launch (director)
+    # Subtest: your final seal launch plays its chapter recitation instead of the cast bark; the seal start preloads it
+    ok 1 - your final seal launch plays its chapter recitation instead of the cast bark; the seal start preloads it
+      ---
+      duration_ms: 1.654167
+      type: 'test'
+      ...
+    # Subtest: a duel view (spell name only) recites the Devil seal; the opponent's seal and ordinary spells never recite
+    ok 2 - a duel view (spell name only) recites the Devil seal; the opponent's seal and ordinary spells never recite
+      ---
+      duration_ms: 1.187583
+      type: 'test'
+      ...
+    1..2
+ok 55 - v7 seal recitation at launch (director)
+  ---
+  duration_ms: 4.776583
+  type: 'suite'
+  ...
+1..55
+# tests 195
+# suites 45
+# pass 195
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4405.276541

@@ -1,0 +1,33 @@
+#!/bin/zsh
+# SFX ingest: onset trim, fades, linear loudness gain (peak-capped), AAC 44.1 kHz. Temporary helper (removed after use).
+set -u
+cd /Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro
+L=/tmp/kiro-media-ingest.log
+D="/Users/wellesley/Movies/Hub/Projects/Untitled Project/store"
+T=/tmp/kiro-sfx-stage
+mkdir -p $T public/audio/sfx
+rm -f $T/*.wav
+echo "--- attempt 2 (attempt 1 failed: bc printed '.95' without a leading zero, rejected by afade)" >> $L
+meas() { ffmpeg -hide_banner -i "$1" -af ebur128=peak=sample -f null - 2>&1 | awk '/^ +I:/{i=$2} /^ +Peak:/{p=$2} END{print i, p}'; }
+while read k v st len fo tgt; do
+  fs=$(printf '%.3f' $(( len - fo )))
+  if ! ffmpeg -v error -y -i "$D/$v.mp3" -af "atrim=start=$st:duration=$len,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.005,afade=t=out:st=$fs:d=$fo" -ar 44100 -c:a pcm_f32le $T/$k.wav; then echo "$k FAILED trim" | tee -a $L; continue; fi
+  m=($(meas $T/$k.wav)); I=$m[1]; P=$m[2]
+  g1=$(( tgt - I )); g2=$(( -3.0 - P ))
+  if (( g1 < g2 )); then g=$g1; else g=$g2; fi
+  g=$(printf '%.2f' $g)
+  if ! ffmpeg -v error -y -i $T/$k.wav -af "volume=${g}dB" -ar 44100 -c:a aac -b:a 128k -movflags +faststart public/audio/sfx/$k.m4a; then echo "$k FAILED encode" | tee -a $L; continue; fi
+  m2=($(meas public/audio/sfx/$k.m4a))
+  echo "$k src=$v trim=${st}s+${len}s fadeout=${fo}s pre I=$I peak=$P gain=${g}dB -> final I=$m2[1] LUFS peak=$m2[2] dBFS" | tee -a $L
+done <<'EOF'
+player-attack ver_e3493adec635 0.05 1.20 0.25 -21
+player-hit ver_415a3fd9ebd6 0.11 0.70 0.15 -22
+clown-attack ver_7b918da7afa2 0.01 1.00 0.20 -21
+clown-hit ver_18cdb0589a0e 0.15 1.00 0.20 -22
+undertaker-attack ver_ce1b9f8a70c7 0.10 1.30 0.25 -21
+undertaker-hit ver_9eac24bdfe51 0.01 0.90 0.20 -22
+revenant-attack ver_abfbf2d59b3c 0.16 1.10 0.20 -21
+revenant-hit ver_a289da2f3145 0.22 0.90 0.20 -22
+devil-attack ver_cec25ed806ca 0.01 1.50 0.20 -21
+devil-hit ver_9775aac882ba 0.01 1.20 0.25 -22
+EOF

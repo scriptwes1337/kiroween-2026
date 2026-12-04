@@ -1,0 +1,35 @@
+{
+  "name": "story-wins",
+  "base": "http://127.0.0.1:4192",
+  "at": "2026-12-03T11:37:59.054Z",
+  "passed": 4,
+  "failed": 1,
+  "items": [
+    {
+      "label": "chapter 1 won by the bot",
+      "pass": true,
+      "detail": "{\"chapter\":1,\"bot\":{\"wpm\":110,\"err\":0.02},\"outcome\":\"won\",\"seconds\":31,\"keys\":177,\"wrongKeys\":2,\"hints\":3,\"curses\":[],\"ults\":0,\"memories\":1}"
+    },
+    {
+      "label": "after chapter 1 the player lands on the map",
+      "pass": true,
+      "detail": "map"
+    },
+    {
+      "label": "chapter 2 won by the bot",
+      "pass": true,
+      "detail": "{\"chapter\":2,\"bot\":{\"wpm\":120,\"err\":0.015},\"outcome\":\"won\",\"seconds\":38,\"keys\":250,\"wrongKeys\":2,\"hints\":0,\"curses\":[],\"ults\":0,\"memories\":1}"
+    },
+    {
+      "label": "after chapter 2 the player lands on the map",
+      "pass": true,
+      "detail": "map"
+    },
+    {
+      "label": "finished within 90 s wall clock",
+      "pass": false,
+      "detail": "timeout"
+    }
+  ],
+  "timedOut": true
+}

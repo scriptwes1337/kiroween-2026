@@ -1,0 +1,47 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Both files pass `node --check`. Last, the runner-contract paragraph in my evidence file:
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+OWNED SOURCE FROZEN. I changed only `qa/run-all.mjs`, `qa/lib/chrome.mjs` and the runner-contract section of `evidence/midnight-shelter-rebuild/qa-completion.md`. Both files pass `node --check`. I ran no browser, build, server or tests.
+
+**Cap contract:**
+- **Helper:** in `new Checks(name, maxMs)`, the cap is the larger of the script's explicit `maxMs` and the `QA_MAX_MS` env value. With neither set, it is 180 s, never infinite. When the cap runs out, the script saves its partial result with `timedOut: true` and one failing check, then exits 124.
+- **Runner caps,** passed to each child as `QA_MAX_MS`:
+
+| Script | Watchdog | Runner hard kill (+5 s) |
+|---|---|---|
+| story-wins | 360 000 ms | 365 s |
+| keyboard-focus | 240 000 ms | 245 s |
+| layout, feedback, privacy | 180 000 ms | 185 s |
+| all others (media, wizard, cinematic, first-use, tutorial, battle-cards, memory-curses, counters, practice, loss-retry, duel) | 180 000 ms | 185 s |
+
+The 5 s grace lets each script's own watchdog fire and save its result before the runner kills it. If a script's explicit cap is longer than the runner's, the runner's kill wins and the status is `killed-at-cap`.
+
+**Runner behaviour:**
+- **Order:** the 16 scripts run strictly one at a time against an already running `MS_BASE`. It never builds or starts a server, and exits 3 if no app answers.
+- **Cleanup:** each script runs in its own process group. At the hard cap the group gets SIGTERM, then SIGKILL 3 s later. The group is also SIGKILLed after every exit, so no Chrome outlives its script.
+- **Timeouts:** if the runner kills a script that saved no fresh result, it writes a failed result (`timedOut: true`) so a timeout can't read as a pass.
+- **Fresh results only:** a result counts only if it was written during that run. The runner exits 0 only if every script passed.
+
+Chrome still launches with its default autoplay policy (`channel: 'chrome', headless: true`, no override). Existing exports are unchanged.
+
+**Pass/fail state is unchanged from my last report:**
+- media 20/0 and cinematic 73/0 on 4192.
+- wizard 23/0 with 1 skip, and tutorial 38/0, both on stale 4182 only.
+- loss-retry has never passed: the death cry is cancelled by a UI bug in `App.tsx`, and a sound-turned-itself-off issue is still unconfirmed.
+- counters and practice have never run.
+- Audio unit tests 47/0; `npm test` 337/0.
+
+**Still blocked until root grants the browser token on a fresh production build:** re-running my seven scripts, the full `npm run qa`, and the wizard duel-payload check, which needs the duel lobby.

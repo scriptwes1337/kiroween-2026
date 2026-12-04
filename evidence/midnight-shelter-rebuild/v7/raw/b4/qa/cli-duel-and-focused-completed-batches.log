@@ -1,0 +1,244 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Check processes; read parseLook and HERO_LOOK uses
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Fix hero wire look; strengthen server tests
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Fix assertion; find client look handling
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read duel client reducer
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Client look hardening; run server/protocol tests
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Fix tsc; find lane ultimate label
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Find SOULFIRE packet label source
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read lane label code
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Name enemy ultimates in the lane
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Lane label unit test
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Move label to ts module; rerun focused tests
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Duel UI selectors
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Join input and room code display
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] How the duel HUD shows pace
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read duel HUD header
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Show both duel paces; let bot play duels
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Build and restart owned preview
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Verify served bundle; run fresh duel suite
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Fingerprints, media and provenance for the duel fix candidate
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Add lane-label and reduced scenarios; run soulfire
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read full soulfire failure detail
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Engine probe: Soulfire versus enemy ultimate
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Order named Soulfire clear last; unit test
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Rebuild; rerun Soulfire scenario
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run lethal and reduced-motion scenarios
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Rerun lethal with the known-good budget
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Split seal scenarios; trim combat suite
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run the seal recitation suite
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Add neutral first-loss check to flow suite
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Rerun flow suite on current bundle
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Rerun layout and tutorial on current bundle
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Preserve results; run cheap old suites in background
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Meanwhile, I'll prepare the run-all registration edits (file only, no run).
+[tool] Read rest of run-all
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check old suite progress
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Inspect the two failing old checks
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Prepare a peek probe (run after the batch)
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check old batch finished
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Archive old-suite failures; run peek probe
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Peek probe under the virtual clock
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Peek probe with a single 450 ms wait
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Rerun practice suite alone
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read the practice suite's leave helper
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Probe peek after the long idle segment
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Probe peek after idle with hint dismissal
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Rerun practice with more failure detail
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Fix label font, narrow hint rule, adapt cinematic block
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Rebuild; rerun the four fixed old suites
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the longer old suites in the background, sequentially.
+[tool] Run longer old suites in the background
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check long old suites progress
+[tool] status: InProgress
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: Completed
+[tool] Locate stale points in the failing old suites
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read stale spots in each failing suite
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] See where old layout walker stops
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Find expected screen names in layout suite
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Adapt layout, keyboard-focus and v5-map journeys
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read the loss-retry chapter loop
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Adapt loss-retry to the Devil defeat scene
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Rerun adapted old suites
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] See layout and map failure details
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed

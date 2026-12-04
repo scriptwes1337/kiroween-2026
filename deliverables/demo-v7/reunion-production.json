@@ -1,0 +1,28 @@
+{
+  "provider": "MiniMax Design",
+  "capabilityId": "generate_video:MiniMax-H3",
+  "params": {
+    "mode": "first-last-frame",
+    "audio": false,
+    "duration": 4
+  },
+  "prompt": "Global baseline: A four-second final reunion film for The Midnight Shelter. @\u56fe\u72471 is the exact opening frame and locks every character's identity, placement, clothing, architecture and the painterly cinematic style. The rescued neighbours celebrate sunrise after the curse is broken. Natural even skin tone. Detailed distressed cloth, softly moving warm dawn light, gentle haze, restrained natural physical movement. Preserve the family-friendly emotional reunion and the original composition. No added people or props, no captions, no logos. Silent picture only; existing narration and score remain separate.\n\u3010\u955c\u59341\u3011 Wide shot at the same eye level as the reference, one continuous shot without cuts. Camera begins at the reference composition and slowly glides forward a small distance, easing naturally to its end. The father in the center gently tightens his embrace around his daughter; she lifts her head a little and smiles at him. On the left, the performer lowers his offered paper flower towards the waiting child's hands; on the right, the librarian turns slightly towards the smiling warden, keeping her book steady. Preserve faces and correct hands, with small believable body movement visible from the beginning. Clothing and loose hair move in a soft morning breeze; background neighbours shift quietly, and haze drifts through the sunlit square. Do not freeze the image or merely pan a still. No speech, no sound effects, no music; fully silent.",
+  "referenceVersionId": "ver_953594109d42",
+  "taskId": "tsk_419fb243574f",
+  "resourceId": "res_c71a2a23d95b",
+  "versionId": "ver_803af5520882",
+  "name": "Midnight Shelter V7 \u2014 animated dawn reunion",
+  "nativeDurationSeconds": 4.458333,
+  "selectedSourceRangeSeconds": [
+    1,
+    2.3
+  ],
+  "timelineRangeSeconds": [
+    151.03333333333333,
+    152.33333333333334
+  ],
+  "speed": 1,
+  "scope": "Demo-only additive film; original image and shipped game media unchanged.",
+  "sourceAudioEnabled": false,
+  "sha256": "3b3693f7e9b0cbfac857b93e48802385a90eee972ec35fab3e4a4c4336383539"
+}

@@ -1,0 +1,297 @@
+{
+  "name": "memory-curses",
+  "base": "http://127.0.0.1:4192",
+  "at": "2026-12-03T11:36:05.480Z",
+  "passed": 56,
+  "failed": 0,
+  "items": [
+    {
+      "label": "B swarm: seed 1 brings the swarm curse",
+      "pass": true,
+      "detail": "swarm"
+    },
+    {
+      "label": "B swarm: the panel shows DEFEND, a title, an instruction and a running timer",
+      "pass": true,
+      "detail": "🛡 DEFEND / GHOST SWARM / 7.8s left /  / Type any ghost name. It clears on its last letter. /  / 👻 moon / 👻 shadow / \ud83d"
+    },
+    {
+      "label": "B swarm: the curse timer runs (a curse is gameplay, not a frozen dialog)",
+      "pass": true,
+      "detail": "7.8s left -> 7.4s left"
+    },
+    {
+      "label": "B swarm: a key that starts no ghost name costs Spirit and shows WRONG KEY",
+      "pass": true,
+      "detail": "88->87"
+    },
+    {
+      "label": "B swarm: nothing clipped at 1280x720",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B swarm: the curse is broken through the keyboard (event shown, Soulfire +20)",
+      "pass": true,
+      "detail": "Wayfarer breaks the swarm curse. charge 0->20"
+    },
+    {
+      "label": "B swarm: each ghost name cleared on its last letter (no Space needed)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: the story reaches the memory ward",
+      "pass": true,
+      "detail": "stopWhen"
+    },
+    {
+      "label": "A: an Enter within 400 ms of the hint opening does not dismiss it; letters are not charged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: the event strip names the hint in words, not an internal id",
+      "pass": true,
+      "detail": "New: Memory ward."
+    },
+    {
+      "label": "A: the first-occurrence hint freezes lane and rival while open",
+      "pass": true,
+      "detail": "{\"lane\":\"0.000\",\"cast\":\"1\"}"
+    },
+    {
+      "label": "A: memory is ready with an explicit ready control",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: study state shows LOCKED and the word",
+      "pass": true,
+      "detail": "lantern"
+    },
+    {
+      "label": "A: typing while locked changes nothing and costs nothing",
+      "pass": true,
+      "detail": "state=locked 100->100"
+    },
+    {
+      "label": "A: nothing is clipped in the locked memory panel at 1280x720",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: an Enter right as the word hides does not trigger a paid peek",
+      "pass": true,
+      "detail": "100->100"
+    },
+    {
+      "label": "A: UNLOCKED. Type it from memory. is shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B ink: seed 2 brings the ink curse",
+      "pass": true,
+      "detail": "ink"
+    },
+    {
+      "label": "B ink: the panel shows DEFEND, a title, an instruction and a running timer",
+      "pass": true,
+      "detail": "🛡 DEFEND / INK CURSE / 8.0s left /  / Type the cleansing word. /  / claw /  / Typed:"
+    },
+    {
+      "label": "B ink: the curse timer runs (a curse is gameplay, not a frozen dialog)",
+      "pass": true,
+      "detail": "8.0s left -> 7.6s left"
+    },
+    {
+      "label": "B ink: a wrong character shows in red and costs Spirit",
+      "pass": true,
+      "detail": "88->87"
+    },
+    {
+      "label": "B ink: nothing clipped at 1280x720",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: Enter peeks on purpose: costs 4 Spirit and shows the word again",
+      "pass": true,
+      "detail": "100 -> 96"
+    },
+    {
+      "label": "B ink: the curse is broken through the keyboard (event shown, Soulfire +20)",
+      "pass": true,
+      "detail": "Wayfarer breaks the ink curse. charge 0->20"
+    },
+    {
+      "label": "A: typing the word from memory completes the ward (hints mid-word are dismissed and typing resumes)",
+      "pass": true,
+      "detail": "stage=choose"
+    },
+    {
+      "label": "A: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B bones: seed 3 brings the bones curse",
+      "pass": true,
+      "detail": "bones"
+    },
+    {
+      "label": "B bones: the panel shows DEFEND, a title, an instruction and a running timer",
+      "pass": true,
+      "detail": "🛡 DEFEND / BONE CURSE / 8.0s left /  / Press J, K, L in the order shown. /  / ORDER /  / J / J / K / K / J / L /  / OR "
+    },
+    {
+      "label": "B bones: the curse timer runs (a curse is gameplay, not a frozen dialog)",
+      "pass": true,
+      "detail": "8.0s left -> 7.6s left"
+    },
+    {
+      "label": "B bones: a wrong key shows START AGAIN, resets to key 1 and costs Spirit",
+      "pass": true,
+      "detail": "index=0 88->87"
+    },
+    {
+      "label": "B bones: the typing strip also says START AGAIN",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B bones: the on-screen pad button presses the same key",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B bones: nothing clipped at 1280x720",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B bones: the curse is broken through the keyboard (event shown, Soulfire +20)",
+      "pass": true,
+      "detail": "Wayfarer breaks the bones curse. charge 0->20"
+    },
+    {
+      "label": "B swarm+ink+bones: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: a word jinx telegraph appears while casting",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: big WORD JINX label with old → new",
+      "pass": true,
+      "detail": "WORD JINX Necromantic → nmaeoNtrcci. Your unfinished word is cleared. in 0.9s"
+    },
+    {
+      "label": "B storm: seed 4 brings the storm curse",
+      "pass": true,
+      "detail": "storm"
+    },
+    {
+      "label": "B storm: the panel shows DEFEND, a title, an instruction and a running timer",
+      "pass": true,
+      "detail": "🛡 DEFEND / STORM CURSE / 8.0s left /  / Press the arrow keys in the order shown. /  / ORDER /  / ← / → / → / ← / → /  /"
+    },
+    {
+      "label": "C: nothing clipped with the jinx banner at 1280x720",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B storm: the curse timer runs (a curse is gameplay, not a frozen dialog)",
+      "pass": true,
+      "detail": "8.0s left -> 7.6s left"
+    },
+    {
+      "label": "B storm: a wrong key shows START AGAIN, resets to key 1 and costs Spirit",
+      "pass": true,
+      "detail": "index=0 88->87"
+    },
+    {
+      "label": "B storm: the typing strip also says START AGAIN",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B storm: the on-screen pad button presses the same key",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: the target word changed; committed words kept, uncommitted input cleared",
+      "pass": true,
+      "detail": "before=\"Necromant\" after=\"\" text=\"nmaeoNtrcci Transubstantiation: Rise!\""
+    },
+    {
+      "label": "C: a note names the changed word",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B storm: nothing clipped at 1280x720",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B storm: the curse is broken through the keyboard (event shown, Soulfire +20)",
+      "pass": true,
+      "detail": "Wayfarer breaks the storm curse. charge 0->20"
+    },
+    {
+      "label": "B mirror: seed 5 brings the mirror curse",
+      "pass": true,
+      "detail": "mirror"
+    },
+    {
+      "label": "B mirror: the panel shows DEFEND, a title, an instruction and a running timer",
+      "pass": true,
+      "detail": "🛡 DEFEND / MIRROR CURSE / 8.0s left /  / Type the word backwards. /  / spirit /  / Type it backwards:"
+    },
+    {
+      "label": "B mirror: the curse timer runs (a curse is gameplay, not a frozen dialog)",
+      "pass": true,
+      "detail": "8.0s left -> 7.6s left"
+    },
+    {
+      "label": "B mirror: a wrong character shows in red and costs Spirit",
+      "pass": true,
+      "detail": "88->87"
+    },
+    {
+      "label": "B mirror: nothing clipped at 1280x720",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B mirror: an expired curse costs Spirit and clears",
+      "pass": true,
+      "detail": "87->65 \"Wayfarer fails the mirror curse and loses 10 Spirit.\""
+    },
+    {
+      "label": "B storm+mirror: no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "wallSeconds": 62,
+  "seeds": {
+    "swarm": 1,
+    "ink": 2,
+    "bones": 3,
+    "storm": 4,
+    "mirror": 5
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "v7-credits",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T21:51:36.568Z",
+  "passed": 10,
+  "failed": 0,
+  "items": [
+    {
+      "label": "C 1280x720: no document or nested scroll; all 7 sections fully visible",
+      "pass": true,
+      "detail": "{\"sr\":{\"docH\":720,\"vh\":720,\"docW\":1280,\"vw\":1280,\"nested\":[]},\"clip\":[],\"small\":[]}"
+    },
+    {
+      "label": "C: credits name the v7 media (poses and arenas by image generation; films, ultimates and neutral defeat by MiniMax) and Kiro/Codex roles",
+      "pass": true,
+      "detail": "2323 chars"
+    },
+    {
+      "label": "C: no customization promise; honest limits kept",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: credit text is at least 14 px",
+      "pass": true,
+      "detail": "15,15,15,15,15,15,15"
+    },
+    {
+      "label": "C 1366x768: no document or nested scroll; all 7 sections fully visible",
+      "pass": true,
+      "detail": "{\"sr\":{\"docH\":768,\"vh\":768,\"docW\":1366,\"vw\":1366,\"nested\":[]},\"clip\":[],\"small\":[]}"
+    },
+    {
+      "label": "C 390x844: no horizontal overflow, 44 px targets",
+      "pass": true,
+      "detail": "{\"sr\":{\"docH\":1352,\"vh\":844,\"docW\":390,\"vw\":390,\"nested\":[]},\"clip\":[\"text 378x902 outside 378x1340\",\"fonts 378x976 outside 378x1340\",\"code 378x1175 outside 378x1340\",\"limits 378x1332 outside 378x1340\"],\"small\":[]}"
+    },
+    {
+      "label": "F 1280x720: cast labels are at least 14 px, in their row and clear of the figures; no scroll",
+      "pass": true,
+      "detail": "6 samples; fonts 14;  {\"docH\":720,\"vh\":720,\"docW\":1280,\"vw\":1280,\"nested\":[]}"
+    },
+    {
+      "label": "F 1280x720: no external requests and no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "F 1366x768: cast labels are at least 14 px, in their row and clear of the figures; no scroll",
+      "pass": true,
+      "detail": "6 samples; fonts 14;  {\"docH\":768,\"vh\":768,\"docW\":1366,\"vw\":1366,\"nested\":[]}"
+    },
+    {
+      "label": "F 1366x768: no external requests and no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

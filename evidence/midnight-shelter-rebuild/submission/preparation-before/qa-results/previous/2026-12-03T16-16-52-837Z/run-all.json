@@ -1,0 +1,39 @@
+{
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T16:14:21.378Z",
+  "scripts": 2,
+  "passed": 1,
+  "notPassed": 1,
+  "rows": [
+    {
+      "name": "practice",
+      "file": "qa/practice.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 19,
+      "passed": 19,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "v4-audio",
+      "file": "qa/v4-audio.mjs",
+      "args": [],
+      "capMs": 425000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 85.1,
+      "passed": 126,
+      "failed": 3,
+      "failedChecks": [
+        "ember/undertaker: my spell's arrival plays sfx/undertaker-hit and a undertaker-hurt-NN reaction",
+        "ash/devil: my finished spell plays sfx/player-attack and a player-ash-cast-NN reaction, no devil-hit yet",
+        "result: my death reaction plays, then the boss laugh starts only after it really ended"
+      ],
+      "skipped": []
+    }
+  ]
+}

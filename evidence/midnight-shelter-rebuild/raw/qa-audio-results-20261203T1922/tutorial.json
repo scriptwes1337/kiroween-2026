@@ -1,0 +1,199 @@
+{
+  "name": "tutorial",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T11:05:59.110Z",
+  "passed": 38,
+  "failed": 0,
+  "items": [
+    {
+      "label": "step 1 is \"cast\" with one sentence and a Skip step control",
+      "pass": true,
+      "detail": "Lesson 1 of 5 · Cast a spell. Press 1, 2 or 3 to choose a card, then type its text exactly"
+    },
+    {
+      "label": "step 1: one highlighted target (hand)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "step 1 (cast) completes through real play",
+      "pass": true,
+      "detail": "40 keys, ended=stopWhen"
+    },
+    {
+      "label": "step 1: a held Enter moves to exactly the next step",
+      "pass": true,
+      "detail": "typo"
+    },
+    {
+      "label": "step 2 is \"typo\" with one sentence and a Skip step control",
+      "pass": true,
+      "detail": "Lesson 2 of 5 · Typos hurt. Press a wrong key on purpose, then Backspace and finish. A typ"
+    },
+    {
+      "label": "step 2: one highlighted target (typing)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "step 2 (typo) completes through real play",
+      "pass": true,
+      "detail": "26 keys, ended=stopWhen"
+    },
+    {
+      "label": "lesson 2: the typo cost Spirit and training did not end",
+      "pass": true,
+      "detail": "100 -> 98"
+    },
+    {
+      "label": "step 2: clicking Continue moves to the next step at once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "step 3 is \"heal\" with one sentence and a Skip step control",
+      "pass": true,
+      "detail": "Lesson 3 of 5 · Attack or heal. Choose the card marked Ward and finish it. A ward heals on"
+    },
+    {
+      "label": "step 3: one highlighted target (ward)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "step 3 (heal) completes through real play",
+      "pass": true,
+      "detail": "13 keys, ended=stopWhen"
+    },
+    {
+      "label": "lesson 3: the ward healed (Spirit went up from 60)",
+      "pass": true,
+      "detail": "spirit 68"
+    },
+    {
+      "label": "step 3: a held Enter moves to exactly the next step",
+      "pass": true,
+      "detail": "curse"
+    },
+    {
+      "label": "step 4 is \"curse\" with one sentence and a Skip step control",
+      "pass": true,
+      "detail": "Lesson 4 of 5 · Break a curse. A curse is coming. Type the cleansing word before its timer"
+    },
+    {
+      "label": "step 4: one highlighted target (curse)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "step 4 (curse) completes through real play",
+      "pass": true,
+      "detail": "17 keys, ended=stopWhen"
+    },
+    {
+      "label": "lesson 4: breaking the curse is confirmed in the strip",
+      "pass": true,
+      "detail": "Wayfarer breaks the ink curse."
+    },
+    {
+      "label": "step 4: clicking Continue moves to the next step at once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "step 5 is \"memory\" with one sentence and a Skip step control",
+      "pass": true,
+      "detail": "Lesson 5 of 5 · Memory ward (part 1 of 2). Press Enter, memorise the word while it shows, "
+    },
+    {
+      "label": "step 5: one highlighted target (memory)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "step 5 (memory) completes through real play",
+      "pass": true,
+      "detail": "8 keys, ended=stopWhen"
+    },
+    {
+      "label": "step 5: a held Enter moves to exactly the next step",
+      "pass": true,
+      "detail": "ultimate"
+    },
+    {
+      "label": "step 6 is \"ultimate\" with one sentence and a Skip step control",
+      "pass": true,
+      "detail": "Lesson 5 of 5 · Soulfire (part 2 of 2). Your Soulfire is full. Press Shift+Enter or tap So"
+    },
+    {
+      "label": "step 6: one highlighted target (ultimate)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "step 6 (ultimate) completes through real play",
+      "pass": true,
+      "detail": "0 keys, ended=stopWhen"
+    },
+    {
+      "label": "the last step offers \"Finish training\"",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "after a held Enter the chapter 1 intro is on line 1 of 3 (the key did not run on)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Enter pressed 100 ms after a keyboard transition is ignored (still on the briefing)",
+      "pass": true,
+      "detail": "briefing"
+    },
+    {
+      "label": "Enter after the 400 ms window starts the battle",
+      "pass": true,
+      "detail": "battle"
+    },
+    {
+      "label": "the profile records training as done and seen scenes, and nothing typed",
+      "pass": true,
+      "detail": "{\"completed\":[],\"trainingDone\":true,\"wizardSaved\":true,\"seenScenes\":[\"story-intro\",\"miso-intro\"],\"seenHints\":[]}"
+    },
+    {
+      "label": "no spell text (what the player typed) is anywhere in localStorage",
+      "pass": true,
+      "detail": "486 chars checked against 30 spell texts"
+    },
+    {
+      "label": "Skip step moves through every step without playing it",
+      "pass": true,
+      "detail": "cast>typo>heal>curse>memory>ultimate"
+    },
+    {
+      "label": "the last step has no Skip step, only Skip training / Finish",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Esc in training opens \"Training paused\" and says nothing can be lost",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Skip training goes to the chapter 1 intro",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

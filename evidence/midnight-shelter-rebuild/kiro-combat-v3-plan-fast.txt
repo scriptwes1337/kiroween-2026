@@ -1,0 +1,52 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+The combat v3 report is written, but this is analysis only. I changed no source, test, UI or server file, and ran no browser, build or server. The report is `evidence/midnight-shelter-rebuild/combat-v3-engine.md`. I also ran one scripted engine sweep (Devil, 16 seeds per cell) with the test controller.
+
+**Why a 61 WPM player can win**
+- **Clock:** the bot's clock is not typed characters. It adds `rivalWpm/60` "words" a second, so 120 WPM is 2 words a second. One launch costs 5 words, which is one launch every 2.5 s of unpaused time.
+- **Weak damage:** a launch costs 5 words whatever it is, and damage is only 3 of the 8 plan slots (the rest are curses and jinxes). That gives the bot about 0.9 damage per word. Cards give a human 3.5 to 6.4, so the nominal 120 WPM Devil deals about 1.8 damage/s against the 61 WPM human's 3.8. It acts like a 30 WPM damage dealer.
+- **Whitespace unit:** a 5-star card has 6.5 whitespace words but 13.1 standard 5-character words. A whitespace count halves its real typing cost.
+- **Pauses:** the bot clock is skipped during a player's curse defence. The whole battle freezes during every curse or jinx telegraph, memory study, Soulfire cut-in and hint. In my sweep, at 72 WPM and 98% key accuracy, the bot ran at about 72% of its nominal launch rate. That is about 55 s of pause in 197 s. The total is measured; the split between sources is estimated.
+- **Counters:** a 12-damage bot packet is destroyed by any player packet of 12 or more, which survives with the rest. Only 40% of the bot's damage landed (153 of about 385).
+
+**Controller results (not humans, no human threshold implied)**
+
+| Controller speed / key accuracy | Wins |
+|---|---|
+| 45 WPM, any accuracy | 0/16 |
+| 60 WPM, 0.98 | 8/16 |
+| 72 WPM, 0.98 | 15/16 |
+| 120 WPM, 0.98 | 16/16 |
+
+- **Test-controller flaw:** the existing simulation step of 0.05 s rounds 61 and 75 WPM to the same 60 WPM. I used a step of 1/60 s, so the sweep reflects the speeds it labels.
+- **Unknown:** I could not find the "61 WPM, 98%, 25 words" figure in the evidence folder, so I cannot say which unit it counted in.
+
+**Proposed fix**
+- **Bot clock:** each boss move gets a cost in characters, typed at `rivalWpm × 5 / 60` characters a second. The windup is visible and does not freeze for the player's defence, and the recovery after a move is the player's opening.
+- **Counters and phases:** a counter during a move's flight extends that move's recovery. Phases switch on boss Spirit thresholds and add tempo, shorter recovery, paired volleys and a jinx in every volley, never more HP.
+- **No idle locks:** a seal in flight no longer blocks the caster, and a countered seal becomes a queued prompt. In a duel, a broken ward no longer locks the side. An anti-stall rule replaces the old lockout: a seal cannot be countered by packets launched after it, while packets already in flight still counter it. I have not simulated this rule.
+- **API additions:**
+  - `Packet.cardId?`, `Packet.stars?` and `Packet.moveId?`.
+  - `GameEvent.packetId?`, `GameEvent.cardId?`, `GameEvent.otherPacketId?`, `GameEvent.pos?` (0..1) and `GameEvent.removed?` for counters.
+  - `effectivePace(b, side)`, a standard 5-character pace over a recent window.
+  - `pendingLethal(b, side)` as an advisory only.
+  - `botMoveView(b)`.
+  - `canLaunchOrdinary` stays exported and returns true.
+
+**Effects on existing work if approved**
+- The character-cost bot changes every Story and Practice balance number, so all rival sweeps and `tests/simulation.test.ts` must be re-derived.
+- The 22 `tests/engine-duel-broken.test.ts` tests and the `tests/engine-final.test.ts` expectations change.
+- The server lockout tests and the `qa/duel.mjs` lockout and recast scenarios become obsolete.
+- Making a character-cost bot hit at card efficiency would deal about 8 damage/s unopposed, which is a balance change. I propose starting the Devil near 4-5 damage/s unopposed, to be tuned by sweep. Root needs to confirm that target before I implement.
+
+The Lantern Ledger story spine is outside engine scope, and the report says so. The sweep script and its outputs are in `/tmp/cv3/`, not in the repository.
+
+**Next step, after your review:** I implement this, run the engine and simulation tests, and then sweep 60/90/120 WPM by accuracy 0.95 to 0.995 at 16 seeds per cell. I will report controller behaviour only.

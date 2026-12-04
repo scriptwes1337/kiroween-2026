@@ -1,0 +1,12 @@
+batch 4 final preflight fingerprints, 2026-12-03T22:09:53Z
+source tree: f36cf0984f482951bd0c2ce1cb460480f0714cca9e831ecf52a77f7292973f77
+  command: find src server content index.html package.json package-lock.json vite.config.* tsconfig*.json -type f | LC_ALL=C sort | xargs shasum -a 256 | shasum -a 256
+tests: a5841a5b39524600e0c0c28c46567745965c5e5151defc9391bb1747c76d8dd4
+qa scripts (qa/*.mjs qa/lib/*.mjs): c98bbc2a9dffade4ea9696e711c1d150974b4111138171f7046d2efc537cddbf
+content/credits.json 267f43eeb56079895c72d8eb1b40c03464084f82e2d1a81602ad9dfc5bbf5683
+bb4bf6c4cd186e0618c516e796b079175f912a17cf6a32a74565235e70657681  dist/index.html
+19cf842ebd419039a35ccfeb2cfdfdd737c149b9c4e67066313ec0327c7e956c  dist/assets/index-o3Uj9Zmt.js
+bc364e313a3058231b0194a711411ef8c9f375e8bb7003f1b84c7e389ac83f2d  dist/assets/index-Cl7Lgv7I.css
+preview pid 2773 serves index-o3Uj9Zmt.js index-Cl7Lgv7I.css 
+served /assets/index-o3Uj9Zmt.js 19cf842ebd419039a35ccfeb2cfdfdd737c149b9c4e67066313ec0327c7e956c
+served /assets/index-Cl7Lgv7I.css bc364e313a3058231b0194a711411ef8c9f375e8bb7003f1b84c7e389ac83f2d

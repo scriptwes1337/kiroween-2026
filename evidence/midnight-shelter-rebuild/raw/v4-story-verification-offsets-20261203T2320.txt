@@ -1,0 +1,26 @@
+verification duration 240.17 rows 25
+clown-memory              1.000   10.380  I only wanted the children to laugh again. He promised they would never be afraid.
+clown-release            11.380   20.080  My name was Elias. I remember their laughter now. Please, do not let him take it again.
+clown-taunt              21.080   27.940  A wizard! Do a trick for me. Make the screaming stop.
+devil-break              28.940   33.120  No. Their names belong to me!
+devil-march              34.120   38.990  Rise, my faithful. Kiro Town is ours.
+devil-soul               39.990   49.030  Such a gifted wizard. Such a generous soul. Welcome to my collection.
+devil-taunt              50.030   61.020  You call them curses. I call them agreements. You freed three names from my ledger. Now I will write yours.
+player-ash-death         62.020   64.940  No! My soul!
+player-ash-defy          65.940   72.060  You preyed on their kindness. Their debts end with me.
+player-ash-promise       73.060   79.300  Then I will break his contracts. No soul left behind.
+player-ember-death       80.300   83.680  No! My soul!
+player-ember-defy        84.680   90.430  You preyed on their kindness. Their debts end with me.
+player-ember-promise     91.430  100.110  Then I will break his contracts. No soul left behind.
+revenant-memory         101.110  112.590  I hid them between the shelves. He promised the fire would never reach them. Then he locked the doors.
+revenant-release        113.590  126.940  My name is Mara. He owns the promises, not the people. Destroy the first contract in the clock tower.
+revenant-taunt          127.940  139.320  Every name in this book is a person I could not save. Shall I write yours next?
+undertaker-memory       140.320  152.030  When the fever came, I stayed. He said he could bring my daughter home.
+undertaker-release      153.030  163.220  I am Tomas. I was afraid she would be alone. Tell her I never stopped looking.
+undertaker-taunt        164.220  174.970  I dug a grave for every neighbour. There is one left. It has your name.
+warden-clown            175.970  183.300  Elias is free. The funeral bell is still ringing. Follow it to the graveyard.
+warden-curse            184.300  198.570  Those creatures were our neighbours. The Devil offered to save the people they loved. He took their souls instead.
+warden-dawn             199.570  208.470  Look! The sun. Elias, Tomas, Mara. You are all here. Kiro Town is alive again!
+warden-revenant         209.470  219.020  The three souls are free. But the Devil can bind them again. End this in the clock tower.
+warden-undertaker       220.020  227.030  You brought Tomas back. The last contract is hidden in the town library.
+warden-warning          228.030  239.170  Kiro Town has not seen dawn in seven nights. We called for our finest wizard. Thank you for coming.

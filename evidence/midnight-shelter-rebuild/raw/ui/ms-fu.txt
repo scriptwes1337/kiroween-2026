@@ -1,0 +1,14 @@
+PASS  title shows "Begin the story" focused
+PASS  held Enter from the title reaches the wizard and stops there  (wizard)
+PASS  a click straight after a keyboard transition works
+PASS  held Enter advances one prologue line, not all three  (0 -> 1)
+PASS  prologue leads to the Training Hall (not straight to a battle)
+PASS  training screen has no scroll at 1280x720  ({"docH":720,"vh":720,"docW":1280,"vw":1280,"nested":[]})
+PASS  lesson 1 completes by casting a real spell  (25 keys)
+PASS  Enter continues to lesson 2
+PASS  skip training goes to the chapter 1 intro cinematic
+PASS  briefing shows at most three lines and a Begin button
+PASS  battle starts at the card choice  (choose)
+PASS  no external requests
+PASS  no page errors
+first-use: 13 passed, 0 failed

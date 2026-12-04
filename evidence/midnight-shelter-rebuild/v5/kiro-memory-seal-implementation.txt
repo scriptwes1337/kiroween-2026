@@ -1,0 +1,102 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The v5 memory and final-seal changes are in the engine, and the source is frozen. The focused tests pass, 76 of 76, and `tsc --noEmit` exits 0.
+
+**Final seal**
+- The accuracy check on seal arrival is deleted, so `final-failed` is never emitted. `config.gate` is ignored even if something sets it nonzero, which a test confirms.
+- `CHAPTER_BALANCE.gate` and the Duel gate are now 0. I kept the fields so UI code still compiles.
+- The seal still needs its exact text. A wrong key still costs Spirit, still helps the rival or opponent, and blocks the seal until fixed with Backspace.
+- Ordinary spells never had an accuracy gate. They keep exact typing and the same typo penalties.
+
+**Memory ward**
+- New pure module `src/shared/engine/memory.ts`, also re-exported from the engine `index.ts`:
+  ```ts
+  MEMORY_BANKS: Readonly<Record<ChapterId, readonly string[]>>
+  interface MemoryExposure { reveal: number; peek: number }   // seconds
+  MEMORY_EXPOSURE: Readonly<Record<ChapterId, MemoryExposure>>
+  memoryExposure(chapter: ChapterId): MemoryExposure
+  MEMORY_HISTORY = 2
+  drawMemoryWord(seed: number, chapter: ChapterId, round: number, history: readonly string[]): string
+  ```
+- New optional field `SideState.memoryHistory?: string[]` holds at most the last two words. The current word is still `sides.a.memory.word`.
+- **Banks:** real lowercase ASCII words, themed per chapter, with no word shared between banks. Each includes its chapter's authored word, but that word is no longer always first.
+
+  | Rival | Words | Letters (mean) | Reveal | Peek |
+  |---|---|---|---|---|
+  | Grinwick | 22 | 5–7 (6.32) | 3.0 s | 2.0 s |
+  | Pallbearer | 22 | 5–8 (6.64) | 2.6 s | 1.7 s |
+  | Black Veil | 22 | 6–10 (8.32) | 2.2 s | 1.5 s |
+  | Devil | 24 | 8–12 (9.33) | 1.8 s | 1.2 s |
+- **Draws:** seeded and deterministic, the first draw included. They never repeat either of the previous two words and cannot run out.
+- **Exposure:** fixed per rival, with no per-letter floor. Enter or the `peek` intent still peeks, for 4 Spirit in Story and free in Practice. Practice uses the chosen rival's bank and times. The memory event text states the real reveal time, and Training keeps 3 s.
+
+**Tests**
+- New `tests/engine-memory-banks.test.ts` (17 tests). It covers:
+  - Bank size, character set and no overlap between rivals.
+  - Length rising from rival to rival.
+  - Seeded first-word variety, determinism and two-word exclusion over 200 draws.
+  - In-battle history.
+  - Exact reveal and Peek times with the Peek cost.
+  - Low-accuracy seal wins in Practice and in the duel from both sides.
+  - Unchanged typing penalties on ordinary spells.
+- **Updated old tests:**
+  - `engine-memory.test.ts` now reads the drawn word from the battle.
+  - In `engine-final.test.ts`, the two gate tests became a low-accuracy-win test, an ignored-custom-gate test and an exact-text-with-typo-penalty test.
+  - `engine-modes.test.ts` now expects gates `[0,0,0,0]`.
+  - `simulation.test.ts` has two asserts rewritten. The gate check became a "typed for real" check. "85% cannot pass 97%" became "85% makes more mistakes, ends worse than a 99% run, and still finishes inside 300 s."
+- I ran `engine-purity.test.ts` once beyond the listed set, to confirm the new module is pure (2 of 2 pass).
+
+**Needs the UI owner and root**
+- `MemoryPanel.tsx` still says 3 s. It should use `memoryExposure(b.config.chapter).reveal`.
+- `Briefing.tsx` will now read "you need 0% accuracy for the seal" and needs rewording.
+- The gate notes in `Stage`, `format.ts` and `Result` hide themselves because the gate is 0.
+- The spec and steering lines stating 90/94/97/97 are now obsolete.
+- One duel accuracy assertion (`accuracy >= 94`) in `tests/server.test.ts` still passes but no longer tests a rule.
+
+The record is at `evidence/midnight-shelter-rebuild/v5/memory-seal-completion.md`, with raw test and typecheck output in `v5/raw/`. `kiro-v5-memory-seal-plan.txt` is a byte-for-byte copy of `/tmp/kiro-v5-memory-seal-plan.log`.

@@ -1,0 +1,22 @@
+PASS  A: a rival damage packet was in flight when my spell launched  ({"from":"b","kind":"damage","pos":0.749,"dmg":8,"label":"Grinwick: 8 dmg · 2.1s"})
+PASS  A: my 6-damage spell and the rival's 8 met in mid-air (CLASH marker shown in the lane)  (clash id 6)
+PASS  A: the first counter opened its one-time hint with every clock frozen
+PASS  A: the rival spell carries on weakened to 2 (label changes in flight)  (Grinwick: 2 dmg · 0.2s | Grinwick: 2 dmg · 0.1s | Grinwick: 2 dmg · 0.1s)
+PASS  A: on arrival I lose exactly 2 Spirit, not 8; the rival loses none  ({"before":{"me":100,"foe":60},"after":{"me":98,"foe":60}})
+PASS  A: no Spirit changes while any packet is still in flight (impact only on arrival)
+PASS  B: the event strip names the mid-air collision  (Wayfarer's spell and Grinwick's spell collide in mid-air. Wayfarer's spell carries on with 12.)
+PASS  B: my 20-damage spell counters the rival's 8 and carries on as 12  (12 dmg | 12 dmg | 12 dmg)
+PASS  B: the rival loses exactly 12 Spirit on arrival and I lose none  ({"before":{"me":98,"foe":60},"after":{"me":98,"foe":48}})
+PASS  B: the rival packet vanished at the clash and never arrived
+PASS  B: no Spirit changes while packets are in flight
+PASS  C: the bot brings the rival to zero Spirit and the final seal opens  (ended=stopWhen)
+FAIL  C: the HUD says the ward is broken and the seal must be cast
+PASS  C (premise of the solo limit): no rival packet is in flight once the ward is broken  ([])
+PASS  C: the seal visibly travels the lane  (55 samples, 0.034 -> 1)
+PASS  C: the battle is still on while the seal is in flight (no win before arrival)
+PASS  C: the rival launches nothing after its ward breaks
+PASS  C: the seal arrives and the practice is won
+PASS  no external requests
+PASS  no page errors
+NOT REACHED  Final seal countered then recast: not reachable by real input in Story/Practice (see header). Covered only by tests/engine-final.test.ts and, for real play, by a duel.
+counters: 19 passed, 1 failed

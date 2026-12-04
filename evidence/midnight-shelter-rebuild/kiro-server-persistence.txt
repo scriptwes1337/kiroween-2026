@@ -1,0 +1,32 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The server is up now at **http://127.0.0.1:4182/**, running as a launchd user job rather than a child of the CLI. I can't confirm it survives this CLI session's exit; that needs your check afterwards.
+
+- **Previous attempt failed:** PID 68610 (the `setsid`/`nohup` restart) was gone, as you found, and nothing was listening on 4182 when I checked. That failure is recorded.
+- **How it runs now:** `launchctl submit` with the label `local.midnight-shelter-kiro.preview`. It uses `/opt/homebrew/opt/node@22/bin/node` (v22.23.5) in `midnight-shelter-kiro/` with `NODE_ENV=production` and `PORT=4182`. Output goes to `/tmp/local.midnight-shelter-kiro.preview.out` and `.err`. No job with that label existed before, and no other job was touched.
+- **Observed right after starting:**
+  - PID 69693, parent `/sbin/launchd`, listening on localhost:4182 only.
+  - The index returns HTTP 200 and references `index-2f_xZQie.js` and `index-yT339BAI.css`; the JS file also returns 200.
+- **Restarts and stopping:** launchd restarts the job if it exits. To stop it, run `launchctl remove local.midnight-shelter-kiro.preview`.
+- **Records:**
+  - `raw/final-21-server-persistence.txt` has the commands and output.
+  - The handoff log is copied as `kiro-handoff.txt`.
+  - The app README now documents the job and its stop command.
+  - FINAL-VERIFICATION.md and activity.md describe both failed attempts and the new approach.
+- **Unchanged:**
+  - Bundle and test counts: 19/19 suites with 823 checks, and 341/341 Node tests.
+  - Media: 101/101 byte-identical.
+  - Git: nothing staged, committed, pushed or deployed, and no secret or account files.

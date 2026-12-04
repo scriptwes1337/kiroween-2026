@@ -1,0 +1,55 @@
+{
+  "name": "duel-phone",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T12:02:17.917Z",
+  "passed": 8,
+  "failed": 1,
+  "items": [
+    {
+      "label": "phone 390x844, menu: no horizontal overflow, no overlap, nothing clipped or covered",
+      "pass": true,
+      "detail": "{\"docW\":390,\"vw\":390,\"docH\":844,\"vh\":844,\"overlaps\":[],\"clipped\":[],\"covered\":[]}"
+    },
+    {
+      "label": "phone menu: targets are at least 44 px",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "phone 390x844, lobby: no horizontal overflow, no overlap, nothing clipped or covered",
+      "pass": true,
+      "detail": "{\"docW\":390,\"vw\":390,\"docH\":844,\"vh\":844,\"overlaps\":[],\"clipped\":[],\"covered\":[]}"
+    },
+    {
+      "label": "phone 390x844, countdown: no horizontal overflow, no overlap, nothing clipped or covered",
+      "pass": true,
+      "detail": "{\"docW\":390,\"vw\":390,\"docH\":844,\"vh\":844,\"overlaps\":[],\"clipped\":[],\"covered\":[]}"
+    },
+    {
+      "label": "phone 390x844, battle (hand): no horizontal overflow, no overlap, nothing clipped or covered",
+      "pass": true,
+      "detail": "{\"docW\":906,\"vw\":906,\"docH\":1961,\"vh\":1961,\"overlaps\":[],\"clipped\":[],\"covered\":[]}"
+    },
+    {
+      "label": "phone battle: the hand shows and the text says typing needs a physical keyboard",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "phone battle: controls are at least 44 px",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "phone 390x844, battle (casting): no horizontal overflow, no overlap, nothing clipped or covered",
+      "pass": true,
+      "detail": "{\"docW\":730,\"vw\":730,\"docH\":1580,\"vh\":1580,\"overlaps\":[],\"clipped\":[],\"covered\":[]}"
+    },
+    {
+      "label": "the duel run completed without an exception",
+      "pass": false,
+      "detail": "locator.tap: Timeout 4000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-action=duel-leave]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-action=\"duel-leave\" class=\"_btn_285h4_1 _danger_285h4_12\">Leave duel</button>\u001b[22m\n\u001b[2m  - attempting tap action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stabl"
+    }
+  ],
+  "elapsedSeconds": 10
+}

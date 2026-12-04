@@ -1,0 +1,1041 @@
+{
+ "version": 1,
+ "author": "Kiro CLI",
+ "date": "2026-12-03",
+ "generator": "MiniMax H3 via the MiniMax project workspace (8 completed jobs, run outside this session)",
+ "jobsNote": "Eight earlier execute attempts were rejected before submission (output primary key); the corrected eight jobs are the only generated jobs. 8 jobs, not 16; each job gives one video, and the 16 files here are 8 videos plus 8 posters made locally.",
+ "identityReferences": "Each job used one existing immutable wizard picture as @图片1; the workspace copies are byte-identical to public/assets/wizard/{actor}.webp (sha256 in references[]).",
+ "manifestPathsRelativeTo": "midnight-shelter-kiro/public (verify: cd midnight-shelter-kiro/public && shasum -a 256 -c ../../evidence/midnight-shelter-rebuild/v5/wizard-video-assets.sha256)",
+ "retime": {
+  "rule": "The whole source (107 frames, 4.458333 s by ffprobe) is mapped onto 3.000 s: source frame n is placed at n*71/106 output frames, so source frame 0 is output frame 0 and source frame 106 is output frame 71; fps=24 then keeps 72 frames (frame decimation, no blending, no loop, no hold).",
+  "checkedEnds": "PSNR output 0 vs source 0 and output 71 vs source 106 (same crop/scale): 45.4-47.8 dB and 43.5-45.9 dB.",
+  "speedFactor": 1.4861
+ },
+ "frame": {
+  "source": "1344x768 (1.75:1, not exactly 16:9)",
+  "output": "1280x720: centre crop 1344x756 (6 px off top and bottom, 1.6 % of the height), then lanczos scale; no stretch"
+ },
+ "tools": {
+  "ffmpeg": "ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "cwebp": "1.6.0",
+  "dwebp": "1.6.0"
+ },
+ "clips": [
+  {
+   "id": "ember-ultimate",
+   "actor": "ember",
+   "kind": "ultimate",
+   "outputName": "Midnight V5 ember ultimate cinematic",
+   "provider": {
+    "model": "generate_video:MiniMax-H3",
+    "taskId": "tsk_00d4f7e1b89b",
+    "versionId": "ver_b7aef5186811",
+    "params": {
+     "aspect_ratio": "16:9",
+     "audio": false,
+     "duration": 4,
+     "mode": "reference",
+     "resolution": "768p"
+    },
+    "count": 1,
+    "providerDurationSeconds": 4.458333,
+    "requestedDurationSeconds": 4,
+    "prompt": "Global baseline: An original premium Gothic dark fantasy game cinematic for The Midnight Shelter. @图片1 locks the ONE player wizard's exact identity, face, hairstyle, clothing, gear and staff, not Warden Rowan. Preserve this reference identity throughout. Natural even skin appearance. Tangible worn cloth, etched metal, candlelit stone, fine film grain, dramatic volumetric light, measured powerful movement. A ruined occult chamber in Kiro Town; only this wizard is visible, no enemy or NPC, no extra people. Landscape framing, no UI, no text, no subtitles, no logos. Silent footage: no dialogue, no music, no sound. 【镜头1】 Medium close shot, camera slowly pushes from chest toward face. The wizard braces after sensing a surge, closes one hand on the staff and draws a luminous soul-rune into its crown; focus and strain turn into fierce resolve. Dust and hanging ash begin orbiting the staff, nearby candles bend inward. Explicit silence. 【镜头2】 Full shot from a low front three-quarter angle, camera arcs gently toward the extended staff. The same wizard plants one foot and thrusts the staff outward, releasing a spectacular circular wave of Soulfire; an immense occult halo opens behind them and fractures into sparks. The stone floor's runic circle lights outward and cloth recoils with the wave, then the wizard holds the victorious casting pose. Explicit silence.",
+    "references": [
+     {
+      "versionId": "ver_49d8cd37e42b",
+      "role": "@图片1 identity",
+      "sha256": "5f8a796c062faaaceb328bc6b4ce9df6367f852f61c2528920c7bfe94d88e2d4",
+      "matchesRepoAsset": "assets/wizard/ember.webp"
+     }
+    ]
+   },
+   "source": {
+    "localPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_b7aef5186811.mp4",
+    "sizeBytes": 1799592,
+    "sha256": "95d239d13babdb05346a770e65a609167171757e9ec596cbd976e0455b360dc8",
+    "probe": {
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "h264",
+       "profile": "High",
+       "codec_type": "video",
+       "width": 1344,
+       "height": 768,
+       "pix_fmt": "yuv420p",
+       "r_frame_rate": "24/1",
+       "duration": "4.458333",
+       "nb_read_frames": "107"
+      }
+     ],
+     "format": {
+      "nb_streams": 1,
+      "duration": "4.458333",
+      "size": "1799592",
+      "bit_rate": "3229174"
+     }
+    }
+   },
+   "video": {
+    "path": "v5/video/ember-ultimate.mp4",
+    "url": "/v5/video/ember-ultimate.mp4",
+    "sha256": "fe8e4475de735219d13c9b8e8717dfe35d76216b05170dfa0a30a76ba633c75b",
+    "sizeBytes": 1738038,
+    "probe": {
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "h264",
+       "profile": "High",
+       "codec_type": "video",
+       "width": 1280,
+       "height": 720,
+       "pix_fmt": "yuv420p",
+       "r_frame_rate": "24/1",
+       "duration": "3.000000",
+       "nb_read_frames": "72"
+      }
+     ],
+     "format": {
+      "nb_streams": 1,
+      "duration": "3.000000",
+      "size": "1738038",
+      "bit_rate": "4634768"
+     }
+    },
+    "ffmpeg": "ffmpeg -nostdin -i \"/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_b7aef5186811.mp4\" -map 0:v:0 -an -sn -dn -map_metadata -1 -vf \"setpts=N*71/(106*24*TB),fps=24,crop=1344:756:0:6,scale=1280:720:flags=lanczos,setsar=1\" -frames:v 72 -c:v libx264 -preset slow -crf 20 -profile:v high -pix_fmt yuv420p -g 24 -movflags +faststart ember-ultimate.mp4"
+   },
+   "poster": {
+    "path": "v5/video/ember-ultimate.webp",
+    "url": "/v5/video/ember-ultimate.webp",
+    "sha256": "b0031ce43a90bded6253c5b2031a1d5a4b846fae00088ebb65dfc9e6423fbd62",
+    "sizeBytes": 73016,
+    "width": 1280,
+    "height": 720,
+    "frame": 54,
+    "timeSeconds": 2.25,
+    "commands": [
+     "ffmpeg -i ember-ultimate.mp4 -vf \"select=eq(n\\,54)\" -frames:v 1 ember-ultimate-poster.png",
+     "cwebp -q 90 -m 6 ember-ultimate-poster.png -o ember-ultimate.webp"
+    ]
+   },
+   "motion": {
+    "frames": 72,
+    "consecutiveMeanAbsDiff": {
+     "mean": 9.966,
+     "min": 1.787,
+     "max": 45.502,
+     "maxAtFrame": 35
+    },
+    "zeroDiffPairs": 0,
+    "firstVsLast": 43.959,
+    "firstVsMiddle": 37.015,
+    "distinctDecodedFrames(framemd5)": 72,
+    "meanLuma": {
+     "min": 40.3,
+     "max": 131.4,
+     "maxAtFrame": 47
+    },
+    "largestFrameToFrameLumaRise": 31.3,
+    "atFrame": 42
+   },
+   "contactSheet": "evidence/midnight-shelter-rebuild/v5/wizard-video-assets/ember-ultimate-contact.jpg",
+   "inspection": {
+    "method": "Kiro CLI viewed the contact sheet image with its read_file image tool (6 tiles: reference, output frames 0, 18, 36, 54, 71). Sampled frames only; no playback, no human viewing.",
+    "identity": "consistent",
+    "notes": "Dark skin, short curly hair with hair clips, maroon layered robe with gold sigils, silver star pendant, twisted staff with a spiked crown, as in the reference. Shot 1 pushes in while the crown lights inside a rune halo; shot 2 is a full shot of the staff thrust with a golden wave, halo and a lit floor rune circle. Matches the ultimate prompt.",
+    "flags": "Bright golden haze across much of the frame in shot 2 (mean luma peaks at 131/255, largest one-frame rise +31.3 at frame 42). Not measured against any flash standard."
+   }
+  },
+  {
+   "id": "ember-seal",
+   "actor": "ember",
+   "kind": "seal",
+   "outputName": "Midnight V5 ember seal cinematic",
+   "provider": {
+    "model": "generate_video:MiniMax-H3",
+    "taskId": "tsk_e3e18369ab12",
+    "versionId": "ver_5c8203634f6a",
+    "params": {
+     "aspect_ratio": "16:9",
+     "audio": false,
+     "duration": 4,
+     "mode": "reference",
+     "resolution": "768p"
+    },
+    "count": 1,
+    "providerDurationSeconds": 4.458333,
+    "requestedDurationSeconds": 4,
+    "prompt": "Global baseline: An original premium Gothic dark fantasy game cinematic for The Midnight Shelter. @图片1 locks the ONE player wizard's exact identity, face, hairstyle, clothing, gear and staff, not Warden Rowan. Preserve this reference identity throughout. Natural even skin appearance. Tangible worn cloth, etched metal, candlelit stone, fine film grain, dramatic volumetric light, measured powerful movement. A ruined occult chamber in Kiro Town; only this wizard is visible, no enemy or NPC, no extra people. Landscape framing, no UI, no text, no subtitles, no logos. Silent footage: no dialogue, no music, no sound. 【镜头1】 Medium shot from front three-quarter, camera tracks a short distance toward the staff hand. The wizard studies a suspended infernal seal, then grips their staff with deliberate resolve and carves a bright binding rune into the air with its tip; the face stays recognizably identical to the reference. Dust tightens around the growing rune and candle flames shrink. Explicit silence. 【镜头2】 Full shot from a slightly low angle, camera pulls back to reveal the complete action. The same wizard drives their staff down onto the stone and the infernal seal SHATTERS outward into burning sigil fragments; a controlled beam leaves the staff and exits the frame toward an unseen opponent. Concentric cracks of light race over the stone, shards dissolve into harmless ash, and the wizard holds their ground. Explicit silence.",
+    "references": [
+     {
+      "versionId": "ver_49d8cd37e42b",
+      "role": "@图片1 identity",
+      "sha256": "5f8a796c062faaaceb328bc6b4ce9df6367f852f61c2528920c7bfe94d88e2d4",
+      "matchesRepoAsset": "assets/wizard/ember.webp"
+     }
+    ]
+   },
+   "source": {
+    "localPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_5c8203634f6a.mp4",
+    "sizeBytes": 1394389,
+    "sha256": "f560e4fbf4f0373b13ec992fa8b45aa5e55ef6bd5c6d527df41e29ddd6582bc8",
+    "probe": {
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "h264",
+       "profile": "High",
+       "codec_type": "video",
+       "width": 1344,
+       "height": 768,
+       "pix_fmt": "yuv420p",
+       "r_frame_rate": "24/1",
+       "duration": "4.458333",
+       "nb_read_frames": "107"
+      }
+     ],
+     "format": {
+      "nb_streams": 1,
+      "duration": "4.458333",
+      "size": "1394389",
+      "bit_rate": "2502081"
+     }
+    }
+   },
+   "video": {
+    "path": "v5/video/ember-seal.mp4",
+    "url": "/v5/video/ember-seal.mp4",
+    "sha256": "fa5e289c29994b143af81cc8f4a9fddc1562f1952158550c41bc631550e65b56",
+    "sizeBytes": 1398035,
+    "probe": {
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "h264",
+       "profile": "High",
+       "codec_type": "video",
+       "width": 1280,
+       "height": 720,
+       "pix_fmt": "yuv420p",
+       "r_frame_rate": "24/1",
+       "duration": "3.000000",
+       "nb_read_frames": "72"
+      }
+     ],
+     "format": {
+      "nb_streams": 1,
+      "duration": "3.000000",
+      "size": "1398035",
+      "bit_rate": "3728093"
+     }
+    },
+    "ffmpeg": "ffmpeg -nostdin -i \"/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_5c8203634f6a.mp4\" -map 0:v:0 -an -sn -dn -map_metadata -1 -vf \"setpts=N*71/(106*24*TB),fps=24,crop=1344:756:0:6,scale=1280:720:flags=lanczos,setsar=1\" -frames:v 72 -c:v libx264 -preset slow -crf 20 -profile:v high -pix_fmt yuv420p -g 24 -movflags +faststart ember-seal.mp4"
+   },
+   "poster": {
+    "path": "v5/video/ember-seal.webp",
+    "url": "/v5/video/ember-seal.webp",
+    "sha256": "829d36bfc17801aab2c9b3f13e12b0ef54671cd28eeb7bb2e66079448612332b",
+    "sizeBytes": 72050,
+    "width": 1280,
+    "height": 720,
+    "frame": 54,
+    "timeSeconds": 2.25,
+    "commands": [
+     "ffmpeg -i ember-seal.mp4 -vf \"select=eq(n\\,54)\" -frames:v 1 ember-seal-poster.png",
+     "cwebp -q 90 -m 6 ember-seal-poster.png -o ember-seal.webp"
+    ]
+   },
+   "motion": {
+    "frames": 72,
+    "consecutiveMeanAbsDiff": {
+     "mean": 6.754,
+     "min": 0.952,
+     "max": 51.282,
+     "maxAtFrame": 37
+    },
+    "zeroDiffPairs": 0,
+    "firstVsLast": 34.758,
+    "firstVsMiddle": 42.116,
+    "distinctDecodedFrames(framemd5)": 72,
+    "meanLuma": {
+     "min": 39.0,
+     "max": 71.4,
+     "maxAtFrame": 44
+    },
+    "largestFrameToFrameLumaRise": 12.4,
+    "atFrame": 40
+   },
+   "contactSheet": "evidence/midnight-shelter-rebuild/v5/wizard-video-assets/ember-seal-contact.jpg",
+   "inspection": {
+    "method": "Kiro CLI viewed the contact sheet image with its read_file image tool (6 tiles: reference, output frames 0, 18, 36, 54, 71). Sampled frames only; no playback, no human viewing.",
+    "identity": "consistent",
+    "notes": "Same face, hair clips, robe, pendant and staff. Shot 1 carves a rune into a suspended seal and a beam leaves the staff; shot 2 drives the staff onto the stone with cracks of light and floating burning sigil fragments.",
+    "flags": "The seal is gold, not the infernal red seen in the other three seal clips."
+   }
+  },
+  {
+   "id": "rowan-ultimate",
+   "actor": "rowan",
+   "kind": "ultimate",
+   "outputName": "Midnight V5 rowan ultimate cinematic",
+   "provider": {
+    "model": "generate_video:MiniMax-H3",
+    "taskId": "tsk_e6c960462b64",
+    "versionId": "ver_ecb544b60a70",
+    "params": {
+     "aspect_ratio": "16:9",
+     "audio": false,
+     "duration": 4,
+     "mode": "reference",
+     "resolution": "768p"
+    },
+    "count": 1,
+    "providerDurationSeconds": 4.458333,
+    "requestedDurationSeconds": 4,
+    "prompt": "Global baseline: An original premium Gothic dark fantasy game cinematic for The Midnight Shelter. @图片1 locks the ONE player wizard's exact identity, face, hairstyle, clothing, gear and staff, not Warden Rowan. Preserve this reference identity throughout. Natural even skin appearance. Tangible worn cloth, etched metal, candlelit stone, fine film grain, dramatic volumetric light, measured powerful movement. A ruined occult chamber in Kiro Town; only this wizard is visible, no enemy or NPC, no extra people. Landscape framing, no UI, no text, no subtitles, no logos. Silent footage: no dialogue, no music, no sound. 【镜头1】 Medium close shot, camera slowly pushes from chest toward face. The wizard braces after sensing a surge, closes one hand on the staff and draws a luminous soul-rune into its crown; focus and strain turn into fierce resolve. Dust and hanging ash begin orbiting the staff, nearby candles bend inward. Explicit silence. 【镜头2】 Full shot from a low front three-quarter angle, camera arcs gently toward the extended staff. The same wizard plants one foot and thrusts the staff outward, releasing a spectacular circular wave of Soulfire; an immense occult halo opens behind them and fractures into sparks. The stone floor's runic circle lights outward and cloth recoils with the wave, then the wizard holds the victorious casting pose. Explicit silence.",
+    "references": [
+     {
+      "versionId": "ver_8bed0950b11c",
+      "role": "@图片1 identity",
+      "sha256": "10e41ec268f926181f832ed24db252517930f75e734277b6a53066aa8a7ebb00",
+      "matchesRepoAsset": "assets/wizard/rowan.webp"
+     }
+    ]
+   },
+   "source": {
+    "localPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_ecb544b60a70.mp4",
+    "sizeBytes": 2044090,
+    "sha256": "918a7a533584e07c90280bbc11291ed8310bb85a395bd90212557d1d25a06afc",
+    "probe": {
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "h264",
+       "profile": "High",
+       "codec_type": "video",
+       "width": 1344,
+       "height": 768,
+       "pix_fmt": "yuv420p",
+       "r_frame_rate": "24/1",
+       "duration": "4.458333",
+       "nb_read_frames": "107"
+      }
+     ],
+     "format": {
+      "nb_streams": 1,
+      "duration": "4.458333",
+      "size": "2044090",
+      "bit_rate": "3667900"
+     }
+    }
+   },
+   "video": {
+    "path": "v5/video/rowan-ultimate.mp4",
+    "url": "/v5/video/rowan-ultimate.mp4",
+    "sha256": "e435665d9acb2b6a38036979b1acbd49d30d3eddd1e3e7b361d24a685d383ef7",
+    "sizeBytes": 1956711,
+    "probe": {
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "h264",
+       "profile": "High",
+       "codec_type": "video",
+       "width": 1280,
+       "height": 720,
+       "pix_fmt": "yuv420p",
+       "r_frame_rate": "24/1",
+       "duration": "3.000000",
+       "nb_read_frames": "72"
+      }
+     ],
+     "format": {
+      "nb_streams": 1,
+      "duration": "3.000000",
+      "size": "1956711",
+      "bit_rate": "5217896"
+     }
+    },
+    "ffmpeg": "ffmpeg -nostdin -i \"/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_ecb544b60a70.mp4\" -map 0:v:0 -an -sn -dn -map_metadata -1 -vf \"setpts=N*71/(106*24*TB),fps=24,crop=1344:756:0:6,scale=1280:720:flags=lanczos,setsar=1\" -frames:v 72 -c:v libx264 -preset slow -crf 20 -profile:v high -pix_fmt yuv420p -g 24 -movflags +faststart rowan-ultimate.mp4"
+   },
+   "poster": {
+    "path": "v5/video/rowan-ultimate.webp",
+    "url": "/v5/video/rowan-ultimate.webp",
+    "sha256": "8285e411f7d4a587780c6f5f8531f73e2c54954ea833c281a9ce511d8d1d17a1",
+    "sizeBytes": 99392,
+    "width": 1280,
+    "height": 720,
+    "frame": 54,
+    "timeSeconds": 2.25,
+    "commands": [
+     "ffmpeg -i rowan-ultimate.mp4 -vf \"select=eq(n\\,54)\" -frames:v 1 rowan-ultimate-poster.png",
+     "cwebp -q 90 -m 6 rowan-ultimate-poster.png -o rowan-ultimate.webp"
+    ]
+   },
+   "motion": {
+    "frames": 72,
+    "consecutiveMeanAbsDiff": {
+     "mean": 9.569,
+     "min": 2.874,
+     "max": 44.297,
+     "maxAtFrame": 35
+    },
+    "zeroDiffPairs": 0,
+    "firstVsLast": 34.789,
+    "firstVsMiddle": 32.422,
+    "distinctDecodedFrames(framemd5)": 72,
+    "meanLuma": {
+     "min": 38.1,
+     "max": 94.8,
+     "maxAtFrame": 49
+    },
+    "largestFrameToFrameLumaRise": 13.3,
+    "atFrame": 42
+   },
+   "contactSheet": "evidence/midnight-shelter-rebuild/v5/wizard-video-assets/rowan-ultimate-contact.jpg",
+   "inspection": {
+    "method": "Kiro CLI viewed the contact sheet image with its read_file image tool (6 tiles: reference, output frames 0, 18, 36, 54, 71). Sampled frames only; no playback, no human viewing.",
+    "identity": "consistent",
+    "notes": "Dark hair in a bun, dark hooded layered robe with a blue under-layer, leather satchel strap, twisted wood staff with a clear crystal. Push-in while the crystal lights inside a teal rune star; full-shot staff thrust with a teal halo and floor rune circle.",
+    "flags": ""
+   }
+  },
+  {
+   "id": "rowan-seal",
+   "actor": "rowan",
+   "kind": "seal",
+   "outputName": "Midnight V5 rowan seal cinematic",
+   "provider": {
+    "model": "generate_video:MiniMax-H3",
+    "taskId": "tsk_9fcdf4355c37",
+    "versionId": "ver_9bd3653cfa48",
+    "params": {
+     "aspect_ratio": "16:9",
+     "audio": false,
+     "duration": 4,
+     "mode": "reference",
+     "resolution": "768p"
+    },
+    "count": 1,
+    "providerDurationSeconds": 4.458333,
+    "requestedDurationSeconds": 4,
+    "prompt": "Global baseline: An original premium Gothic dark fantasy game cinematic for The Midnight Shelter. @图片1 locks the ONE player wizard's exact identity, face, hairstyle, clothing, gear and staff, not Warden Rowan. Preserve this reference identity throughout. Natural even skin appearance. Tangible worn cloth, etched metal, candlelit stone, fine film grain, dramatic volumetric light, measured powerful movement. A ruined occult chamber in Kiro Town; only this wizard is visible, no enemy or NPC, no extra people. Landscape framing, no UI, no text, no subtitles, no logos. Silent footage: no dialogue, no music, no sound. 【镜头1】 Medium shot from front three-quarter, camera tracks a short distance toward the staff hand. The wizard studies a suspended infernal seal, then grips their staff with deliberate resolve and carves a bright binding rune into the air with its tip; the face stays recognizably identical to the reference. Dust tightens around the growing rune and candle flames shrink. Explicit silence. 【镜头2】 Full shot from a slightly low angle, camera pulls back to reveal the complete action. The same wizard drives their staff down onto the stone and the infernal seal SHATTERS outward into burning sigil fragments; a controlled beam leaves the staff and exits the frame toward an unseen opponent. Concentric cracks of light race over the stone, shards dissolve into harmless ash, and the wizard holds their ground. Explicit silence.",
+    "references": [
+     {
+      "versionId": "ver_8bed0950b11c",
+      "role": "@图片1 identity",
+      "sha256": "10e41ec268f926181f832ed24db252517930f75e734277b6a53066aa8a7ebb00",
+      "matchesRepoAsset": "assets/wizard/rowan.webp"
+     }
+    ]
+   },
+   "source": {
+    "localPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_9bd3653cfa48.mp4",
+    "sizeBytes": 1552404,
+    "sha256": "51815e57e9b33cb0e182557440d47483a529f156ca74c73bd101a6d5e674c1a1",
+    "probe": {
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "h264",
+       "profile": "High",
+       "codec_type": "video",
+       "width": 1344,
+       "height": 768,
+       "pix_fmt": "yuv420p",
+       "r_frame_rate": "24/1",
+       "duration": "4.458333",
+       "nb_read_frames": "107"
+      }
+     ],
+     "format": {
+      "nb_streams": 1,
+      "duration": "4.458333",
+      "size": "1552404",
+      "bit_rate": "2785622"
+     }
+    }
+   },
+   "video": {
+    "path": "v5/video/rowan-seal.mp4",
+    "url": "/v5/video/rowan-seal.mp4",
+    "sha256": "724b8301e01674812dc85ab5a099d37d09c84773d3c8496669dca55c7ab134d7",
+    "sizeBytes": 1509650,
+    "probe": {
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "h264",
+       "profile": "High",
+       "codec_type": "video",
+       "width": 1280,
+       "height": 720,
+       "pix_fmt": "yuv420p",
+       "r_frame_rate": "24/1",
+       "duration": "3.000000",
+       "nb_read_frames": "72"
+      }
+     ],
+     "format": {
+      "nb_streams": 1,
+      "duration": "3.000000",
+      "size": "1509650",
+      "bit_rate": "4025733"
+     }
+    },
+    "ffmpeg": "ffmpeg -nostdin -i \"/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_9bd3653cfa48.mp4\" -map 0:v:0 -an -sn -dn -map_metadata -1 -vf \"setpts=N*71/(106*24*TB),fps=24,crop=1344:756:0:6,scale=1280:720:flags=lanczos,setsar=1\" -frames:v 72 -c:v libx264 -preset slow -crf 20 -profile:v high -pix_fmt yuv420p -g 24 -movflags +faststart rowan-seal.mp4"
+   },
+   "poster": {
+    "path": "v5/video/rowan-seal.webp",
+    "url": "/v5/video/rowan-seal.webp",
+    "sha256": "a80afcc50a15d2982f6566282e64e483d0773e0e57987e84d3c812da878c4be9",
+    "sizeBytes": 75562,
+    "width": 1280,
+    "height": 720,
+    "frame": 54,
+    "timeSeconds": 2.25,
+    "commands": [
+     "ffmpeg -i rowan-seal.mp4 -vf \"select=eq(n\\,54)\" -frames:v 1 rowan-seal-poster.png",
+     "cwebp -q 90 -m 6 rowan-seal-poster.png -o rowan-seal.webp"
+    ]
+   },
+   "motion": {
+    "frames": 72,
+    "consecutiveMeanAbsDiff": {
+     "mean": 6.822,
+     "min": 0.364,
+     "max": 41.912,
+     "maxAtFrame": 35
+    },
+    "zeroDiffPairs": 0,
+    "firstVsLast": 29.65,
+    "firstVsMiddle": 27.401,
+    "distinctDecodedFrames(framemd5)": 72,
+    "meanLuma": {
+     "min": 35.2,
+     "max": 66.7,
+     "maxAtFrame": 45
+    },
+    "largestFrameToFrameLumaRise": 11.5,
+    "atFrame": 38
+   },
+   "contactSheet": "evidence/midnight-shelter-rebuild/v5/wizard-video-assets/rowan-seal-contact.jpg",
+   "inspection": {
+    "method": "Kiro CLI viewed the contact sheet image with its read_file image tool (6 tiles: reference, output frames 0, 18, 36, 54, 71). Sampled frames only; no playback, no human viewing.",
+    "identity": "consistent",
+    "notes": "Face, bun, robe, satchel and crystal staff match in frames 0, 18, 54 and 71; in frame 36 the face is hidden by the motion-blurred swing. Red seal, rune carving, then a beam leaving the staff.",
+    "flags": "In the sampled frames the staff is held level, not driven into the stone, and no seal shatter is visible (it may happen between sampled frames)."
+   }
+  },
+  {
+   "id": "ash-ultimate",
+   "actor": "ash",
+   "kind": "ultimate",
+   "outputName": "Midnight V5 ash ultimate cinematic",
+   "provider": {
+    "model": "generate_video:MiniMax-H3",
+    "taskId": "tsk_50b4583c88aa",
+    "versionId": "ver_3ae48ab6a922",
+    "params": {
+     "aspect_ratio": "16:9",
+     "audio": false,
+     "duration": 4,
+     "mode": "reference",
+     "resolution": "768p"
+    },
+    "count": 1,
+    "providerDurationSeconds": 4.458333,
+    "requestedDurationSeconds": 4,
+    "prompt": "Global baseline: An original premium Gothic dark fantasy game cinematic for The Midnight Shelter. @图片1 locks the ONE player wizard's exact identity, face, hairstyle, clothing, gear and staff, not Warden Rowan. Preserve this reference identity throughout. Natural even skin appearance. Tangible worn cloth, etched metal, candlelit stone, fine film grain, dramatic volumetric light, measured powerful movement. A ruined occult chamber in Kiro Town; only this wizard is visible, no enemy or NPC, no extra people. Landscape framing, no UI, no text, no subtitles, no logos. Silent footage: no dialogue, no music, no sound. 【镜头1】 Medium close shot, camera slowly pushes from chest toward face. The wizard braces after sensing a surge, closes one hand on the staff and draws a luminous soul-rune into its crown; focus and strain turn into fierce resolve. Dust and hanging ash begin orbiting the staff, nearby candles bend inward. Explicit silence. 【镜头2】 Full shot from a low front three-quarter angle, camera arcs gently toward the extended staff. The same wizard plants one foot and thrusts the staff outward, releasing a spectacular circular wave of Soulfire; an immense occult halo opens behind them and fractures into sparks. The stone floor's runic circle lights outward and cloth recoils with the wave, then the wizard holds the victorious casting pose. Explicit silence.",
+    "references": [
+     {
+      "versionId": "ver_7daacb1a51ce",
+      "role": "@图片1 identity",
+      "sha256": "32c1c1c00b14897cdcadd5d57c3970c82846ab8c7f0659ff84c32796a5ec3616",
+      "matchesRepoAsset": "assets/wizard/ash.webp"
+     }
+    ]
+   },
+   "source": {
+    "localPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_3ae48ab6a922.mp4",
+    "sizeBytes": 1705732,
+    "sha256": "e57c32c94af4884efdfb4ad21cef584dbefd2dd4f783455fe572b2d92bd6e35d",
+    "probe": {
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "h264",
+       "profile": "High",
+       "codec_type": "video",
+       "width": 1344,
+       "height": 768,
+       "pix_fmt": "yuv420p",
+       "r_frame_rate": "24/1",
+       "duration": "4.458333",
+       "nb_read_frames": "107"
+      }
+     ],
+     "format": {
+      "nb_streams": 1,
+      "duration": "4.458333",
+      "size": "1705732",
+      "bit_rate": "3060752"
+     }
+    }
+   },
+   "video": {
+    "path": "v5/video/ash-ultimate.mp4",
+    "url": "/v5/video/ash-ultimate.mp4",
+    "sha256": "9bb5f7318aa05d56f052508114f8f8b624c73964f67e845a4161d64ee85f5de7",
+    "sizeBytes": 1616711,
+    "probe": {
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "h264",
+       "profile": "High",
+       "codec_type": "video",
+       "width": 1280,
+       "height": 720,
+       "pix_fmt": "yuv420p",
+       "r_frame_rate": "24/1",
+       "duration": "3.000000",
+       "nb_read_frames": "72"
+      }
+     ],
+     "format": {
+      "nb_streams": 1,
+      "duration": "3.000000",
+      "size": "1616711",
+      "bit_rate": "4311229"
+     }
+    },
+    "ffmpeg": "ffmpeg -nostdin -i \"/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_3ae48ab6a922.mp4\" -map 0:v:0 -an -sn -dn -map_metadata -1 -vf \"setpts=N*71/(106*24*TB),fps=24,crop=1344:756:0:6,scale=1280:720:flags=lanczos,setsar=1\" -frames:v 72 -c:v libx264 -preset slow -crf 20 -profile:v high -pix_fmt yuv420p -g 24 -movflags +faststart ash-ultimate.mp4"
+   },
+   "poster": {
+    "path": "v5/video/ash-ultimate.webp",
+    "url": "/v5/video/ash-ultimate.webp",
+    "sha256": "b11ec6618e9b165d01e8bf8fe450a9868a6e6fd8c1768ac2e0fb8e7091b96dc3",
+    "sizeBytes": 70826,
+    "width": 1280,
+    "height": 720,
+    "frame": 71,
+    "timeSeconds": 2.9583,
+    "commands": [
+     "ffmpeg -i ash-ultimate.mp4 -vf \"select=eq(n\\,71)\" -frames:v 1 ash-ultimate-poster.png",
+     "cwebp -q 90 -m 6 ash-ultimate-poster.png -o ash-ultimate.webp"
+    ]
+   },
+   "motion": {
+    "frames": 72,
+    "consecutiveMeanAbsDiff": {
+     "mean": 12.203,
+     "min": 3.034,
+     "max": 52.67,
+     "maxAtFrame": 36
+    },
+    "zeroDiffPairs": 0,
+    "firstVsLast": 47.469,
+    "firstVsMiddle": 27.836,
+    "distinctDecodedFrames(framemd5)": 72,
+    "meanLuma": {
+     "min": 31.9,
+     "max": 119.0,
+     "maxAtFrame": 57
+    },
+    "largestFrameToFrameLumaRise": 15.3,
+    "atFrame": 48
+   },
+   "contactSheet": "evidence/midnight-shelter-rebuild/v5/wizard-video-assets/ash-ultimate-contact.jpg",
+   "inspection": {
+    "method": "Kiro CLI viewed the contact sheet image with its read_file image tool (6 tiles: reference, output frames 0, 18, 36, 54, 71). Sampled frames only; no playback, no human viewing.",
+    "identity": "consistent",
+    "notes": "Older man, grey hair in a ponytail, beard, black hooded robe with gold embroidery, book at the hip, crooked staff with a hanging lantern. Push-in with a rune disc at the staff head; full-shot thrust with a pale wave, ending on a lit floor rune circle.",
+    "flags": "In frame 54 a pale glow covers the face; the poster uses frame 71 instead."
+   }
+  },
+  {
+   "id": "ash-seal",
+   "actor": "ash",
+   "kind": "seal",
+   "outputName": "Midnight V5 ash seal cinematic",
+   "provider": {
+    "model": "generate_video:MiniMax-H3",
+    "taskId": "tsk_0885a13dc14f",
+    "versionId": "ver_af965d0d10a1",
+    "params": {
+     "aspect_ratio": "16:9",
+     "audio": false,
+     "duration": 4,
+     "mode": "reference",
+     "resolution": "768p"
+    },
+    "count": 1,
+    "providerDurationSeconds": 4.458333,
+    "requestedDurationSeconds": 4,
+    "prompt": "Global baseline: An original premium Gothic dark fantasy game cinematic for The Midnight Shelter. @图片1 locks the ONE player wizard's exact identity, face, hairstyle, clothing, gear and staff, not Warden Rowan. Preserve this reference identity throughout. Natural even skin appearance. Tangible worn cloth, etched metal, candlelit stone, fine film grain, dramatic volumetric light, measured powerful movement. A ruined occult chamber in Kiro Town; only this wizard is visible, no enemy or NPC, no extra people. Landscape framing, no UI, no text, no subtitles, no logos. Silent footage: no dialogue, no music, no sound. 【镜头1】 Medium shot from front three-quarter, camera tracks a short distance toward the staff hand. The wizard studies a suspended infernal seal, then grips their staff with deliberate resolve and carves a bright binding rune into the air with its tip; the face stays recognizably identical to the reference. Dust tightens around the growing rune and candle flames shrink. Explicit silence. 【镜头2】 Full shot from a slightly low angle, camera pulls back to reveal the complete action. The same wizard drives their staff down onto the stone and the infernal seal SHATTERS outward into burning sigil fragments; a controlled beam leaves the staff and exits the frame toward an unseen opponent. Concentric cracks of light race over the stone, shards dissolve into harmless ash, and the wizard holds their ground. Explicit silence.",
+    "references": [
+     {
+      "versionId": "ver_7daacb1a51ce",
+      "role": "@图片1 identity",
+      "sha256": "32c1c1c00b14897cdcadd5d57c3970c82846ab8c7f0659ff84c32796a5ec3616",
+      "matchesRepoAsset": "assets/wizard/ash.webp"
+     }
+    ]
+   },
+   "source": {
+    "localPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_af965d0d10a1.mp4",
+    "sizeBytes": 1813279,
+    "sha256": "ccd18ad8f68fc086ce13923e54d06d91d3e41d4acd309efed418d194c5907b91",
+    "probe": {
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "h264",
+       "profile": "High",
+       "codec_type": "video",
+       "width": 1344,
+       "height": 768,
+       "pix_fmt": "yuv420p",
+       "r_frame_rate": "24/1",
+       "duration": "4.458333",
+       "nb_read_frames": "107"
+      }
+     ],
+     "format": {
+      "nb_streams": 1,
+      "duration": "4.458333",
+      "size": "1813279",
+      "bit_rate": "3253734"
+     }
+    }
+   },
+   "video": {
+    "path": "v5/video/ash-seal.mp4",
+    "url": "/v5/video/ash-seal.mp4",
+    "sha256": "a698b24ff45bf72d5768bc9b84228d52204937a85daf47f7cdd32d7711bc9424",
+    "sizeBytes": 1779652,
+    "probe": {
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "h264",
+       "profile": "High",
+       "codec_type": "video",
+       "width": 1280,
+       "height": 720,
+       "pix_fmt": "yuv420p",
+       "r_frame_rate": "24/1",
+       "duration": "3.000000",
+       "nb_read_frames": "72"
+      }
+     ],
+     "format": {
+      "nb_streams": 1,
+      "duration": "3.000000",
+      "size": "1779652",
+      "bit_rate": "4745738"
+     }
+    },
+    "ffmpeg": "ffmpeg -nostdin -i \"/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_af965d0d10a1.mp4\" -map 0:v:0 -an -sn -dn -map_metadata -1 -vf \"setpts=N*71/(106*24*TB),fps=24,crop=1344:756:0:6,scale=1280:720:flags=lanczos,setsar=1\" -frames:v 72 -c:v libx264 -preset slow -crf 20 -profile:v high -pix_fmt yuv420p -g 24 -movflags +faststart ash-seal.mp4"
+   },
+   "poster": {
+    "path": "v5/video/ash-seal.webp",
+    "url": "/v5/video/ash-seal.webp",
+    "sha256": "04fb617bbb04992837fb02d439343e9456d153e3b578e4df429efe1a5b96c0d6",
+    "sizeBytes": 79276,
+    "width": 1280,
+    "height": 720,
+    "frame": 54,
+    "timeSeconds": 2.25,
+    "commands": [
+     "ffmpeg -i ash-seal.mp4 -vf \"select=eq(n\\,54)\" -frames:v 1 ash-seal-poster.png",
+     "cwebp -q 90 -m 6 ash-seal-poster.png -o ash-seal.webp"
+    ]
+   },
+   "motion": {
+    "frames": 72,
+    "consecutiveMeanAbsDiff": {
+     "mean": 9.201,
+     "min": 0.437,
+     "max": 49.138,
+     "maxAtFrame": 35
+    },
+    "zeroDiffPairs": 0,
+    "firstVsLast": 46.432,
+    "firstVsMiddle": 58.208,
+    "distinctDecodedFrames(framemd5)": 72,
+    "meanLuma": {
+     "min": 43.0,
+     "max": 107.9,
+     "maxAtFrame": 39
+    },
+    "largestFrameToFrameLumaRise": 22.5,
+    "atFrame": 36
+   },
+   "contactSheet": "evidence/midnight-shelter-rebuild/v5/wizard-video-assets/ash-seal-contact.jpg",
+   "inspection": {
+    "method": "Kiro CLI viewed the contact sheet image with its read_file image tool (6 tiles: reference, output frames 0, 18, 36, 54, 71). Sampled frames only; no playback, no human viewing.",
+    "identity": "consistent",
+    "notes": "Same face, ponytail, robe, book and lantern staff. Touches a red seal, a bright local burst at the seal (frame 36), then the staff is driven into the stone with cracks of light and burning fragments. Closest of the eight to its prompt.",
+    "flags": ""
+   }
+  },
+  {
+   "id": "morrow-ultimate",
+   "actor": "morrow",
+   "kind": "ultimate",
+   "outputName": "Midnight V5 morrow ultimate cinematic",
+   "provider": {
+    "model": "generate_video:MiniMax-H3",
+    "taskId": "tsk_c0db1b442123",
+    "versionId": "ver_5f429d9a7d8e",
+    "params": {
+     "aspect_ratio": "16:9",
+     "audio": false,
+     "duration": 4,
+     "mode": "reference",
+     "resolution": "768p"
+    },
+    "count": 1,
+    "providerDurationSeconds": 4.458333,
+    "requestedDurationSeconds": 4,
+    "prompt": "Global baseline: An original premium Gothic dark fantasy game cinematic for The Midnight Shelter. @图片1 locks the ONE player wizard's exact identity, face, hairstyle, clothing, gear and staff, not Warden Rowan. Preserve this reference identity throughout. Natural even skin appearance. Tangible worn cloth, etched metal, candlelit stone, fine film grain, dramatic volumetric light, measured powerful movement. A ruined occult chamber in Kiro Town; only this wizard is visible, no enemy or NPC, no extra people. Landscape framing, no UI, no text, no subtitles, no logos. Silent footage: no dialogue, no music, no sound. 【镜头1】 Medium close shot, camera slowly pushes from chest toward face. The wizard braces after sensing a surge, closes one hand on the staff and draws a luminous soul-rune into its crown; focus and strain turn into fierce resolve. Dust and hanging ash begin orbiting the staff, nearby candles bend inward. Explicit silence. 【镜头2】 Full shot from a low front three-quarter angle, camera arcs gently toward the extended staff. The same wizard plants one foot and thrusts the staff outward, releasing a spectacular circular wave of Soulfire; an immense occult halo opens behind them and fractures into sparks. The stone floor's runic circle lights outward and cloth recoils with the wave, then the wizard holds the victorious casting pose. Explicit silence.",
+    "references": [
+     {
+      "versionId": "ver_8d742a19a182",
+      "role": "@图片1 identity",
+      "sha256": "d407189e0bb8745c77d1b085cf9ff3ba0470e93dc4b6b1759c99804cecc55e2b",
+      "matchesRepoAsset": "assets/wizard/morrow.webp"
+     }
+    ]
+   },
+   "source": {
+    "localPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_5f429d9a7d8e.mp4",
+    "sizeBytes": 1684609,
+    "sha256": "dd21a1340b3aa6bd978ffebf27c58bec94b8c47be08ac25df5d6f9a55ce868b3",
+    "probe": {
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "h264",
+       "profile": "High",
+       "codec_type": "video",
+       "width": 1344,
+       "height": 768,
+       "pix_fmt": "yuv420p",
+       "r_frame_rate": "24/1",
+       "duration": "4.458333",
+       "nb_read_frames": "107"
+      }
+     ],
+     "format": {
+      "nb_streams": 1,
+      "duration": "4.458333",
+      "size": "1684609",
+      "bit_rate": "3022850"
+     }
+    }
+   },
+   "video": {
+    "path": "v5/video/morrow-ultimate.mp4",
+    "url": "/v5/video/morrow-ultimate.mp4",
+    "sha256": "e0eed52d42d1eaa4e9bd221b11b10114799ad629b073d9cb89c73ef35680931e",
+    "sizeBytes": 1647031,
+    "probe": {
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "h264",
+       "profile": "High",
+       "codec_type": "video",
+       "width": 1280,
+       "height": 720,
+       "pix_fmt": "yuv420p",
+       "r_frame_rate": "24/1",
+       "duration": "3.000000",
+       "nb_read_frames": "72"
+      }
+     ],
+     "format": {
+      "nb_streams": 1,
+      "duration": "3.000000",
+      "size": "1647031",
+      "bit_rate": "4392082"
+     }
+    },
+    "ffmpeg": "ffmpeg -nostdin -i \"/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_5f429d9a7d8e.mp4\" -map 0:v:0 -an -sn -dn -map_metadata -1 -vf \"setpts=N*71/(106*24*TB),fps=24,crop=1344:756:0:6,scale=1280:720:flags=lanczos,setsar=1\" -frames:v 72 -c:v libx264 -preset slow -crf 20 -profile:v high -pix_fmt yuv420p -g 24 -movflags +faststart morrow-ultimate.mp4"
+   },
+   "poster": {
+    "path": "v5/video/morrow-ultimate.webp",
+    "url": "/v5/video/morrow-ultimate.webp",
+    "sha256": "e2fe55b7b47727f1161ec658f0d22bd414fd380f6fceaa9570d9d8b643d02d1d",
+    "sizeBytes": 77270,
+    "width": 1280,
+    "height": 720,
+    "frame": 54,
+    "timeSeconds": 2.25,
+    "commands": [
+     "ffmpeg -i morrow-ultimate.mp4 -vf \"select=eq(n\\,54)\" -frames:v 1 morrow-ultimate-poster.png",
+     "cwebp -q 90 -m 6 morrow-ultimate-poster.png -o morrow-ultimate.webp"
+    ]
+   },
+   "motion": {
+    "frames": 72,
+    "consecutiveMeanAbsDiff": {
+     "mean": 8.15,
+     "min": 1.823,
+     "max": 41.982,
+     "maxAtFrame": 35
+    },
+    "zeroDiffPairs": 0,
+    "firstVsLast": 28.497,
+    "firstVsMiddle": 31.004,
+    "distinctDecodedFrames(framemd5)": 72,
+    "meanLuma": {
+     "min": 36.4,
+     "max": 111.5,
+     "maxAtFrame": 45
+    },
+    "largestFrameToFrameLumaRise": 21.8,
+    "atFrame": 42
+   },
+   "contactSheet": "evidence/midnight-shelter-rebuild/v5/wizard-video-assets/morrow-ultimate-contact.jpg",
+   "inspection": {
+    "method": "Kiro CLI viewed the contact sheet image with its read_file image tool (6 tiles: reference, output frames 0, 18, 36, 54, 71). Sampled frames only; no playback, no human viewing.",
+    "identity": "consistent",
+    "notes": "Grey-streaked dark wavy hair, purple layered robe with gold trim, chains with a star medallion, wrapped staff with an amethyst crystal. Push-in as the crystal lights; full-shot thrust with purple rune shards and a lit floor rune circle.",
+    "flags": ""
+   }
+  },
+  {
+   "id": "morrow-seal",
+   "actor": "morrow",
+   "kind": "seal",
+   "outputName": "Midnight V5 morrow seal cinematic",
+   "provider": {
+    "model": "generate_video:MiniMax-H3",
+    "taskId": "tsk_efaff6b52efd",
+    "versionId": "ver_0faaa04039cb",
+    "params": {
+     "aspect_ratio": "16:9",
+     "audio": false,
+     "duration": 4,
+     "mode": "reference",
+     "resolution": "768p"
+    },
+    "count": 1,
+    "providerDurationSeconds": 4.458333,
+    "requestedDurationSeconds": 4,
+    "prompt": "Global baseline: An original premium Gothic dark fantasy game cinematic for The Midnight Shelter. @图片1 locks the ONE player wizard's exact identity, face, hairstyle, clothing, gear and staff, not Warden Rowan. Preserve this reference identity throughout. Natural even skin appearance. Tangible worn cloth, etched metal, candlelit stone, fine film grain, dramatic volumetric light, measured powerful movement. A ruined occult chamber in Kiro Town; only this wizard is visible, no enemy or NPC, no extra people. Landscape framing, no UI, no text, no subtitles, no logos. Silent footage: no dialogue, no music, no sound. 【镜头1】 Medium shot from front three-quarter, camera tracks a short distance toward the staff hand. The wizard studies a suspended infernal seal, then grips their staff with deliberate resolve and carves a bright binding rune into the air with its tip; the face stays recognizably identical to the reference. Dust tightens around the growing rune and candle flames shrink. Explicit silence. 【镜头2】 Full shot from a slightly low angle, camera pulls back to reveal the complete action. The same wizard drives their staff down onto the stone and the infernal seal SHATTERS outward into burning sigil fragments; a controlled beam leaves the staff and exits the frame toward an unseen opponent. Concentric cracks of light race over the stone, shards dissolve into harmless ash, and the wizard holds their ground. Explicit silence.",
+    "references": [
+     {
+      "versionId": "ver_8d742a19a182",
+      "role": "@图片1 identity",
+      "sha256": "d407189e0bb8745c77d1b085cf9ff3ba0470e93dc4b6b1759c99804cecc55e2b",
+      "matchesRepoAsset": "assets/wizard/morrow.webp"
+     }
+    ]
+   },
+   "source": {
+    "localPath": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_0faaa04039cb.mp4",
+    "sizeBytes": 1726211,
+    "sha256": "744e82cca5abb4c29556a105724cda2ce00a39c00000c9f6aa4bb02e51155c35",
+    "probe": {
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "h264",
+       "profile": "High",
+       "codec_type": "video",
+       "width": 1344,
+       "height": 768,
+       "pix_fmt": "yuv420p",
+       "r_frame_rate": "24/1",
+       "duration": "4.458333",
+       "nb_read_frames": "107"
+      }
+     ],
+     "format": {
+      "nb_streams": 1,
+      "duration": "4.458333",
+      "size": "1726211",
+      "bit_rate": "3097500"
+     }
+    }
+   },
+   "video": {
+    "path": "v5/video/morrow-seal.mp4",
+    "url": "/v5/video/morrow-seal.mp4",
+    "sha256": "34de33325a980a2d1c1b1ca9a73b47f4801678a4a8230acad324e59ea480dee9",
+    "sizeBytes": 1629645,
+    "probe": {
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "h264",
+       "profile": "High",
+       "codec_type": "video",
+       "width": 1280,
+       "height": 720,
+       "pix_fmt": "yuv420p",
+       "r_frame_rate": "24/1",
+       "duration": "3.000000",
+       "nb_read_frames": "72"
+      }
+     ],
+     "format": {
+      "nb_streams": 1,
+      "duration": "3.000000",
+      "size": "1629645",
+      "bit_rate": "4345720"
+     }
+    },
+    "ffmpeg": "ffmpeg -nostdin -i \"/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_0faaa04039cb.mp4\" -map 0:v:0 -an -sn -dn -map_metadata -1 -vf \"setpts=N*71/(106*24*TB),fps=24,crop=1344:756:0:6,scale=1280:720:flags=lanczos,setsar=1\" -frames:v 72 -c:v libx264 -preset slow -crf 20 -profile:v high -pix_fmt yuv420p -g 24 -movflags +faststart morrow-seal.mp4"
+   },
+   "poster": {
+    "path": "v5/video/morrow-seal.webp",
+    "url": "/v5/video/morrow-seal.webp",
+    "sha256": "318f451a5388e60b3539d49b5bea32ec69fd648baf7f615c08cf40bd28b85f05",
+    "sizeBytes": 67240,
+    "width": 1280,
+    "height": 720,
+    "frame": 54,
+    "timeSeconds": 2.25,
+    "commands": [
+     "ffmpeg -i morrow-seal.mp4 -vf \"select=eq(n\\,54)\" -frames:v 1 morrow-seal-poster.png",
+     "cwebp -q 90 -m 6 morrow-seal-poster.png -o morrow-seal.webp"
+    ]
+   },
+   "motion": {
+    "frames": 72,
+    "consecutiveMeanAbsDiff": {
+     "mean": 8.691,
+     "min": 0.664,
+     "max": 42.943,
+     "maxAtFrame": 35
+    },
+    "zeroDiffPairs": 0,
+    "firstVsLast": 34.986,
+    "firstVsMiddle": 31.197,
+    "distinctDecodedFrames(framemd5)": 72,
+    "meanLuma": {
+     "min": 41.8,
+     "max": 76.2,
+     "maxAtFrame": 50
+    },
+    "largestFrameToFrameLumaRise": 21.5,
+    "atFrame": 48
+   },
+   "contactSheet": "evidence/midnight-shelter-rebuild/v5/wizard-video-assets/morrow-seal-contact.jpg",
+   "inspection": {
+    "method": "Kiro CLI viewed the contact sheet image with its read_file image tool (6 tiles: reference, output frames 0, 18, 36, 54, 71). Sampled frames only; no playback, no human viewing.",
+    "identity": "FLAGGED: possible face drift",
+    "notes": "Hair with grey streak, purple robe, chains, medallion and amethyst staff match. In frames 0 and 18 the face reads younger and more angular than the reference; in frame 36 it is hidden by the raised arm; in frames 54 and 71 the figure is small. Red seal, rune carving, then a purple beam leaving the staff.",
+    "flags": "Not an obviously different character (costume, hair and staff are the reference ones), but the face resemblance is weaker than in the other seven. Owner/root review recommended before shipping."
+   }
+  }
+ ]
+}

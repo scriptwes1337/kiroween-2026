@@ -1,0 +1,27 @@
+#!/bin/zsh
+# v4 story ingest: silence-only trim (50 ms lead before onset, 250 ms tail after the last sound), 5 ms fade-in,
+# 50 ms fade-out, mono downmix (baseline voices are mono 44.1 kHz), linear gain to -21.5 LUFS capped so the sample
+# peak stays <= -2.5 dBFS before AAC, AAC 128 kb/s 44.1 kHz. No pitch, speed, EQ, compression or other DSP. Temporary helper.
+set -u
+APP=/Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro
+J=/Users/wellesley/hackathons/last-bus-teletext-v2/evidence/midnight-shelter-rebuild/v4-story-source-jobs.json
+L=/tmp/kiro-v4-story-ingest.log
+T=/tmp/kiro-v4-story-stage
+mkdir -p $T $APP/public/audio/voices-v4
+meas() { ffmpeg -hide_banner -i "$1" -af ebur128=peak=sample -f null - 2>&1 | awk '/^ +I:/{i=$2} /^ +Peak:/{p=$2} END{print i, p}'; }
+python3 -c "import json;[print(r['key'], r['path']) for r in json.load(open('$J'))['records']]" | while read key src; do
+  env=($(ffmpeg -hide_banner -i "$src" -af "aformat=channel_layouts=mono,asetnsamples=n=441:p=0,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=-" -f null - 2>/dev/null | grep RMS_level | cut -d= -f2 | awk '{print ($1=="-inf")?-120:$1}'))
+  n=$#env; first=0; last=0
+  for i in {1..$n}; do (( env[i] > -55 )) && { first=$i; break; }; done
+  for (( i=n; i>=1; i-- )); do (( env[i] > -55 )) && { last=$i; break; }; done
+  dur=$(( n * 0.01 ))
+  st=$(( (first - 1) * 0.01 - 0.05 )); (( st < 0 )) && st=0
+  en=$(( last * 0.01 + 0.25 )); (( en > dur )) && en=$dur
+  len=$(( en - st )); fo=$(printf '%.3f' $(( len - 0.05 )))
+  ffmpeg -v error -y -i "$src" -af "atrim=start=$(printf %.3f $st):end=$(printf %.3f $en),asetpts=PTS-STARTPTS,pan=mono|c0=0.5*c0+0.5*c1,afade=t=in:st=0:d=0.005,afade=t=out:st=$fo:d=0.05" -ar 44100 -c:a pcm_f32le $T/$key.wav || { echo "$key FAILED trim" | tee -a $L; continue; }
+  m=($(meas $T/$key.wav)); I=$m[1]; P=$m[2]
+  g1=$(( -21.5 - I )); g2=$(( -2.5 - P )); if (( g1 < g2 )); then g=$g1; else g=$g2; fi; g=$(printf '%.2f' $g)
+  ffmpeg -v error -y -i $T/$key.wav -af "volume=${g}dB" -ar 44100 -ac 1 -c:a aac -b:a 128k -movflags +faststart $APP/public/audio/voices-v4/$key.m4a || { echo "$key FAILED encode" | tee -a $L; continue; }
+  m2=($(meas $APP/public/audio/voices-v4/$key.m4a))
+  echo "$key trim=$(printf %.2f $st)-$(printf %.2f $en)s of ${dur}s (onset $(printf %.2f $(( (first-1)*0.01 )))s, last sound $(printf %.2f $(( last*0.01 )))s) pre I=$I peak=$P gain=${g}dB -> I=$m2[1] LUFS peak=$m2[2] dBFS" | tee -a $L
+done

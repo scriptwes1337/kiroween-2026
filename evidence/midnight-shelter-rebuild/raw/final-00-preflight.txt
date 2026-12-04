@@ -1,0 +1,4 @@
+stopping 28573: node --experimental-strip-types server/index.ts
+stopping 56583: node /Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/node_modules/.bin/vite --port 4192 --strictP
+stopping 56510: npm exec vite --port 4192 --strictPort --host 127.0.0.1       
+node      53486 wellesley   18u  IPv4 0x5901e31f526eea7d      0t0  TCP localhost:4181 (LISTEN)

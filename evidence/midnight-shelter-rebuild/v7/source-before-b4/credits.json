@@ -1,0 +1,41 @@
+{
+  "title": "The Midnight Shelter",
+  "tagline": "Their souls are lost. Yours is next.",
+  "sections": [
+    {
+      "id": "minimax",
+      "heading": "MiniMax Design",
+      "text": "Audio and video generated in MiniMax Design. Original 101-file baseline: 13 music, ambience and effect recordings (ElevenLabs Music v2), 35 spoken lines (Speech-2.8-HD stock voices, no cloning), 4 villain laughs and 2 crowd atmospheres (Seed Audio 1.0) and 10 silent story videos (MiniMax H3). Added later as new files: 10 attack and hit effects (ElevenLabs Music v2); 79 voice files, 25 story lines and 54 nonverbal battle reactions (Seed Audio 1.0); 6 finisher, death and ultimate videos and 8 player-wizard films (MiniMax H3, retimed), with poster frames. Voices were checked by machine only, not by human listening."
+    },
+    {
+      "id": "imagegen",
+      "heading": "Original stills (built-in image generation)",
+      "text": "Stills made with the built-in image generation tool: the boss portraits and panic variants (baseline), the 12 painted player-wizard images (4 presets with stress and thumbnail), Warden Rowan, the freed Elias, Tomas and Mara, the journey map and the dawn reunion painting. Earlier animal-shelter stills from past iterations are kept but unused."
+    },
+    {
+      "id": "code-art",
+      "heading": "Deterministic code art",
+      "text": "Drawn in SVG/CSS by this project: the custom wizard mode, portrait frames, icons, card frames, lane, curse and impact effects. The original drawn Warden Rowan stays only as a fallback."
+    },
+    {
+      "id": "text",
+      "heading": "Text",
+      "text": "Literary excerpts are public domain: Edgar Allan Poe, The Raven (1845); Mary Shelley, Frankenstein (1818); Bram Stoker, Dracula (1897). The Devil's passage, the story dialogue, spell incantations and character backstories are original game writing. Sources and normalization notes are in the baseline TEXT-SOURCES.md."
+    },
+    {
+      "id": "fonts",
+      "heading": "Fonts",
+      "text": "Courier Prime and IM Fell English, shipped with their OFL licence texts."
+    },
+    {
+      "id": "code",
+      "heading": "Code",
+      "text": "The rebuild code was written by Kiro CLI; the legacy engine, UI, CSS, audio and network code are not used. Software and docs: MIT licence (2026, Midnight Shelter contributors). Fonts (OFL) and generated or retained media are not covered by MIT: see THIRD_PARTY_NOTICES.md. No accounts, analytics, external requests or runtime AI."
+    },
+    {
+      "id": "limits",
+      "heading": "Honest limits",
+      "text": "No human playtest, listening review, Safari/Firefox, screen-reader or physical-device test is claimed. Rival speeds are game settings, not measured human thresholds."
+    }
+  ]
+}

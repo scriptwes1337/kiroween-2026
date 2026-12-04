@@ -1,0 +1,126 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Read Button, tokens, content types, scripts
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] Find root ownership notes and logs
+[tool] status: Completed
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Scan v5 ownership notes
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read button styles, base CSS, content text, QA text usage
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check portrait components and test imports
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Move JSX attribute comment above return
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run the new map tests
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Typecheck the project
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Separate motion state from arrival announcement
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Typecheck and run map, UI and flow tests
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Typecheck and run map, UI and flow tests
+[tool] Run pure UI and flow tests
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Hide duplicate boss image name, recheck
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Rerun map tests with spec reporter
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Copy CLI logs into evidence
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+I've built the journey map, and the source is now frozen and ready for your serialized QA. The new map tests pass (9/9) and typecheck is clean. I have not run it in a browser, so the screen sizes, overlap and walk timing are calculated, not measured.
+
+**What the map does:**
+- **Route and art:** an original SVG ink map. It runs from Kiro Town to Grinwick (Elias), the Pallbearer (Tomas), the Black Veil (Mara) and the Devil's clock tower. The tower's three padlocks open as each resident is freed. Nothing is copied from Swords and Sandals 3, and no media file was created or changed.
+- **Stops:** each stop is a compact 232×128px card on a solid background. It shows the boss face, the resident's name, the boss name and a status word at 18px, plus the existing chapter button at 44px or more.
+  - Completed, next, open and locked differ by border, an SVG glyph and the word, not just colour.
+  - The subtitle and quest text are now in a side panel. It shows the next destination by default, or the card you focus, hover or tap. It also says where you are, who is freed and what is still locked.
+- **Wizard:** a token showing the player's own painted or custom wizard sits on the road beside the furthest won stop. It is drawn under the cards, so it never covers a label or button.
+- **Walk:** about 1 second along the road from the previous stop to the newly won one, and only when the set of won chapters has grown since the map last showed it.
+  - A revisit, a replayed win, a reset or a reload never walks.
+  - On the first map visit of a session it walks only after a real Story win of the newest won chapter.
+  - Any key or tap finishes the walk at once without blocking the button press. Leaving the screen cancels it, and focus is never moved.
+- **Reduced motion and phone:** no movement. The token (or, on phone, the panel) shows the real current stop, and the same arrival sentence is announced in the one status region.
+- **Layout:** at 1280×720 every part should fit with about 44px to spare. On a 390px phone the map becomes a vertical route with the panel first and vertical scrolling.
+  - Window widths between 761 and 1279px, and laptop windows shorter than 720px, are not designed for; the cards can overlap there.
+
+**Selectors:** the existing chapter, map and footer selectors still match. `[data-map-subtitle]` is now one element in the panel instead of one per card. New QA attributes are `data-map-current`, `data-map-next`, `data-map-travelling`, `data-map-avatar`/`data-map-at` and `data-map-status`.
+
+**Unchanged:** App, flow, context, storage and content, and there is no new prop or storage. The map shows no accuracy goal or gate.
+
+**Files:**
+- Rewritten: `src/screens/MapScreen.tsx` and `MapScreen.module.css`.
+- New: `src/screens/map/` (`journey.ts`, `useJourney.ts`, `RouteBoard.tsx`, `MapPanel.tsx`) and `tests/ui-map.test.ts`.
+- Evidence in `evidence/midnight-shelter-rebuild/v5/`: `map-implementation.md`, and the two copied logs as `kiro-v5-map-plan.txt` and `kiro-v5-map-implementation.txt`. The implementation log is a copy taken before this reply, so it is incomplete.
+
+**Tests run:**
+- The map tests cover stop states, when the walk plays, the StrictMode double run, no writes to progress, road geometry and no overlaps at both laptop board sizes.
+- The existing UI and flow tests plus the map tests together pass 54/54.
+- I did not run the full suite, build, server, Chrome or any QA script.
+
+**Browser checks still needed:**
+- At 1280×720 and 1366×768: no page or nested scroll. Measure the panel height, which I estimated at 488 of the 532px available.
+- At 390 wide: no horizontal overflow.
+- The walk plays after a new Story win and not on revisit, replay or reload.
+- With reduced motion on, no animations run on the map.
+- Pressing Enter on the next chapter during the walk still starts it.
+- The existing first-use, story-wins, loss-retry, v4-cinematics and layout scripts still pass. The layout script measures 500ms after the map appears, which can be mid-walk.

@@ -1,0 +1,18 @@
+{
+  "candidateSha256": "5bf3ab729fef6ad81f9831638b95655d966f2436e4981b89311b65671fac706e",
+  "boundarySamplesInspected": 15,
+  "contactSheetsInspected": 1,
+  "changedFramesInspected": [
+    "tomas-new-reply.png",
+    "reunion-motion-start.png",
+    "reunion-motion-middle.png",
+    "reunion-motion-end.png"
+  ],
+  "observations": [
+    "Tomas portrait panel shows the complete unique reply, matching its selected original recording.",
+    "Animated reunion retains characters and consistent faces; arm, head and body positions change across the selected excerpt.",
+    "Adjacent dawn, reunion and friend-match boundaries retain the approved sequence and timing."
+  ],
+  "reusedUnchangedPictureChecks": "../demo-v6/visual-review.json; 32 unchanged base segments verified by hash in unchanged-picture-check.json",
+  "scope": "Sampled visual inspection, not owner listening approval."
+}

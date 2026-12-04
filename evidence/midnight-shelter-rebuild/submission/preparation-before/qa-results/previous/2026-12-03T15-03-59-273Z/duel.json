@@ -1,0 +1,130 @@
+{
+  "name": "duel",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T15:01:40.492Z",
+  "passed": 23,
+  "failed": 1,
+  "items": [
+    {
+      "label": "the duel menu states what is sent and what never leaves the device",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the menu shows the saved wizard name",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the host gets a 6-character room code",
+      "pass": true,
+      "detail": "D2NZ2V"
+    },
+    {
+      "label": "the host waits for a second player",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "a wrong code shows a clear message and stays in the menu",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "both players see both names",
+      "pass": true,
+      "detail": "Ada (you) | Bo"
+    },
+    {
+      "label": "a third player is refused: the room holds two",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "one Ready does not start the match",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "both Ready starts a countdown on both screens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "after the countdown both players are in the battle with 100 Spirit each",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: duel battle has no document or nested scroll at 1280x720",
+      "pass": true,
+      "detail": "{\"docH\":720,\"vh\":720,\"docW\":1280,\"vw\":1280,\"nested\":[]}"
+    },
+    {
+      "label": "B: duel battle has no document or nested scroll at 1280x720",
+      "pass": true,
+      "detail": "{\"docH\":720,\"vh\":720,\"docW\":1280,\"vw\":1280,\"nested\":[]}"
+    },
+    {
+      "label": "A: 1280x720 hand view: no region overlaps, nothing clipped, event strip and typing field not covered",
+      "pass": true,
+      "detail": "{\"docW\":1280,\"vw\":1280,\"innerW\":1280,\"wide\":[],\"docH\":720,\"vh\":720,\"overlaps\":[],\"clipped\":[],\"covered\":[]}"
+    },
+    {
+      "label": "A: every control in the battle is at least 44 px",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: 1280x720 hand view: no region overlaps, nothing clipped, event strip and typing field not covered",
+      "pass": true,
+      "detail": "{\"docW\":1280,\"vw\":1280,\"innerW\":1280,\"wide\":[\"img._img_1v87p_5 1156..1333 w177 ws=normal \\\"\\\"\"],\"docH\":720,\"vh\":720,\"overlaps\":[],\"clipped\":[],\"covered\":[]}"
+    },
+    {
+      "label": "B: every control in the battle is at least 44 px",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "each player sees their own three cards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: 1280x720 cast view has no overlap, clipping or covered text",
+      "pass": true,
+      "detail": "{\"docW\":1280,\"vw\":1280,\"innerW\":1280,\"wide\":[\"img._img_1v87p_5 1156..1333 w177 ws=normal \\\"\\\"\"],\"docH\":720,\"vh\":720,\"overlaps\":[],\"clipped\":[],\"covered\":[]}"
+    },
+    {
+      "label": "three wrong keys cost the typist 6 Spirit, the rival sees it, and the rival gains 12 Soulfire",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Backspace repairs the wrong keys without refunding Spirit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "both packets travelled the same lane at once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the two packets clashed in mid-air (CLASH shown / counter reported)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the server applied exactly the clash difference (strength rule), not client numbers",
+      "pass": true,
+      "detail": "A cast 48, B cast 12; A 100/58, B 58/100"
+    },
+    {
+      "label": "the duel run completed without an exception",
+      "pass": false,
+      "detail": "keyboard.press: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /Applications/Google Chrome.app/Contents/MacOS/Google Chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack"
+    }
+  ],
+  "elapsedSeconds": 16
+}

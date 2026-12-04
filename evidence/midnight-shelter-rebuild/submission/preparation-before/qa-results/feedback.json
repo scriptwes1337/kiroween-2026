@@ -1,0 +1,717 @@
+{
+  "name": "feedback",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T16:21:00.023Z",
+  "passed": 140,
+  "failed": 0,
+  "items": [
+    {
+      "label": "C: event strip: computed font-size >= 14px",
+      "pass": true,
+      "detail": "min 22px over 1 elements"
+    },
+    {
+      "label": "C: event strip: contrast >= 4.5:1 (computed colour with opacity composited, worst case over gradient samples)",
+      "pass": true,
+      "detail": "min 9.1:1 over 1 measured"
+    },
+    {
+      "label": "C: card name and text: computed font-size >= 14px",
+      "pass": true,
+      "detail": "min 14px over 31 elements"
+    },
+    {
+      "label": "C: card name and text: contrast >= 4.5:1 (computed colour with opacity composited, worst case over gradient samples)",
+      "pass": true,
+      "detail": "min 7.71:1 over 31 measured"
+    },
+    {
+      "label": "C: the Soulfire button measured is the disabled one",
+      "pass": true,
+      "detail": "true"
+    },
+    {
+      "label": "C: HUD labels (names, meters): computed font-size >= 14px",
+      "pass": true,
+      "detail": "min 14px over 8 elements"
+    },
+    {
+      "label": "C: HUD labels (names, meters): contrast >= 4.5:1 (computed colour with opacity composited, worst case over gradient samples)",
+      "pass": true,
+      "detail": "min 9.1:1 over 8 measured"
+    },
+    {
+      "label": "P: a spell is chosen and its text is shown",
+      "pass": true,
+      "detail": "omen"
+    },
+    {
+      "label": "P: before the typo neither portrait shows panic (wizard stage/HUD data-panic=false, boss image has no -stress)",
+      "pass": true,
+      "detail": "false/false /assets/revenant.webp"
+    },
+    {
+      "label": "P: right after the typo the wizard shows the panic portrait (stage and HUD data-panic=true)",
+      "pass": true,
+      "detail": "true/true"
+    },
+    {
+      "label": "P: a player typo does not put the boss in panic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "P: Black Veil typo costs 2 Spirit (REQ-BAT-02)",
+      "pass": true,
+      "detail": "100 -> 98"
+    },
+    {
+      "label": "P: the Rival casting meter jumps by 0.4 words at the typo (read with no time passing, so the baseline slope adds 0)",
+      "pass": true,
+      "detail": "+0.400 words of 3.6"
+    },
+    {
+      "label": "P: a wrong key shows a cue in the typing strip and red pending text",
+      "pass": true,
+      "detail": "cue=\"FIX THE WORD: Backspace\" wrong=\"#\""
+    },
+    {
+      "label": "C: typing text (spell and echo, including the red wrong text): computed font-size >= 22px",
+      "pass": true,
+      "detail": "min 22px over 7 elements"
+    },
+    {
+      "label": "C: typing text (spell and echo, including the red wrong text): contrast >= 4.5:1 (computed colour with opacity composited, worst case over gradient samples)",
+      "pass": true,
+      "detail": "min 5.93:1 over 7 measured"
+    },
+    {
+      "label": "P: panic is still shown at 0.9 s of engine time",
+      "pass": true,
+      "detail": "true/true"
+    },
+    {
+      "label": "P: panic is gone at 1.1 s (stage and HUD)",
+      "pass": true,
+      "detail": "false/false"
+    },
+    {
+      "label": "P: baseline slope of the rival meter is positive when no typo happens (rival at 10 WPM)",
+      "pass": true,
+      "detail": "0.169 words/s"
+    },
+    {
+      "label": "P: Backspace removes the red pending text",
+      "pass": true,
+      "detail": "wrong=\"\""
+    },
+    {
+      "label": "P: Backspace does not refund Spirit",
+      "pass": true,
+      "detail": "98 -> 98"
+    },
+    {
+      "label": "P: Backspace does not recover accuracy (history is not erased)",
+      "pass": true,
+      "detail": "\"Accuracy 66.6% Pace 16 WPM (last 1s)\" -> \"Accuracy 66.6% Pace 15 WPM (last 2s)\""
+    },
+    {
+      "label": "P: panic at 0.95 s is still on (exact one-second window)",
+      "pass": true,
+      "detail": "true"
+    },
+    {
+      "label": "P: panic at 1.05 s is off",
+      "pass": true,
+      "detail": "false"
+    },
+    {
+      "label": "R: an incoming rival packet appeared",
+      "pass": true,
+      "detail": " Grinwick: 8 dmg · 2.8s"
+    },
+    {
+      "label": "R: incoming label shows source, damage and an arrival countdown (REQ-FDB-02): \"<source>: N dmg · N.Ns\" (v3: the arrow is an SVG chevron, so no ◀ glyph)",
+      "pass": true,
+      "detail": "\" Grinwick: 8 dmg · 2.8s\""
+    },
+    {
+      "label": "R: arrival on the player: strip names sender, target and \"-N Spirit\"",
+      "pass": true,
+      "detail": "\"Grinwick's spell lands on Wayfarer: -8 Spirit.\""
+    },
+    {
+      "label": "R: arrival on the player: Spirit meter drops by the N in the strip",
+      "pass": true,
+      "detail": "strip -8, meter 100->92"
+    },
+    {
+      "label": "R: the hit wizard shows the panic portrait on arrival",
+      "pass": true,
+      "detail": "true/true"
+    },
+    {
+      "label": "C: event strip (after a typo): computed font-size >= 14px",
+      "pass": true,
+      "detail": "min 22px over 1 elements"
+    },
+    {
+      "label": "C: event strip (after a typo): contrast >= 4.5:1 (computed colour with opacity composited, worst case over gradient samples)",
+      "pass": true,
+      "detail": "min 9.1:1 over 1 measured"
+    },
+    {
+      "label": "C: sweep: no visible text in the battle below 14 px",
+      "pass": true,
+      "detail": "66 distinct text elements"
+    },
+    {
+      "label": "C: sweep: no visible enabled text in the battle below 4.5:1 contrast (opacity composited, worst case over gradient samples)",
+      "pass": true,
+      "detail": "none below, 64 measured, 0 unverified (image backgrounds, listed in the result file)"
+    },
+    {
+      "label": "C: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "P: Esc opens the Paused dialog",
+      "pass": true,
+      "detail": "pause"
+    },
+    {
+      "label": "R: the hit wizard panic ends about 1.1 s after the hit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "R: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "P: while paused the panic portrait stays frozen on after 2 s of clock",
+      "pass": true,
+      "detail": "true -> true"
+    },
+    {
+      "label": "P: while paused the Rival casting meter does not move",
+      "pass": true,
+      "detail": "1.6893324 -> 1.6893324"
+    },
+    {
+      "label": "P: while paused Spirit does not change",
+      "pass": true,
+      "detail": "94 -> 94"
+    },
+    {
+      "label": "P: Escape in the Paused dialog resumes the battle",
+      "pass": true,
+      "detail": "null/playing"
+    },
+    {
+      "label": "P: after resume panic is still on (only about 0.2 s have run since the typo)",
+      "pass": true,
+      "detail": "true"
+    },
+    {
+      "label": "P: after resume panic ends once its remaining time has run",
+      "pass": true,
+      "detail": "false"
+    },
+    {
+      "label": "P: after resume the rival meter moves again",
+      "pass": true,
+      "detail": "1.708 -> 1.857"
+    },
+    {
+      "label": "P: failed word (typo in a cast): the typing area shows a cue within 100 ms (REQ-FDB-06)",
+      "pass": true,
+      "detail": "cue=\"FIX THE WORD: Backspace\""
+    },
+    {
+      "label": "P: failed word: the typing text shakes (a CSS animation is running on [data-echo]) and lasts <= 400 ms",
+      "pass": true,
+      "detail": "{\"name\":\"_shake_1abbq_9\",\"duration\":\"0.4s\",\"translate\":\"0px\",\"transform\":\"none\",\"fontSize\":22,\"text\":\"om#▍\",\"visible\":true,\"anims\":[{\"name\":\"_shake_1abbq_9\",\"current\":0,\"duration\":400,\"state\":\"running\"}]}"
+    },
+    {
+      "label": "P: failed word: the typing field gets the red edge (data-error and a red outline)",
+      "pass": true,
+      "detail": "{\"error\":\"true\",\"outlineStyle\":\"solid\",\"outlineWidth\":3,\"outlineColor\":\"rgb(168, 58, 44)\",\"red\":true,\"translate\":\"none\",\"animation\":\"none\"}"
+    },
+    {
+      "label": "P: failed word: the cue says FIX THE WORD and names Backspace (ordinary word typos are repaired, not restarted)",
+      "pass": true,
+      "detail": "cue=\"FIX THE WORD: Backspace\" spirit 94->92"
+    },
+    {
+      "label": "P: failed word: the word typed so far is retained for repair (typed text unchanged, the wrong key is pending text), nothing was reset",
+      "pass": true,
+      "detail": "before typed=\"om\" wrong=\"\"; after typed=\"om\" wrong=\"#\""
+    },
+    {
+      "label": "P: failed word: the cue does NOT say START AGAIN (that title is reserved for bones and storm restarts)",
+      "pass": true,
+      "detail": "cue=\"FIX THE WORD: Backspace\""
+    },
+    {
+      "label": "P: the spell was typed to the end with real keys",
+      "pass": true,
+      "detail": "choose"
+    },
+    {
+      "label": "P: launch text names the caster, the damage, the target and \"lands in 2.8 seconds\"",
+      "pass": true,
+      "detail": "\"Wayfarer casts Omen Flash: 6 damage at The Black Veil. It lands in 2.8 seconds.\""
+    },
+    {
+      "label": "P: launch text damage matches the card",
+      "pass": true,
+      "detail": "strip 6 vs card 6"
+    },
+    {
+      "label": "P: my packet is in the lane after launch",
+      "pass": true,
+      "detail": "[{\"kind\":\"damage\",\"from\":\"a\",\"pos\":\"0.006\",\"text\":\" 6 dmg\"}]"
+    },
+    {
+      "label": "S: hint dialog text is player-facing prose (no raw id)",
+      "pass": true,
+      "detail": "Storm curse Press the arrow keys in the order shown; a wrong key starts again. TIME IS FROZEN AND TYPING IS PAUSED WHILE YOU READ. NOTHING YOU PRESS HERE COUNTS"
+    },
+    {
+      "label": "S: event strip while the hint is open has no raw id (no \"curse:\", \"memory.\", lowercase id after \"New:\")",
+      "pass": true,
+      "detail": "\"New: Storm curse.\""
+    },
+    {
+      "label": "M: hint dialog text is player-facing prose (no raw id)",
+      "pass": true,
+      "detail": "Bone curse Press J, K, L in the order shown; a wrong key sends you back to the first one. TIME IS FROZEN AND TYPING IS PAUSED WHILE YOU READ. NOTHING YOU PRESS "
+    },
+    {
+      "label": "M: event strip while the hint is open has no raw id (no \"curse:\", \"memory.\", lowercase id after \"New:\")",
+      "pass": true,
+      "detail": "\"New: Bone curse.\""
+    },
+    {
+      "label": "B: hint dialog text is player-facing prose (no raw id)",
+      "pass": true,
+      "detail": "Bone curse Press J, K, L in the order shown; a wrong key sends you back to the first one. TIME IS FROZEN AND TYPING IS PAUSED WHILE YOU READ. NOTHING YOU PRESS "
+    },
+    {
+      "label": "B: event strip while the hint is open has no raw id (no \"curse:\", \"memory.\", lowercase id after \"New:\")",
+      "pass": true,
+      "detail": "\"New: Bone curse.\""
+    },
+    {
+      "label": "S: event strip after the hint closes has no raw id",
+      "pass": true,
+      "detail": "\"New: Storm curse.\" dialog=null"
+    },
+    {
+      "label": "M: event strip after the hint closes has no raw id",
+      "pass": true,
+      "detail": "\"New: Bone curse.\" dialog=null"
+    },
+    {
+      "label": "B: event strip after the hint closes has no raw id",
+      "pass": true,
+      "detail": "\"New: Bone curse.\" dialog=null"
+    },
+    {
+      "label": "P: pause mid-flight: lane packet positions (data-pos) are frozen over 2 s of clock",
+      "pass": true,
+      "detail": "0.166 -> 0.166"
+    },
+    {
+      "label": "P: pause mid-flight: the rival meter and rival Spirit are frozen",
+      "pass": true,
+      "detail": "2.3559984000000003 -> 2.3559984000000003"
+    },
+    {
+      "label": "P: resume restores flight: the packet moves again",
+      "pass": true,
+      "detail": "0.166 -> 0.200"
+    },
+    {
+      "label": "S: an ordered storm curse is active with its key order shown",
+      "pass": true,
+      "detail": "ArrowLeft,ArrowRight,ArrowRight,ArrowLeft,ArrowRight"
+    },
+    {
+      "label": "S: motion mode matches the context",
+      "pass": true,
+      "detail": "full"
+    },
+    {
+      "label": "M: an ordered bones curse is active with its key order shown",
+      "pass": true,
+      "detail": "j,j,k,k,j,l"
+    },
+    {
+      "label": "M: motion mode matches the context",
+      "pass": true,
+      "detail": "reduce"
+    },
+    {
+      "label": "M: a correct first key moves the index to 1",
+      "pass": true,
+      "detail": "index 1"
+    },
+    {
+      "label": "S: a correct first key moves the index to 1",
+      "pass": true,
+      "detail": "index 1"
+    },
+    {
+      "label": "B: an ordered bones curse is active with its key order shown",
+      "pass": true,
+      "detail": "j,j,k,k,j,l"
+    },
+    {
+      "label": "B: motion mode matches the context",
+      "pass": true,
+      "detail": "full"
+    },
+    {
+      "label": "M: a wrong key returns the index to the first key",
+      "pass": true,
+      "detail": "index 0"
+    },
+    {
+      "label": "M: a wrong key costs 1 Spirit in a defence",
+      "pass": true,
+      "detail": "88->87"
+    },
+    {
+      "label": "M: the BIG warning \"START AGAIN\" is visible",
+      "pass": true,
+      "detail": "{\"name\":\"none\",\"duration\":\"0s\",\"translate\":\"none\",\"transform\":\"none\",\"fontSize\":24,\"text\":\"START AGAIN\",\"visible\":true,\"anims\":[]}"
+    },
+    {
+      "label": "M: the START AGAIN warning is >= 22 px computed",
+      "pass": true,
+      "detail": "24px"
+    },
+    {
+      "label": "M: the typing strip cue also says START AGAIN",
+      "pass": true,
+      "detail": "cue=\"START AGAIN\" 14px"
+    },
+    {
+      "label": "M: the typing field has the red edge (data-error=true, solid red outline >= 2 px)",
+      "pass": true,
+      "detail": "{\"error\":\"true\",\"outlineStyle\":\"solid\",\"outlineWidth\":3,\"outlineColor\":\"rgb(168, 58, 44)\",\"red\":true,\"translate\":\"none\",\"animation\":\"none\"}"
+    },
+    {
+      "label": "M: the pending wrong-input panic portrait swaps (data-panic=true)",
+      "pass": true,
+      "detail": "true/true"
+    },
+    {
+      "label": "M: reduced motion: no shake animation on the typing text (animationName none, no running animation)",
+      "pass": true,
+      "detail": "{\"name\":\"none\",\"duration\":\"0s\",\"translate\":\"none\",\"transform\":\"none\",\"fontSize\":22,\"text\":\"0 of 6 keys▍\",\"visible\":true,\"anims\":[]}"
+    },
+    {
+      "label": "M: reduced motion: no animation on START AGAIN",
+      "pass": true,
+      "detail": "{\"name\":\"none\",\"duration\":\"0s\",\"translate\":\"none\",\"transform\":\"none\",\"fontSize\":24,\"text\":\"START AGAIN\",\"visible\":true,\"anims\":[]}"
+    },
+    {
+      "label": "M: reduced motion: no translate/transform on the typing text, badge, or field",
+      "pass": true,
+      "detail": "echo none/none, again none/none, field none"
+    },
+    {
+      "label": "M: reduced motion: the field animation is none",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "label": "S: a wrong key returns the index to the first key",
+      "pass": true,
+      "detail": "index 0"
+    },
+    {
+      "label": "S: a wrong key costs 1 Spirit in a defence",
+      "pass": true,
+      "detail": "88->87"
+    },
+    {
+      "label": "S: the BIG warning \"START AGAIN\" is visible",
+      "pass": true,
+      "detail": "{\"name\":\"_shake_1jm4f_29\",\"duration\":\"0.4s\",\"translate\":\"0px\",\"transform\":\"none\",\"fontSize\":24,\"text\":\"START AGAIN\",\"visible\":true,\"anims\":[{\"name\":\"_shake_1jm4f_29\",\"current\":0,\"duration\":400,\"state\":\"running\"}]}"
+    },
+    {
+      "label": "S: the START AGAIN warning is >= 22 px computed",
+      "pass": true,
+      "detail": "24px"
+    },
+    {
+      "label": "S: the typing strip cue also says START AGAIN",
+      "pass": true,
+      "detail": "cue=\"START AGAIN\" 14px"
+    },
+    {
+      "label": "S: the typing field has the red edge (data-error=true, solid red outline >= 2 px)",
+      "pass": true,
+      "detail": "{\"error\":\"true\",\"outlineStyle\":\"solid\",\"outlineWidth\":3,\"outlineColor\":\"rgb(168, 58, 44)\",\"red\":true,\"translate\":\"none\",\"animation\":\"none\"}"
+    },
+    {
+      "label": "S: the pending wrong-input panic portrait swaps (data-panic=true)",
+      "pass": true,
+      "detail": "true/true"
+    },
+    {
+      "label": "S: the typing text has a shake animation within ~100 ms (computed animationName)",
+      "pass": true,
+      "detail": "animationName=_shake_1abbq_9 anims=[{\"name\":\"_shake_1abbq_9\",\"current\":0,\"duration\":400,\"state\":\"running\"}]"
+    },
+    {
+      "label": "S: the shake lasts <= 400 ms (computed animationDuration)",
+      "pass": true,
+      "detail": "0.4s"
+    },
+    {
+      "label": "S: the START AGAIN badge shakes too and also lasts <= 400 ms",
+      "pass": true,
+      "detail": "_shake_1jm4f_29 0.4s"
+    },
+    {
+      "label": "B: a correct first key moves the index to 1",
+      "pass": true,
+      "detail": "index 1"
+    },
+    {
+      "label": "B: a wrong key returns the index to the first key",
+      "pass": true,
+      "detail": "index 0"
+    },
+    {
+      "label": "B: a wrong key costs 1 Spirit in a defence",
+      "pass": true,
+      "detail": "88->87"
+    },
+    {
+      "label": "B: the BIG warning \"START AGAIN\" is visible",
+      "pass": true,
+      "detail": "{\"name\":\"_shake_1jm4f_29\",\"duration\":\"0.4s\",\"translate\":\"0px\",\"transform\":\"none\",\"fontSize\":24,\"text\":\"START AGAIN\",\"visible\":true,\"anims\":[{\"name\":\"_shake_1jm4f_29\",\"current\":0,\"duration\":400,\"state\":\"running\"}]}"
+    },
+    {
+      "label": "B: the START AGAIN warning is >= 22 px computed",
+      "pass": true,
+      "detail": "24px"
+    },
+    {
+      "label": "B: the typing strip cue also says START AGAIN",
+      "pass": true,
+      "detail": "cue=\"START AGAIN\" 14px"
+    },
+    {
+      "label": "B: the typing field has the red edge (data-error=true, solid red outline >= 2 px)",
+      "pass": true,
+      "detail": "{\"error\":\"true\",\"outlineStyle\":\"solid\",\"outlineWidth\":3,\"outlineColor\":\"rgb(168, 58, 44)\",\"red\":true,\"translate\":\"none\",\"animation\":\"none\"}"
+    },
+    {
+      "label": "B: the pending wrong-input panic portrait swaps (data-panic=true)",
+      "pass": true,
+      "detail": "true/true"
+    },
+    {
+      "label": "B: the typing text has a shake animation within ~100 ms (computed animationName)",
+      "pass": true,
+      "detail": "animationName=_shake_1abbq_9 anims=[{\"name\":\"_shake_1abbq_9\",\"current\":0,\"duration\":400,\"state\":\"running\"}]"
+    },
+    {
+      "label": "B: the shake lasts <= 400 ms (computed animationDuration)",
+      "pass": true,
+      "detail": "0.4s"
+    },
+    {
+      "label": "B: the START AGAIN badge shakes too and also lasts <= 400 ms",
+      "pass": true,
+      "detail": "_shake_1jm4f_29 0.4s"
+    },
+    {
+      "label": "P: the rival Spirit meter does not change while my packet is in flight",
+      "pass": true,
+      "detail": "52 samples at foe 130"
+    },
+    {
+      "label": "P: the rival loses Spirit when the packet arrives",
+      "pass": true,
+      "detail": "130 -> 124"
+    },
+    {
+      "label": "P: arrival text names sender, target and the Spirit lost (\"-N Spirit\")",
+      "pass": true,
+      "detail": "\"Wayfarer's spell lands on The Black Veil: -6 Spirit.\""
+    },
+    {
+      "label": "P: arrival text N equals the actual rival meter drop",
+      "pass": true,
+      "detail": "strip -6 vs meter 130->124"
+    },
+    {
+      "label": "P: bot panic: the boss portrait switches to the stress image on impact (stage and HUD)",
+      "pass": true,
+      "detail": "/assets/revenant-stress.webp / /assets/revenant-stress.webp"
+    },
+    {
+      "label": "M: reduced motion: a second wrong key still shows START AGAIN and the static outline",
+      "pass": true,
+      "detail": "{\"name\":\"none\",\"duration\":\"0s\",\"translate\":\"none\",\"transform\":\"none\",\"fontSize\":24,\"text\":\"START AGAIN\",\"visible\":true,\"anims\":[]}"
+    },
+    {
+      "label": "M: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "S: a SECOND wrong key restarts the shake (new animation starts again near 0 ms, not continuing)",
+      "pass": true,
+      "detail": "first at 0 ms; before the 2nd key the running one was at 116.74899999361843; after the 2nd key currentTime=0 ms"
+    },
+    {
+      "label": "S: the second wrong key re-shows START AGAIN as a new restart (index back to 0)",
+      "pass": true,
+      "detail": "index 0 START AGAIN"
+    },
+    {
+      "label": "S: the START AGAIN badge animation also restarted (currentTime < 100 ms)",
+      "pass": true,
+      "detail": "0 ms"
+    },
+    {
+      "label": "S: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: a SECOND wrong key restarts the shake (new animation starts again near 0 ms, not continuing)",
+      "pass": true,
+      "detail": "first at 0 ms; before the 2nd key the running one was at 116.74899998249843; after the 2nd key currentTime=0 ms"
+    },
+    {
+      "label": "B: the second wrong key re-shows START AGAIN as a new restart (index back to 0)",
+      "pass": true,
+      "detail": "index 0 START AGAIN"
+    },
+    {
+      "label": "B: the START AGAIN badge animation also restarted (currentTime < 100 ms)",
+      "pass": true,
+      "detail": "0 ms"
+    },
+    {
+      "label": "B: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "P: bot panic still on at ~0.9 s after impact",
+      "pass": true,
+      "detail": "/assets/revenant-stress.webp"
+    },
+    {
+      "label": "P: bot panic is off at ~1.1 s after impact",
+      "pass": true,
+      "detail": "/assets/revenant.webp / /assets/revenant.webp"
+    },
+    {
+      "label": "P: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "U: Shift+Enter shows the cut-in (data-region=cutin visible) at once",
+      "pass": true,
+      "detail": "{\"shown\":true,\"title\":\"SOULFIRE CONVERGENCE\",\"titleSize\":56,\"sub\":\"Soulfire clears every incoming spell and curse, then sends a 25-damage wave that can still be countered.\",\"subSize\":24,\"portrait\":false,\"portraitBox\":null,\"overlapsTyping\":false,\"size\":56}"
+    },
+    {
+      "label": "U: cut-in title is SOULFIRE CONVERGENCE at >= 18 px",
+      "pass": true,
+      "detail": "SOULFIRE CONVERGENCE 56px"
+    },
+    {
+      "label": "U: cut-in effect text is >= 14 px",
+      "pass": true,
+      "detail": "24px"
+    },
+    {
+      "label": "U: cut-in effect text is ONE sentence (REQ-FDB-07)",
+      "pass": true,
+      "detail": "1 sentences: \"Soulfire clears every incoming spell and curse, then sends a 25-damage wave that can still be countered.\""
+    },
+    {
+      "label": "U: the cut-in shows the wizard: the painted preset's own film, or a large framed portrait for a custom wizard",
+      "pass": true,
+      "detail": "{\"film\":\"wizard-ember-ultimate\",\"src\":\"/v5/video/ember-ultimate.mp4\",\"box\":null}"
+    },
+    {
+      "label": "U: the cut-in does not cover the typing strip",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "U: cut-in still shown at 0.3 s",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "U: typing is ignored during the cut-in (Spirit, typed text, stage unchanged after keys 1, # and the next letter)",
+      "pass": true,
+      "detail": "spirit 94->94, stage choose->choose, inc null -> null"
+    },
+    {
+      "label": "U: cut-in still shown at 2.70 s",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "U: cut-in still shown at 2.95 s (readable for the whole 3 s of engine time)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "U: lane packets and the rival meter are frozen during the cut-in",
+      "pass": true,
+      "detail": "lane [\"0.040\"] -> [\"0.040\"], cast 2.7673323999999995 -> 2.7673323999999995"
+    },
+    {
+      "label": "U: cut-in is gone by about 3.2 s",
+      "pass": true,
+      "detail": "null"
+    },
+    {
+      "label": "U: afterwards a 25-damage wave packet is in the lane",
+      "pass": true,
+      "detail": " SOULFIRE 25 dmg"
+    },
+    {
+      "label": "U: play resumes after the cut-in (phase playing)",
+      "pass": true,
+      "detail": "playing/playing"
+    },
+    {
+      "label": "U: the Soulfire meter is spent",
+      "pass": true,
+      "detail": "0%"
+    },
+    {
+      "label": "U: no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "wallSeconds": 8,
+  "info": [
+    "disabled Soulfire button: DISABLED control text \"Soulfire\" 14px 9.1:1 (rgb(191, 179, 154) on rgb(19,17,13)); WCAG 1.4.3 exempts inactive components, so this is information, not a verdict. REQ-FDB-08 wording has no such exception: the spec owner should decide.",
+    "disabled Soulfire button: DISABLED control text \"Shift+Enter\" 14px 9.1:1 (rgb(191, 179, 154) on rgb(19,17,13)); WCAG 1.4.3 exempts inactive components, so this is information, not a verdict. REQ-FDB-08 wording has no such exception: the spec owner should decide.",
+    "C sweep: DISABLED \"Soulfire\" 9.1:1 (exempt under WCAG 1.4.3; information only)",
+    "C sweep: DISABLED \"Shift+Enter\" 9.1:1 (exempt under WCAG 1.4.3; information only)"
+  ],
+  "unverified": []
+}

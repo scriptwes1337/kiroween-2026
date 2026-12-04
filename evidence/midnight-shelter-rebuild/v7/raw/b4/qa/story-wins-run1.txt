@@ -1,0 +1,27 @@
+PASS  chapter 1: the winning seal leads to this boss's finisher (kind finisher, outcome won)  ({"kind":"finisher","id":"finisher-clown","beat":"seal","paused":false,"ended":false,"media":"video","mediaStatus":"delivered","elapsed":0,"outcome":"won","outcomeFrom":"data-outcome","caption":"You raise your staff. The seal rune ignites between you and Grinwick.","title":null,"actions":["finale-pause","finale-skip"]})
+PASS  chapter 1: Skip (a click) leaves the finisher for the result  ({"seen":true,"kind":"finisher","id":"finisher-clown","outcome":"won","outcomeFrom":"data-outcome","how":"click-skip","gone":true,"after":"result"})
+{"chapter":1,"bot":{"wpm":110,"err":0.02},"outcome":"won","seconds":30,"keys":197,"wrongKeys":3,"hints":3,"curses":[],"ults":0,"memories":1}
+PASS  chapter 1 won by the bot  ({"chapter":1,"bot":{"wpm":110,"err":0.02},"outcome":"won","seconds":30,"keys":197,"wrongKeys":3,"hints":3,"curses":[],"ults":0,"memories":1})
+PASS  after chapter 1 the player lands on the map  (map)
+PASS  chapter 2: the winning seal leads to this boss's finisher (kind finisher, outcome won)  ({"kind":"finisher","id":"finisher-undertaker","beat":"seal","paused":false,"ended":false,"media":"video","mediaStatus":"delivered","elapsed":0,"outcome":"won","outcomeFrom":"data-outcome","caption":"You raise your staff. The seal rune ignites between you and the Pallbearer.","title":null,"actions":["finale-pause","finale-skip"]})
+PASS  chapter 2: Skip (a click) leaves the finisher for the result  ({"seen":true,"kind":"finisher","id":"finisher-undertaker","outcome":"won","outcomeFrom":"data-outcome","how":"click-skip","gone":true,"after":"result"})
+{"chapter":2,"bot":{"wpm":120,"err":0.015},"outcome":"won","seconds":35,"keys":271,"wrongKeys":2,"hints":0,"curses":[],"ults":0,"memories":1}
+PASS  chapter 2 won by the bot  ({"chapter":2,"bot":{"wpm":120,"err":0.015},"outcome":"won","seconds":35,"keys":271,"wrongKeys":2,"hints":0,"curses":[],"ults":0,"memories":1})
+PASS  after chapter 2 the player lands on the map  (map)
+PASS  chapter 3: the winning seal leads to this boss's finisher (kind finisher, outcome won)  ({"kind":"finisher","id":"finisher-revenant","beat":"seal","paused":false,"ended":false,"media":"video","mediaStatus":"delivered","elapsed":0,"outcome":"won","outcomeFrom":"data-outcome","caption":"You raise your staff. The seal rune ignites between you and the Black Veil.","title":null,"actions":["finale-pause","finale-skip"]})
+PASS  chapter 3: Skip (a click) leaves the finisher for the result  ({"seen":true,"kind":"finisher","id":"finisher-revenant","outcome":"won","outcomeFrom":"data-outcome","how":"click-skip","gone":true,"after":"result"})
+{"chapter":3,"bot":{"wpm":140,"err":0.01},"outcome":"won","seconds":38,"keys":355,"wrongKeys":1,"hints":0,"curses":[],"ults":0,"memories":1}
+PASS  chapter 3 won by the bot  ({"chapter":3,"bot":{"wpm":140,"err":0.01},"outcome":"won","seconds":38,"keys":355,"wrongKeys":1,"hints":0,"curses":[],"ults":0,"memories":1})
+PASS  after chapter 3 the player lands on the map  (map)
+PASS  Devil defeat (first story loss in the chapter): the complete defeat scene plays (no death finale)  ({"scene":"defeat"})
+PASS  Devil defeat: Escape (after the 400 ms guard) leaves the defeat scene for the result  (result)
+PASS  Devil defeat: result panel with Retry focused and "Watch the town fall"
+PASS  Retry (Enter) goes straight to the Briefing, not a cinematic
+PASS  chapter 4: the winning seal leads to this boss's finisher (kind finisher, outcome won)  ({"kind":"finisher","id":"finisher-devil","beat":"seal","paused":false,"ended":false,"media":"video","mediaStatus":"delivered","elapsed":0,"outcome":"won","outcomeFrom":"data-outcome","caption":"You raise your staff. The seal rune ignites between you and the Devil.","title":null,"actions":["finale-pause","finale-skip"]})
+PASS  chapter 4: Skip (a click) leaves the finisher for the result  ({"seen":true,"kind":"finisher","id":"finisher-devil","outcome":"won","outcomeFrom":"data-outcome","how":"click-skip","gone":true,"after":"result"})
+{"chapter":4,"bot":{"wpm":170,"err":0.01},"outcome":"won","seconds":58,"keys":607,"wrongKeys":3,"hints":0,"curses":[],"ults":1,"memories":2}
+PASS  chapter 4 won by the bot  ({"chapter":4,"bot":{"wpm":170,"err":0.01},"outcome":"won","seconds":58,"keys":607,"wrongKeys":3,"hints":0,"curses":[],"ults":1,"memories":2})
+PASS  after chapter 4 the player lands on credits  (credits)
+PASS  no external requests
+PASS  no page errors
+story-wins: 22 passed, 0 failed

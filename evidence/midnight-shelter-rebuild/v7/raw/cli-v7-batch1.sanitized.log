@@ -1,0 +1,272 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the hero module and storage migration.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the TrainingScreen rewrite.
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Rewrite the first-use tests to the v7 path.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now focused tests for the tutorial lessons, memory early hide, and training configs.
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Batch 1 is in source and its focused tests pass, but nothing is built or live yet. I didn't build, restart 4182 or run Chrome, so the preview (PID 44607) still serves the v5 bundle `index-BmiIFo_r.js`, and the v6 casting work isn't live either.
+
+**What changed**
+- **One fixed hero:** every screen now uses the painted Ember wizard, named The Wayfarer, with the Ember voice. It is defined once, in `src/app/hero.ts`.
+  - Any stored look, name, voice, pronouns or bio from older saves is replaced on load, so it's never shown, saved again or sent. Completed chapters and seen scenes are kept, so no progress is lost.
+  - In duels both players send the hero's look. The only name sent is a seat label: "East Wayfarer" for the host, "West Wayfarer" for the guest.
+- **Main menu:** Play game, Practice, Private duel. Gallery and Credits are secondary; "Your wizard" is gone.
+- **Play game path:** opening, then the story intro conversation, then the tutorial, then the map with the first level highlighted. Picking a node plays that enemy's intro, then the briefing, then the battle. The tutorial never jumps straight into an enemy, and the wizard editor can't be reached.
+  - Players who already have progress see the new opening once, then land on the map.
+- **Opening:** 7 narration cards over existing stills covering the premise, the Devil, each of the three cursed enemies, and the hero. The text is original. It advances only on Enter or Next (held keys and the first 400 ms of each card are ignored). It's labelled as a still storyboard, because the generated film doesn't exist yet.
+- **Guided tutorial:** 14 lessons. The count comes from one list, not a fixed 6.
+  - Lessons: cast; typo with Backspace; heal; a long 3★+ card; a clash in the lane; each of the five curses; memory with early hide and a peek; the final seal (no accuracy gate, keep casting while it flies); Soulfire; phases and a rival's named strong move.
+  - Each lesson explains first with the game frozen, then Start, then needs the real action, then an explicit Continue. A failed curse or memory attempt offers Retry.
+  - The target gets a dashed outline and an arrow; the rest of the screen is blurred.
+  - The phases lesson is explanation only. It points at the real rival meter and doesn't pretend the unique boss ultimates exist yet.
+- **Memory ward:** pressing Enter while the word shows hides it early and you start typing. The Enter that opened the reveal can't also hide it, and Peek still works afterwards. The maximum reveal times are unchanged (3.0 / 2.6 / 2.2 / 1.8 s).
+- **Smaller fixes:**
+  - "Show still image" is removed from the Soulfire cut-in.
+  - Story clips play once and hold their last frame instead of looping.
+  - A stale "97% accuracy" phrase is gone from an unshown chapter description; the chapters checksum was updated by hand.
+  - The v6 addendum now notes truthfully that it was written after its code. The v7 addendum was written before any code.
+
+**Checks**
+- Focused tests passed: 381 of 381, plus 29 of 29 for avatar, input and protocol. The type check is clean.
+- I rewrote the old first-use, guard, storage and profile tests to the new behaviour, and added `tests/v7-batch1.test.ts`.
+
+**Before any full Chrome run:** about eight existing Chrome suites still walk the old wizard screen (`wizard`, `first-use`, `privacy`, `story-wins`, `loss-retry`, `v4-cinematics`, `v3-media` and others). They'll fail until they're updated for the new path; that isn't done yet.
+
+**Still open**
+- **Batch 2 (media and engine):**
+  - the opening film and narration;
+  - Ember inside all 10 story films;
+  - checking every film's enemies against the canonical images;
+  - a phase-2 power-up scene;
+  - a unique ultimate per enemy;
+  - Ember speaking the final seal at launch. The exact lines are in the handoff; no such audio exists yet.
+- **Carried from v6:**
+  - duels show "Pace 0 WPM";
+  - the bot never mistypes, so it never shows a 1 s panic from its own mistake;
+  - the "prepare" pop-up isn't announced to screen readers;
+  - the phone overlay on the dawn ending;
+  - the 16 pose images aren't delivered.
+- The old wizard screen file is still in the tree, unused. The drawn wizard remains only as a fallback if a painted image fails.
+
+Nothing was staged, committed, pushed or deployed. Handoff and asset brief: `evidence/midnight-shelter-rebuild/v7/batch1-handoff.md`. Test logs: `evidence/midnight-shelter-rebuild/v7/raw/`.

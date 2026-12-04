@@ -1,0 +1,58 @@
+PASS  B swarm: seed 1 brings the swarm curse  (swarm)
+PASS  B swarm: the panel shows DEFEND, a title, an instruction and a running timer  (🛡 DEFEND / GHOST SWARM / 8.0s left /  / Type any ghost name. It clears on its last letter. /  / 👻 moon / 👻 shadow / �)
+PASS  B swarm: the curse timer runs (a curse is gameplay, not a frozen dialog)  (8.0s left -> 7.6s left)
+PASS  B swarm: a key that starts no ghost name costs Spirit and shows WRONG KEY  (88->87)
+PASS  B swarm: nothing clipped at 1280x720
+PASS  B swarm: the curse is broken through the keyboard (event shown, Soulfire +20)  (Wayfarer breaks the swarm curse. charge 0->20)
+PASS  B swarm: each ghost name cleared on its last letter (no Space needed)
+PASS  A: the story reaches the memory ward  (stopWhen)
+PASS  A: an Enter within 400 ms of the hint opening does not dismiss it; letters are not charged
+PASS  A: the event strip names the hint in words, not an internal id  (New: Memory ward.)
+PASS  A: the first-occurrence hint freezes lane and rival while open  ({"lane":"0.851,0.000","cast":"0"})
+PASS  A: memory is ready with an explicit ready control
+PASS  A: study state shows LOCKED and the word  (lantern)
+PASS  A: typing while locked changes nothing and costs nothing  (state=locked 100->100)
+PASS  A: nothing is clipped in the locked memory panel at 1280x720
+PASS  A: an Enter right as the word hides does not trigger a paid peek  (100->100)
+PASS  A: UNLOCKED. Type it from memory. is shown
+PASS  A: Enter peeks on purpose: costs 4 Spirit and shows the word again  (100 -> 96)
+PASS  B ink: seed 2 brings the ink curse  (ink)
+PASS  B ink: the panel shows DEFEND, a title, an instruction and a running timer  (🛡 DEFEND / INK CURSE / 8.0s left /  / Type the cleansing word. /  / claw /  / Typed:)
+PASS  B ink: the curse timer runs (a curse is gameplay, not a frozen dialog)  (8.0s left -> 7.6s left)
+PASS  B ink: a wrong character shows in red and costs Spirit  (88->87)
+PASS  B ink: nothing clipped at 1280x720
+PASS  B ink: the curse is broken through the keyboard (event shown, Soulfire +20)  (Wayfarer breaks the ink curse. charge 0->20)
+PASS  A: typing the word from memory completes the ward (hints mid-word are dismissed and typing resumes)  (stage=choose)
+PASS  A: no page errors
+PASS  B bones: seed 3 brings the bones curse  (bones)
+PASS  B bones: the panel shows DEFEND, a title, an instruction and a running timer  (🛡 DEFEND / BONE CURSE / 8.0s left /  / Press J, K, L in the order shown. /  / ORDER /  / J / J / K / K / J / L /  / OR )
+PASS  B bones: the curse timer runs (a curse is gameplay, not a frozen dialog)  (8.0s left -> 7.6s left)
+PASS  B bones: a wrong key shows START AGAIN, resets to key 1 and costs Spirit  (index=0 88->87)
+PASS  B bones: the typing strip also says START AGAIN
+PASS  B bones: the on-screen pad button presses the same key
+PASS  B bones: nothing clipped at 1280x720
+PASS  B bones: the curse is broken through the keyboard (event shown, Soulfire +20)  (Wayfarer breaks the bones curse. charge 0->20)
+PASS  B swarm+ink+bones: no page errors
+PASS  B storm: seed 4 brings the storm curse  (storm)
+PASS  B storm: the panel shows DEFEND, a title, an instruction and a running timer  (🛡 DEFEND / STORM CURSE / 8.0s left /  / Press the arrow keys in the order shown. /  / ORDER /  / ← / → / → / ← / → /  /)
+PASS  C: a word jinx telegraph appears while casting
+PASS  C: big WORD JINX label with old → new  (WORD JINX Necromantic → nmaeoNtrcci. Your unfinished word is cleared. in 0.9s)
+PASS  C: nothing clipped with the jinx banner at 1280x720
+PASS  B storm: the curse timer runs (a curse is gameplay, not a frozen dialog)  (8.0s left -> 7.6s left)
+PASS  B storm: a wrong key shows START AGAIN, resets to key 1 and costs Spirit  (index=0 88->87)
+PASS  B storm: the typing strip also says START AGAIN
+PASS  B storm: the on-screen pad button presses the same key
+PASS  B storm: nothing clipped at 1280x720
+PASS  C: the target word changed; committed words kept, uncommitted input cleared  (before="Necromant" after="" text="nmaeoNtrcci Transubstantiation: Rise!")
+PASS  C: a note names the changed word
+PASS  C: no page errors
+PASS  B storm: the curse is broken through the keyboard (event shown, Soulfire +20)  (Wayfarer breaks the storm curse. charge 0->20)
+PASS  B mirror: seed 5 brings the mirror curse  (mirror)
+PASS  B mirror: the panel shows DEFEND, a title, an instruction and a running timer  (🛡 DEFEND / MIRROR CURSE / 8.0s left /  / Type the word backwards. /  / spirit /  / Type it backwards:)
+PASS  B mirror: the curse timer runs (a curse is gameplay, not a frozen dialog)  (8.0s left -> 7.6s left)
+PASS  B mirror: a wrong character shows in red and costs Spirit  (88->87)
+PASS  B mirror: nothing clipped at 1280x720
+PASS  B mirror: an expired curse costs Spirit and clears  (87->65 "Wayfarer fails the mirror curse and loses 10 Spirit.")
+PASS  B storm+mirror: no page errors
+wall time 55s
+memory-curses: 56 passed, 0 failed

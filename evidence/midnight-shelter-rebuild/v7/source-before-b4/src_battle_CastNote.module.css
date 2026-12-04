@@ -1,0 +1,9 @@
+/* v6 caster pop-up: small, solid backing (legible over any painting), pointer-transparent, never full width. */
+.note { position: absolute; top: 30px; left: 50%; translate: -50% 0; z-index: 3; max-width: calc(100% - 8px); margin: 0; padding: 2px 8px;
+  border-radius: 3px; border: 2px solid var(--line); background: var(--bg); color: var(--ink); font-family: var(--font-mono); font-size: 14px;
+  font-weight: 700; line-height: 20px; text-align: center; pointer-events: none; white-space: normal; overflow-wrap: anywhere; animation: pop 0.18s ease-out both; }
+.prepare { border-color: var(--gold); }
+.release { border-color: #e8a54b; color: #f1e6c8; background: #2a1a0c; }
+.verb { color: var(--gold); }
+@keyframes pop { from { scale: 0.92; } to { scale: 1; } }
+:global([data-motion='reduce']) .note { animation: none; }

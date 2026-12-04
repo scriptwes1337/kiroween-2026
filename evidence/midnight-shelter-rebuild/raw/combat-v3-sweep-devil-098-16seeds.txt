@@ -1,0 +1,15 @@
+Devil, key accuracy 0.98, 16 seeds per cell, reaction 0.6 s, tactical counters on, ultimate on, exact key timing, 1/60 s frames
+strategy wpm | WON DEAD CENSORED | mean s won/dead | eff. pace median | your dps dealt | rival dps landed | casts | rival launches | counters | rival packets cancelled (stagger) | Soulfire | rival chars/s while typing | rival time windup/recovery/stagger % | final accuracy
+strong   60 | 0 16 0 | -/159 | 44.4 | 0.70 | 1.41 | 23.9 | 48.1 | 33.4 | 21.1 | 2.4 | 8.56 | 69/21/11 | 98.0
+strong   61 | 0 16 0 | -/142 | 45.6 | 0.79 | 1.42 | 20.7 | 43.1 | 28.6 | 18.9 | 2.0 | 8.68 | 68/21/11 | 98.0
+strong   90 | 13 3 0 | 158/110 | 63.6 | 1.46 | 1.00 | 26.7 | 45.9 | 36.8 | 26.5 | 2.8 | 8.87 | 67/17/17 | 98.0
+strong  120 | 16 0 0 | 92/- | 86.4 | 2.44 | 0.63 | 17.1 | 25.6 | 21.3 | 19.4 | 1.5 | 9.15 | 63/16/21 | 98.0
+medium   60 | 0 16 0 | -/181 | 39.6 | 0.80 | 0.95 | 35.5 | 53.7 | 44.9 | 27.6 | 3.8 | 8.24 | 68/18/14 | 97.9
+medium   61 | 0 16 0 | -/203 | 39.6 | 0.77 | 0.95 | 39.2 | 61.2 | 51.3 | 31.6 | 4.1 | 8.40 | 68/18/14 | 98.1
+medium   90 | 16 0 0 | 142/- | 51.6 | 1.61 | 0.29 | 37.3 | 36.1 | 41.1 | 29.5 | 3.8 | 8.51 | 61/16/23 | 98.1
+medium  120 | 16 0 0 | 97/- | 60.0 | 2.36 | 0.06 | 30.6 | 22.3 | 25.9 | 19.9 | 2.9 | 7.74 | 63/15/22 | 98.1
+counter  60 | 5 11 0 | 247/231 | 31.2 | 0.87 | 0.50 | 65.3 | 66.5 | 79.7 | 43.3 | 6.9 | 7.88 | 67/16/17 | 98.0
+counter  61 | 7 9 0 | 253/231 | 31.2 | 0.89 | 0.46 | 66.5 | 67.6 | 82.1 | 44.2 | 7.3 | 7.92 | 66/17/17 | 98.0
+counter  90 | 16 0 0 | 135/- | 37.2 | 1.72 | 0.01 | 48.9 | 29.3 | 43.2 | 26.5 | 5.1 | 7.38 | 61/15/24 | 98.2
+counter 120 | 16 0 0 | 103/- | 43.2 | 2.26 | 0.00 | 42.1 | 19.6 | 28.9 | 18.7 | 4.1 | 6.93 | 61/14/25 | 98.2
+node --experimental-strip-types sweep4.ts 60,61,90,120 0.98 16  99.17s user 1.04s system 98% cpu 1:41.65 total

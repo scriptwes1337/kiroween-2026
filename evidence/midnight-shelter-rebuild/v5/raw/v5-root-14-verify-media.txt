@@ -1,0 +1,16 @@
+public original: 101/101 files match
+public additions: 22/22 files match
+public v4-video: 12/12 files match
+public v4-audio: 79/79 files match
+public v5-npc: 4/4 files match
+public v5-scenes: 2/2 files match
+public v5-wizard-video: 16/16 files match
+dist original: 101/101 files match
+dist additions: 22/22 files match
+dist v4-video: 12/12 files match
+dist v4-audio: 79/79 files match
+dist v5-npc: 4/4 files match
+dist v5-scenes: 2/2 files match
+dist v5-wizard-video: 16/16 files match
+7 manifests, 236 files listed, 236 distinct paths
+exit 0

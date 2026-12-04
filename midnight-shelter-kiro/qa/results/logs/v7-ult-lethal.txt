@@ -1,0 +1,3 @@
+PASS  lethal: a lethal Curtain Call plays to its last frame and holds it; Continue waits (still in battle)  ({"seed":33,"low":22,"lethal":"true","film":{"label":"Continue to the result (Enter)","stillThere":1,"screenBefore":"battle","outcome":"lost"},"ended":{"src":"/v7/video/ultimate-clown.mp4","t":6.583333,"d":6.583333,"paused":true,"ended":true,"loop":false,"err":null,"w":1344,"h":768,"fit":"contain"},"r":"stopWhen"})
+PASS  lethal: Continue then shows the loss result  ({"label":"Continue to the result (Enter)","stillThere":1,"screenBefore":"battle","outcome":"lost"})
+v7-ult-lethal: 2 passed, 0 failed

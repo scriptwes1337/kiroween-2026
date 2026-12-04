@@ -1,0 +1,136 @@
+# v4 reaction ingest, policy v2 (root: natural complete performances; no arbitrary 1.5 s budget). Sequential (1 worker).
+# For each not-yet-accepted take: classify the whole performance from its 10 ms RMS envelope, exclude short isolated edge
+# artefacts (they lie outside the kept region; nothing inside the voice is filtered), add quiet lead/tail, fade only the
+# non-vocal lead/tail, linear gain toward -22 LUFS capped at -2.5 dBFS peak (no limiter), mono AAC 128k 44.1 kHz.
+# Writes media and a JSON of results to /tmp; the evidence JSON is updated by a separate step. Temporary helper.
+import json, re, subprocess, hashlib, os
+ROOT = '/Users/wellesley/hackathons/last-bus-teletext-v2/'
+APP = ROOT + 'midnight-shelter-kiro/'
+EV = ROOT + 'evidence/midnight-shelter-rebuild/'
+OUT = APP + 'public/audio/reactions-v4/'
+STAGE = '/tmp/kiro-nv-v2-stage/'
+os.makedirs(STAGE, exist_ok=True)
+LOG = open('/tmp/kiro-nv-v2.log', 'a')
+def log(s): print(s); LOG.write(s + '\n'); LOG.flush()
+BOUNDS = {'laugh': (0.6, 4.5, 4.0)}  # min, max, report-above
+def bounds(kind): return BOUNDS.get(kind, (0.2, 3.0, 2.5))
+
+def ff(args): return subprocess.run(['nice', '-n', '10', 'ffmpeg', '-hide_banner'] + args, capture_output=True, text=True, errors='replace')
+def env(path):
+    out = ff(['-i', path, '-af', 'aformat=channel_layouts=mono,asetnsamples=n=441:p=0,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=-', '-f', 'null', '-']).stdout
+    return [(-120.0 if v == '-inf' else float(v)) for v in re.findall(r'RMS_level=(\S+)', out)]
+def lufs(path):
+    o = ff(['-i', path, '-af', 'ebur128=peak=sample', '-f', 'null', '-']).stderr
+    return float(re.findall(r'^\s+I:\s+([-0-9.]+) LUFS', o, re.M)[-1]), float(re.findall(r'^\s+Peak:\s+([-0-9.]+) dBFS', o, re.M)[-1])
+def segs(e, thr, gap):
+    s = []; a = None; last = None
+    for i, v in enumerate(e):
+        if v > thr:
+            if a is None: a = i
+            elif i - last > gap: s.append([a, last]); a = i
+            last = i
+    if a is not None: s.append([a, last])
+    return s
+
+def classify(kind, e):
+    n = len(e); srt = sorted(e); floor = srt[n // 10]; peak = max(e)
+    thr = min(max(floor + 12, peak - 45, -62), -45)
+    S = segs(e, thr, 60 if kind == 'laugh' else 25)
+    arts = []; body = []
+    for i, (a, b) in enumerate(S):
+        dur = (b - a + 1) * 0.01
+        at_edge = a <= 5 or b >= n - 6  # within 50 ms of the file start or end
+        gap_prev = (a - S[i - 1][1]) * 0.01 if i > 0 else 9
+        gap_next = (S[i + 1][0] - b) * 0.01 if i + 1 < len(S) else 9
+        isolated = min(gap_prev, gap_next) >= 0.1
+        (arts if (dur <= 0.2 and at_edge and isolated and len(S) > 1) else body).append([a, b])
+    res = {'floor': round(floor, 1), 'threshold': round(thr, 1), 'peak': round(peak, 1), 'first10ms': round(e[0], 1), 'last10ms': round(e[-1], 1),
+           'edgeArtefacts': [[round(a * 0.01, 2), round((b + 1) * 0.01, 2), round(max(e[a:b + 1]), 1)] for a, b in arts]}
+    if not body:
+        return {**res, 'status': 'flag', 'reason': 'no vocal event apart from edge artefacts'}
+    on, rel = body[0][0], body[-1][1]
+    act = [v for v in e[on:rel + 1] if v > thr]
+    med = sorted(act)[len(act) // 2]
+    bpk = max(e[on:rel + 1])
+    res.update({'onset': round(on * 0.01, 2), 'release': round((rel + 1) * 0.01, 2), 'activeMedian': round(med, 1), 'bodyPeak': round(bpk, 1)})
+    lo, hi, rep = bounds(kind)
+    # Truncation: sustained, non-decaying voice right at the file edge (not a quiet breath or a decay into room tone).
+    start_cut = on <= 1 and sum(e[0:5]) / 5 >= med - 6
+    end_cut = rel >= n - 2 and sum(e[n - 5:n]) / 5 >= med - 6 and e[-1] >= max(e[n - 10:n]) - 6
+    def one_event():
+        cands = []
+        for a, b in body:
+            d = (b + 1 - a) * 0.01
+            qb = a >= 5 and max(e[a - 5:a]) <= thr
+            qa = b <= n - 16 and max(e[b + 1:b + 16]) <= thr
+            if lo <= d <= hi and qb and qa and max(e[a:b + 1]) >= bpk - 8: cands.append((max(e[a:b + 1]), a, b))
+        return max(cands) if cands else None
+    problem = None
+    # Absolute edge rule (v2b): voice touching a file edge while that edge window is still > threshold + 6 dB is truncated.
+    if on <= 1 and e[0] > thr + 6: problem = f'voice already sounding at the file start (first 10 ms {round(e[0], 1)} dB, threshold {round(thr, 1)})'
+    elif rel >= n - 2 and e[-1] > thr + 6: problem = f'voice still sounding at the file end (last 10 ms {round(e[-1], 1)} dB, threshold {round(thr, 1)})'
+    elif start_cut: problem = f'starts in sustained voice (first 50 ms mean {round(sum(e[0:5]) / 5, 1)} dB vs active median {round(med, 1)})'
+    elif end_cut: problem = f'ends in sustained, non-decaying voice (last 50 ms mean {round(sum(e[n - 5:n]) / 5, 1)} dB vs active median {round(med, 1)})'
+    pkwin = sum(1 for v in e[on:rel + 1] if v >= bpk - 6)
+    if not problem and bpk - med > 30 and pkwin <= 2:
+        return {**res, 'status': 'flag', 'reason': f'isolated spike {round(bpk - med, 1)} dB over the active median ({pkwin} x 10 ms), beyond gentle cleanup'}
+    whole = (rel + 1 - on) * 0.01
+    pick = [on, rel]; how = 'whole performance'
+    if problem or whole > hi or whole < lo:
+        ev = one_event()
+        if not ev:
+            return {**res, 'status': 'flag', 'reason': problem or f'whole performance {round(whole, 2)} s is outside {lo}-{hi} s and no single complete event fits'}
+        _, a, b = ev
+        pick = [a, b]; how = f'one complete event out of {len(body)} ({problem or "whole performance " + str(round(whole, 2)) + " s"})'
+    a, b = pick
+    prev_edge = max([x[1] + 1 for x in arts if x[1] < a] + [0])
+    next_edge = min([x[0] for x in arts if x[0] > b] + [n])
+    lead = min(5, a - prev_edge); tail = min(15, next_edge - (b + 1))
+    if pick != [on, rel]:
+        lead = min(lead, 5); tail = min(tail, 15)
+    dur = (b + 1 - a) * 0.01
+    return {**res, 'status': 'accept', 'how': how, 'keep': [round((a - lead) * 0.01, 2), round((b + 1 + tail) * 0.01, 2)], 'vocal': [round(a * 0.01, 2), round((b + 1) * 0.01, 2)],
+            'lead': lead * 0.01, 'tail': tail * 0.01, 'vocalSeconds': round(dur, 2), 'aboveReportBound': dur > rep}
+
+jobs = json.load(open(EV + 'v4-reaction-source-jobs.json'))
+results = {}
+for r in jobs['records']:
+    for o in r['outputs']:
+        ing = o.get('ingest') or {}
+        if ing.get('status') == 'accepted':
+            continue
+        key = o['key']; kind = r['kind']
+        e = env(o['path'])
+        c = classify(kind, e)
+        if c['status'] != 'accept':
+            log(f"FLAG   {key}: {c['reason']}")
+            results[key] = c; continue
+        s0, s1 = c['keep']; L = len(e) * 0.01
+        s1 = min(s1, L)
+        length = s1 - s0
+        fi = max(0.003, round(c['lead'], 3)); fo = max(0.01, round(c['tail'], 3))
+        pad_lead = round(0.05 - c['lead'], 3); pad_tail = round(0.15 - c['tail'], 3)
+        chain = f"atrim=start={s0:.3f}:end={s1:.3f},asetpts=PTS-STARTPTS,pan=mono|c0=0.5*c0+0.5*c1,afade=t=in:st=0:d={fi},afade=t=out:st={max(0, length - fo):.3f}:d={fo}"
+        if pad_lead > 0: chain += f",adelay={int(pad_lead * 1000)}"
+        if pad_tail > 0: chain += f",apad=pad_dur={pad_tail}"
+        wav = STAGE + key + '.wav'
+        ff(['-y', '-i', o['path'], '-af', chain, '-ar', '44100', '-c:a', 'pcm_f32le', wav])
+        I, P = lufs(wav)
+        g = round(min(-22 - I, -2.5 - P), 2)
+        m4a = OUT + key + '.m4a'
+        ff(['-y', '-i', wav, '-af', f'volume={g}dB', '-ar', '44100', '-ac', '1', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', m4a])
+        I2, P2 = lufs(m4a)
+        pr = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_name,sample_rate,channels:format=duration', '-of', 'csv=p=0', m4a], capture_output=True, text=True).stdout.split()
+        derr = len(ff(['-v', 'error', '-i', m4a, '-f', 'null', '-']).stderr.strip().splitlines())
+        e2 = env(m4a)
+        c.update({'gainDb': g, 'lufs': I2, 'samplePeakDbfs': P2, 'probe': pr, 'decodeErrors': derr, 'finalSeconds': round(len(e2) * 0.01, 2), 'finalMaxRms': round(max(e2), 1),
+                  'endRms10ms': round(e2[-1], 1), 'sha256': hashlib.sha256(open(m4a, 'rb').read()).hexdigest(), 'output': f'public/audio/reactions-v4/{key}.m4a'})
+        ok = pr[:1] == ['aac,44100,1'] and derr == 0 and max(e2) > -60
+        c['status'] = 'accepted' if ok else 'flag'
+        if not ok:
+            c['reason'] = f'final verification failed: {pr} decodeErrors={derr}'
+            os.remove(m4a)
+        log(f"{'ACCEPT' if ok else 'FAIL  '} {key}: {c['how']} vocal {c['vocal']} ({c['vocalSeconds']} s{'; above report bound' if c['aboveReportBound'] else ''}) keep {c['keep']} gain {g} dB -> {I2} LUFS, peak {P2} dBFS; edge artefacts excluded {c['edgeArtefacts']}")
+        results[key] = c
+json.dump(results, open('/tmp/kiro-nv-v2-results.json', 'w'), indent=1)
+log(f"accepted now {sum(1 for v in results.values() if v['status'] == 'accepted')}, flagged {sum(1 for v in results.values() if v['status'] != 'accepted')}")

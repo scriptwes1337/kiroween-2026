@@ -1,0 +1,37 @@
+{
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T16:18:43.047Z",
+  "scripts": 2,
+  "passed": 2,
+  "notPassed": 0,
+  "rows": [
+    {
+      "name": "v4-audio",
+      "file": "qa/v4-audio.mjs",
+      "args": [],
+      "capMs": 425000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 73.9,
+      "passed": 129,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "duel",
+      "file": "qa/duel.mjs",
+      "args": [
+        "core"
+      ],
+      "capMs": 170000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 36.3,
+      "passed": 62,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    }
+  ]
+}

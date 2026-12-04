@@ -1,0 +1,7 @@
+2026-12-03T14:52:07Z
+old pid 62199
+new pid 66183
+66183     1 /opt/homebrew/opt/node@22/bin/node --experimental-strip-types server/index.ts
+index-DdsH-zbr.js
+index-qyi0ykhU.css
+ok

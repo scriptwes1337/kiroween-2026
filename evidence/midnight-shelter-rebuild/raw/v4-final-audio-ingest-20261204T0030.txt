@@ -1,0 +1,93 @@
+devil-ultimate cand 1 ver_92049d027819 3.5s: flag voice still sounding at the file end (last 10 ms -43.8 dB, threshold -60.8) vocal None (None s) artefacts []
+devil-ultimate cand 2 ver_1a26a47f9a65 3.5s: accept whole performance vocal [0.92, 2.79] (1.87 s) artefacts [[0.0, 0.03, -42.2], [3.44, 3.48, -10.7]]
+devil-ultimate cand 3 ver_07ac061a0fe7 2.7s: accept whole performance vocal [0.0, 1.35] (1.35 s) artefacts [[2.65, 2.67, -5.4]]
+devil-death cand 1 ver_fee7784742f0 3.0s: accept whole performance vocal [0.41, 2.56] (2.15 s) artefacts [[2.96, 3.0, -7.6]]
+devil-death cand 2 ver_ae5971131425 2.7s: accept whole performance vocal [0.38, 1.72] (1.34 s) artefacts [[2.66, 2.68, -8.3]]
+devil-death cand 3 ver_82b545c91808 2.7s: accept whole performance vocal [0.45, 1.46] (1.01 s) artefacts [[2.65, 2.68, -16.4]]
+devil-laugh cand 1 ver_68e7943d4c8d 5.5s: flag voice still sounding at the file end (last 10 ms -26.4 dB, threshold -60.0) vocal None (None s) artefacts []
+devil-laugh cand 2 ver_74e4cafeefff 4.0s: accept whole performance vocal [0.0, 2.88] (2.88 s) artefacts [[3.95, 3.98, -5.6]]
+devil-laugh cand 3 ver_0fa79d603989 4.5s: flag voice already sounding at the file start (first 10 ms -46.8 dB, threshold -54.7) vocal None (None s) artefacts []
+devil-hurt cand 1 ver_d35acfabc7a0 2.5s: accept whole performance vocal [0.5, 1.61] (1.11 s) artefacts []
+devil-hurt cand 2 ver_6d47e96df7a7 2.5s: accept whole performance vocal [1.6, 2.07] (0.47 s) artefacts []
+devil-cast cand 1 ver_e0d4fe369b76 2.5s: accept whole performance vocal [0.45, 2.5] (2.05 s) artefacts []
+devil-cast cand 2 ver_d316e0501848 2.5s: accept whole performance vocal [0.45, 0.87] (0.42 s) artefacts [[2.45, 2.48, -10.3]]
+devil-cast cand 3 ver_da7e4a24894b 2.5s: accept whole performance vocal [0.38, 1.39] (1.01 s) artefacts [[2.42, 2.5, -6.8]]
+OPTIONAL devil-cast-01: kept existing accepted take (no clean third candidate)
+revenant-laugh cand 1 ver_be71800db50b 4.0s: accept whole performance vocal [0.38, 2.7] (2.32 s) artefacts [[3.82, 4.0, -14.3]]
+revenant-laugh cand 2 ver_a15d3e7e58c2 5.5s: accept whole performance vocal [0.03, 3.68] (3.65 s) artefacts [[5.45, 5.5, -15.7]]
+revenant-laugh cand 3 ver_c5885eda2a46 4.0s: accept whole performance vocal [0.47, 3.99] (3.52 s) artefacts []
+revenant-cast cand 1 ver_5a18a5d610d1 3.4s: accept whole performance vocal [1.51, 3.39] (1.88 s) artefacts []
+revenant-cast cand 2 ver_1cac1942422b 7.5s: accept one complete event out of 2 (whole performance 7.13 s) vocal [5.88, 7.13] (1.25 s) artefacts [[7.47, 7.5, -13.9]]
+undertaker-death cand 1 ver_87a56f7d9b0e 2.266939s: accept whole performance vocal [1.0, 2.02] (1.02 s) artefacts []
+undertaker-death cand 2 ver_669c1393e54d 2.78s: flag no vocal event apart from edge artefacts vocal None (None s) artefacts []
+undertaker-ultimate cand 1 ver_37b493d2a8e0 3.0s: accept whole performance vocal [0.45, 2.99] (2.54 s) artefacts []
+undertaker-ultimate cand 2 ver_47ff9d65c23c 2.7s: accept whole performance vocal [0.13, 2.69] (2.56 s) artefacts []
+undertaker-ultimate cand 3 ver_be78387cdd85 3.08s: flag voice still sounding at the file end (last 10 ms -39.6 dB, threshold -50.5) vocal None (None s) artefacts []
+undertaker-laugh cand 1 ver_1281ce8d156e 4.0s: accept whole performance vocal [0.0, 3.99] (3.99 s) artefacts []
+undertaker-laugh cand 2 ver_8be2456ad498 4.0s: flag voice already sounding at the file start (first 10 ms -34.2 dB, threshold -48.5) vocal None (None s) artefacts [[3.94, 3.99, -17.2]]
+undertaker-laugh cand 3 ver_9bc716e2d280 4.0s: accept whole performance vocal [1.06, 3.99] (2.93 s) artefacts [[0.0, 0.02, -38.0]]
+undertaker-cast cand 1 ver_28bcebfc56ed 3.5s: accept whole performance vocal [0.47, 2.16] (1.69 s) artefacts [[3.46, 3.48, -21.3]]
+undertaker-cast cand 2 ver_8b68b2a5b7c8 2.5s: flag voice still sounding at the file end (last 10 ms -48.3 dB, threshold -62) vocal None (None s) artefacts []
+clown-death cand 1 ver_d0596de4dc53 2.7s: accept whole performance vocal [0.45, 1.09] (0.64 s) artefacts [[2.66, 2.67, -23.9]]
+clown-death cand 2 ver_98fbbe33f258 0.435533s: flag whole performance 0.17 s is outside 0.2-3.0 s and no single complete event fits vocal None (None s) artefacts []
+clown-hurt cand 1 ver_4e64ca40406f 5.0s: accept whole performance vocal [0.46, 2.16] (1.7 s) artefacts [[4.95, 4.98, -10.7]]
+clown-hurt cand 2 ver_39f6d68a7cb4 2.5s: accept whole performance vocal [0.08, 1.58] (1.5 s) artefacts []
+clown-cast cand 1 ver_155a4c2a32fb 3.0s: accept whole performance vocal [0.42, 1.87] (1.45 s) artefacts []
+clown-cast cand 2 ver_e6275184c94c 3.28s: flag voice already sounding at the file start (first 10 ms -50.9 dB, threshold -62) vocal None (None s) artefacts []
+clown-cast cand 3 ver_41cf50e63475 3.0s: accept whole performance vocal [0.5, 2.68] (2.18 s) artefacts [[2.95, 2.97, -15.6]]
+player-ash-cast cand 1 ver_8d7b1500497d 2.5s: accept whole performance vocal [0.47, 1.62] (1.15 s) artefacts []
+player-ash-cast cand 2 ver_15100c9bf272 2.5s: accept whole performance vocal [0.02, 0.82] (0.8 s) artefacts []
+player-ember-laugh cand 1 ver_6a0bd4eea8a0 4.18s: flag voice still sounding at the file end (last 10 ms -34.9 dB, threshold -45.3) vocal None (None s) artefacts []
+player-ember-laugh cand 2 ver_ad384fdcc3e2 4.0s: accept whole performance vocal [0.5, 2.71] (2.21 s) artefacts [[3.95, 4.0, -5.2]]
+player-ember-cast cand 1 ver_34f016a18d0e 3.0s: accept whole performance vocal [0.44, 1.31] (0.87 s) artefacts []
+player-ember-cast cand 2 ver_4f29dc3f9657 3.0s: accept whole performance vocal [0.48, 2.98] (2.5 s) artefacts []
+revenant-hurt cand 1 ver_c7244b9d824e 3.2s: flag voice already sounding at the file start (first 10 ms -37.9 dB, threshold -57.5) vocal None (None s) artefacts [[3.15, 3.18, -14.0]]
+revenant-hurt cand 2 ver_2529c936ad34 2.5s: accept whole performance vocal [0.49, 2.4] (1.91 s) artefacts []
+revenant-hurt cand 3 ver_fb10100ac2bf 4.0s: accept whole performance vocal [0.49, 2.37] (1.88 s) artefacts [[3.96, 4.0, -12.1]]
+ENCODED devil-ultimate-01 <- ver_1a26a47f9a65 vocal [0.92, 2.79] (1.87 s) whole performance -> 2.07 s, -22.0 LUFS, peak -7.9 dBFS
+ENCODED devil-death-01 <- ver_ae5971131425 vocal [0.38, 1.72] (1.34 s) whole performance -> 1.54 s, -22.1 LUFS, peak -3.4 dBFS
+ENCODED devil-laugh-01 <- ver_74e4cafeefff vocal [0.0, 2.88] (2.88 s) whole performance -> 3.08 s, -22.2 LUFS, peak -2.6 dBFS
+ENCODED devil-hurt-02 <- ver_d35acfabc7a0 vocal [0.5, 1.61] (1.11 s) whole performance -> 1.31 s, -22.0 LUFS, peak -7.4 dBFS
+ENCODED devil-cast-02 <- ver_e0d4fe369b76 vocal [0.45, 2.5] (2.05 s) whole performance -> 2.25 s, -22.0 LUFS, peak -6.2 dBFS
+ENCODED devil-cast-03 <- ver_da7e4a24894b vocal [0.38, 1.39] (1.01 s) whole performance -> 1.21 s, -22.0 LUFS, peak -6.7 dBFS
+ENCODED revenant-laugh-01 <- ver_c5885eda2a46 vocal [0.47, 3.99] (3.52 s) whole performance -> 3.72 s, -26.4 LUFS, peak -2.5 dBFS
+FAILED  revenant-cast-02 <- ver_5a18a5d610d1 vocal [1.51, 3.39] (1.88 s) whole performance -> 2.08 s, -24.1 LUFS, peak -2.4 dBFS
+ENCODED undertaker-death-01 <- ver_87a56f7d9b0e vocal [1.0, 2.02] (1.02 s) whole performance -> 1.22 s, -22.1 LUFS, peak -6.9 dBFS
+ENCODED undertaker-ultimate-01 <- ver_37b493d2a8e0 vocal [0.45, 2.99] (2.54 s) whole performance -> 2.74 s, -22.0 LUFS, peak -11.6 dBFS
+ENCODED undertaker-laugh-01 <- ver_1281ce8d156e vocal [0.0, 3.99] (3.99 s) whole performance -> 4.19 s, -25.3 LUFS, peak -2.5 dBFS
+ENCODED undertaker-laugh-02 <- ver_9bc716e2d280 vocal [1.06, 3.99] (2.93 s) whole performance -> 3.13 s, -22.0 LUFS, peak -2.7 dBFS
+ENCODED undertaker-cast-01 <- ver_28bcebfc56ed vocal [0.47, 2.16] (1.69 s) whole performance -> 1.89 s, -22.0 LUFS, peak -4.3 dBFS
+ENCODED clown-death-01 <- ver_d0596de4dc53 vocal [0.45, 1.09] (0.64 s) whole performance -> 0.84 s, -22.0 LUFS, peak -9.8 dBFS
+ENCODED clown-hurt-01 <- ver_39f6d68a7cb4 vocal [0.08, 1.58] (1.5 s) whole performance -> 1.7 s, -22.0 LUFS, peak -6.4 dBFS
+ENCODED clown-cast-02 <- ver_155a4c2a32fb vocal [0.42, 1.87] (1.45 s) whole performance -> 1.65 s, -22.0 LUFS, peak -9.6 dBFS
+ENCODED player-ash-cast-01 <- ver_8d7b1500497d vocal [0.47, 1.62] (1.15 s) whole performance -> 1.35 s, -23.0 LUFS, peak -2.5 dBFS
+ENCODED player-ash-cast-02 <- ver_15100c9bf272 vocal [0.02, 0.82] (0.8 s) whole performance -> 1.0 s, -22.1 LUFS, peak -2.6 dBFS
+ENCODED player-ember-laugh-02 <- ver_ad384fdcc3e2 vocal [0.5, 2.71] (2.21 s) whole performance -> 2.41 s, -22.0 LUFS, peak -2.7 dBFS
+ENCODED player-ember-cast-01 <- ver_34f016a18d0e vocal [0.44, 1.31] (0.87 s) whole performance -> 1.07 s, -22.0 LUFS, peak -5.5 dBFS
+ENCODED player-ember-cast-02 <- ver_4f29dc3f9657 vocal [0.48, 2.98] (2.5 s) whole performance -> 2.7 s, -22.0 LUFS, peak -3.3 dBFS
+ENCODED revenant-hurt-01 <- ver_2529c936ad34 vocal [0.49, 2.4] (1.91 s) whole performance -> 2.11 s, -23.1 LUFS, peak -2.5 dBFS (replaced old 1b8cd8c05d6a)
+selected 22, unfilled []
+ENCODED revenant-cast-02 re-encode: 2.08 s, -24.4 LUFS, peak -2.8 dBFS
+--- finalise
+media-manifest.sha256: OK
+media-additions.sha256: OK
+25 story files unchanged: True
+earlier accepted files not selected for replacement unchanged: True
+reactions ready: 54 / 54, all mono AAC 44.1 kHz with 0 decode errors and recorded duration within 0.06 s: True; distinct file hashes 54, distinct source versions 54
+wrote media-voices-v4.sha256 (79 entries) and finalized provenance; distinct file hashes 79, distinct source versions 79
+▶ v4 voice media (79 files)
+  ✔ the manifest lists exactly the 25 story and 54 reaction paths, none of them a baseline or v3 path (1.649541ms)
+  ✔ every file exists and matches its manifest hash; all 79 hashes are distinct (37.548625ms)
+  ✔ every file is an MP4 (AAC) container (8.092417ms)
+  ✔ provenance is finalized, covers the same 79 files with the same hashes, and every file has its own source version (0.785042ms)
+  ✔ reaction pools are complete: 6 actors x (3 cast, 2 hurt, 2 laugh, 1 ultimate, 1 death) (0.290375ms)
+  ✔ recorded durations are sane: story 1-20 s, reactions 0.15-5.0 s (natural whole performances) (0.158625ms)
+✔ v4 voice media (79 files) (49.410916ms)
+ℹ tests 6
+ℹ suites 1
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 360.386

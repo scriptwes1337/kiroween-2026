@@ -1,0 +1,430 @@
+{
+  "name": "keyboard-focus",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T23:07:26.884Z",
+  "passed": 82,
+  "failed": 0,
+  "items": [
+    {
+      "label": "1 pause: a second Escape within 400 ms of opening does not close it (REQ-FLW-03 guard)",
+      "pass": true,
+      "detail": "dialog closed by the early Escape"
+    },
+    {
+      "label": "1 pause: exactly one dialog is open",
+      "pass": true,
+      "detail": "pause"
+    },
+    {
+      "label": "1 pause: focus is inside the dialog, on Resume",
+      "pass": true,
+      "detail": "button[resume]"
+    },
+    {
+      "label": "1 pause: Tab x6 never leaves the dialog",
+      "pass": true,
+      "detail": "button[pause-settings] > button[leave] > button[resume] > button[pause-settings] > button[leave] > button[resume]"
+    },
+    {
+      "label": "1 pause: Shift+Tab x6 never leaves the dialog",
+      "pass": true,
+      "detail": "button[leave] > button[pause-settings] > button[resume] > button[leave] > button[pause-settings] > button[resume]"
+    },
+    {
+      "label": "1 pause: Tab / Shift+Tab never reach an element of the page behind the dialog (background is inert)",
+      "pass": true,
+      "detail": "none (body = focus left the page document for the browser UI)"
+    },
+    {
+      "label": "1 pause: Tab reaches every control (3) inside the dialog",
+      "pass": true,
+      "detail": "3 distinct of 3"
+    },
+    {
+      "label": "1 pause: every dialog control shows a visible focus ring >= 2 px when reached by Tab",
+      "pass": true,
+      "detail": "6 stops"
+    },
+    {
+      "label": "1 pause Escape: after closing, no dialog is open and focus is the typing field within 2 frames",
+      "pass": true,
+      "detail": "dialogs none, active input[Typing field. Type t][typing]"
+    },
+    {
+      "label": "1 pause Escape: typing works again (a real key shows up in the page)",
+      "pass": true,
+      "detail": "pressed \"H\", typed \"\" -> \"H\" wrong \"\""
+    },
+    {
+      "label": "1 pause: Enter on the focused Resume closes it (focus started on Resume)",
+      "pass": true,
+      "detail": "focus before Enter: button[resume]"
+    },
+    {
+      "label": "1 pause Enter: after closing, no dialog is open and focus is the typing field within 2 frames",
+      "pass": true,
+      "detail": "dialogs none, active input[Typing field. Type t][typing]"
+    },
+    {
+      "label": "1 pause Enter: typing works again (a real key shows up in the page)",
+      "pass": true,
+      "detail": "pressed \"a\", typed \"H\" -> \"Ha\" wrong \"\""
+    },
+    {
+      "label": "1 settings: only the Settings dialog is open (no stacked pause dialog)",
+      "pass": true,
+      "detail": "settings"
+    },
+    {
+      "label": "1 settings: focus is inside the dialog",
+      "pass": true,
+      "detail": "button[close-settings]"
+    },
+    {
+      "label": "1 settings: Tab x13 never leaves the dialog",
+      "pass": true,
+      "detail": "button[sound-toggle] > input[checkbox] > input[Master volume] > input[Music volume] > input[Effects and ambience] > input[Voice volume] > select[select-one] > input[checkbox] > button[reset-hints] > button[close-settings] > button[sound-toggle] > input[checkbox] > input[Master volume]"
+    },
+    {
+      "label": "1 settings: Shift+Tab x13 never leaves the dialog",
+      "pass": true,
+      "detail": "input[checkbox] > button[sound-toggle] > button[close-settings] > button[reset-hints] > input[checkbox] > select[select-one] > input[Voice volume] > input[Effects and ambience] > input[Music volume] > input[Master volume] > input[checkbox] > button[sound-toggle] > button[close-settings]"
+    },
+    {
+      "label": "1 settings: Tab / Shift+Tab never reach an element of the page behind the dialog (background is inert)",
+      "pass": true,
+      "detail": "none (body = focus left the page document for the browser UI)"
+    },
+    {
+      "label": "1 settings: Tab reaches every control (10) inside the dialog",
+      "pass": true,
+      "detail": "10 distinct of 10"
+    },
+    {
+      "label": "1 settings: Escape closes Settings and leaves exactly one dialog (the battle pause) with focus inside it",
+      "pass": true,
+      "detail": "dialogs pause, focus button[resume], inside true"
+    },
+    {
+      "label": "1 settings: after closing, no dialog is open and focus is the typing field within 2 frames",
+      "pass": true,
+      "detail": "dialogs none, active input[Typing field. Type t][typing]"
+    },
+    {
+      "label": "1 settings: typing works again (a real key shows up in the page)",
+      "pass": true,
+      "detail": "pressed \"H\", typed \"\" -> \"H\" wrong \"\""
+    },
+    {
+      "label": "1 quit: only the quit dialog is open",
+      "pass": true,
+      "detail": "quit"
+    },
+    {
+      "label": "1 quit: focus is inside it, on \"Stay and fight\" (the safe choice)",
+      "pass": true,
+      "detail": "button[stay]"
+    },
+    {
+      "label": "1 quit: Tab x5 never leaves the dialog",
+      "pass": true,
+      "detail": "button[leave-confirm] > button[stay] > button[leave-confirm] > button[stay] > button[leave-confirm]"
+    },
+    {
+      "label": "1 quit: Shift+Tab x5 never leaves the dialog",
+      "pass": true,
+      "detail": "button[stay] > button[leave-confirm] > button[stay] > button[leave-confirm] > button[stay]"
+    },
+    {
+      "label": "1 quit: Tab / Shift+Tab never reach an element of the page behind the dialog (background is inert)",
+      "pass": true,
+      "detail": "none (body = focus left the page document for the browser UI)"
+    },
+    {
+      "label": "1 quit: Tab reaches every control (2) inside the dialog",
+      "pass": true,
+      "detail": "2 distinct of 2"
+    },
+    {
+      "label": "1 quit: Escape means stay: back in the battle, quit dialog gone (REQ-FLW-07)",
+      "pass": true,
+      "detail": "screen battle, dialogs pause"
+    },
+    {
+      "label": "1 quit: at most one dialog open after Escape",
+      "pass": true,
+      "detail": "dialogs pause, focus button[resume]"
+    },
+    {
+      "label": "1 quit: after closing, no dialog is open and focus is the typing field within 2 frames",
+      "pass": true,
+      "detail": "dialogs none, active input[Typing field. Type t][typing]"
+    },
+    {
+      "label": "1 quit: typing works again (a real key shows up in the page)",
+      "pass": true,
+      "detail": "pressed \"H\", typed \"\" -> \"H\" wrong \"\""
+    },
+    {
+      "label": "1 hint: only one dialog is open and focus is inside it on \"Got it\"",
+      "pass": true,
+      "detail": "hint focus button[hint-ok]"
+    },
+    {
+      "label": "1 hint: Tab x4 never leaves the dialog",
+      "pass": true,
+      "detail": "button[hint-ok] > button[hint-ok] > button[hint-ok] > button[hint-ok]"
+    },
+    {
+      "label": "1 hint: Shift+Tab x4 never leaves the dialog",
+      "pass": true,
+      "detail": "button[hint-ok] > button[hint-ok] > button[hint-ok] > button[hint-ok]"
+    },
+    {
+      "label": "1 hint: Tab / Shift+Tab never reach an element of the page behind the dialog (background is inert)",
+      "pass": true,
+      "detail": "none (body = focus left the page document for the browser UI)"
+    },
+    {
+      "label": "1 hint: Tab reaches every control (1) inside the dialog",
+      "pass": true,
+      "detail": "1 distinct of 1"
+    },
+    {
+      "label": "1 hint: Escape does not dismiss the blocking hint and opens no second dialog (REQ-INS-03/04)",
+      "pass": true,
+      "detail": "dialogs hint"
+    },
+    {
+      "label": "1 hint: closing the hint leaves no stray pause dialog (nothing paused it behind the hint)",
+      "pass": true,
+      "detail": "dialogs none; window blur events seen: 0"
+    },
+    {
+      "label": "1 hint: after closing, no dialog is open and focus is the typing field within 2 frames",
+      "pass": true,
+      "detail": "dialogs none, active input[Typing field. Type t][typing]"
+    },
+    {
+      "label": "1 hint: typing works again (a real key shows up in the page)",
+      "pass": true,
+      "detail": "ghost \"moon\" typed \"m\""
+    },
+    {
+      "label": "2 blur: control: the running battle moves (lane/rival-cast change over 0.9 s), so a freeze check means something",
+      "pass": true,
+      "detail": "{\"lane\":\"\",\"cast\":\"0\"} -> {\"lane\":\"\",\"cast\":\"7\"}"
+    },
+    {
+      "label": "2 blur (headless): the browser really blurred the app page (document.hasFocus() false and a window blur event fired)",
+      "pass": true,
+      "detail": "{\"focus\":false,\"vis\":\"visible\",\"ev\":[\"blur\"]}"
+    },
+    {
+      "label": "2 blur: window blur opens the pause dialog (REQ-INP-05), exactly one dialog",
+      "pass": true,
+      "detail": "dialogs pause"
+    },
+    {
+      "label": "2 blur: lane packets and rival-cast meter are frozen for 1 s while blurred",
+      "pass": true,
+      "detail": "{\"lane\":\"\",\"cast\":\"7\"} -> {\"lane\":\"\",\"cast\":\"7\"}"
+    },
+    {
+      "label": "2 blur: focus really returned (hasFocus true, focus event fired)",
+      "pass": true,
+      "detail": "{\"focus\":true,\"ev\":[\"blur\",\"focus\"]}"
+    },
+    {
+      "label": "2 blur: returning to the window does NOT auto-resume (dialog still open, battle still frozen)",
+      "pass": true,
+      "detail": "dialogs pause; {\"lane\":\"\",\"cast\":\"7\"} -> {\"lane\":\"\",\"cast\":\"7\"}"
+    },
+    {
+      "label": "2 blur: after return, focus is inside the pause dialog",
+      "pass": true,
+      "detail": "button[resume]"
+    },
+    {
+      "label": "2 blur Resume: after closing, no dialog is open and focus is the typing field within 2 frames",
+      "pass": true,
+      "detail": "dialogs none, active input[Typing field. Type t][typing]"
+    },
+    {
+      "label": "2 blur Resume: typing works again (a real key shows up in the page)",
+      "pass": true,
+      "detail": "pressed \"H\", typed \"\" -> \"H\" wrong \"\""
+    },
+    {
+      "label": "2 blur: after Resume the battle runs again",
+      "pass": true,
+      "detail": "{\"lane\":\"\",\"cast\":\"10\"} -> {\"lane\":\"0.851\",\"cast\":\"0\"}"
+    },
+    {
+      "label": "2 blur: a REAL window blur or hidden tab was produced and observed (headless: blurred; headful isolated-profile probe: not needed (headless blur worked))",
+      "pass": true,
+      "detail": "{\"headless\":\"blurred\",\"headful\":\"not needed (headless blur worked)\",\"visibilityHidden\":\"not-run\"}"
+    },
+    {
+      "label": "5 quit guard: two Tab presses from Resume land on \"Leave battle\"",
+      "pass": true,
+      "detail": "button[leave]"
+    },
+    {
+      "label": "5 quit guard: held Enter on \"Leave battle\" opens the quit dialog and the held repeats do not dismiss it",
+      "pass": true,
+      "detail": "states: quit/quit; final quit/quit"
+    },
+    {
+      "label": "5 held Escape: pause opens once and the key repeats do not close it",
+      "pass": true,
+      "detail": "dialogs over time: 73ms:pause; final pause"
+    },
+    {
+      "label": "5 held Escape: the battle is never left frozen with no dialog on screen (no invisible pause)",
+      "pass": true,
+      "detail": "dialogs pause, screen battle, lane/rival {\"lane\":\"\",\"cast\":\"0\"} -> {\"lane\":\"\",\"cast\":\"0\"}"
+    },
+    {
+      "label": "5 held Escape: a key pressed 100 ms after the quit dialog opened and then repeating does not dismiss it (REQ-FLW-03)",
+      "pass": true,
+      "detail": "states over time: 65ms:quit/quit (quit onEscape sends quit-cancel with hardcoded origin 'key' at BattleScreen.tsx:74)"
+    },
+    {
+      "label": "5 held Escape: the quit screen always has its dialog visible (not an invisible quit state)",
+      "pass": true,
+      "detail": "screen quit, dialogs quit, focus button[stay]"
+    },
+    {
+      "label": "7 Back in battle: stays on the app origin",
+      "pass": true,
+      "detail": "http://127.0.0.1:4182/?seed=11"
+    },
+    {
+      "label": "7 Back in battle: still the battle screen, with the pause dialog open (REQ-FLW-08)",
+      "pass": true,
+      "detail": "url http://127.0.0.1:4182/?seed=11, screen battle, dialogs pause"
+    },
+    {
+      "label": "7 Back in battle: the paused battle is frozen",
+      "pass": true,
+      "detail": "{\"lane\":\"\",\"cast\":\"3\"} -> {\"lane\":\"\",\"cast\":\"3\"}"
+    },
+    {
+      "label": "7 Back again in the pause dialog: still on the app origin, still one pause dialog",
+      "pass": true,
+      "detail": "http://127.0.0.1:4182/?seed=11 battle pause"
+    },
+    {
+      "label": "7 Back then Resume: after closing, no dialog is open and focus is the typing field within 2 frames",
+      "pass": true,
+      "detail": "dialogs none, active input[Typing field. Type t][typing]"
+    },
+    {
+      "label": "7 Back then Resume: typing works again (a real key shows up in the page)",
+      "pass": true,
+      "detail": "pressed \"H\", typed \"\" -> \"H\" wrong \"\""
+    },
+    {
+      "label": "7 Back on the title (3 presses): never leaves the app, still shows the title",
+      "pass": true,
+      "detail": "http://127.0.0.1:4182/?seed=11#title | http://127.0.0.1:4182/?seed=11#title | http://127.0.0.1:4182/?seed=11#title"
+    },
+    {
+      "label": "7 Back on the Practice setup: stays on the app origin and shows an app screen",
+      "pass": true,
+      "detail": "http://127.0.0.1:4182/?seed=11 title"
+    },
+    {
+      "label": "8 title: \"Begin the story\" has focus on load",
+      "pass": true,
+      "detail": "button[begin]"
+    },
+    {
+      "label": "8 title: Begin is the first primary control in tab order",
+      "pass": true,
+      "detail": "sound > settings > begin > practice > duel > gallery > credits"
+    },
+    {
+      "label": "8 title: every control reached by Tab shows a focus ring >= 2 px (outline or box-shadow spread) and matches :focus-visible",
+      "pass": true,
+      "detail": "8 stops: button[practice] > button[duel] > button[gallery] > button[credits] > body > button[sound] > button[settings] > button[begin]"
+    },
+    {
+      "label": "3 title: holding Enter for 1.5 s visits at most one new screen (REQ-FLW-03)",
+      "pass": true,
+      "detail": "screens seen: title > opening"
+    },
+    {
+      "label": "3 title: a click on the primary control straight after the keyboard transition works (not delayed or dropped)",
+      "pass": true,
+      "detail": "463 ms, screen cinematic"
+    },
+    {
+      "label": "4 cinematic: two distinct Enter presses 100 ms apart advance exactly one line (REQ-FLW-03 400 ms guard)",
+      "pass": true,
+      "detail": "line 0 -> 1 of 4"
+    },
+    {
+      "label": "3 cinematic: holding Enter for 1.5 s advances at most one line and does not run through the scene",
+      "pass": true,
+      "detail": "line 1 -> 2 of 4, screens cinematic"
+    },
+    {
+      "label": "3 result: the battle ends in the result panel (loss reached by real typo input)",
+      "pass": true,
+      "detail": "result"
+    },
+    {
+      "label": "3 result: Enter, Space, a letter and a held Enter arriving within 400 ms of the loss do not press Retry (REQ-FLW-03)",
+      "pass": true,
+      "detail": "screens result > result > result > result over 258 ms"
+    },
+    {
+      "label": "6 loss: the result panel stays for >= 3 s with no automatic retry, restart or cinematic",
+      "pass": true,
+      "detail": "result"
+    },
+    {
+      "label": "6 loss: Retry chapter is focused on the result panel (REQ-FLW-06)",
+      "pass": true,
+      "detail": "retry"
+    },
+    {
+      "label": "6 retry: Retry (Practice) goes to the battle, never to a cinematic, and the screen stays put for 3 s",
+      "pass": true,
+      "detail": "battle"
+    },
+    {
+      "label": "3 result: a click on Retry made immediately after the battle-end transition works (pointer is never guarded)",
+      "pass": true,
+      "detail": "loss -> result; click took 40 ms; screen battle"
+    },
+    {
+      "label": "6 leave: Leave battle (confirmed) ends at one stable screen for 3 s, with no win or loss panel",
+      "pass": true,
+      "detail": "practice"
+    },
+    {
+      "label": "no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "notReached": [
+    "2 blur: visibilitychange to hidden UNVERIFIED (not observed; headless Chrome keeps the tab \"visible\")",
+    "2 blur: duel \"you are away\" banner is covered by qa/duel, not here",
+    "6 retry: Story Retry -> Briefing (not an intro cinematic) is not exercised here (needs a full story run); see qa/loss-retry"
+  ],
+  "blurProbe": {
+    "headless": "blurred",
+    "headful": "not needed (headless blur worked)",
+    "visibilityHidden": "not-run"
+  },
+  "wallSeconds": 57
+}

@@ -1,0 +1,605 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read the MiniMax media index jobs
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read film prompt specifics and notes
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read ASR index and v6 film index summary
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Inspect ASR index structure
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Show opening-3 ASR records
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Inspect v6 film index structure
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] List Ember films, scene prompts, old stage-out
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Survey scripts, public media and evidence
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read media verify script and v5 video provenance format
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Probe all 21 film and 7 speech sources
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check existing voice format and tools
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check channel identity, loudness and silences
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Compare stereo channels and opening-3 tail energy
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Measure opening-3 tail energy per 50 ms
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read pose handoff and generation record
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] List the 10 shipped pose sources
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Map revenant/devil sources and read pose registry
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Locate videos registry and size key files
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read story film code and Cinematic screen
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Find uses of story/wizard film helpers
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read story scenes and cinematics manifest
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check evidence dirs and git working state
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Save before-copies of files to edit
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the media ingest script (kept as an evidence record).
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Check reference images and decoder support
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Build contact sheet generator and test one
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Drop text labels and retry sheet
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Generate all 21 film contact sheets
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now I'll view each sheet.
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] Read File
+[tool] Read File
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] Read File
+[tool] Read File
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Extract larger defeat tail frames
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Failed: Read File
+[tool] status: Completed
+[tool] Retry defeat tail frame extraction
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] Read File
+[tool] Read File
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] Read File
+[tool] Read File
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Build pose contact sheets with references
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run media ingest and summarize outputs
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Compare existing sprite sizes
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Compare existing sprite sizes
+[tool] Get existing sprite dimensions
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Re-run ingest with sprite-sized poses
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now verify faststart, full decode, alpha preservation, and check that the existing 236 still match.
+[tool] Check atom order, decode errors, existing media
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Confirm remux kept video packets identical
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write four v7 hash manifests and check them
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Write four v7 hash manifests and check them
+Now extend `verify-media.mjs`.
+[tool] Add v7 manifests to media verifier
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Archive contact sheets; find media test refs
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read opening content, screen and tests
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Survey audio controller voice API
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Inspect finale audio and voice cancel sites
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read battle audio loop and director
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Find final seal text source and launch event shape
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Locate screen names, battle view and duel hooks
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read Finale component and duel event loop
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check duel config chapter
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read duel config and training final lesson
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Find pose art renderers and seal stage
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Find pose art uses and seal-flight stage
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Inspect pose image rendering
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check whether player sprite is mirrored
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Check voice profile lookup and story voice URLs
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read voice profile definitions
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Map v7 voice keys to room profiles
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Add seal voice channel and v7 URLs to controller
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Route final seal launch to recitation in director
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Wire seal actions in battle and duel loops
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check duel events carry cardId
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Detect seal by spell name for duels
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Stop seal recitation on unrelated screens
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Drop seal prefix and cancel seal on finale exit
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Avoid StrictMode seal cancel on mount
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read duel finale view
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Cancel seal on duel finale exit
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read BattleView structure
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Show seal recitation subtitle during flight
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Point boss finishers at v7 films
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Remove placeholder hash table
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write v7 finisher beats and ultimate registry
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Skip authored overlays over self-contained films
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check finale media fit
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Contain finale films to avoid head crops
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Remove stale story resolver; annotate seal prefix
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Mark the ten delivered poses in the registry
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Route story scenes to Ember films, header above art
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Header-row layout for cinematic scenes
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Make opening pause toggle side-effect free
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the Opening CSS.
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Typecheck after code changes
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read tests needing adaptation
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read pose registry test
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Adapt pose and opening tests honestly
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Find audio controller test fakes
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read audio test harness
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Add seal and narration controller tests
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the batch-2 registry/director/finisher tests.
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Typecheck with new tests
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] See how media test imports the mjs
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Suppress mjs types and re-typecheck
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Find tests affected by changes
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run focused tests for the batch
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read the two failing tests
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Update tests for v7 finisher change
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Typecheck and rerun focused tests
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Find Chrome QA checks touched by changes
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Save media, provenance and test records
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Save media, provenance and test records
+[tool] Confirm captions equal the generation scripts
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Survey v7 addendum structure
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Record batch 2 in the v7 addendum
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Remove temp staging; check for stray files
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read the new independent media review file
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Inspect replacement defeat film and scene lines
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Contact sheet for the replacement defeat film
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Ingest replacement defeat film and poster
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now update the manifest, ingest record, registry, verifier count and tests.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+
+[tool] Register replacement defeat film everywhere
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Re-run typecheck, focused tests, media and provenance
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Update handoff and addendum for defeat film
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Final doc touch-ups and temp cleanup
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Batch 2 is done in source only. The supplied media is ingested and wired in, typecheck and the focused tests pass, and nothing has been played in a browser. I did not build, restart the 4182 preview (it still serves the frozen v5 bundle), run Chrome or run the full test suite. I saw no Stop hook record for this session, so no hook pass is claimed.
+
+**Media**
+- **New files:** 59, all under new paths. Films are remuxed without re-encoding (video identical to the source), with no audio track and at native length. Voices are AAC, untrimmed. Poses are WebP with exact alpha, 1024 px high like the idle sprites, uncropped.
+- **Hash check:** `verify:media` now has four more manifests with exact counts. It passes with 11 manifests and 295 files, and the 236 earlier files are byte-identical.
+- **Visual check:** I viewed contact sheets of every film and pose next to the canonical images; they are saved in `v7/contact-sheets/`.
+- **Defeat film:** I withheld the first Ember defeat film because its final shot shows the Black Veil twice. Codex then ran one targeted replacement (`ver_6b8b9591a48c`), noted in `independent-media-review.md`. I checked it and shipped it. Every identity is correct and none is duplicated. Its limits are that Ember's "cursed" change is only a dark aura, and the townsfolk walk rather than clearly flee.
+- **Opening-3 stray "you":** Whisper heard an extra word at the end. The audio has no separate burst after "home", so the file stays untrimmed. That is a machine check, not a listening review.
+
+**Code**
+- **Opening:**
+  - It is three film-plus-narration passages, and the subtitles match the scripts word for word.
+  - Each film plays once and holds its last frame.
+  - Next, Back, Skip, Space pause and the key guard work. Nothing advances by itself.
+  - A plain note says narration needs Sound on.
+- **Story scenes:** all 10 play the Ember film whole and hold the last frame. The victory film plays from line 1. The scene title and note now sit in a row above the picture.
+- **Final-seal voice:**
+  - It plays once at the player's seal launch, in Story, Practice, Training and Duel (duels use the Devil line).
+  - It blocks laughs and cries while it plays and carries on into the finisher.
+  - It stops on pause, mute, Sound off, quit, Skip or Continue, or any screen other than battle, finale, result, training or duel.
+  - The exact words show under the flying seal.
+- **Finishers:** the four boss finishers use the new films with the hero in them. The extra 3 s seal opening is gone, and the captions describe only what the films show. The old v4 films stay as unused files.
+- **Ultimates and poses:** the four enemy ultimates are registered but not wired; batch 3 must play them only on a real uncountered hit. 10 poses are marked delivered, and the 6 for the old wizard choices are marked unused and not shipped.
+- **Stale resolver:** I deleted `storyFilms.ts` (the cancelled four-variant resolver with the stale comment) and added registry tests in its place.
+
+**Checks run**
+
+| Check | Result |
+|---|---|
+| `tsc --noEmit` | exit 0 |
+| 11 focused test files | 195 pass, 0 fail |
+| `verify:media` | 295/295 files match |
+| `verify:provenance` | ok |
+| Captions against the generation scripts | 7/7 identical |
+
+The first test run had 2 failures from the old 8 s finisher and seal-prefix expectations. I updated those tests to the new behaviour; no assertion was weakened.
+
+**Open items**
+- **Stale Chrome suites:** `qa/v4-cinematics.mjs` still expects the old seal prefix and `/v4/video/clown.mp4`. Any check on the old opening storyboard, and suites that walk the removed wizard screen, also need updating before a release pass.
+- **Layout not checked in a browser:**
+  - 1280x720 with no scroll and 390 wide with no horizontal overflow, for the new opening dock, the scene header row and the extra seal line;
+  - how much black bars shrink the films.
+- **Poses:** the release poses still launch spells from the idle staff-tip position.
+- **CLI log:** this session can't save its own output, so whoever launched it should archive the sanitized log.
+- **Still open:** batch 3 (phase-2 cutscene and the per-enemy ultimate engine) and the v6 gaps (duel pace showing 0, bot mistakes and panic, the prepare announcement, the phone ending overlay).
+
+Everything is in `evidence/midnight-shelter-rebuild/v7/`: start with `batch2-handoff.md`. The other records are the ingest script and per-file record, the raw check outputs and the pre-edit copies in `source-before-b2/`. I also updated `.kiro/specs/midnight-shelter-rebuild/v7-addendum.md`.

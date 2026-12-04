@@ -1,0 +1,7 @@
+$ npm run verify:provenance   (2026-12-03T10:05:15Z)
+
+> midnight-shelter-kiro@0.1.0 verify:provenance
+> node scripts/check-provenance.mjs
+
+provenance ok: no legacy imports or paths in src, server, tests, qa
+exit=0

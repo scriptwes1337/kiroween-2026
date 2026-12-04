@@ -1,0 +1,30 @@
+{
+  "name": "v7-ult-soulfire",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T20:52:33.371Z",
+  "passed": 4,
+  "failed": 0,
+  "items": [
+    {
+      "label": "soulfire: Soulfire fired with Contract Eclipse in the lane clears it (the event is shown)",
+      "pass": true,
+      "detail": "ended=stopWhen step=wait last=The Devil begins Contract Eclipse! 18 damage and it drains 50 of your Soulfire charge, in about 48 s. Counter it with a spell of 18 or more, or clear it with Soulfire. || The Devil's spell lands on The Wayfarer: -12 Spirit. || The Devil casts Contract Eclipse (ultimate, 18 damage) at The Wayfarer. It lands in 2.8 seconds. || SOULFIRE CONVERGENCE. Incoming magic and any curse will be cleared. || Soulfire clears Contract Eclipse. It does nothing."
+    },
+    {
+      "label": "soulfire: no hit film, no -18 Spirit, no Soulfire drain (Soulfire spent itself; nothing more is taken)",
+      "pass": true,
+      "detail": "{\"me\":88,\"foe\":115,\"soul\":100,\"cursed\":false,\"jinx\":false} -> {\"me\":88,\"foe\":115,\"soul\":0,\"cursed\":false,\"jinx\":false,\"strip\":\"Soulfire clears Contract Eclipse. It does nothing.\"}"
+    },
+    {
+      "label": "soulfire: the lane names the incoming packet CONTRACT ECLIPSE (not SOULFIRE)",
+      "pass": true,
+      "detail": "The Devil:\nCONTRACT ECLIPSE 18 dmg · 2.8s"
+    },
+    {
+      "label": "soulfire: no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "wallSeconds": 82
+}

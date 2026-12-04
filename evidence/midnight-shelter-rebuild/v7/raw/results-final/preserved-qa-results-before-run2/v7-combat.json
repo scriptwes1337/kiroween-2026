@@ -1,0 +1,145 @@
+{
+  "name": "v7-combat",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T22:45:02.004Z",
+  "passed": 27,
+  "failed": 0,
+  "items": [
+    {
+      "label": "P rattle: the phase-2 power-up appears once with the plan's real facts",
+      "pass": true,
+      "detail": "{\"guarded\":true,\"frozen\":true,\"text\":\"Types its windups at 35 WPM (was 32).\\nRests 20% shorter after each move.\\nNew move order: Grave Shovel, Casket Lid, Dirge, Grave Shovel, Casket Lid, Dirge.\\nUnlocks Last Bell: its charge is full now, so it comes after the current move. 20 damage and it heals its caster by the Spirit it takes. Counter it with a spell of 20 or more, or clear it with Soulfire.\",\"title\":\"The Pallbearer: Burial\",\"want\":{\"title\":\"The Pallbearer: Burial\",\"lines\":[\"Types its windups at 35 WPM (was 32).\",\"Rests 20% shorter after each move.\",\"New move order: Grave Shovel, Casket Lid, Dirge, Grave Shovel, Casket Lid, Dirge.\",\"Unlocks Last Bell: its charge is full now, so it comes after the current move. 20 damage and it heals its caster by the Spirit it takes. Counter it with a spell of 20 or more, or clear it with Soulfire.\"]},\"focusBack\":true,\"closed\":true}"
+    },
+    {
+      "label": "P rattle: while held nothing moves (lane, meters, curse timer); an Enter inside 400 ms does not close it; Continue returns focus to typing",
+      "pass": true,
+      "detail": "{\"frozen\":true,\"guarded\":true,\"closed\":true,\"focusBack\":true}"
+    },
+    {
+      "label": "P rattle: Last Bell lands for real: its own film plays, damage applies once (20) and its effect is stated",
+      "pass": true,
+      "detail": "{\"film\":{\"src\":\"/v7/video/ultimate-undertaker.mp4\",\"t\":1.121,\"d\":6.583333,\"paused\":false,\"ended\":false,\"loop\":false,\"err\":null,\"w\":1344,\"h\":768,\"fit\":\"contain\"},\"result\":\"-20 Spirit. The Pallbearer heals 20 Spirit.\",\"before\":{\"me\":96,\"foe\":30,\"soul\":54,\"cursed\":false,\"jinx\":false},\"after\":{\"me\":76,\"foe\":50,\"soul\":54,\"cursed\":false,\"jinx\":false},\"paused\":{\"dlg\":1,\"still\":true,\"v1\":1.1247,\"v2\":1.1247},\"skipLabel\":\"Skip (Enter)\"}"
+    },
+    {
+      "label": "P rattle: Esc during the film pauses it (one pause dialog, film still), Resume continues; the button reads Skip until the end",
+      "pass": true,
+      "detail": "{\"dlg\":1,\"still\":true,\"v1\":1.1247,\"v2\":1.1247}"
+    },
+    {
+      "label": "P rattle: never more than one blocking layer (no stacked power-up, film, cut-in or dialog)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "P rattle: you and The Pallbearer show prepare and release poses (delivered art), a typo shows panic, cast pop-ups name the spells",
+      "pass": true,
+      "detail": "{\"prepare\":246,\"release\":33,\"panic\":12,\"foePrepare\":331,\"foeRelease\":24,\"notes\":[\"prepare:Banish the Unquiet\",\"release:Banish the Unquiet\",\"prepare:Transubstantiation\",\"release:Transubstantiation\",\"prepare:Memory ward\",\"release:Memory ward\"],\"anchorBad\":[]}"
+    },
+    {
+      "label": "P rattle: release projectiles start at the measured prop tip of the release painting",
+      "pass": true,
+      "detail": "you 33, foe 24 samples"
+    },
+    {
+      "label": "P rattle: the empty undertaker arena is the backdrop",
+      "pass": true,
+      "detail": "linear-gradient(rgba(11, 10, 8, 0.55), rgba(11, 10, 8, 0.82)), url(\"http://127.0.0.1:4182/v7/arenas/undertaker.webp\")"
+    },
+    {
+      "label": "P rattle: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "P moth: the phase-2 power-up appears once with the plan's real facts",
+      "pass": true,
+      "detail": "{\"guarded\":true,\"frozen\":true,\"text\":\"Types its windups at 66 WPM (was 60).\\nRests 25% shorter after each move.\\nNew move order: Veil Lash, Shroud, Whisper, Veil Lash, Moth Swarm, Shroud.\\nUnlocks Mourning Choir: its charge is full now, so it comes after the current move. 16 damage and a word jinx on your current or next word (a memory ward or the final seal resists it for 4 Spirit). Counter it with a spell of 16 or more, or clear it with Soulfire.\",\"title\":\"The Black Veil: Grief\",\"want\":{\"title\":\"The Black Veil: Grief\",\"lines\":[\"Types its windups at 66 WPM (was 60).\",\"Rests 25% shorter after each move.\",\"New move order: Veil Lash, Shroud, Whisper, Veil Lash, Moth Swarm, Shroud.\",\"Unlocks Mourning Choir: its charge is full now, so it comes after the current move. 16 damage and a word jinx on your current or next word (a memory ward or the final seal resists it for 4 Spirit). Counter it with a spell of 16 or more, or clear it with Soulfire.\"]},\"focusBack\":true,\"closed\":true}"
+    },
+    {
+      "label": "P moth: while held nothing moves (lane, meters, curse timer); an Enter inside 400 ms does not close it; Continue returns focus to typing",
+      "pass": true,
+      "detail": "{\"frozen\":true,\"guarded\":true,\"closed\":true,\"focusBack\":true}"
+    },
+    {
+      "label": "P moth: Mourning Choir lands for real: its own film plays, damage applies once (16) and its effect is stated",
+      "pass": true,
+      "detail": "{\"film\":{\"src\":\"/v7/video/ultimate-revenant.mp4\",\"t\":1.1118,\"d\":6.583333,\"paused\":false,\"ended\":false,\"loop\":false,\"err\":null,\"w\":1344,\"h\":768,\"fit\":\"contain\"},\"result\":\"-16 Spirit. A word jinx is on your current or next word.\",\"before\":{\"me\":64,\"foe\":56,\"soul\":34,\"cursed\":false,\"jinx\":false},\"after\":{\"me\":48,\"foe\":56,\"soul\":34,\"cursed\":false,\"jinx\":true},\"paused\":{\"dlg\":1,\"still\":true,\"v1\":1.1148,\"v2\":1.1148},\"skipLabel\":\"Skip (Enter)\"}"
+    },
+    {
+      "label": "P moth: Esc during the film pauses it (one pause dialog, film still), Resume continues; the button reads Skip until the end",
+      "pass": true,
+      "detail": "{\"dlg\":1,\"still\":true,\"v1\":1.1148,\"v2\":1.1148}"
+    },
+    {
+      "label": "P moth: never more than one blocking layer (no stacked power-up, film, cut-in or dialog)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "P moth: you and The Black Veil show prepare and release poses (delivered art), a typo shows panic, cast pop-ups name the spells",
+      "pass": true,
+      "detail": "{\"prepare\":227,\"release\":23,\"panic\":38,\"foePrepare\":254,\"foeRelease\":39,\"notes\":[\"prepare:Necromantic Rise\",\"release:Necromantic Rise\",\"prepare:Inexorable Revenant\",\"release:Inexorable Revenant\",\"prepare:Memory ward\",\"release:Memory ward\",\"prepare:Phantasmagorical Fall\"],\"anchorBad\":[]}"
+    },
+    {
+      "label": "P moth: release projectiles start at the measured prop tip of the release painting",
+      "pass": true,
+      "detail": "you 23, foe 39 samples"
+    },
+    {
+      "label": "P moth: the empty revenant arena is the backdrop",
+      "pass": true,
+      "detail": "linear-gradient(rgba(11, 10, 8, 0.55), rgba(11, 10, 8, 0.82)), url(\"http://127.0.0.1:4182/v7/arenas/revenant.webp\")"
+    },
+    {
+      "label": "P moth: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "P devil: the phase-2 power-up appears once with the plan's real facts",
+      "pass": true,
+      "detail": "{\"guarded\":true,\"frozen\":true,\"text\":\"Typing speed unchanged: 120 WPM.\\nRests 30% shorter after each move.\\nNew move order: Brand, Hellfire, Hex, Twin Brand, Brand, Silver Tongue.\\nUnlocks Contract Eclipse: its charge is full now, so it comes after the current move. 18 damage and it drains 50 of your Soulfire charge. Counter it with a spell of 18 or more, or clear it with Soulfire.\",\"title\":\"The Devil: Inferno\",\"want\":{\"title\":\"The Devil: Inferno\",\"lines\":[\"Typing speed unchanged: 120 WPM.\",\"Rests 30% shorter after each move.\",\"New move order: Brand, Hellfire, Hex, Twin Brand, Brand, Silver Tongue.\",\"Unlocks Contract Eclipse: its charge is full now, so it comes after the current move. 18 damage and it drains 50 of your Soulfire charge. Counter it with a spell of 18 or more, or clear it with Soulfire.\"]},\"focusBack\":true,\"closed\":true}"
+    },
+    {
+      "label": "P devil: while held nothing moves (lane, meters, curse timer); an Enter inside 400 ms does not close it; Continue returns focus to typing",
+      "pass": true,
+      "detail": "{\"frozen\":true,\"guarded\":true,\"closed\":true,\"focusBack\":true}"
+    },
+    {
+      "label": "P devil: Contract Eclipse lands for real: its own film plays, damage applies once (18) and its effect is stated",
+      "pass": true,
+      "detail": "{\"film\":{\"src\":\"/v7/video/ultimate-devil.mp4\",\"t\":1.1031,\"d\":6.583333,\"paused\":false,\"ended\":false,\"loop\":false,\"err\":null,\"w\":1344,\"h\":768,\"fit\":\"contain\"},\"result\":\"-18 Spirit. Your Soulfire loses 50 charge.\",\"before\":{\"me\":31,\"foe\":116,\"soul\":100,\"cursed\":false,\"jinx\":false},\"after\":{\"me\":13,\"foe\":116,\"soul\":50,\"cursed\":false,\"jinx\":false},\"paused\":{\"dlg\":1,\"still\":true,\"v1\":1.1065,\"v2\":1.1065},\"skipLabel\":\"Skip (Enter)\"}"
+    },
+    {
+      "label": "P devil: Esc during the film pauses it (one pause dialog, film still), Resume continues; the button reads Skip until the end",
+      "pass": true,
+      "detail": "{\"dlg\":1,\"still\":true,\"v1\":1.1065,\"v2\":1.1065}"
+    },
+    {
+      "label": "P devil: never more than one blocking layer (no stacked power-up, film, cut-in or dialog)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "P devil: you and The Devil show prepare and release poses (delivered art), a typo shows panic, cast pop-ups name the spells",
+      "pass": true,
+      "detail": "{\"prepare\":320,\"release\":71,\"panic\":56,\"foePrepare\":282,\"foeRelease\":115,\"notes\":[\"prepare:Excommunication\",\"release:Excommunication\",\"prepare:Necromantic Rise\",\"release:Necromantic Rise\",\"prepare:Memory ward\",\"release:Memory ward\",\"prepare:Spectral Covenant\",\"release:Spectral Covenant\",\"prepare:Phantasmagorical Fall\",\"release:Phantasmagorical Fall\",\"prepare:Inexorable Revenant\",\"release:Inexorable Revenant\",\"prepare:Hallowed Ward\",\"release:Hallowed Ward\"],\"anchorBad\":[]}"
+    },
+    {
+      "label": "P devil: release projectiles start at the measured prop tip of the release painting",
+      "pass": true,
+      "detail": "you 71, foe 115 samples"
+    },
+    {
+      "label": "P devil: the empty devil arena is the backdrop",
+      "pass": true,
+      "detail": "linear-gradient(rgba(11, 10, 8, 0.55), rgba(11, 10, 8, 0.82)), url(\"http://127.0.0.1:4182/v7/arenas/devil.webp\")"
+    },
+    {
+      "label": "P devil: no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "wallSeconds": 160
+}

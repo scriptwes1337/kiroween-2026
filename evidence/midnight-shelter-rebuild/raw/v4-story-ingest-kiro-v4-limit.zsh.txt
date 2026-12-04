@@ -1,0 +1,15 @@
+#!/bin/zsh
+# Re-encode the five peak-capped clips: linear gain to -21.5 LUFS, then a short peak limiter (-2.5 dBFS, 2 ms attack,
+# 50 ms release) that acts only on the few transient windows measured above. Temporary helper.
+APP=/Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro
+L=/tmp/kiro-v4-story-ingest.log
+cd /tmp/kiro-v4-story-stage
+meas() { ffmpeg -hide_banner -i "$1" -af ebur128=peak=sample -f null - 2>&1 | awk '/^ +I:/{i=$2} /^ +Peak:/{p=$2} END{print i, p}'; }
+echo "--- limiter pass (5 clips)" >> $L
+for k in player-ash-defy undertaker-memory warden-revenant revenant-release warden-curse; do
+  m=($(meas $k.wav)); g=$(printf '%.2f' $(( -21.5 - m[1] )))
+  over=$(printf '%.1f' $(( m[2] + g + 2.5 )))
+  ffmpeg -v error -y -i $k.wav -af "volume=${g}dB,alimiter=limit=0.7499:attack=2:release=50:level=disabled" -ar 44100 -ac 1 -c:a aac -b:a 128k -movflags +faststart $APP/public/audio/voices-v4/$k.m4a
+  m2=($(meas $APP/public/audio/voices-v4/$k.m4a))
+  echo "$k gain=${g}dB, limiter reduces the loudest transient by about ${over} dB -> I=$m2[1] LUFS peak=$m2[2] dBFS" | tee -a $L
+done

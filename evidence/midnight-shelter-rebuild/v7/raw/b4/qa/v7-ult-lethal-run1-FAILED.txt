@@ -1,0 +1,6 @@
+attempt seed 33: no lethal hit (timeout, lethal=null); next
+attempt seed 34: no lethal hit (timeout, lethal=null); next
+attempt seed 31: no lethal hit (timeout, lethal=null); next
+FAIL  lethal: a lethal Curtain Call plays to its last frame and holds it; Continue waits (still in battle)  ({"seed":31,"low":30,"lethal":null,"film":null,"ended":null,"r":"timeout"})
+FAIL  lethal: Continue then shows the loss result  (null)
+v7-ult-lethal: 0 passed, 2 failed

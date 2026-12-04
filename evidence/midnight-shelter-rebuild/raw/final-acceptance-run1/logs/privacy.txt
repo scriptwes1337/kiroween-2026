@@ -1,0 +1,33 @@
+PASS  solo: wizard, prologue and training lesson 1 played with real keys  (25 keys, ended stopWhen)
+PASS  solo: practice battle played with real typing  (103 keys, ended timeout, 7 distinct card/cast texts)
+PASS  A: every HTTP(S) request goes to the app origin only  (origins: http://127.0.0.1:4182; 80 requests (Playwright 40, CDP 40); other schemes: none)
+request categories: {"document":6,"assets":24,"video":32,"fonts":18}
+PASS  A: request path categories are only static app assets (+vite dev modules)  ({"document":6,"assets":24,"video":32,"fonts":18})
+PASS  A: every request is GET (no POST/PUT/beacon)  ({"GET":80})
+PASS  A: no request carries a body  (80 checked)
+PASS  A: no Ping/beacon, Fetch-to-elsewhere or Preflight request types  ({"Document":3,"Script":3,"Stylesheet":3,"Image":20,"Font":9,"Media":2})
+PASS  A: no service worker registered or used
+PASS  A: no request URL, body or header contains the markers (name, pronouns, bio)  (80 requests scanned)
+PASS  A: no request contains any typed battle sentence  (7 texts checked)
+PASS  A: solo play opens no game WebSocket (/ws)  (game sockets 0; other sockets: none)
+PASS  A: any other socket is only the same-origin Vite HMR channel and carries no marker or typed text  (no sockets at all)
+PASS  B: profile key holds the wizard name, pronouns and bio markers (local-only by design)  ({"name":"PRIVMARK_NAME_7q","pronouns":"PRIVMARK_PRONOUN_7q","bio":"PRIVMARK_BIO_7q lamp-keeper of nowhere","skin":"sand","hairStyle":"short","hairColor":"brown")
+PASS  B: documented shape: top keys v,wizard,settings,progress
+PASS  B: wizard keys = name, pronouns, bio, voice + 8 look enums  (["bio","build","gear","hairColor","hairStyle","height","name","pronouns","robe","skin","staff","voice"])
+PASS  B: settings keys  (["effects","master","music","muted","reducedMotion","typoAssist","voice"])
+PASS  B: progress keys  (["completed","seenHints","seenScenes","trainingDone","wizardSaved"])
+PASS  B: localStorage has exactly the one profile key; nothing in sessionStorage, cookies, IndexedDB, CacheStorage or service workers  ({"ls":["midnightShelterKiro.profile.v1"],"ss":[],"cookies":0,"idb":[],"caches":[],"sw":[]})
+PASS  B: no typed battle sentence or typed word (>= 4 chars) is stored anywhere  (7 texts, 13 distinct words checked; words equal to profile vocabulary (not typed text): none)
+PASS  B: after a reload the saved profile is restored in the wizard  (["PRIVMARK_NAME_7q","PRIVMARK_PRONOUN_7q","PRIVMARK_BIO_7q lamp-keeper of nowhere"])
+FAIL  the privacy run completed without an exception  (locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-action=duel-join]')[22m
+[2m    - locator resolved to <button disabled type="submit" data-action="duel-join" class="_btn_285h4_1 _ghost_285h4_13">Join</button>[22m
+[2m  - attempting click action[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is not enabled[22m
+[2m    - retrying click action[22m
+[2m    - waiting 20ms[22m
+[2m    2 × waiting for element to )
+wall time 73.0 s
+privacy: 20 passed, 1 failed

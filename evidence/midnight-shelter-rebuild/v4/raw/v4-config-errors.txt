@@ -1,0 +1,9 @@
+$ HOST=example.com PORT=4195 node --experimental-strip-types server/index.ts
+Midnight Shelter: configuration error: HOST must be an IP address or localhost, got "example.com"
+exit 2
+$ MS_PUBLIC_ORIGIN=https://duel.example.test/play ...
+Midnight Shelter: configuration error: MS_PUBLIC_ORIGIN must be an origin only (no path, query or fragment)
+exit 2
+$ MS_TRUSTED_PROXIES=10.0.0.0/8 ...
+Midnight Shelter: configuration error: MS_TRUSTED_PROXIES takes literal IP addresses only (no ranges or names), got "10.0.0.0/8"
+exit 2

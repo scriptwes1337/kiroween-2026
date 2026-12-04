@@ -1,0 +1,29 @@
+.curse { display: flex; flex-direction: column; gap: 6px; height: 100%; min-height: 0; border: 3px solid var(--teal); border-radius: 8px; padding: 8px 14px; background: #121a16; position: relative; }
+.tele { border-color: var(--gold); background: #1d170d; }
+.head { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.defend { display: inline-flex; align-items: center; gap: 4px; font-family: var(--font-mono); font-weight: 700; font-size: 14px; background: var(--teal); color: #0e1a15; padding: 2px 8px; border-radius: 3px; }
+.title { font-family: var(--font-mono); font-weight: 700; font-size: 26px; }
+.timer { margin-left: auto; font-family: var(--font-mono); font-weight: 700; font-size: 24px; color: var(--gold); }
+.instruction { font-size: 20px; line-height: 24px; color: var(--ink); }
+.again { position: absolute; right: 14px; top: 44px; font-family: var(--font-mono); font-weight: 700; font-size: 24px; color: #fff6ea; background: var(--blood); padding: 2px 12px; border-radius: 4px; animation: shake 0.4s ease-out; }
+.body { display: flex; flex-direction: column; gap: 2px; min-height: 0; align-items: center; justify-content: center; flex: 1; }
+.word { font-family: var(--font-mono); font-size: 48px; font-weight: 700; letter-spacing: 0.1em; line-height: 1.05; }
+.sub { font-family: var(--font-mono); font-size: 22px; color: var(--muted); }
+.typed { color: var(--good); }
+.wrong { color: #fff6ea; background: var(--blood); }
+.ghosts { font-variant-emoji: text; display: flex; gap: 18px; list-style: none; margin: 0; padding: 0; font-family: var(--font-mono); font-size: 30px; font-weight: 700; flex-wrap: wrap; justify-content: center; }
+.cleared { text-decoration: line-through; color: var(--muted); }
+.keys { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; list-style: none; margin: 0; padding: 0; }
+.key { min-width: 48px; height: 48px; display: grid; place-items: center; border: 2px solid var(--line); border-radius: 6px; font-family: var(--font-mono); font-size: 28px; font-weight: 700; background: var(--panel); }
+.done { background: #1f2c19; border-color: var(--good); color: var(--ink); }
+.now { border-color: var(--gold); background: #33280f; color: var(--ink); }
+.pad { display: flex; gap: 10px; }
+.padBtn { min-width: 56px; min-height: 48px; font-size: 22px; }
+@keyframes shake { 0%, 100% { translate: 0 0; } 20% { translate: -8px 0; } 40% { translate: 8px 0; } 60% { translate: -5px 0; } 80% { translate: 5px 0; } }
+.caption { font-family: var(--font-mono); font-size: 14px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+
+/* Phone: six bones keys (6 x 44 + 5 x 6 = 294 px) fit the 324 px panel; wrapping is the fallback. */
+@media (max-width: 760px) {
+  .keys { gap: 6px; }
+  .key { min-width: 44px; height: 44px; }
+}

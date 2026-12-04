@@ -1,0 +1,244 @@
+{
+  "generator": "MiniMax H3 (6 tasks, completed externally)",
+  "project": "p_411d7fb9039494767da791b0",
+  "composition": "cmp_a4d9432e2163",
+  "vendorCard": "minimax.md (vendors knowledge card) read before prompting",
+  "identityRefs": "Existing boss pictures for clown, undertaker, revenant, devil used as @图片1 identity references (copied byte-identical outside the app by another Kiro session). ultimate: no reference, no boss. death: devil picture as background-right subject reference.",
+  "promptNote": "Full verbatim prompts are stored per clip in clips[].prompt (see promptProvenance).",
+  "clips": [
+    {
+      "id": "clown",
+      "task": "tsk_1ce15b18134c",
+      "prompt": "全局基准：Create an original dark-fantasy game cinematic, with painterly realistic 3D materials, ruined medieval stone, wet carved surfaces, candle smoke, tarnished metal, restrained warm-gold magic against desaturated environment, solemn tragic weight and frightening supernatural destruction. NOT a copy of any existing game or film. 16:9 composition, readable silhouette and deliberate camera movement. No text, logos, HUD, subtitles, watermarks or interface. No flashing or strobe: one restrained local impact bloom maximum, no full-screen flash. No visible player, wizard, attacker or fixed player face; keep the entire foreground left third empty for a customized live player overlay. 人物肤色自然均匀。All shots explicitly silent: no dialogue, voices, music or sound. Use @图片1 ONLY to lock the identity, costume and proportions of the clown spirit on the right; it is a character reference, not the opening frame. Narrative: a final seal destroys his possessed shell and releases the innocent person trapped inside. 【镜头1】0–2s 全景, low camera starts beside broken carnival flooring and pushes toward the spirit in the right two thirds; an occult circle closes under his feet, he recoils and kneels, torn canvas folds inward and dust lifts; silent. 【镜头2】2–3.8s 中近景, camera arcs slightly around his right shoulder toward the chest; a thin concentrated staff-energy beam enters from offscreen left into a carved chest sigil, his hands tense as the painted grin fractures like aged plaster; tent ropes pull taut and candle smoke bends into the sigil; silent. 【镜头3】3.8–5.7s 近景, camera punches forward once then settles, the monstrous shell cracks from chest to mask and collapses into a torn silhouette and falling ash, no blood or human dismemberment; the beam extinguishes and a pressure ring moves dust across the floor; silent. 【镜头4】5.7–8s 全景, camera slowly pulls back while an unadorned human-shaped luminous soul rises from the remains at the right and opens its hands in relief; the carnival cloth settles and dawn enters through the broken roof, ending on the liberated soul and empty circle; silent.",
+      "videoVersion": "ver_e42ea8dee8fc",
+      "videoResourceName": "Midnight V4 Grinwick — Contract Broken",
+      "posterVersion": "ver_b172494a2e8b",
+      "posterResourceName": "Midnight V4 clown finisher poster",
+      "source": {
+        "durationS": 8.0,
+        "frames": 192,
+        "codec": "h264",
+        "pixFmt": "yuv420p",
+        "size": "1344x768",
+        "fps": "24/1",
+        "audio": false,
+        "sha256": "ffec97e06b0baffff35d0850dff91452118a5213dc845ac7b0f5c69b8ee98bac"
+      },
+      "posterSourceSha256": "2d574e18c876029a1fb389f12133a87217d894b960d5324cf31814c2b36c30ad",
+      "output": {
+        "mp4": "midnight-shelter-kiro/public/v4/video/clown.mp4",
+        "webp": "midnight-shelter-kiro/public/v4/video/clown.webp",
+        "durationS": 8.0,
+        "frames": 192,
+        "codec": "h264",
+        "pixFmt": "yuv420p",
+        "fps": "24/1",
+        "audio": false,
+        "faststart": true,
+        "mp4Sha256": "ada8d6fa8614db331d4df34c2a27d8991728a2c0fede1f492c5cf4ed8b22e03e",
+        "webpSha256": "9de10e28321d25f50d91307e627c44317bae5f5ec94013c8b3f8498900b805ce"
+      },
+      "processing": {
+        "video": "ffmpeg -an -c:v copy -movflags +faststart (lossless remux; source was H.264 yuv420p 24fps 192 frames, no audio, moov at end)",
+        "poster": "cwebp -q 90 -m 6 (1344x768 preserved)"
+      },
+      "contactSheet": "evidence/midnight-shelter-rebuild/v4/finisher-assets/clown-contact.jpg"
+    },
+    {
+      "id": "undertaker",
+      "task": "tsk_81077f1a5197",
+      "prompt": "全局基准：Create an original dark-fantasy game cinematic, with painterly realistic 3D materials, ruined medieval stone, wet carved surfaces, candle smoke, tarnished metal, restrained warm-gold magic against desaturated environment, solemn tragic weight and frightening supernatural destruction. NOT a copy of any existing game or film. 16:9 composition, readable silhouette and deliberate camera movement. No text, logos, HUD, subtitles, watermarks or interface. No flashing or strobe: one restrained local impact bloom maximum, no full-screen flash. No visible player, wizard, attacker or fixed player face; keep the entire foreground left third empty for a customized live player overlay. 人物肤色自然均匀。All shots explicitly silent: no dialogue, voices, music or sound. Use @图片1 ONLY to lock the identity, costume and proportions of the gaunt bell-bearing undertaker spirit on the right; it is a character reference, not the opening frame. Narrative: his cursed shell is shattered and an innocent keeper of the dead is freed. 【镜头1】0–2s 全景, low camera glides between grave markers toward the spirit in the right two thirds; an occult circle ignites beneath him and coffin chains draw tight, he braces against his bell; grave mist is pulled toward the circle; silent. 【镜头2】2–3.8s 中近景, camera rises from the bell to the chest sigil; a concentrated staff-energy beam enters from offscreen left, the bell splits and the binding chains snap one after another, his posture loosens as the curse breaks; dust and rust lift from the engraved metal; silent. 【镜头3】3.8–5.7s 近景, one short camera punch at contact then stable framing; the possessed shell tears into cloth-shaped silhouette fragments and ash, no blood or human dismemberment; fractured bell pieces sink into the circle while grave mist streams outward; silent. 【镜头4】5.7–8s 全景, camera eases back along the grave path; an ordinary human-shaped luminous soul steps clear of the ash, turns toward the distant town and lifts one open hand in peace; the mist parts around the path and candles become still, ending on the free soul; silent.",
+      "videoVersion": "ver_1b5f38470619",
+      "videoResourceName": "Midnight V4 Pallbearer — Bell of Release",
+      "posterVersion": "ver_768552ab554d",
+      "posterResourceName": "Midnight V4 undertaker finisher poster",
+      "source": {
+        "durationS": 8.0,
+        "frames": 192,
+        "codec": "h264",
+        "pixFmt": "yuv420p",
+        "size": "1344x768",
+        "fps": "24/1",
+        "audio": false,
+        "sha256": "1fdd03145fcdd4057c24377984dd901e34c59d0bc40255452008ef5f001d191a"
+      },
+      "posterSourceSha256": "f0828fe48344162de893b2a1836968951e1be75d1a6632b76c878785688e2a6a",
+      "output": {
+        "mp4": "midnight-shelter-kiro/public/v4/video/undertaker.mp4",
+        "webp": "midnight-shelter-kiro/public/v4/video/undertaker.webp",
+        "durationS": 8.0,
+        "frames": 192,
+        "codec": "h264",
+        "pixFmt": "yuv420p",
+        "fps": "24/1",
+        "audio": false,
+        "faststart": true,
+        "mp4Sha256": "fa8b4452868ba69c6ccc8eb1acb7dfe6eb2091b476da54abeae9777797e823cf",
+        "webpSha256": "8669516b18f46317dbca52f5490ffb7c9f59f1b0cec34870cabf92f2ecc26bd0"
+      },
+      "processing": {
+        "video": "ffmpeg -an -c:v copy -movflags +faststart (lossless remux; source was H.264 yuv420p 24fps 192 frames, no audio, moov at end)",
+        "poster": "cwebp -q 90 -m 6 (1344x768 preserved)"
+      },
+      "contactSheet": "evidence/midnight-shelter-rebuild/v4/finisher-assets/undertaker-contact.jpg"
+    },
+    {
+      "id": "revenant",
+      "task": "tsk_69cb57b4d527",
+      "prompt": "全局基准：Create an original dark-fantasy game cinematic, with painterly realistic 3D materials, ruined medieval stone, wet carved surfaces, candle smoke, tarnished metal, restrained warm-gold magic against desaturated environment, solemn tragic weight and frightening supernatural destruction. NOT a copy of any existing game or film. 16:9 composition, readable silhouette and deliberate camera movement. No text, logos, HUD, subtitles, watermarks or interface. No flashing or strobe: one restrained local impact bloom maximum, no full-screen flash. No visible player, wizard, attacker or fixed player face; keep the entire foreground left third empty for a customized live player overlay. 人物肤色自然均匀。All shots explicitly silent: no dialogue, voices, music or sound. Use @图片1 ONLY to lock the identity, costume and proportions of the veiled revenant archivist on the right; it is a character reference, not the opening frame. Narrative: her binding ledger and possessed form are destroyed, freeing her innocent soul and stolen names. 【镜头1】0–2s 全景, camera tracks low through a ruined archive toward the spirit in the right two thirds; an occult circle closes around a ledger at her feet, pages rise in a spiral and she reaches to resist the binding; shelf dust falls in the circle's wake; silent. 【镜头2】2–3.8s 中近景, camera slowly arcs toward her chest without crossing the empty foreground left third; a narrow staff-energy beam enters from offscreen left, the ledger cracks and its unreadable marks dissolve into luminous particles, she releases her grip; candle smoke follows the rising pages; silent. 【镜头3】3.8–5.7s 近景, one restrained camera punch then stillness; the veil splits into a flock of moth-shaped fragments, the possessed silhouette collapses into ash and the moth fragments crumble, no blood or human dismemberment; pages stop spinning and drift downward; silent. 【镜头4】5.7–8s 全景, slow camera pullback reveals an unveiled human-shaped luminous soul rising beside the open ledger, with tiny name-like light motes leaving the book but no readable letters; the archive windows admit the first daylight and the soul opens her hands in relief; silent.",
+      "videoVersion": "ver_dbd952848fab",
+      "videoResourceName": "Midnight V4 Archivist — Names Unbound",
+      "posterVersion": "ver_9d25c9613805",
+      "posterResourceName": "Midnight V4 revenant cinematic poster",
+      "source": {
+        "durationS": 8.0,
+        "frames": 192,
+        "codec": "h264",
+        "pixFmt": "yuv420p",
+        "size": "1344x768",
+        "fps": "24/1",
+        "audio": false,
+        "sha256": "c47dc0cfe9d6f519b293ff253c500d9d8524674445114c84c9d4fc1bf7a9dd20"
+      },
+      "posterSourceSha256": "3a3e405917fcbe815b7d0329a7e20b7e54f24baee66f2f83a35d6d69f0154f79",
+      "output": {
+        "mp4": "midnight-shelter-kiro/public/v4/video/revenant.mp4",
+        "webp": "midnight-shelter-kiro/public/v4/video/revenant.webp",
+        "durationS": 8.0,
+        "frames": 192,
+        "codec": "h264",
+        "pixFmt": "yuv420p",
+        "fps": "24/1",
+        "audio": false,
+        "faststart": true,
+        "mp4Sha256": "3e82122d3c9681c66db32560837fc0995a6018f43a009badb236da7f741edf91",
+        "webpSha256": "2f02d975d7d8c68aa7aee02a162cdb7c9c41a6226695106cc8d1a9e4717be2eb"
+      },
+      "processing": {
+        "video": "ffmpeg -an -c:v copy -movflags +faststart (lossless remux; source was H.264 yuv420p 24fps 192 frames, no audio, moov at end)",
+        "poster": "cwebp -q 90 -m 6 (1344x768 preserved)"
+      },
+      "contactSheet": "evidence/midnight-shelter-rebuild/v4/finisher-assets/revenant-contact.jpg"
+    },
+    {
+      "id": "devil",
+      "task": "tsk_da59c9f5724b",
+      "prompt": "全局基准：Create an original dark-fantasy game cinematic, with painterly realistic 3D materials, ruined medieval stone, wet carved surfaces, candle smoke, tarnished metal, restrained warm-gold magic against desaturated environment, solemn tragic weight and frightening supernatural destruction. NOT a copy of any existing game or film. 16:9 composition, readable silhouette and deliberate camera movement. No text, logos, HUD, subtitles, watermarks or interface. No flashing or strobe: one restrained local impact bloom maximum, no full-screen flash. No visible player, wizard, attacker or fixed player face; keep the entire foreground left third empty for a customized live player overlay. 人物肤色自然均匀。All shots explicitly silent: no dialogue, voices, music or sound. Use @图片1 ONLY to lock the identity, horns, costume and proportions of the infernal contract maker on the right; it is a character reference, not the opening frame. Narrative: the maker of the curse is decisively slain, not redeemed; no human soul emerges. 【镜头1】0–2s 全景, camera drives slowly across the ruined clock-tower floor toward the infernal figure in the right two thirds; an enormous engraved occult circle closes and spectral contract chains pin him, he strains against the binding; broken clock gears tremble overhead; silent. 【镜头2】2–3.8s 中近景, camera arcs upward toward the chest seal; a concentrated staff-energy beam enters from offscreen left, splits the first contract hovering before him and penetrates the seal, his horned silhouette arches backward; the chains tighten and scorched paper spirals inward; silent. 【镜头3】3.8–5.7s 近景, one heavy camera punch followed by a deliberate hold; the infernal shell splits to a skeletal silhouette then is consumed into cinders from the chest outward, horns and claws disintegrate, no blood and no human remains; the beam dies as the last contract fragment burns; silent. 【镜头4】5.7–8s 全景, camera pulls back through settling embers; the circle is empty, no freed soul or resurrected enemy appears, the last horn-shaped ash collapses and the first dawn shaft passes through the clock-tower window, ending in decisive stillness; silent.",
+      "videoVersion": "ver_9868a1432480",
+      "videoResourceName": "Midnight V4 Devil — The First Contract Ends",
+      "posterVersion": "ver_96c050e80104",
+      "posterResourceName": "Midnight V4 devil cinematic poster",
+      "source": {
+        "durationS": 8.0,
+        "frames": 192,
+        "codec": "h264",
+        "pixFmt": "yuv420p",
+        "size": "1344x768",
+        "fps": "24/1",
+        "audio": false,
+        "sha256": "a53369766ac9891a01ab4f1b7ed1fbd5d41a43354b797f52420c371181266984"
+      },
+      "posterSourceSha256": "de54fdd9f92e436cb199345f1f6561384ee7c4738e5075628b71997db0f9f4d9",
+      "output": {
+        "mp4": "midnight-shelter-kiro/public/v4/video/devil.mp4",
+        "webp": "midnight-shelter-kiro/public/v4/video/devil.webp",
+        "durationS": 8.0,
+        "frames": 192,
+        "codec": "h264",
+        "pixFmt": "yuv420p",
+        "fps": "24/1",
+        "audio": false,
+        "faststart": true,
+        "mp4Sha256": "2fd16eab9510dc98f45c3e594d1d8843faf0244ee873f39d772478ecf1417767",
+        "webpSha256": "e30dc93fac7ce7a82b4c36ca9609ec3cbdb94bf7612b8e286f5bdd659a56a1ee"
+      },
+      "processing": {
+        "video": "ffmpeg -an -c:v copy -movflags +faststart (lossless remux; source was H.264 yuv420p 24fps 192 frames, no audio, moov at end)",
+        "poster": "cwebp -q 90 -m 6 (1344x768 preserved)"
+      },
+      "contactSheet": "evidence/midnight-shelter-rebuild/v4/finisher-assets/devil-contact.jpg"
+    },
+    {
+      "id": "ultimate",
+      "task": "tsk_513cec063f56",
+      "prompt": "全局基准：An original dark-fantasy game cinematic, painterly realistic 3D rendering, ruined carved stone, candle smoke, tarnished metal and restrained warm-gold occult energy against a desaturated environment. Solemn, forceful, physically weighty magical action, not copied from any existing game or film. No text, logo, watermark, HUD or subtitle. No visible player, attacker, wizard or fixed human face: foreground left third stays empty for a customized live avatar overlay. 人物肤色自然均匀。No strobe and no full-screen flash, at most one restrained local impact bloom. Entire video explicitly silent: no speech, music, ambience or sound effects. Create a four-second identity-neutral ultimate-ability environment shot that will be retimed to three seconds in the game. No boss or victim appears. 【镜头1】0–1.4s 全景, a low camera pushes across cracked chapel flagstones from empty left foreground toward an engraved circle at center-right; the circle draws itself in three slow interlocking rings while dust and candle smoke pull inward, the empty left foreground remains clear; silent. 【镜头2】1.4–2.6s 特写, camera glides along the carved outer rim toward the central seal; a concentrated energy line from offscreen left enters the seal, the grooves fill in one deliberate sweep and small stone fragments lift with heavy inertia; smoke bends along the line, no flashing; silent. 【镜头3】2.6–4s 全景, camera pulls sharply back once and settles as the charged circle sends a broad crescent wave toward offscreen right, then the rim cools into quiet embers and falling dust; the left foreground stays empty for the live avatar, no repeated bloom; silent.",
+      "videoVersion": "ver_cf0b69d975c1",
+      "videoResourceName": "Midnight V4 Soulfire — Ritual Channel and Burst",
+      "posterVersion": "ver_661381e347db",
+      "posterResourceName": "Midnight V4 ultimate cinematic poster",
+      "source": {
+        "durationS": 4.458333,
+        "frames": 107,
+        "codec": "h264",
+        "pixFmt": "yuv420p",
+        "size": "1344x768",
+        "fps": "24/1",
+        "audio": false,
+        "sha256": "79da420f0b3c1d349932e9de91b03e03b8bf9e7f821a002804a5b0a40f7ffb7d"
+      },
+      "posterSourceSha256": "579f9eee37a209b7d207e3455007cc4c504d9fc9bc458da6e76f92225a1c4342",
+      "output": {
+        "mp4": "midnight-shelter-kiro/public/v4/video/ultimate.mp4",
+        "webp": "midnight-shelter-kiro/public/v4/video/ultimate.webp",
+        "durationS": 3.0,
+        "frames": 72,
+        "codec": "h264",
+        "pixFmt": "yuv420p",
+        "fps": "24/1",
+        "audio": false,
+        "faststart": true,
+        "mp4Sha256": "eac28a9ee7f08f5243b65b28b0038c1ba0a015b85b41187e08a1b348fc7323eb",
+        "webpSha256": "af9e46a60e71d9d9076f7bcc04935969a1c7e9e516d68d8f7d0290d9249a6276"
+      },
+      "processing": {
+        "video": "ffmpeg -an -vf \"setpts=(PTS-STARTPTS)*3.000000/4.458333,fps=24\" -frames:v 72 -r 24 -c:v libx264 -crf 18 -preset slow -pix_fmt yuv420p -movflags +faststart",
+        "poster": "cwebp -q 90 -m 6 (1344x768 preserved)"
+      },
+      "contactSheet": "evidence/midnight-shelter-rebuild/v4/finisher-assets/ultimate-contact.jpg"
+    },
+    {
+      "id": "death",
+      "task": "tsk_65c0c9a683ed",
+      "prompt": "全局基准：An original dark-fantasy game cinematic, painterly realistic 3D rendering, ruined carved stone, candle smoke, tarnished metal and restrained warm-gold occult energy against a desaturated environment. Solemn, forceful, physically weighty magical action, not copied from any existing game or film. No text, logo, watermark, HUD or subtitle. No visible player, attacker, wizard or fixed human face: foreground left third stays empty for a customized live avatar overlay. 人物肤色自然均匀。No strobe and no full-screen flash, at most one restrained local impact bloom. Entire video explicitly silent: no speech, music, ambience or sound effects. Use @图片1 ONLY to lock the infernal contract maker's identity, costume and horns in the BACKGROUND RIGHT; it is a subject reference, not the opening frame. No player or human body is present in the generated video: the game will composite the actual customized player into the empty left foreground. Narrative: the contract maker claims a defeated wizard's soul through a ritual; convey it using an empty space, pulling chains, light and a closing seal, not a fixed human face. 【镜头1】0–2s 全景, low camera starts in the empty left foreground of a ruined clock-tower chamber and slowly pushes toward the infernal figure in the background right; spectral contract chains extend toward the empty foreground, an extraction circle opens in the left floor, the maker raises one hand; dust and smoke stream away from the empty left space; silent. 【镜头2】2–4s 中近景, camera tracks right toward the maker's chest and open hand, keeping the empty left region visible; a small unfeatured soul-flame travels from the empty left space along the chains into his palm, the closing circle collapses behind it and the chains tighten, no body, face, blood or dismemberment; loose contract scraps spiral into his fist; silent. 【镜头3】4–6s 全景, camera eases backward as the maker closes his fist around the soul-flame and inclines his head with unmistakable triumph; a vacant cloak-shaped smoke shadow remains at the empty left circle, the tower lights gutter once locally and settle, ending on the cruel figure and the empty space; silent.",
+      "videoVersion": "ver_b1106780bcb8",
+      "videoResourceName": "Midnight V4 Soul Claimed — The Empty Vessel",
+      "posterVersion": "ver_26ca18b65b24",
+      "posterResourceName": "Midnight V4 soul-claimed cinematic poster",
+      "source": {
+        "durationS": 6.583333,
+        "frames": 158,
+        "codec": "h264",
+        "pixFmt": "yuv420p",
+        "size": "1344x768",
+        "fps": "24/1",
+        "audio": false,
+        "sha256": "f902a3eb496a3a3c495203f5976b6e65e7f92c28d9af07b6e4c7eb36dd288145"
+      },
+      "posterSourceSha256": "fd2ea8ffd9eb70e79e95657617f2b1ffcd2d7221543f801a7a87e0fe9dfc072e",
+      "output": {
+        "mp4": "midnight-shelter-kiro/public/v4/video/death.mp4",
+        "webp": "midnight-shelter-kiro/public/v4/video/death.webp",
+        "durationS": 6.0,
+        "frames": 144,
+        "codec": "h264",
+        "pixFmt": "yuv420p",
+        "fps": "24/1",
+        "audio": false,
+        "faststart": true,
+        "mp4Sha256": "66a026d6de9ff4fc71f9c61c18451f9928c89154b34ea4704ddd4af08a356726",
+        "webpSha256": "ee362ed982d594bacf5f343f5ed51d42638004318922e0782a61f5c11243ec21"
+      },
+      "processing": {
+        "video": "ffmpeg -an -vf \"setpts=(PTS-STARTPTS)*6.000000/6.583333,fps=24\" -frames:v 144 -r 24 -c:v libx264 -crf 18 -preset slow -pix_fmt yuv420p -movflags +faststart",
+        "poster": "cwebp -q 90 -m 6 (1344x768 preserved)"
+      },
+      "contactSheet": "evidence/midnight-shelter-rebuild/v4/finisher-assets/death-contact.jpg"
+    }
+  ],
+  "verification": {
+    "verify-media": "node midnight-shelter-kiro/scripts/verify-media.mjs: original 101/101 match, additions 22/22 match (run after writing outputs)",
+    "tolerance": "durations within ±0.042s: all exact"
+  },
+  "visualInspection": "Limited: one 2x2 contact sheet per clip (frames at 6%, 35%, 55%, 93% of duration), viewed via image reading. Not full playback; not human perception.",
+  "promptProvenance": "Each clip.prompt is copied verbatim from the MiniMax execute arguments for that task (full text, unmodified)."
+}

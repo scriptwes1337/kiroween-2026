@@ -1,0 +1,492 @@
+QA against http://127.0.0.1:4182, 6 scripts, sequential.
+
+=== feedback (watchdog 180 s, hard kill 185 s) ===
+PASS  P: a spell is chosen and its text is shown  (omen)
+PASS  C: event strip: computed font-size >= 14px  (min 22px over 1 elements)
+PASS  C: event strip: contrast >= 4.5:1 (computed colour with opacity composited, worst case over gradient samples)  (min 9.76:1 over 1 measured)
+PASS  C: card name and text: computed font-size >= 14px  (min 14px over 21 elements)
+PASS  C: card name and text: contrast >= 4.5:1 (computed colour with opacity composited, worst case over gradient samples)  (min 4.89:1 over 21 measured)
+INFO  disabled Soulfire button: DISABLED control text "Soulfire" 14px 9.76:1 (rgb(196, 182, 167) on rgb(18,12,16)); WCAG 1.4.3 exempts inactive components, so this is information, not a verdict. REQ-FDB-08 wording has no such exception: the spec owner should decide.
+INFO  disabled Soulfire button: DISABLED control text "Shift+Enter" 14px 9.76:1 (rgb(196, 182, 167) on rgb(18,12,16)); WCAG 1.4.3 exempts inactive components, so this is information, not a verdict. REQ-FDB-08 wording has no such exception: the spec owner should decide.
+PASS  C: the Soulfire button measured is the disabled one  (true)
+PASS  P: before the typo neither portrait shows panic (wizard stage/HUD data-panic=false, boss image has no -stress)  (false/false /assets/revenant.webp)
+PASS  C: HUD labels (names, meters): computed font-size >= 14px  (min 14px over 6 elements)
+PASS  C: HUD labels (names, meters): contrast >= 4.5:1 (computed colour with opacity composited, worst case over gradient samples)  (min 16.34:1 over 6 measured)
+PASS  P: right after the typo the wizard shows the panic portrait (stage and HUD data-panic=true)  (true/true)
+PASS  P: a player typo does not put the boss in panic
+PASS  P: Black Veil typo costs 2 Spirit (REQ-BAT-02)  (100 -> 98)
+PASS  P: the Rival casting meter jumps by 0.4 words at the typo (read with no time passing, so the baseline slope adds 0)  (+0.400 words of 4)
+PASS  P: a wrong key shows a cue in the typing strip and red pending text  (cue="FIX THE WORD: Backspace" wrong="#")
+C: typing text measurements [["span._typed_43808_3","Ne",26,12.34],["span._wrong_43808_4","#",26,5.19],["span._next_43808_5","c",26,16.41],["span._rest_43808_7","romantic Transubstantiation: Rise!",26,9.8],["span._good_vcrna_10","Ne",22,12.62],["span._bad_vcrna_11","#",22,5.19],["span._caret_vcrna_12","▍",22,10.58]]
+PASS  C: typing text (spell and echo, including the red wrong text): computed font-size >= 22px  (min 22px over 7 elements)
+PASS  C: typing text (spell and echo, including the red wrong text): contrast >= 4.5:1 (computed colour with opacity composited, worst case over gradient samples)  (min 5.19:1 over 7 measured)
+PASS  P: panic is still shown at 0.9 s of engine time  (true/true)
+PASS  P: panic is gone at 1.1 s (stage and HUD)  (false/false)
+PASS  P: baseline slope of the rival meter is positive when no typo happens (rival at 10 WPM)  (0.169 words/s)
+PASS  P: Backspace removes the red pending text  (wrong="")
+PASS  P: Backspace does not refund Spirit  (98 -> 98)
+PASS  P: Backspace does not recover accuracy (history is not erased)  ("Accuracy 67% Pace 18 WPM" -> "Accuracy 67% Pace 17 WPM")
+PASS  P: panic at 0.95 s is still on (exact one-second window)  (true)
+PASS  P: panic at 1.05 s is off  (false)
+PASS  P: Esc opens the Paused dialog  (pause)
+PASS  C: event strip (after a typo): computed font-size >= 14px  (min 22px over 1 elements)
+PASS  C: event strip (after a typo): contrast >= 4.5:1 (computed colour with opacity composited, worst case over gradient samples)  (min 9.76:1 over 1 measured)
+PASS  C: sweep: no visible text in the battle below 14 px  (58 distinct text elements)
+PASS  C: sweep: no visible enabled text in the battle below 4.5:1 contrast (opacity composited, worst case over gradient samples)  (none below, 56 measured, 0 unverified (image backgrounds, listed in the result file))
+C: all measured text [["span._name_d5tlc_5","Wayfarer",18,16.34],["span._text_fmunj_6","Spirit 100/100",14,19.86],["span._text_fmunj_6","Rival casting 0/4 words",14,19.86],["span._text_fmunj_6","Soulfire 0%",14,19.86],["span._ultText_d5tlc_19","Soulfire",14,9.76],["small.","Shift+Enter",14,9.76],["span._name_d5tlc_5","The Black Veil",18,16.34],["span._text_fmunj_6","Spirit 130/130",14,19.86],["span._chip_kscsj_5","YOU",14,16.94],["p._route_kscsj_10","Choose a spell to cast at The Black Veil",16,10.68],["span._end_1fvk4_5","YOU",14,17.36],["span._end_1fvk4_5","FOE",14,17.36],["span._chip_kscsj_5","◎ TARGET: The Black Veil",14,15.06],["p._title_cxm8d_2","Choose a spell: press 1, 2 or 3, or tap ",18,10.12],["kbd._key_cxm8d_8","1",16,9.85],["span._name_cxm8d_9","Necromantic Rise",20,14.14],["span.mono","★★★★ 4 /5",14,8.91],["span.","☆",14,8.44],["span._text_cxm8d_11","Necromantic Transubstantiation: Rise!",18,14.14],["span._stats_cxm8d_12","Damage 32 · 37 letters , 3 words",14,8.44],["span._effect_cxm8d_13","Attack: hits on arrival. Risk long : typ",14,14.14],["kbd._key_cxm8d_8","2",16,4.89],["span._name_cxm8d_9","Sanctum Light",20,9.8],["span.mono","★★★ 3 /5",14,6.39],["span.","☆☆",14,6.1],["span._text_cxm8d_11","Sanctum of Quiet Light.",18,9.8],["span._stats_cxm8d_12","Damage 12 · Heal 8 · 23 letters , 4 word",14,6.1],["span._effect_cxm8d_13","Ward: Spirit is full, heal wasted. Risk ",14,9.8],["kbd._key_cxm8d_8","3",16,9.85],["span._name_cxm8d_9","Omen Flash",20,14.14],["span.mono","★ 1 /5",14,8.91],["span.","☆☆☆☆",14,8.44],["span._text_cxm8d_11","omen",18,14.14],["span._stats_cxm8d_12","Damage 6 · 4 letters , 1 word",14,8.44],["span._effect_cxm8d_13","Attack: hits on arrival. Risk short : ty",14,14.14],["p._event_vcrna_2","Wayfarer against The Black Veil. Choose ",22,9.76],["span._idle_vcrna_13","Press 1, 2 or 3 to choose a spell.",22,10.02],["p._stats_vcrna_15","Accuracy -- Pace 0 WPM",14,9.76],["span.","1 2 3 choose a spell · Shift+Enter Soulf",14,9.76],["span._text_fmunj_6","Spirit 98/100",14,19.86],["span._text_fmunj_6","Rival casting 1/4 words",14,19.86],["p._route_kscsj_10","Necromantic Rise  ➜  TARGET: The Black V",16,10.68],["span._selected_1kg80_3","✔ SELECTED",14,9.85],["span._name_1kg80_4","Necromantic Rise",24,16.94],["span.mono","★★★★ 4 /5",18,10.68],["span.","☆",18,10.12],["span._facts_1kg80_5","Damage 32 · 37 letters",14,10.12],["span._typed_43808_3","Ne",26,12.34],["span._wrong_43808_4","#",26,5.19],["span._next_43808_5","c",26,16.41],["span._rest_43808_7","romantic Transubstantiation: Rise!",26,9.8],["p._event_vcrna_2","Wrong key \"#\". Backspace to fix it.",22,9.76],["span._good_vcrna_10","Ne",22,12.62],["span._bad_vcrna_11","#",22,5.19],["span._caret_vcrna_12","▍",22,10.58],["span._cue_vcrna_16","FIX THE WORD: Backspace",14,5.19],["p._stats_vcrna_15","Accuracy 67% Pace 107 WPM",14,9.76],["span.","Type the spell · Space links words · Bac",14,9.76]]
+PASS  C: no page errors
+PASS  P: while paused the panic portrait stays frozen on after 2 s of clock  (true -> true)
+PASS  P: while paused the Rival casting meter does not move  (1.7194999999999998 -> 1.7194999999999998)
+PASS  P: while paused Spirit does not change  (94 -> 94)
+PASS  P: Escape in the Paused dialog resumes the battle  (null/playing)
+PASS  P: after resume panic is still on (only about 0.2 s have run since the typo)  (true)
+PASS  R: an incoming rival packet appeared  (◀ Grinwick: 8 dmg · 2.8s)
+R: first incoming packet label: "◀ Grinwick: 8 dmg · 2.8s" (damage)
+R: first incoming damage packet label: "◀ Grinwick: 8 dmg · 2.8s"
+PASS  R: incoming label shows source, damage and an arrival countdown (REQ-FDB-02): "<source>: N dmg · N.Ns"  ("◀ Grinwick: 8 dmg · 2.8s")
+PASS  R: arrival on the player: strip names sender, target and "-N Spirit"  ("Grinwick's spell lands on Wayfarer: -8 Spirit.")
+PASS  R: arrival on the player: Spirit meter drops by the N in the strip  (strip -8, meter 100->92)
+PASS  R: the hit wizard shows the panic portrait on arrival  (true/true)
+PASS  P: after resume panic ends once its remaining time has run  (false)
+PASS  P: after resume the rival meter moves again  (1.738 -> 1.887)
+PASS  P: failed word (typo in a cast): the typing area shows a cue within 100 ms (REQ-FDB-06)  (cue="FIX THE WORD: Backspace")
+PASS  P: failed word: the typing text shakes (a CSS animation is running on [data-echo]) and lasts <= 400 ms  ({"name":"_shake_vcrna_9","duration":"0.4s","translate":"0px","transform":"none","fontSize":22,"text":"om#▍","visible":true,"anims":[{"name":"_shake_vcrna_9","current":0,"duration":400,"state":"running"}]})
+PASS  P: failed word: the typing field gets the red edge (data-error and a red outline)  ({"error":"true","outlineStyle":"solid","outlineWidth":3,"outlineColor":"rgb(198, 58, 44)","red":true,"translate":"none","animation":"none"})
+PASS  P: failed word: the cue says FIX THE WORD and names Backspace (ordinary word typos are repaired, not restarted)  (cue="FIX THE WORD: Backspace" spirit 94->92)
+PASS  P: failed word: the word typed so far is retained for repair (typed text unchanged, the wrong key is pending text), nothing was reset  (before typed="om" wrong=""; after typed="om" wrong="#")
+PASS  P: failed word: the cue does NOT say START AGAIN (that title is reserved for bones and storm restarts)  (cue="FIX THE WORD: Backspace")
+PASS  P: the spell was typed to the end with real keys  (choose)
+PASS  P: launch text names the caster, the damage, the target and "lands in 2.8 seconds"  ("Wayfarer casts Omen Flash: 6 damage at The Black Veil. It lands in 2.8 seconds.")
+PASS  P: launch text damage matches the card  (strip 6 vs card 6)
+PASS  P: my packet is in the lane after launch  ([{"kind":"damage","from":"a","pos":"0.006","text":"▶ 6 dmg"}])
+PASS  R: the hit wizard panic ends about 1.1 s after the hit
+PASS  R: no page errors
+PASS  M: hint dialog text is player-facing prose (no raw id)  (Bone curse Press J, K, L in the order shown; a wrong key sends you back to the first one. TIME IS FROZEN AND TYPING IS PAUSED WHILE YOU READ. NOTHING YOU PRESS )
+PASS  M: event strip while the hint is open has no raw id (no "curse:", "memory.", lowercase id after "New:")  ("New: Bone curse.")
+PASS  B: hint dialog text is player-facing prose (no raw id)  (Bone curse Press J, K, L in the order shown; a wrong key sends you back to the first one. TIME IS FROZEN AND TYPING IS PAUSED WHILE YOU READ. NOTHING YOU PRESS )
+PASS  B: event strip while the hint is open has no raw id (no "curse:", "memory.", lowercase id after "New:")  ("New: Bone curse.")
+PASS  S: hint dialog text is player-facing prose (no raw id)  (Storm curse Press the arrow keys in the order shown; a wrong key starts again. TIME IS FROZEN AND TYPING IS PAUSED WHILE YOU READ. NOTHING YOU PRESS HERE COUNTS)
+PASS  S: event strip while the hint is open has no raw id (no "curse:", "memory.", lowercase id after "New:")  ("New: Storm curse.")
+PASS  P: pause mid-flight: lane packet positions (data-pos) are frozen over 2 s of clock  (0.166 -> 0.166)
+PASS  P: pause mid-flight: the rival meter and rival Spirit are frozen  (2.386168 -> 2.386168)
+PASS  P: resume restores flight: the packet moves again  (0.166 -> 0.200)
+PASS  B: event strip after the hint closes has no raw id  ("New: Bone curse." dialog=null)
+PASS  M: event strip after the hint closes has no raw id  ("New: Bone curse." dialog=null)
+PASS  S: event strip after the hint closes has no raw id  ("New: Storm curse." dialog=null)
+PASS  B: an ordered bones curse is active with its key order shown  (j,j,k,k,j,l)
+PASS  B: motion mode matches the context  (full)
+PASS  M: an ordered bones curse is active with its key order shown  (j,j,k,k,j,l)
+PASS  M: motion mode matches the context  (reduce)
+PASS  S: an ordered storm curse is active with its key order shown  (ArrowLeft,ArrowRight,ArrowRight,ArrowLeft,ArrowRight)
+PASS  S: motion mode matches the context  (full)
+PASS  B: a correct first key moves the index to 1  (index 1)
+PASS  M: a correct first key moves the index to 1  (index 1)
+PASS  S: a correct first key moves the index to 1  (index 1)
+PASS  B: a wrong key returns the index to the first key  (index 0)
+PASS  B: a wrong key costs 1 Spirit in a defence  (88->87)
+PASS  B: the BIG warning "START AGAIN" is visible  ({"name":"_shake_l6cya_29","duration":"0.4s","translate":"0px","transform":"none","fontSize":24,"text":"START AGAIN","visible":true,"anims":[{"name":"_shake_l6cya_29","current":0,"duration":400,"state":"running"}]})
+PASS  B: the START AGAIN warning is >= 22 px computed  (24px)
+PASS  B: the typing strip cue also says START AGAIN  (cue="START AGAIN" 14px)
+PASS  B: the typing field has the red edge (data-error=true, solid red outline >= 2 px)  ({"error":"true","outlineStyle":"solid","outlineWidth":3,"outlineColor":"rgb(198, 58, 44)","red":true,"translate":"none","animation":"none"})
+PASS  B: the pending wrong-input panic portrait swaps (data-panic=true)  (true/true)
+PASS  B: the typing text has a shake animation within ~100 ms (computed animationName)  (animationName=_shake_vcrna_9 anims=[{"name":"_shake_vcrna_9","current":0,"duration":400,"state":"running"}])
+PASS  B: the shake lasts <= 400 ms (computed animationDuration)  (0.4s)
+PASS  B: the START AGAIN badge shakes too and also lasts <= 400 ms  (_shake_l6cya_29 0.4s)
+PASS  M: a wrong key returns the index to the first key  (index 0)
+PASS  M: a wrong key costs 1 Spirit in a defence  (88->87)
+PASS  M: the BIG warning "START AGAIN" is visible  ({"name":"none","duration":"0s","translate":"none","transform":"none","fontSize":24,"text":"START AGAIN","visible":true,"anims":[]})
+PASS  M: the START AGAIN warning is >= 22 px computed  (24px)
+PASS  M: the typing strip cue also says START AGAIN  (cue="START AGAIN" 14px)
+PASS  M: the typing field has the red edge (data-error=true, solid red outline >= 2 px)  ({"error":"true","outlineStyle":"solid","outlineWidth":3,"outlineColor":"rgb(198, 58, 44)","red":true,"translate":"none","animation":"none"})
+PASS  M: the pending wrong-input panic portrait swaps (data-panic=true)  (true/true)
+PASS  M: reduced motion: no shake animation on the typing text (animationName none, no running animation)  ({"name":"none","duration":"0s","translate":"none","transform":"none","fontSize":22,"text":"0 of 6 keys▍","visible":true,"anims":[]})
+PASS  M: reduced motion: no animation on START AGAIN  ({"name":"none","duration":"0s","translate":"none","transform":"none","fontSize":24,"text":"START AGAIN","visible":true,"anims":[]})
+PASS  M: reduced motion: no translate/transform on the typing text, badge, or field  (echo none/none, again none/none, field none)
+PASS  M: reduced motion: the field animation is none  (none)
+PASS  S: a wrong key returns the index to the first key  (index 0)
+PASS  S: a wrong key costs 1 Spirit in a defence  (88->87)
+PASS  S: the BIG warning "START AGAIN" is visible  ({"name":"_shake_l6cya_29","duration":"0.4s","translate":"0px","transform":"none","fontSize":24,"text":"START AGAIN","visible":true,"anims":[{"name":"_shake_l6cya_29","current":0,"duration":400,"state":"running"}]})
+PASS  S: the START AGAIN warning is >= 22 px computed  (24px)
+PASS  S: the typing strip cue also says START AGAIN  (cue="START AGAIN" 14px)
+PASS  S: the typing field has the red edge (data-error=true, solid red outline >= 2 px)  ({"error":"true","outlineStyle":"solid","outlineWidth":3,"outlineColor":"rgb(198, 58, 44)","red":true,"translate":"none","animation":"none"})
+PASS  S: the pending wrong-input panic portrait swaps (data-panic=true)  (true/true)
+PASS  S: the typing text has a shake animation within ~100 ms (computed animationName)  (animationName=_shake_vcrna_9 anims=[{"name":"_shake_vcrna_9","current":0,"duration":400,"state":"running"}])
+PASS  S: the shake lasts <= 400 ms (computed animationDuration)  (0.4s)
+PASS  S: the START AGAIN badge shakes too and also lasts <= 400 ms  (_shake_l6cya_29 0.4s)
+PASS  P: the rival Spirit meter does not change while my packet is in flight  (52 samples at foe 130)
+PASS  P: the rival loses Spirit when the packet arrives  (130 -> 124)
+PASS  P: arrival text names sender, target and the Spirit lost ("-N Spirit")  ("Wayfarer's spell lands on The Black Veil: -6 Spirit.")
+PASS  P: arrival text N equals the actual rival meter drop  (strip -6 vs meter 130->124)
+PASS  P: bot panic: the boss portrait switches to the stress image on impact (stage and HUD)  (/assets/revenant-stress.webp / /assets/revenant-stress.webp)
+PASS  B: a SECOND wrong key restarts the shake (new animation starts again near 0 ms, not continuing)  (first at 0 ms; before the 2nd key the running one was at 183.41199998858215; after the 2nd key currentTime=0 ms)
+PASS  B: the second wrong key re-shows START AGAIN as a new restart (index back to 0)  (index 0 START AGAIN)
+PASS  B: the START AGAIN badge animation also restarted (currentTime < 100 ms)  (0 ms)
+PASS  B: no page errors
+PASS  S: a SECOND wrong key restarts the shake (new animation starts again near 0 ms, not continuing)  (first at 0 ms; before the 2nd key the running one was at 200.0819999928396; after the 2nd key currentTime=0 ms)
+PASS  S: the second wrong key re-shows START AGAIN as a new restart (index back to 0)  (index 0 START AGAIN)
+PASS  S: the START AGAIN badge animation also restarted (currentTime < 100 ms)  (0 ms)
+PASS  S: no page errors
+PASS  M: reduced motion: a second wrong key still shows START AGAIN and the static outline  ({"name":"none","duration":"0s","translate":"none","transform":"none","fontSize":24,"text":"START AGAIN","visible":true,"anims":[]})
+PASS  M: no page errors
+PASS  P: bot panic still on at ~0.9 s after impact  (/assets/revenant-stress.webp)
+PASS  P: bot panic is off at ~1.1 s after impact  (/assets/revenant.webp / /assets/revenant.webp)
+PASS  P: no page errors
+U: ultimate charged after 83 real key presses, 0 wrong, hints 1
+PASS  U: Shift+Enter shows the cut-in (data-region=cutin visible) at once  ({"shown":true,"title":"SOULFIRE CONVERGENCE","titleSize":56,"sub":"Soulfire clears every incoming spell and curse, then sends a 25-damage wave that can still be countered.","subSize":24,"portrait":true,"portraitBox":"160x380","overlapsTyping":false,"size":56})
+PASS  U: cut-in title is SOULFIRE CONVERGENCE at >= 18 px  (SOULFIRE CONVERGENCE 56px)
+PASS  U: cut-in effect text is >= 14 px  (24px)
+PASS  U: cut-in effect text is ONE sentence (REQ-FDB-07)  (1 sentences: "Soulfire clears every incoming spell and curse, then sends a 25-damage wave that can still be countered.")
+PASS  U: a large wizard portrait is present in the cut-in  (160x380)
+PASS  U: the cut-in does not cover the typing strip
+PASS  U: cut-in still shown at 0.3 s
+PASS  U: typing is ignored during the cut-in (Spirit, typed text, stage unchanged after keys 1, # and the next letter)  (spirit 88->88, stage choose->choose, inc null -> null)
+PASS  U: cut-in still shown at 1.0 s
+PASS  U: cut-in still shown at 1.15 s (readable for >= 1.2 s of engine time)
+PASS  U: lane packets and the rival meter are frozen during the cut-in  (lane ["0.040"] -> ["0.040"], cast 0.8 -> 0.8)
+PASS  U: cut-in is gone by about 1.4 s  (null)
+PASS  U: afterwards a 25-damage wave packet is in the lane  (▶ SOULFIRE 25 dmg)
+PASS  U: play resumes after the cut-in (phase playing)  (playing/playing)
+PASS  U: the Soulfire meter is spent  (0%)
+PASS  U: no page errors
+wall time 12s
+feedback: 140 passed, 0 failed
+=== feedback: passed (12.8 s)
+
+=== counters (watchdog 180 s, hard kill 185 s) ===
+PASS  A: a rival damage packet was in flight when my spell launched  ({"from":"b","kind":"damage","pos":0.743,"dmg":8,"label":"◀ Grinwick: 8 dmg · 2.1s"})
+PASS  A: my 6-damage spell and the rival's 8 met in mid-air (CLASH marker shown in the lane)  (clash id 6)
+PASS  A: the first counter opened its one-time hint with every clock frozen
+PASS  A: the rival spell carries on weakened to 2 (label changes in flight)  (◀ Grinwick: 2 dmg · 0.1s | ◀ Grinwick: 2 dmg · 0.1s | ◀ Grinwick: 2 dmg · 0.0s)
+PASS  A: on arrival I lose exactly 2 Spirit, not 8; the rival loses none  ({"before":{"me":100,"foe":60},"after":{"me":98,"foe":60}})
+PASS  A: no Spirit changes while any packet is still in flight (impact only on arrival)
+PASS  B: the event strip names the mid-air collision  (Wayfarer's spell and Grinwick's spell collide in mid-air. Wayfarer's spell carries on with 12.)
+PASS  B: my 20-damage spell counters the rival's 8 and carries on as 12  (▶ 12 dmg | ▶ 12 dmg | ▶ 12 dmg)
+PASS  B: the rival loses exactly 12 Spirit on arrival and I lose none  ({"before":{"me":98,"foe":60},"after":{"me":98,"foe":48}})
+PASS  B: the rival packet vanished at the clash and never arrived
+PASS  B: no Spirit changes while packets are in flight
+FAIL  C: the bot brings the rival to zero Spirit and the final seal opens  (ended=timeout)
+FAIL  C: the HUD says the ward is broken and the seal must be cast
+PASS  C (premise of the solo limit): no rival packet is in flight once the ward is broken  ([])
+FAIL  C: the seal visibly travels the lane  (0 samples, undefined -> undefined)
+PASS  C: the battle is still on while the seal is in flight (no win before arrival)
+FAIL  C: the rival launches nothing after its ward breaks
+FAIL  C: the seal arrives and the practice is won
+PASS  no external requests
+PASS  no page errors
+NOT REACHED  Final seal countered then recast: not reachable by real input in Story/Practice (see header). Covered only by tests/engine-final.test.ts and, for real play, by a duel.
+counters: 15 passed, 5 failed
+=== counters: failed (78.5 s)
+
+=== layout (watchdog 180 s, hard kill 185 s) ===
+PASS  1366x768 title: layout  (doc 1366x768 in 1366x768)
+PASS  1280x720 wizard: layout  (doc 1280x720 in 1280x720)
+PASS  1280x720 title: layout  (doc 1280x720 in 1280x720)
+PASS  touch390x844 title: layout  (doc 390x874 in 390x844, vertical document scroll 874>844 (allowed on phone))
+PASS  touch390x844 wizard: layout  (doc 390x1395 in 390x844, vertical document scroll 1395>844 (allowed on phone))
+PASS  1366x768 wizard: layout  (doc 1366x768 in 1366x768)
+PASS  1366x768 settings: layout  (doc 1366x768 in 1366x768)
+PASS  1280x720 prologue: layout  (doc 1280x720 in 1280x720)
+PASS  touch390x844 settings: layout  (doc 390x874 in 390x844, vertical document scroll 874>844 (allowed on phone))
+PASS  1280x720 settings: layout  (doc 1280x720 in 1280x720)
+PASS  touch390x844 curse-swarm: layout  (doc 390x1123 in 390x844, vertical document scroll 1123>844 (allowed on phone), 8 regions)
+PASS  1280x720 curse-swarm: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  1366x768 curse-swarm: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  touch390x844 prologue: layout  (doc 390x844 in 390x844)
+PASS  1366x768 prologue: layout  (doc 1366x768 in 1366x768)
+PASS  1366x768 gallery: layout  (doc 1366x768 in 1366x768)
+PASS  touch390x844 gallery: layout  (doc 390x1396 in 390x844, vertical document scroll 1396>844 (allowed on phone))
+PASS  1280x720 gallery: layout  (doc 1280x720 in 1280x720)
+PASS  1366x768 credits: layout  (doc 1366x768 in 1366x768)
+PASS  touch390x844 credits: layout  (doc 390x1185 in 390x844, vertical document scroll 1185>844 (allowed on phone))
+PASS  1280x720 credits: layout  (doc 1280x720 in 1280x720)
+PASS  touch390x844 curse-ink: layout  (doc 390x1075 in 390x844, vertical document scroll 1075>844 (allowed on phone), 8 regions)
+PASS  1280x720 curse-ink: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  1366x768 curse-ink: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  1366x768 practice: layout  (doc 1366x768 in 1366x768)
+PASS  touch390x844 practice: layout  (doc 390x893 in 390x844, vertical document scroll 893>844 (allowed on phone))
+PASS  1280x720 lesson-cast: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  1280x720 practice: layout  (doc 1280x720 in 1280x720)
+PASS  touch390x844 lesson-cast: layout  (doc 390x1632 in 390x844, vertical document scroll 1632>844 (allowed on phone), 8 regions)
+PASS  touch390x844 curse-bones: layout  (doc 390x1085 in 390x844, vertical document scroll 1085>844 (allowed on phone), 8 regions)
+PASS  1280x720 curse-bones: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  1366x768 curse-bones: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  1280x720 lesson-typo: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  1366x768 lesson-cast: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  touch390x844 lesson-typo: layout  (doc 390x1682 in 390x844, vertical document scroll 1682>844 (allowed on phone), 8 regions)
+PASS  1366x768 result: layout  (doc 1366x768 in 1366x768)
+PASS  touch390x844 result: layout  (doc 390x844 in 390x844)
+PASS  touch390x844 statics: no page errors, no external requests
+PASS  1366x768 statics: no page errors, no external requests
+PASS  1280x720 result: layout  (doc 1280x720 in 1280x720)
+PASS  1280x720 statics: no page errors, no external requests
+PASS  touch390x844 curse-storm: layout  (doc 390x1109 in 390x844, vertical document scroll 1109>844 (allowed on phone), 8 regions)
+PASS  1280x720 lesson-heal: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  1366x768 lesson-typo: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  touch390x844 lesson-heal: layout  (doc 390x1800 in 390x844, vertical document scroll 1800>844 (allowed on phone), 8 regions)
+PASS  1280x720 curse-storm: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  1366x768 curse-storm: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  1280x720 lesson-curse: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  touch390x844 curse-mirror: layout  (doc 390x1075 in 390x844, vertical document scroll 1075>844 (allowed on phone), 8 regions)
+PASS  touch390x844 lesson-curse: layout  (doc 390x1628 in 390x844, vertical document scroll 1628>844 (allowed on phone), 8 regions)
+PASS  1366x768 lesson-heal: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  1280x720 curse-mirror: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  1366x768 curse-mirror: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  touch390x844 lesson-memory: layout  (doc 390x1404 in 390x844, vertical document scroll 1404>844 (allowed on phone), 8 regions)
+PASS  1280x720 lesson-memory: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  touch390x844 jinx-telegraph: layout  (doc 390x1173 in 390x844, vertical document scroll 1173>844 (allowed on phone), 8 regions)
+PASS  touch390x844 curses: no page errors, no external requests
+PASS  1366x768 lesson-curse: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  1280x720 jinx-telegraph: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  1366x768 jinx-telegraph: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  1280x720 curses: no page errors, no external requests
+PASS  1366x768 curses: no page errors, no external requests
+PASS  touch390x844 lesson-ultimate: layout  (doc 390x1514 in 390x844, vertical document scroll 1514>844 (allowed on phone), 8 regions)
+PASS  1280x720 lesson-ultimate: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  1366x768 lesson-memory: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  touch390x844 chapter-intro: layout  (doc 390x844 in 390x844)
+PASS  1280x720 chapter-intro: layout  (doc 1280x720 in 1280x720)
+PASS  1366x768 lesson-ultimate: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  1366x768 chapter-intro: layout  (doc 1366x768 in 1366x768)
+PASS  touch390x844 briefing: layout  (doc 390x844 in 390x844)
+PASS  1280x720 briefing: layout  (doc 1280x720 in 1280x720)
+PASS  touch390x844 battle-hand: layout  (doc 390x1358 in 390x844, vertical document scroll 1358>844 (allowed on phone), 8 regions)
+PASS  1280x720 battle-hand: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  1366x768 briefing: layout  (doc 1366x768 in 1366x768)
+PASS  touch390x844 battle-cast: layout  (doc 390x1095 in 390x844, vertical document scroll 1095>844 (allowed on phone), 8 regions)
+PASS  1280x720 battle-cast: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  1366x768 battle-hand: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  1366x768 battle-cast: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  touch390x844 hint: layout  (doc 390x1067 in 390x844, vertical document scroll 1067>844 (allowed on phone), 8 regions)
+PASS  1280x720 hint: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  touch390x844 memory-ready: layout  (doc 390x1067 in 390x844, vertical document scroll 1067>844 (allowed on phone), 8 regions)
+PASS  1280x720 memory-ready: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  touch390x844 memory-study: layout  (doc 390x1086 in 390x844, vertical document scroll 1086>844 (allowed on phone), 8 regions)
+PASS  1280x720 memory-study: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  1366x768 hint: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  1366x768 memory-ready: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  1366x768 memory-study: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  touch390x844 memory-hidden: layout  (doc 390x1086 in 390x844, vertical document scroll 1086>844 (allowed on phone), 8 regions)
+PASS  1280x720 memory-hidden: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  touch390x844 pause: layout  (doc 390x1086 in 390x844, vertical document scroll 1086>844 (allowed on phone), 8 regions)
+PASS  1280x720 pause: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  touch390x844 quit: layout  (doc 390x1086 in 390x844, vertical document scroll 1086>844 (allowed on phone), 8 regions)
+PASS  1366x768 memory-hidden: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  1280x720 quit: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  touch390x844 map: layout  (doc 390x1609 in 390x844, vertical document scroll 1609>844 (allowed on phone))
+PASS  touch390x844 journey: no page errors, no external requests
+PASS  1366x768 pause: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  1280x720 map: layout  (doc 1280x720 in 1280x720)
+PASS  1280x720 journey: no page errors, no external requests
+PASS  1366x768 quit: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  1366x768 map: layout  (doc 1366x768 in 1366x768)
+PASS  1366x768 journey: no page errors, no external requests
+wall time 38s
+layout: 102 passed, 0 failed
+=== layout: passed (38.7 s)
+
+=== keyboard-focus (watchdog 240 s, hard kill 245 s) ===
+PASS  1 pause: a second Escape within 400 ms of opening does not close it (REQ-FLW-03 guard)  (dialog closed by the early Escape)
+PASS  1 pause: exactly one dialog is open  (pause)
+PASS  1 pause: focus is inside the dialog, on Resume  (button[resume])
+PASS  1 pause: Tab x6 never leaves the dialog  (button[pause-settings] > button[leave] > button[resume] > button[pause-settings] > button[leave] > button[resume])
+PASS  1 pause: Shift+Tab x6 never leaves the dialog  (button[leave] > button[pause-settings] > button[resume] > button[leave] > button[pause-settings] > button[resume])
+PASS  1 pause: Tab / Shift+Tab never reach an element of the page behind the dialog (background is inert)  (none (body = focus left the page document for the browser UI))
+PASS  1 pause: Tab reaches every control (3) inside the dialog  (3 distinct of 3)
+PASS  1 pause: every dialog control shows a visible focus ring >= 2 px when reached by Tab  (6 stops)
+PASS  1 pause Escape: after closing, no dialog is open and focus is the typing field within 2 frames  (dialogs none, active input[Typing field. Type t][typing])
+PASS  1 pause Escape: typing works again (a real key shows up in the page)  (pressed "H", typed "" -> "H" wrong "")
+PASS  1 pause: Enter on the focused Resume closes it (focus started on Resume)  (focus before Enter: button[resume])
+PASS  1 pause Enter: after closing, no dialog is open and focus is the typing field within 2 frames  (dialogs none, active input[Typing field. Type t][typing])
+PASS  1 pause Enter: typing works again (a real key shows up in the page)  (pressed "a", typed "H" -> "Ha" wrong "")
+PASS  1 settings: only the Settings dialog is open (no stacked pause dialog)  (settings)
+PASS  1 settings: focus is inside the dialog  (button[close-settings])
+PASS  1 settings: Tab x13 never leaves the dialog  (button[sound-toggle] > input[checkbox] > input[Master volume] > input[Music volume] > input[Effects and ambience] > input[Voice volume] > select[select-one] > input[checkbox] > button[reset-hints] > button[close-settings] > button[sound-toggle] > input[checkbox] > input[Master volume])
+PASS  1 settings: Shift+Tab x13 never leaves the dialog  (input[checkbox] > button[sound-toggle] > button[close-settings] > button[reset-hints] > input[checkbox] > select[select-one] > input[Voice volume] > input[Effects and ambience] > input[Music volume] > input[Master volume] > input[checkbox] > button[sound-toggle] > button[close-settings])
+PASS  1 settings: Tab / Shift+Tab never reach an element of the page behind the dialog (background is inert)  (none (body = focus left the page document for the browser UI))
+PASS  1 settings: Tab reaches every control (10) inside the dialog  (10 distinct of 10)
+    [3.8s] after Escape in settings: dialogs pause active button[resume]
+PASS  1 settings: Escape closes Settings and leaves exactly one dialog (the battle pause) with focus inside it  (dialogs pause, focus button[resume], inside true)
+PASS  1 settings: after closing, no dialog is open and focus is the typing field within 2 frames  (dialogs none, active input[Typing field. Type t][typing])
+PASS  1 settings: typing works again (a real key shows up in the page)  (pressed "H", typed "" -> "H" wrong "")
+PASS  1 quit: only the quit dialog is open  (quit)
+PASS  1 quit: focus is inside it, on "Stay and fight" (the safe choice)  (button[stay])
+PASS  1 quit: Tab x5 never leaves the dialog  (button[leave-confirm] > button[stay] > button[leave-confirm] > button[stay] > button[leave-confirm])
+PASS  1 quit: Shift+Tab x5 never leaves the dialog  (button[stay] > button[leave-confirm] > button[stay] > button[leave-confirm] > button[stay])
+PASS  1 quit: Tab / Shift+Tab never reach an element of the page behind the dialog (background is inert)  (none (body = focus left the page document for the browser UI))
+PASS  1 quit: Tab reaches every control (2) inside the dialog  (2 distinct of 2)
+    [6.1s] after Escape in quit: screen battle dialogs pause active button[resume]
+PASS  1 quit: Escape means stay: back in the battle, quit dialog gone (REQ-FLW-07)  (screen battle, dialogs pause)
+PASS  1 quit: at most one dialog open after Escape  (dialogs pause, focus button[resume])
+PASS  1 quit: after closing, no dialog is open and focus is the typing field within 2 frames  (dialogs none, active input[Typing field. Type t][typing])
+PASS  1 quit: typing works again (a real key shows up in the page)  (pressed "H", typed "" -> "H" wrong "")
+    [13.5s] hint opened after 6.3 s
+PASS  1 hint: only one dialog is open and focus is inside it on "Got it"  (hint focus button[hint-ok])
+PASS  1 hint: Tab x4 never leaves the dialog  (button[hint-ok] > button[hint-ok] > button[hint-ok] > button[hint-ok])
+PASS  1 hint: Shift+Tab x4 never leaves the dialog  (button[hint-ok] > button[hint-ok] > button[hint-ok] > button[hint-ok])
+PASS  1 hint: Tab / Shift+Tab never reach an element of the page behind the dialog (background is inert)  (none (body = focus left the page document for the browser UI))
+PASS  1 hint: Tab reaches every control (1) inside the dialog  (1 distinct of 1)
+PASS  1 hint: Escape does not dismiss the blocking hint and opens no second dialog (REQ-INS-03/04)  (dialogs hint)
+    [14.3s] window events during the hint test: []
+PASS  1 hint: closing the hint leaves no stray pause dialog (nothing paused it behind the hint)  (dialogs none; window blur events seen: 0)
+PASS  1 hint: after closing, no dialog is open and focus is the typing field within 2 frames  (dialogs none, active input[Typing field. Type t][typing])
+PASS  1 hint: typing works again (a real key shows up in the page)  (ghost "moon" typed "m")
+PASS  2 blur: control: the running battle moves (lane/rival-cast change over 0.9 s), so a freeze check means something  ({"lane":"","cast":"0"} -> {"lane":"","cast":"1"})
+    [17.5s] headless blur state: {"focus":false,"vis":"visible","ev":["blur"]}
+PASS  2 blur (headless): the browser really blurred the app page (document.hasFocus() false and a window blur event fired)  ({"focus":false,"vis":"visible","ev":["blur"]})
+PASS  2 blur: window blur opens the pause dialog (REQ-INP-05), exactly one dialog  (dialogs pause)
+PASS  2 blur: lane packets and rival-cast meter are frozen for 1 s while blurred  ({"lane":"","cast":"1"} -> {"lane":"","cast":"1"})
+PASS  2 blur: focus really returned (hasFocus true, focus event fired)  ({"focus":true,"ev":["blur","focus"]})
+PASS  2 blur: returning to the window does NOT auto-resume (dialog still open, battle still frozen)  (dialogs pause; {"lane":"","cast":"1"} -> {"lane":"","cast":"1"})
+PASS  2 blur: after return, focus is inside the pause dialog  (button[resume])
+PASS  2 blur Resume: after closing, no dialog is open and focus is the typing field within 2 frames  (dialogs none, active input[Typing field. Type t][typing])
+PASS  2 blur Resume: typing works again (a real key shows up in the page)  (pressed "H", typed "" -> "H" wrong "")
+PASS  2 blur: after Resume the battle runs again  ({"lane":"","cast":"2"} -> {"lane":"","cast":"3"})
+PASS  2 blur: a REAL window blur or hidden tab was produced and observed (headless: blurred; headful isolated-profile probe: not needed (headless blur worked))  ({"headless":"blurred","headful":"not needed (headless blur worked)","visibilityHidden":"not-run"})
+PASS  5 quit guard: two Tab presses from Resume land on "Leave battle"  (button[leave])
+    [23.5s] held Enter on Leave battle, states seen: quit/quit; final quit/quit
+PASS  5 quit guard: held Enter on "Leave battle" opens the quit dialog and the held repeats do not dismiss it  (states: quit/quit; final quit/quit)
+    [25.8s] held Escape in battle: 64ms:pause
+PASS  5 held Escape: pause opens once and the key repeats do not close it  (dialogs over time: 64ms:pause; final pause)
+PASS  5 held Escape: the battle is never left frozen with no dialog on screen (no invisible pause)  (dialogs pause, screen battle, lane/rival {"lane":"","cast":"0"} -> {"lane":"","cast":"0"})
+    [28.8s] held Escape on the quit dialog from +100 ms: 65ms:quit/quit
+PASS  5 held Escape: a key pressed 100 ms after the quit dialog opened and then repeating does not dismiss it (REQ-FLW-03)  (states over time: 65ms:quit/quit (quit onEscape sends quit-cancel with hardcoded origin 'key' at BattleScreen.tsx:74))
+PASS  5 held Escape: the quit screen always has its dialog visible (not an invisible quit state)  (screen quit, dialogs quit, focus button[stay])
+    [30.3s] battle + goBack -> http://127.0.0.1:4182/?seed=11 screen battle dialogs pause (goBack returned null)
+PASS  7 Back in battle: stays on the app origin  (http://127.0.0.1:4182/?seed=11)
+PASS  7 Back in battle: still the battle screen, with the pause dialog open (REQ-FLW-08)  (url http://127.0.0.1:4182/?seed=11, screen battle, dialogs pause)
+PASS  7 Back in battle: the paused battle is frozen  ({"lane":"","cast":"1"} -> {"lane":"","cast":"1"})
+PASS  7 Back again in the pause dialog: still on the app origin, still one pause dialog  (http://127.0.0.1:4182/?seed=11 battle pause)
+PASS  7 Back then Resume: after closing, no dialog is open and focus is the typing field within 2 frames  (dialogs none, active input[Typing field. Type t][typing])
+PASS  7 Back then Resume: typing works again (a real key shows up in the page)  (pressed "H", typed "" -> "H" wrong "")
+PASS  7 Back on the title (3 presses): never leaves the app, still shows the title  (http://127.0.0.1:4182/?seed=11#title | http://127.0.0.1:4182/?seed=11#title | http://127.0.0.1:4182/?seed=11#title)
+PASS  7 Back on the Practice setup: stays on the app origin and shows an app screen  (http://127.0.0.1:4182/?seed=11 title)
+PASS  8 title: "Begin the story" has focus on load  (button[begin])
+    [34.2s] title tab order (DOM): sound > settings > begin > practice > duel > wizard > gallery > credits
+PASS  8 title: Begin is the first primary control in tab order  (sound > settings > begin > practice > duel > wizard > gallery > credits)
+PASS  8 title: every control reached by Tab shows a focus ring >= 2 px (outline or box-shadow spread) and matches :focus-visible  (9 stops: button[practice] > button[duel] > button[wizard] > button[gallery] > button[credits] > body > button[sound] > button[settings] > button[begin])
+PASS  3 title: holding Enter for 1.5 s visits at most one new screen (REQ-FLW-03)  (screens seen: title > wizard)
+PASS  3 title: a click on the primary control straight after the keyboard transition works (not delayed or dropped)  (24 ms, screen cinematic)
+PASS  4 cinematic: two distinct Enter presses 100 ms apart advance exactly one line (REQ-FLW-03 400 ms guard)  (line 0 -> 1 of 3)
+PASS  3 cinematic: holding Enter for 1.5 s advances at most one line and does not run through the scene  (line 1 -> 2 of 3, screens cinematic)
+    [42.1s] loss -> result; in-flight keys over 251 ms saw screens: result > result > result > result
+PASS  3 result: the battle ends in the result panel (loss reached by real typo input)  (result)
+PASS  3 result: Enter, Space, a letter and a held Enter arriving within 400 ms of the loss do not press Retry (REQ-FLW-03)  (screens result > result > result > result over 251 ms)
+PASS  6 loss: the result panel stays for >= 3 s with no automatic retry, restart or cinematic  (result)
+PASS  6 loss: Retry chapter is focused on the result panel (REQ-FLW-06)  (retry)
+PASS  6 retry: Retry (Practice) goes to the battle, never to a cinematic, and the screen stays put for 3 s  (battle)
+PASS  3 result: a click on Retry made immediately after the battle-end transition works (pointer is never guarded)  (loss -> result; click took 31 ms; screen battle)
+PASS  6 leave: Leave battle (confirmed) ends at one stable screen for 3 s, with no win or loss panel  (practice)
+PASS  no external requests
+PASS  no page errors
+NOT REACHED  2 blur: visibilitychange to hidden UNVERIFIED (not observed; headless Chrome keeps the tab "visible")
+NOT REACHED  2 blur: duel "you are away" banner is covered by qa/duel, not here
+NOT REACHED  6 retry: Story Retry -> Briefing (not an intro cinematic) is not exercised here (needs a full story run); see qa/loss-retry
+    [55.9s] wall time 55.9 s
+keyboard-focus: 82 passed, 0 failed
+=== keyboard-focus: passed (56.5 s)
+
+=== privacy (watchdog 180 s, hard kill 185 s) ===
+PASS  solo: wizard, prologue and training lesson 1 played with real keys  (25 keys, ended stopWhen)
+PASS  solo: practice battle played with real typing  (105 keys, ended timeout, 9 distinct card/cast texts)
+PASS  A: every HTTP(S) request goes to the app origin only  (origins: http://127.0.0.1:4182; 78 requests (Playwright 39, CDP 39); other schemes: none)
+request categories: {"document":6,"assets":24,"video":30,"fonts":18}
+PASS  A: request path categories are only static app assets (+vite dev modules)  ({"document":6,"assets":24,"video":30,"fonts":18})
+PASS  A: every request is GET (no POST/PUT/beacon)  ({"GET":78})
+PASS  A: no request carries a body  (78 checked)
+PASS  A: no Ping/beacon, Fetch-to-elsewhere or Preflight request types  ({"Document":3,"Script":3,"Stylesheet":3,"Image":20,"Font":9,"Media":1})
+PASS  A: no service worker registered or used
+PASS  A: no request URL, body or header contains the markers (name, pronouns, bio)  (78 requests scanned)
+PASS  A: no request contains any typed battle sentence  (9 texts checked)
+PASS  A: solo play opens no game WebSocket (/ws)  (game sockets 0; other sockets: none)
+PASS  A: any other socket is only the same-origin Vite HMR channel and carries no marker or typed text  (no sockets at all)
+PASS  B: profile key holds the wizard name, pronouns and bio markers (local-only by design)  ({"name":"PRIVMARK_NAME_7q","pronouns":"PRIVMARK_PRONOUN_7q","bio":"PRIVMARK_BIO_7q lamp-keeper of nowhere","skin":"sand","hairStyle":"short","hairColor":"brown")
+PASS  B: documented shape: top keys v,wizard,settings,progress
+PASS  B: wizard keys = name, pronouns, bio, voice + 8 look enums  (["bio","build","gear","hairColor","hairStyle","height","name","pronouns","robe","skin","staff","voice"])
+PASS  B: settings keys  (["effects","master","music","muted","reducedMotion","typoAssist","voice"])
+PASS  B: progress keys  (["completed","seenHints","seenScenes","trainingDone","wizardSaved"])
+PASS  B: localStorage has exactly the one profile key; nothing in sessionStorage, cookies, IndexedDB, CacheStorage or service workers  ({"ls":["midnightShelterKiro.profile.v1"],"ss":[],"cookies":0,"idb":[],"caches":[],"sw":[]})
+PASS  B: no typed battle sentence or typed word (>= 4 chars) is stored anywhere  (9 texts, 22 distinct words checked; words equal to profile vocabulary (not typed text): lamp)
+PASS  B: after a reload the saved profile is restored in the wizard  (["PRIVMARK_NAME_7q","PRIVMARK_PRONOUN_7q","PRIVMARK_BIO_7q lamp-keeper of nowhere"])
+FAIL  E: wrong room code shows a plain-text message, no HTML, stack trace or internal path  (text="Connecting…")
+FAIL  the privacy run completed without an exception  (locator.click: Timeout 10000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-action=duel-leave]')[22m
+[2m    - locator resolved to <button type="button" data-action="duel-leave" class="_btn_285h4_1 _danger_285h4_12">Leave duel</button>[22m
+[2m  - attempting click action[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is visible, enabled and stable[22m
+[2m      - scrolling into view if needed[22m
+[2m      - done scrolling[22m
+[2m )
+wall time 55.8 s
+privacy: 20 passed, 2 failed
+=== privacy: failed (56.4 s)
+
+=== loss-retry (watchdog 180 s, hard kill 185 s) ===
+PASS  chapter 1: lost once, the result panel says why and shows accuracy  (Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 90%) / 100 typos · pace 0 WPM / Your Spirit left: 0 · Grinwick's Spirit left: 60 of 60 / Retry chapter / Chapter map / Title)
+PASS  chapter 1: Retry chapter has focus; Chapter map and Title are offered
+PASS  chapter 1: the defeat cue plays
+PASS  chapter 1: the result panel plays the wizard's death cry, then the boss laugh  ({"death":true,"laugh":true})
+PASS  chapter 1: nothing restarts by itself (still on the result panel after 2.5 s)
+PASS  chapter 1: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice  ({"screen":"briefing","sound":"on","music":"menu","voice":"","ducked":"false","motion":"full"})
+PASS  chapter 1: the retry can be won (167 keys)  (won)
+PASS  chapter 1: the victory cue plays on the result panel
+{"chapter":1,"id":"miso","loseSeconds":2,"panel":"Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 90%) / 100 typos · pace 0 WPM / Your Spirit left: 0 · Grinwick's Spirit left: 60 of 60 / Retry chapter / Chapter map / Title","defeatCue":true,"death":true,"laugh":true,"retryWon":true,"winKeys":167}
+PASS  chapter 1: after the release scene the player is on the map  (map)
+PASS  chapter 2: lost once, the result panel says why and shows accuracy  (Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 94%) / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Pallbearer's Spirit left: 90 of 90 / Retry chapter / Chapter map / )
+PASS  chapter 2: Retry chapter has focus; Chapter map and Title are offered
+PASS  chapter 2: the defeat cue plays
+FAIL  chapter 2: the result panel plays the wizard's death cry, then the boss laugh  ({"death":false,"laugh":false})
+PASS  chapter 2: nothing restarts by itself (still on the result panel after 2.5 s)
+PASS  chapter 2: a held Enter on Retry goes to the briefing and stops there (does not start the battle)  (briefing)
+PASS  chapter 2: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice  ({"screen":"briefing","sound":"on","music":"menu","voice":"","ducked":"false","motion":"full"})
+PASS  chapter 2: the retry can be won (237 keys)  (won)
+PASS  chapter 2: the victory cue plays on the result panel
+{"chapter":2,"id":"rattle","loseSeconds":1,"panel":"Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 94%) / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Pallbearer's Spirit left: 90 of 90 / Retry chapter / Chapter map / ","defeatCue":true,"death":false,"laugh":false,"retryWon":true,"winKeys":237}
+PASS  chapter 2: after the release scene the player is on the map  (map)
+PASS  chapter 3: lost once, the result panel says why and shows accuracy  (Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 97%) / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Black Veil's Spirit left: 130 of 130 / Retry chapter / Chapter map )
+PASS  chapter 3: Retry chapter has focus; Chapter map and Title are offered
+PASS  chapter 3: the defeat cue plays
+FAIL  chapter 3: the result panel plays the wizard's death cry, then the boss laugh  ({"death":false,"laugh":false})
+PASS  chapter 3: nothing restarts by itself (still on the result panel after 2.5 s)
+PASS  chapter 3: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice  ({"screen":"briefing","sound":"on","music":"menu","voice":"","ducked":"false","motion":"full"})
+PASS  chapter 3: the retry can be won (318 keys)  (won)
+PASS  chapter 3: the victory cue plays on the result panel
+{"chapter":3,"id":"moth","loseSeconds":1,"panel":"Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 97%) / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Black Veil's Spirit left: 130 of 130 / Retry chapter / Chapter map ","defeatCue":true,"death":false,"laugh":false,"retryWon":true,"winKeys":318}
+PASS  chapter 3: after the release scene the player is on the map  (map)
+PASS  Devil loss: the soul-taken scene plays first, and it is skippable  (cinematic)
+PASS  chapter 4: lost once, the result panel says why and shows accuracy  (Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 97%) / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Devil's Spirit left: 220 of 220 / Retry chapter / Watch the town fa)
+PASS  chapter 4: Retry chapter has focus; Chapter map and Title are offered
+PASS  Devil: "Watch the town fall" is offered
+PASS  chapter 4: the defeat cue plays
+FAIL  chapter 4: the result panel plays the wizard's death cry, then the boss laugh  ({"death":false,"laugh":false})
+PASS  chapter 4: nothing restarts by itself (still on the result panel after 2.5 s)
+PASS  Watch the town fall replays the soul-taken scene
+PASS  Esc from the replay returns to the same result panel (no loop)
+PASS  chapter 4: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice  ({"screen":"briefing","sound":"on","music":"menu","voice":"","ducked":"false","motion":"full"})
+PASS  no external requests
+PASS  no page errors
+beforeBegin1:on:briefing:begin-battle
+afterResult1:on:result:retry
+afterRetry1:on:briefing:begin-battle
+beforeBegin2:on:briefing:begin-battle
+afterResult2:on:result:retry
+afterRetry2:on:briefing:begin-battle
+beforeBegin3:on:briefing:begin-battle
+afterResult3:on:result:retry
+afterRetry3:on:briefing:begin-battle
+beforeBegin4:on:briefing:begin-battle
+afterResult4:on:result:retry
+afterRetry4:on:briefing:begin-battle
+PASS  sound stayed on for the whole journey (only the player toggles it; an Enter meant for the game never hits the Sound button)  (all on)
+loss-retry: 38 passed, 3 failed
+=== loss-retry: failed (35.7 s)
+
+Summary
+passed         feedback         140 pass   0 fail  12.8 s
+failed         counters          15 pass   5 fail  78.5 s
+passed         layout           102 pass   0 fail  38.7 s
+passed         keyboard-focus    82 pass   0 fail  56.5 s
+failed         privacy           20 pass   2 fail  56.4 s
+failed         loss-retry        38 pass   3 fail  35.7 s
+3/6 scripts passed.

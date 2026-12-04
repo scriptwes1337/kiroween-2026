@@ -1,0 +1,6 @@
+tsc exit 1
+ℹ tests 78
+ℹ pass 78
+ℹ fail 0
+ℹ skipped 0
+../../midnight-shelter-kiro/tests/storage.test.ts(151,35): error TS2353: Object literal may only specify known properties, and 'wizard' does not exist in type 'Wizard'.

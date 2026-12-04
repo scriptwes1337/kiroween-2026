@@ -1,0 +1,8 @@
+# deliberate tamper of the COPY public/audio/hit.m4a (appended 1 byte)
+public: 100/101 files match
+  changed audio/hit.m4a
+exit=1
+# restored copy
+public: 101/101 files match
+exit=0
+copy identical to baseline

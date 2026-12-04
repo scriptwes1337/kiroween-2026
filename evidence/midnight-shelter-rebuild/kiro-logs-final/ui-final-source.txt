@@ -1,0 +1,116 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+I've made all the fixes you listed in source and the owned sources are now frozen, but the latest changes have not been checked in Chrome yet. Typecheck passes, and `npm test` passes all 337 tests (3 of them new UI tests). The last Chrome runs happened before the final batch of changes, so they don't cover it; I launched no browser after your hold.
+
+The full record is in `evidence/midnight-shelter-rebuild/ui-completion.md`.
+
+**Fixes from the integration checklist (findings 1–6, 11–13)**
+- **Stay and Escape skipping the key guard (1):** fixed. Every button in the pause, quit, hint, settings and training-pause dialogs now ignores a held key and any key press in the first 400 ms after the dialog opens (`ui/Dialog.tsx`, new `DialogButton`). Clicks and taps are never delayed.
+- **Accuracy text overflowing the typing strip (2):** fixed. It stays on one line and the strip clips its own content.
+- **Raw hint ids in the event strip (3):** fixed. It now shows the hint's title, e.g. "New: Bone curse." This has a unit test.
+- **Missing START AGAIN cue (4):** partly done, on purpose. The typing field now shows "START AGAIN", "FIX THE WORD: Backspace" or "WRONG KEY", and turns red only for your own mistakes, not when you are hit. I did not show "START AGAIN" after a typo in a spell, because the engine does not restart the word there (you repair it with Backspace), so the cue would be false.
+- **Panel clipping (5):** a clipping check now runs in QA. It passed at 1280×720 for the locked memory panel, all five curses and the jinx. 1366×768 is not measured yet.
+- **memory-curses failures (6):** all three were test-script bugs, not game bugs:
+  - Memory word "not completing": a spell-clash hint opened mid-word and the script kept typing blind. The game handled it correctly: the clock froze and the stray letters cost nothing.
+  - Bones "no START AGAIN": the script pressed `q`, which is not a bones key, so the game rightly ignored it.
+  - Only four curse kinds seen: the script hunted for curses at random. It now uses fixed Practice seeds 1–5 against the Black Veil at 150 WPM with an idle player, which bring swarm, ink, bones, storm and mirror. I worked those seeds out once with the pure engine.
+- **Two fast Enters skipping a cinematic line (11):** fixed with a 400 ms guard per line.
+- **Wizard portrait in the cut-in (12):** the cut-in now shows the full figure with the staff. The wizard is still not mirrored to face the boss.
+- **Packet labels (13):** packets now name the source and damage ("◀ The Black Veil: 12 dmg · 0.9s"), and YOU/FOE sit in fixed end columns that packets can't cover. The jinx shows a large WORD JINX label, old → new, and a timer.
+
+**Also fixed, from a read-only sub-agent audit (no browser):**
+- The hint and pause dialogs can no longer stack.
+- A key pressed while finishing a training lesson no longer also skips the lesson's last line.
+- An Enter right as the memory word hides no longer buys a paid peek, and the footer states the peek cost.
+- Letters typed while a button (Sound, a card) has focus now reach the battle.
+- `?seed=S` now gives the first battle exactly seed S, even in React's StrictMode.
+- Two duplicate React keys are gone.
+- A broken curse now stays in the event strip instead of being replaced by a minor notice.
+
+**This turn:**
+- **Browser Back (REQ-FLW-08):** done in `App.tsx`, `Cinematic.tsx` and a new `events.ts`:
+  - Battle and training: Back pauses.
+  - Quit dialog: Back stays.
+  - Cinematic: Back goes to the previous line.
+  - Briefing: Back goes to the map; a result goes to the map or the practice setup; other screens go to the title.
+  - Title: Back leaves the app.
+  - No path advances the story or records a result.
+- **Event strip behind the Hand in the duel screen:** I changed the shared Hand layout so it can't grow past its panel, and shortened the card effect line. I did not edit `DuelSlot.*`.
+
+**Chrome results so far** (all against my dev server on port 4192, not the production build):
+
+| Script | Last result | Run before the final changes? |
+|---|---|---|
+| memory-curses | run 8: 56 pass, 0 fail, 62 s | yes |
+| battle-cards | 16 pass, 0 fail | yes |
+| first-use | 13 pass, 0 fail | yes |
+| story-wins (new Devil loss → Retry → Briefing step) | interrupted, no result | n/a |
+
+Runs 1–7 of memory-curses failed or were interrupted. All of them, with their raw logs, are in `evidence/midnight-shelter-rebuild/raw/ui/` alongside run 8.
+
+**Still needed once you grant the browser token:**
+- Re-run battle-cards (I updated one of its text checks), first-use and memory-curses.
+- Complete story-wins once. It plays four chapters, so it will take longer than 90 s; its hard timeout is 360 s.
+- Measure the battle at 1366×768 and the 390 px phone layout.
+- Check Back in the browser on each screen; no script covers it yet.
+
+I copied both logs you asked for into evidence as `kiro-ui-fix.txt` and `kiro-ui-resume.txt`. The dev server on 4192 is still running. I removed the empty `qa/shots` folder and the temporary seed script I made.

@@ -1,0 +1,22 @@
+{
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T12:28:50.428Z",
+  "scripts": 1,
+  "passed": 1,
+  "notPassed": 0,
+  "rows": [
+    {
+      "name": "privacy",
+      "file": "qa/privacy.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 55.1,
+      "passed": 38,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    }
+  ]
+}

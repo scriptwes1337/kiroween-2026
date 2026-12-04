@@ -1,0 +1,51 @@
+== player-ember ver_3190042343d5 pcm_s16le,44100,2 20.000000  sha=d4a83b2f2ac1b914 peak=-8.001850
+player-ember: frames(10ms)=2000 floor(p10)=-61.420306 dB p95=-26.032464 dB threshold=-49.0 dB
+  seg 1: 0.00-0.16 s (0.16 s) maxRMS10ms=-32.6 dB
+  seg 2: 1.75-2.25 s (0.50 s) maxRMS10ms=-18.8 dB
+  seg 3: 3.80-4.30 s (0.50 s) maxRMS10ms=-19.5 dB
+  seg 4: 5.92-6.53 s (0.61 s) maxRMS10ms=-14.6 dB
+  seg 5: 7.85-8.29 s (0.44 s) maxRMS10ms=-23.5 dB
+  seg 6: 10.05-10.64 s (0.59 s) maxRMS10ms=-28.7 dB
+  seg 7: 11.26-12.00 s (0.74 s) maxRMS10ms=-34.3 dB
+  seg 8: 12.71-18.09 s (5.38 s) maxRMS10ms=-17.0 dB
+  seg 9: 19.68-19.98 s (0.30 s) maxRMS10ms=-15.5 dB
+  segments=9
+  silencedetect -40dB d=0.5: silence_start: 0.155986 silence_end: 1.75771 silence_start: 2.247982 silence_end: 3.803855 silence_start: 4.294966 silence_end: 5.923265 silence_start: 6.553878 silence_end: 7.854989 silence_start: 8.258526 silence_end: 10.05771 silence_start: 10.624875 silence_end: 11.257075 silence_start: 12.018526 silence_end: 12.718844 silence_start: 18.084263 silence_end: 19.683741
+== devil ver_d3570708325c pcm_s16le,44100,2 21.280000  sha=f8101f0a4923c1f3 peak=-8.813136
+devil: frames(10ms)=2128 floor(p10)=-94.500027 dB p95=-21.126626 dB threshold=-55.0 dB
+  seg 1: 0.46-1.28 s (0.82 s) maxRMS10ms=-17.5 dB
+  seg 2: 4.95-5.97 s (1.02 s) maxRMS10ms=-17.0 dB
+  seg 3: 7.90-8.96 s (1.06 s) maxRMS10ms=-17.8 dB
+  seg 4: 11.05-12.05 s (1.00 s) maxRMS10ms=-18.3 dB
+  seg 5: 13.36-15.31 s (1.95 s) maxRMS10ms=-27.5 dB
+  seg 6: 17.45-18.73 s (1.28 s) maxRMS10ms=-19.5 dB
+  seg 7: 19.77-21.28 s (1.51 s) maxRMS10ms=-28.7 dB
+  segments=7
+  silencedetect -40dB d=0.5: silence_start: 1.264603 silence_end: 4.959138 silence_start: 5.941655 silence_end: 7.903243 silence_start: 8.928367 silence_end: 11.055306 silence_start: 12.03449 silence_end: 13.367891 silence_start: 15.279274 silence_end: 17.458571 silence_start: 18.718118 silence_end: 19.809456
+== player-ember diagnostic, min gap 0.25 s
+  seg 1: 0.00-0.16 s (0.16 s) maxRMS10ms=-32.6 dB
+  seg 2: 1.75-2.25 s (0.50 s) maxRMS10ms=-18.8 dB
+  seg 3: 3.80-4.30 s (0.50 s) maxRMS10ms=-19.5 dB
+  seg 4: 5.92-6.53 s (0.61 s) maxRMS10ms=-14.6 dB
+  seg 5: 7.85-8.29 s (0.44 s) maxRMS10ms=-23.5 dB
+  seg 6: 10.05-10.64 s (0.59 s) maxRMS10ms=-28.7 dB
+  seg 7: 11.26-12.00 s (0.74 s) maxRMS10ms=-34.3 dB
+  seg 8: 12.71-13.91 s (1.20 s) maxRMS10ms=-17.0 dB
+  seg 9: 14.34-18.09 s (3.75 s) maxRMS10ms=-26.9 dB
+  seg 10: 19.68-19.98 s (0.30 s) maxRMS10ms=-15.5 dB
+  segments=10
+== devil diagnostic, min gap 0.25 s
+  seg 1: 0.46-1.28 s (0.82 s) maxRMS10ms=-17.5 dB
+  seg 2: 4.95-5.97 s (1.02 s) maxRMS10ms=-17.0 dB
+  seg 3: 7.90-8.96 s (1.06 s) maxRMS10ms=-17.8 dB
+  seg 4: 11.05-12.05 s (1.00 s) maxRMS10ms=-18.3 dB
+  seg 5: 13.36-15.31 s (1.95 s) maxRMS10ms=-27.5 dB
+  seg 6: 17.45-17.97 s (0.52 s) maxRMS10ms=-19.5 dB
+  seg 7: 18.32-18.73 s (0.41 s) maxRMS10ms=-27.5 dB
+  seg 8: 19.77-21.28 s (1.51 s) maxRMS10ms=-28.7 dB
+  segments=8
+player-ember last 0.4 s RMS(10ms): -62 -57 -60 -64 -61 -61 -59 -63 -59 -61 -59 -57 -55 -64 -65 -60 -60 -59 -44 -39 -40 -36 -34 -35 -34 -34 -34 -31 -30 -28 -25 -20 -21 -21 -18 -21 -20 -19 -15 -17 -18 -17 -19 -20 -19 -18 -16 -19 -73 -74 
+devil last 0.4 s RMS(10ms): -38 -37 -36 -35 -37 -38 -34 -34 -39 -36 -37 -39 -37 -36 -35 -36 -37 -38 -36 -37 -36 -38 -38 -37 -37 -38 -40 -36 -39 -38 -38 -38 -37 -36 -37 -40 -39 -39 -36 -39 -38 -38 -38 -38 -41 -40 -41 -42 
+101 baseline OK
+22 v3 additions OK
+ls: public/audio/reactions-v4: No such file or directory

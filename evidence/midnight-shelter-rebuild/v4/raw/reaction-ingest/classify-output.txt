@@ -1,0 +1,55 @@
+devil-death-01          REJ fl-97 thr-58 on0.00 end1.50 span1.50 gap0.31 starts mid-sound (active |ends mid-sound (active at
+devil-ultimate-01       REJ fl-94 thr-53 on0.35 end1.78 span1.43 gap0.00 ends mid-sound (active at
+devil-hurt-01           REJ fl-95 thr-60 on0.30 end2.76 span2.46 gap1.39 active vocal span 2.46 s |internal silent gap 1.39 
+devil-hurt-02           REJ fl-95 thr-48 on0.00 end1.50 span1.50 gap0.74 ends mid-sound (active at
+devil-laugh-01          REJ fl-29 thr-45 on0.00 end3.08 span3.08 gap0.00 active vocal span 3.08 s 
+devil-laugh-02          REJ fl-94 thr-54 on0.00 end2.68 span2.68 gap0.98 internal silent gap 0.98 
+devil-cast-01           ok  fl-94 thr-62 on0.40 end1.49 span1.09 gap0.02 
+devil-cast-02           REJ fl-95 thr-62 on0.00 end1.28 span1.28 gap0.84 starts mid-sound (active |ends mid-sound (active at|internal silent gap 0.84 
+devil-cast-03           REJ fl-94 thr-50 on0.44 end1.50 span1.06 gap0.00 ends mid-sound (active at
+revenant-death-01       ok  fl-61 thr-49 on0.04 end1.29 span1.25 gap0.62 
+revenant-ultimate-01    REJ fl-63 thr-51 on0.00 end1.77 span1.77 gap0.65 starts mid-sound (active |active vocal span 1.77 s 
+revenant-hurt-01        ok  fl-65 thr-53 on0.49 end1.33 span0.84 gap0.00 
+revenant-hurt-02        REJ fl-66 thr-54 on0.00 end2.75 span2.75 gap1.25 starts mid-sound (active |active vocal span 2.75 s |internal silent gap 1.25 
+revenant-laugh-01       REJ fl-66 thr-54 on0.00 end2.37 span2.37 gap1.75 starts mid-sound (active |internal silent gap 1.75 
+revenant-laugh-02       ok  fl-62 thr-50 on0.39 end2.48 span2.09 gap0.02 
+undertaker-death-01     REJ fl-62 thr-50 on0.00 end1.87 span1.87 gap0.85 starts mid-sound (active |active vocal span 1.87 s |internal silent gap 0.85 
+undertaker-laugh-01     REJ fl-67 thr-55 on0.01 end2.50 span2.49 gap1.63 ends mid-sound (active at|internal silent gap 1.63 
+undertaker-laugh-02     ok  fl-94 thr-53 on0.13 end2.39 span2.26 gap0.51 
+revenant-cast-01        ok  fl-59 thr-47 on0.47 end1.09 span0.62 gap0.02 
+revenant-cast-02        REJ fl-65 thr-53 on0.00 end2.99 span2.99 gap0.70 starts mid-sound (active |active vocal span 2.99 s 
+revenant-cast-03        ok  fl-64 thr-52 on0.48 end1.42 span0.94 gap0.00 
+undertaker-ultimate-01  REJ fl-58 thr-46 on0.05 end3.68 span3.63 gap1.71 active vocal span 3.63 s |internal silent gap 1.71 
+undertaker-hurt-01      REJ fl-94 thr-62 on0.01 end2.99 span2.98 gap0.03 active vocal span 2.98 s 
+undertaker-hurt-02      REJ fl-56 thr-45 on0.04 end1.78 span1.74 gap0.94 ends mid-sound (active at|active vocal span 1.74 s |internal silent gap 0.94 
+undertaker-cast-01      REJ fl-47 thr-45 on0.13 end2.00 span1.87 gap0.09 ends mid-sound (active at|active vocal span 1.87 s 
+undertaker-cast-02      REJ fl-58 thr-46 on0.00 end2.57 span2.57 gap1.27 starts mid-sound (active |active vocal span 2.57 s |internal silent gap 1.27 
+undertaker-cast-03      REJ fl-94 thr-62 on0.00 end3.47 span3.47 gap0.53 active vocal span 3.47 s 
+clown-ultimate-01       ok  fl-64 thr-52 on0.48 end1.60 span1.12 gap0.00 
+clown-death-01          REJ fl-95 thr-62 on0.00 end1.31 span1.31 gap0.02 starts mid-sound (active 
+clown-laugh-01          REJ fl-62 thr-50 on0.09 end3.73 span3.64 gap0.66 active vocal span 3.64 s 
+clown-laugh-02          ok  fl-62 thr-50 on0.42 end2.55 span2.13 gap0.78 
+player-ash-ultimate-01  REJ fl-65 thr-53 on0.87 end2.70 span1.83 gap0.60 ends mid-sound (active at|active vocal span 1.83 s 
+player-ash-hurt-01      REJ fl-64 thr-50 on1.25 end3.77 span2.52 gap0.64 active vocal span 2.52 s 
+player-ash-hurt-02      REJ fl-66 thr-54 on0.48 end2.50 span2.02 gap0.90 ends mid-sound (active at|active vocal span 2.02 s |internal silent gap 0.90 
+player-ash-laugh-01     ok  fl-95 thr-62 on0.43 end2.72 span2.29 gap0.26 
+player-ash-laugh-02     REJ fl-63 thr-51 on0.05 end2.40 span2.35 gap1.22 ends mid-sound (active at|internal silent gap 1.22 
+clown-hurt-01           REJ fl-95 thr-62 on0.00 end2.24 span2.24 gap0.22 starts mid-sound (active |active vocal span 2.24 s 
+clown-hurt-02           ok  fl-73 thr-61 on0.36 end1.50 span1.14 gap0.06 
+clown-cast-01           ok  fl-67 thr-55 on0.04 end1.49 span1.45 gap0.37 
+clown-cast-02           REJ fl-66 thr-54 on0.80 end1.20 span0.40 gap0.01 ends mid-sound (active at
+clown-cast-03           REJ fl-72 thr-60 on0.00 end3.48 span3.48 gap0.32 active vocal span 3.48 s 
+player-ash-death-01     REJ fl-63 thr-51 on0.22 end1.70 span1.48 gap0.61 ends mid-sound (active at
+player-ash-cast-01      REJ fl-61 thr-49 on0.55 end2.90 span2.35 gap0.19 ends mid-sound (active at|active vocal span 2.35 s 
+player-ash-cast-02      REJ fl-94 thr-62 on0.46 end2.90 span2.44 gap0.22 ends mid-sound (active at|active vocal span 2.44 s 
+player-ash-cast-03      ok  fl-62 thr-50 on0.46 end1.49 span1.03 gap0.23 
+player-ember-death-01   REJ fl-58 thr-46 on0.80 end2.87 span2.07 gap0.51 active vocal span 2.07 s 
+player-ember-hurt-01    ok  fl-57 thr-45 on0.53 end2.02 span1.49 gap0.26 
+player-ember-hurt-02    REJ fl-62 thr-50 on0.46 end5.00 span4.54 gap0.90 ends mid-sound (active at|active vocal span 4.54 s |internal silent gap 0.90 
+player-ember-ultimate-01 REJ fl-56 thr-45 on0.50 end2.61 span2.11 gap0.38 active vocal span 2.11 s 
+player-ember-laugh-01   REJ fl-58 thr-46 on0.13 end2.64 span2.51 gap0.84 internal silent gap 0.84 
+player-ember-laugh-02   REJ fl-55 thr-45 on0.00 end2.40 span2.40 gap0.51 starts mid-sound (active |ends mid-sound (active at
+player-ember-cast-01    REJ fl-57 thr-45 on0.52 end1.60 span1.08 gap0.55 ends mid-sound (active at
+player-ember-cast-02    REJ fl-60 thr-48 on0.00 end2.49 span2.49 gap1.34 starts mid-sound (active |active vocal span 2.49 s |internal silent gap 1.34 
+player-ember-cast-03    REJ fl-56 thr-45 on0.00 end0.93 span0.93 gap0.35 starts mid-sound (active 
+14 ok

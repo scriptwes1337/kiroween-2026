@@ -1,0 +1,6 @@
+Docker version 29.10.0, build fdd4b8e5da
+
+Server:
+failed to connect to the docker API at unix:///var/run/docker.sock; check if the path is correct and if the daemon is running: dial unix /var/run/docker.sock: connect: no such file or directory
+time="2026-12-03T22:27:07+08:00" level=fatal msg="colima is not running"
+ls: /Applications/Docker.app: No such file or directory

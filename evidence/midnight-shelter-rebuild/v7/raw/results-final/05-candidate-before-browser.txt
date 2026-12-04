@@ -1,0 +1,13 @@
+release candidate 2 record (after the strip fix and build, before browser), 2026-12-03T22:58:32Z
+source tree: 7ec3a5eb1f4585be5225f96f6eb27a49b6b7f9ec5a71d2f3f0326187ea99b60a
+tests: e6dec662b3f58eeccf8d664bec0c661b466f94f399b8633e011dc4980a52fe17
+qa scripts: de922ec6e5ba77aed472833240698cf8f5c06a9d82ef7e32ea833f9710c01111
+src/battle/stripEvent.ts c6a512240afd15dc4a2ceafc7079d36c760dbbc9c55660788ce9c05f836732c4
+c7f6ee8a59f3c030464cbc890f4d5309dcb0edf1725b874dc59629990a969230  dist/index.html
+dd074798a122caf86c9ff18a2c3d1a7e49a37692967c1d1dab04dd09ed24459e  dist/assets/index-B2dZBKql.js
+bc364e313a3058231b0194a711411ef8c9f375e8bb7003f1b84c7e389ac83f2d  dist/assets/index-Cl7Lgv7I.css
+listeners on 4182: node 2773 127.0.0.1:4182
+4182 index references: index-B2dZBKql.js index-Cl7Lgv7I.css 
+served index.html c7f6ee8a59f3c030464cbc890f4d5309dcb0edf1725b874dc59629990a969230
+served /assets/index-B2dZBKql.js dd074798a122caf86c9ff18a2c3d1a7e49a37692967c1d1dab04dd09ed24459e
+served /assets/index-Cl7Lgv7I.css bc364e313a3058231b0194a711411ef8c9f375e8bb7003f1b84c7e389ac83f2d

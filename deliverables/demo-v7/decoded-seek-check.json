@@ -1,0 +1,67 @@
+{
+  "checks": [
+    {
+      "requested": 0.2,
+      "mediaTime": 0.233333,
+      "presentedFrames": 6,
+      "error": null
+    },
+    {
+      "requested": 80.03333333333333,
+      "mediaTime": 80.066667,
+      "presentedFrames": 8,
+      "error": null
+    },
+    {
+      "requested": 85.43333333333334,
+      "mediaTime": 85.466667,
+      "presentedFrames": 10,
+      "error": null
+    },
+    {
+      "requested": 87.13333333333333,
+      "mediaTime": 87.166667,
+      "presentedFrames": 12,
+      "error": null
+    },
+    {
+      "requested": 150.93333333333334,
+      "mediaTime": 150.966667,
+      "presentedFrames": 14,
+      "error": null
+    },
+    {
+      "requested": 151.13333333333333,
+      "mediaTime": 151.166667,
+      "presentedFrames": 16,
+      "error": null
+    },
+    {
+      "requested": 151.68333333333334,
+      "mediaTime": 151.7,
+      "presentedFrames": 18,
+      "error": null
+    },
+    {
+      "requested": 152.23333333333332,
+      "mediaTime": 152.266667,
+      "presentedFrames": 20,
+      "error": null
+    },
+    {
+      "requested": 152.43333333333334,
+      "mediaTime": 152.466667,
+      "presentedFrames": 22,
+      "error": null
+    },
+    {
+      "requested": 179.3,
+      "mediaTime": 179.333333,
+      "presentedFrames": 24,
+      "error": null
+    }
+  ],
+  "pageErrors": [],
+  "candidateSha256": "5bf3ab729fef6ad81f9831638b95655d966f2436e4981b89311b65671fac706e",
+  "candidateFile": "midnight-shelter-demo-v7.mp4"
+}

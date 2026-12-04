@@ -1,0 +1,37 @@
+{
+  "name": "midnight-shelter-kiro",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "The Midnight Shelter, clean rebuild (Kiro CLI). Original Gothic typing card battler.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite --port 4182 --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "start": "NODE_ENV=production node --experimental-strip-types server/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test --test-reporter=spec \"tests/*.test.ts\"",
+    "qa": "node qa/run-all.mjs",
+    "copy:media": "node scripts/copy-media.mjs",
+    "verify:media": "node scripts/verify-media.mjs",
+    "verify:provenance": "node scripts/check-provenance.mjs"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "ws": "8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/ws": "8.18.2",
+    "@vitejs/plugin-react": "6.3.1",
+    "playwright": "1.65.2",
+    "typescript": "7.0.2",
+    "vite": "8.4.1"
+  }
+}

@@ -1,0 +1,81 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The final-counter-to-recast acceptance scenario is written, but not run. I started no Chrome, browser or server. The Chrome processes listed in `ps` are other tools' (VS Code, someone's Playwright) and I touched none of them.
+
+**What changed**
+- Only `qa/duel.mjs` and evidence changed. Runtime source is frozen. The script has a syntax check and a TypeScript check for undefined names; that is its only verification.
+- `kiro-duel-finish.txt` is a byte-for-byte copy of `/tmp/midnight-kiro-rebuild-duel-finish.log`.
+
+**How the scenario was derived**
+- I ran the real engine in Node with the browser script's key gaps (A at 45 ms, B at 34 ms, 150 ms reaction), on four seeds. The output is in `raw/server-recast-engine-timing.ts` and `.txt`.
+- Your 40-error plan does not fit. With A at 20 Spirit it needs about 10 more wrong keys after launching, and B's seal could not then launch before A's packet lands at 2.8 s.
+- Instead A takes 49 self-typos to reach 2 Spirit, completes a strong spell, picks the next card and presses one more wrong key.
+- In all four seeds this broke A's ward about 130 ms after A's launch, so B's seal launched about 1.54 s after A's launch. The packets met at about 2.06 s and the seal was countered. A's packet carried on with (power − 5) and landed at about 2.8 s. B was back in the final stage with nothing typed, cast again once the lane was clear, and won.
+- The plan's assertions are in `qa/duel.mjs recast`, and none is weakened. They include A's packet persisting after the ward break (position increases over 3+ samples) and B's seal launching under 2.8 s after A's launch. If the browser is too slow for that, the check fails with the measured time. They also include the counter and recast being visible on B's screen, the landing at exactly power − 5, and B winning at 100% accuracy with 0 mistakes. Each client stays at 30 frames or fewer in any second.
+
+**Splitting to fit the 180 s limit**
+The script now has bounded modes, each with its own budget and a watchdog that closes everything:
+
+| Command | Budget |
+|---|---|
+| `node qa/duel.mjs` (core) | 170 s |
+| `node qa/duel.mjs lockout` | 120 s |
+| `node qa/duel.mjs recast` | 90 s |
+| `node qa/duel.mjs phone` | 60 s |
+| `node qa/duel.mjs all` | one process per mode, about 7 minutes total |
+
+Each mode writes its own result file. The clash, Soulfire, ward-lockout and 390 px checks are all kept, split across these modes.
+
+**Decision for you:** `qa/run-all.mjs` is not mine and gives `duel` a 95 s cap, which I have not measured the core mode against. Raise the cap to 175 s, or add the other modes as separate entries.
+
+**Exact next commands once you grant the Chrome token** (temporary build and server, so `dist/` and port 4182 stay untouched), also in `evidence/midnight-shelter-rebuild/duel-completion.md`:
+```sh
+cd midnight-shelter-kiro
+npx vite build --outDir /tmp/ms-duel-dist --emptyOutDir
+PORT=0 MS_DIST=/tmp/ms-duel-dist node --experimental-strip-types server/index.ts   # prints http://127.0.0.1:<port>/
+MS_BASE=http://127.0.0.1:<port> node qa/duel.mjs recast
+MS_BASE=http://127.0.0.1:<port> node qa/duel.mjs lockout
+MS_BASE=http://127.0.0.1:<port> node qa/duel.mjs phone
+MS_BASE=http://127.0.0.1:<port> node qa/duel.mjs
+```
+Then stop the temporary server and delete `/tmp/ms-duel-dist`.
+
+**Risks that could fail the first run**
+- Real key timing could push B's seal launch past 2.8 s.
+- The shared battle layout may still hide the event strip behind the hand, which would fail the layout checks.
+- The lockout and phone modes have never run.
+
+I am requesting the root Chrome token now for these four runs. `qa/duel.mjs` is frozen until then.

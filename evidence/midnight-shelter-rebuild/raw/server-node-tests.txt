@@ -1,0 +1,519 @@
+TAP version 13
+# Subtest: duel protocol validation
+    # Subtest: accepts every well-formed client message
+    ok 1 - accepts every well-formed client message
+      ---
+      duration_ms: 3.880709
+      type: 'test'
+      ...
+    # Subtest: the appearance enums match the saved-profile enums exactly
+    ok 2 - the appearance enums match the saved-profile enums exactly
+      ---
+      duration_ms: 0.129459
+      type: 'test'
+      ...
+    # Subtest: rejects broken JSON, non-objects and a missing type
+    ok 3 - rejects broken JSON, non-objects and a missing type
+      ---
+      duration_ms: 0.5705
+      type: 'test'
+      ...
+    # Subtest: rejects oversize frames before parsing them
+    ok 4 - rejects oversize frames before parsing them
+      ---
+      duration_ms: 0.182417
+      type: 'test'
+      ...
+    # Subtest: rejects every extra field, including side, damage and profile text
+    ok 5 - rejects every extra field, including side, damage and profile text
+      ---
+      duration_ms: 0.266917
+      type: 'test'
+      ...
+    # Subtest: rejects missing fields
+    ok 6 - rejects missing fields
+      ---
+      duration_ms: 0.16575
+      type: 'test'
+      ...
+    # Subtest: validates appearance strictly: unknown values, extra and missing properties, wrong types
+    ok 7 - validates appearance strictly: unknown values, extra and missing properties, wrong types
+      ---
+      duration_ms: 0.178416
+      type: 'test'
+      ...
+    # Subtest: validates names: length, type and control characters
+    ok 8 - validates names: length, type and control characters
+      ---
+      duration_ms: 0.283875
+      type: 'test'
+      ...
+    # Subtest: validates room codes against the unambiguous alphabet
+    ok 9 - validates room codes against the unambiguous alphabet
+      ---
+      duration_ms: 0.275583
+      type: 'test'
+      ...
+    # Subtest: accepts only real keys in key intents
+    ok 10 - accepts only real keys in key intents
+      ---
+      duration_ms: 0.390541
+      type: 'test'
+      ...
+    # Subtest: validates seq and choose numbers
+    ok 11 - validates seq and choose numbers
+      ---
+      duration_ms: 0.122125
+      type: 'test'
+      ...
+    # Subtest: ready needs a real boolean
+    ok 12 - ready needs a real boolean
+      ---
+      duration_ms: 0.052292
+      type: 'test'
+      ...
+    # Subtest: parseServerFrame only passes known server types
+    ok 13 - parseServerFrame only passes known server types
+      ---
+      duration_ms: 0.070917
+      type: 'test'
+      ...
+    1..13
+ok 1 - duel protocol validation
+  ---
+  duration_ms: 7.81775
+  type: 'suite'
+  ...
+# Subtest: rooms, join and ready
+    # Subtest: creates a room with a 6-character code from the unambiguous alphabet and assigns side a to the host
+    ok 1 - creates a room with a 6-character code from the unambiguous alphabet and assigns side a to the host
+      ---
+      duration_ms: 21.140541
+      type: 'test'
+      ...
+    # Subtest: a guest joins, sides are assigned by the server and both see the same two players (lowercase code accepted)
+    ok 2 - a guest joins, sides are assigned by the server and both see the same two players (lowercase code accepted)
+      ---
+      duration_ms: 11.12975
+      type: 'test'
+      ...
+    # Subtest: wrong code, malformed code and a full room are refused with clear errors
+    ok 3 - wrong code, malformed code and a full room are refused with clear errors
+      ---
+      duration_ms: 20.2285
+      type: 'test'
+      ...
+    # Subtest: too many wrong codes close the connection
+    ok 4 - too many wrong codes close the connection
+      ---
+      duration_ms: 6.896792
+      type: 'test'
+      ...
+    # Subtest: a connection can be in only one room
+    ok 5 - a connection can be in only one room
+      ---
+      duration_ms: 11.151
+      type: 'test'
+      ...
+    # Subtest: intents and ready before a room exist are refused
+    ok 6 - intents and ready before a room exist are refused
+      ---
+      duration_ms: 6.648792
+      type: 'test'
+      ...
+    # Subtest: one ready does not start; both ready send start with the countdown, names and looks and no snapshots yet
+    ok 7 - one ready does not start; both ready send start with the countdown, names and looks and no snapshots yet
+      ---
+      duration_ms: 10.515417
+      type: 'test'
+      ...
+    # Subtest: actions during the countdown are refused (not applied), then play begins on the clock
+    ok 8 - actions during the countdown are refused (not applied), then play begins on the clock
+      ---
+      duration_ms: 19.213
+      type: 'test'
+      ...
+    # Subtest: double ready sent at the same moment starts exactly one match
+    ok 9 - double ready sent at the same moment starts exactly one match
+      ---
+      duration_ms: 10.395958
+      type: 'test'
+      ...
+    # Subtest: a guest leaving the lobby frees the slot; the host leaving closes the room
+    ok 10 - a guest leaving the lobby frees the slot; the host leaving closes the room
+      ---
+      duration_ms: 13.00425
+      type: 'test'
+      ...
+    1..10
+ok 2 - rooms, join and ready
+  ---
+  duration_ms: 132.002708
+  type: 'suite'
+  ...
+# Subtest: malformed and hostile frames
+    # Subtest: malformed JSON, unknown types, extra fields and bad keys are answered with errors and change nothing
+    ok 1 - malformed JSON, unknown types, extra fields and bad keys are answered with errors and change nothing
+      ---
+      duration_ms: 33.396041
+      type: 'test'
+      ...
+    # Subtest: an oversize frame closes the connection (1009) before it is parsed
+    ok 2 - an oversize frame closes the connection (1009) before it is parsed
+      ---
+      duration_ms: 7.63525
+      type: 'test'
+      ...
+    # Subtest: a frame at exactly the limit is parsed (and rejected as a normal bad field)
+    ok 3 - a frame at exactly the limit is parsed (and rejected as a normal bad field)
+      ---
+      duration_ms: 3.770791
+      type: 'test'
+      ...
+    # Subtest: binary frames are refused
+    ok 4 - binary frames are refused
+      ---
+      duration_ms: 4.748292
+      type: 'test'
+      ...
+    # Subtest: repeated malformed frames close the connection
+    ok 5 - repeated malformed frames close the connection
+      ---
+      duration_ms: 4.375833
+      type: 'test'
+      ...
+    # Subtest: a stale or repeated intent seq is refused and not applied
+    ok 6 - a stale or repeated intent seq is refused and not applied
+      ---
+      duration_ms: 18.393333
+      type: 'test'
+      ...
+    1..6
+ok 3 - malformed and hostile frames
+  ---
+  duration_ms: 72.8235
+  type: 'suite'
+  ...
+# Subtest: rate limiting
+    # Subtest: floods are dropped with a rate-limit error and recover as time passes
+    ok 1 - floods are dropped with a rate-limit error and recover as time passes
+      ---
+      duration_ms: 13.017792
+      type: 'test'
+      ...
+    # Subtest: a flood that never stops closes the connection
+    ok 2 - a flood that never stops closes the connection
+      ---
+      duration_ms: 8.183625
+      type: 'test'
+      ...
+    # Subtest: does not penalise fast legitimate typing with corrections: 120 WPM and 240 WPM (default limits)
+    ok 3 - does not penalise fast legitimate typing with corrections: 120 WPM and 240 WPM (default limits)
+      ---
+      duration_ms: 1749.778583
+      type: 'test'
+      ...
+    # Subtest: rate boundaries: a burst of 40 passes and the 41st is dropped; one second later 30 more pass and the 31st is dropped
+    ok 4 - rate boundaries: a burst of 40 passes and the 41st is dropped; one second later 30 more pass and the 31st is dropped
+      ---
+      duration_ms: 21.818875
+      type: 'test'
+      ...
+    # Subtest: a sustained 29 frames a second is never limited; a sustained 40 a second is
+    ok 5 - a sustained 29 frames a second is never limited; a sustained 40 a second is
+      ---
+      duration_ms: 1962.223084
+      type: 'test'
+      ...
+    1..5
+ok 4 - rate limiting
+  ---
+  duration_ms: 3755.468583
+  type: 'suite'
+  ...
+# Subtest: per-address bounds
+    # Subtest: ipKey: IPv4 as is, IPv4-mapped unwrapped, IPv6 grouped by /64
+    ok 1 - ipKey: IPv4 as is, IPv4-mapped unwrapped, IPv6 grouped by /64
+      ---
+      duration_ms: 0.264083
+      type: 'test'
+      ...
+    # Subtest: a room has an absolute lifetime even when its players stay active
+    ok 2 - a room has an absolute lifetime even when its players stay active
+      ---
+      duration_ms: 16.165417
+      type: 'test'
+      ...
+    # Subtest: allowedHosts must be bare host names
+    ok 3 - allowedHosts must be bare host names
+      ---
+      duration_ms: 0.504625
+      type: 'test'
+      ...
+    # Subtest: limits connections, rooms and failed joins per remote address, and never reads X-Forwarded-For
+    ok 4 - limits connections, rooms and failed joins per remote address, and never reads X-Forwarded-For
+      ---
+      duration_ms: 17.517292
+      type: 'test'
+      ...
+    # Subtest: a shared per-address frame budget bounds many connections from one address
+    ok 5 - a shared per-address frame budget bounds many connections from one address
+      ---
+      duration_ms: 4.519208
+      type: 'test'
+      ...
+    # Subtest: perIp:false turns the address bounds off (reverse-proxy deployments) and tracked addresses are forgotten
+    ok 6 - perIp:false turns the address bounds off (reverse-proxy deployments) and tracked addresses are forgotten
+      ---
+      duration_ms: 16.653209
+      type: 'test'
+      ...
+    1..6
+ok 5 - per-address bounds
+  ---
+  duration_ms: 56.084667
+  type: 'suite'
+  ...
+# Subtest: origin, host and upgrade checks
+    # Subtest: accepts no Origin (non-browser) and the page own origin; refuses a foreign or opaque Origin; 404 on other paths
+    ok 1 - accepts no Origin (non-browser) and the page own origin; refuses a foreign or opaque Origin; 404 on other paths
+      ---
+      duration_ms: 6.084209
+      type: 'test'
+      ...
+    # Subtest: DNS rebinding: a page on an attacker name that resolves to this server is refused (Host and Origin both the attacker name)
+    ok 2 - DNS rebinding: a page on an attacker name that resolves to this server is refused (Host and Origin both the attacker name)
+      ---
+      duration_ms: 3.423958
+      type: 'test'
+      ...
+    # Subtest: exact loopback names are allowed by default: localhost, 127.0.0.1 and [::1]
+    ok 3 - exact loopback names are allowed by default: localhost, 127.0.0.1 and [::1]
+      ---
+      duration_ms: 2.123
+      type: 'test'
+      ...
+    # Subtest: a deployment lists its own hosts explicitly, and the Origin must still match the Host
+    ok 4 - a deployment lists its own hosts explicitly, and the Origin must still match the Host
+      ---
+      duration_ms: 1.650583
+      type: 'test'
+      ...
+    # Subtest: extra allowed origins are exact matches only (and the Host must still be allowed)
+    ok 5 - extra allowed origins are exact matches only (and the Host must still be allowed)
+      ---
+      duration_ms: 1.975625
+      type: 'test'
+      ...
+    # Subtest: bounds rooms and clients
+    ok 6 - bounds rooms and clients
+      ---
+      duration_ms: 8.667833
+      type: 'test'
+      ...
+    1..6
+ok 6 - origin, host and upgrade checks
+  ---
+  duration_ms: 24.269291
+  type: 'suite'
+  ...
+# Subtest: a real duel on the shared engine
+    # Subtest: snapshots carry the player view; the opponent view hides hand, typed text and curse answers
+    ok 1 - snapshots carry the player view; the opponent view hides hand, typed text and curse answers
+      ---
+      duration_ms: 35.636667
+      type: 'test'
+      ...
+    # Subtest: a cast is a packet: nothing changes on the rival until it lands, then the server applies real damage
+    ok 2 - a cast is a packet: nothing changes on the rival until it lands, then the server applies real damage
+      ---
+      duration_ms: 64.582083
+      type: 'test'
+      ...
+    # Subtest: a wrong key costs the typist real Spirit and charges the opponent Soulfire; Backspace repairs without refund
+    ok 3 - a wrong key costs the typist real Spirit and charges the opponent Soulfire; Backspace repairs without refund
+      ---
+      duration_ms: 32.046666
+      type: 'test'
+      ...
+    # Subtest: typing the card correctly keeps accuracy at 100 and unrelated keys are ignored by the engine
+    ok 4 - typing the card correctly keeps accuracy at 100 and unrelated keys are ignored by the engine
+      ---
+      duration_ms: 17.851792
+      type: 'test'
+      ...
+    # Subtest: simultaneous casts clash in mid-air and the stronger packet carries the difference (strength clash)
+    ok 5 - simultaneous casts clash in mid-air and the stronger packet carries the difference (strength clash)
+      ---
+      duration_ms: 269.211542
+      type: 'test'
+      ...
+    # Subtest: a defender breaks a curse by typing the answer shown in their own snapshot; the attacker never sees it
+    ok 6 - a defender breaks a curse by typing the answer shown in their own snapshot; the attacker never sees it
+      ---
+      duration_ms: 156.357
+      type: 'test'
+      ...
+    # Subtest: an unanswered curse costs real Spirit when its timer runs out
+    ok 7 - an unanswered curse costs real Spirit when its timer runs out
+      ---
+      duration_ms: 114.965167
+      type: 'test'
+      ...
+    # Subtest: the fourth cast sends a word jinx; it rewrites the unfinished word of the defender
+    ok 8 - the fourth cast sends a word jinx; it rewrites the unfinished word of the defender
+      ---
+      duration_ms: 165.938084
+      type: 'test'
+      ...
+    # Subtest: assisted Soulfire: a typist who keeps erring fills the rival Ultimate; the rival casts it, clears the lane and lands 25
+    ok 9 - assisted Soulfire: a typist who keeps erring fills the rival Ultimate; the rival casts it, clears the lane and lands 25
+      ---
+      duration_ms: 204.8305
+      type: 'test'
+      ...
+    # Subtest: client input cannot fake a Soulfire, a seal or Spirit: the intent is ignored by the engine
+    ok 10 - client input cannot fake a Soulfire, a seal or Spirit: the intent is ignored by the engine
+      ---
+      duration_ms: 17.212292
+      type: 'test'
+      ...
+    # Subtest: plays to a finish: ward break, final seal, arrival with 94% accuracy, result for both players, then late actions are ignored
+    ok 11 - plays to a finish: ward break, final seal, arrival with 94% accuracy, result for both players, then late actions are ignored
+      ---
+      duration_ms: 514.364625
+      type: 'test'
+      ...
+    # Subtest: rematch: both ready again starts a fresh match with full Spirit; one ready does not
+    ok 12 - rematch: both ready again starts a fresh match with full Spirit; one ready does not
+      ---
+      duration_ms: 476.639292
+      type: 'test'
+      ...
+    # Subtest: the match never pauses: engine time advances with no input and there is no pause message
+    ok 13 - the match never pauses: engine time advances with no input and there is no pause message
+      ---
+      duration_ms: 17.500542
+      type: 'test'
+      ...
+    # Subtest: a stalled server clock cannot fast-forward the match beyond the catch-up cap
+    ok 14 - a stalled server clock cannot fast-forward the match beyond the catch-up cap
+      ---
+      duration_ms: 15.480042
+      type: 'test'
+      ...
+    # Subtest: same seed and same intents give the same hands, events and result (deterministic)
+    ok 15 - same seed and same intents give the same hands, events and result (deterministic)
+      ---
+      duration_ms: 66.183792
+      type: 'test'
+      ...
+    1..15
+ok 7 - a real duel on the shared engine
+  ---
+  duration_ms: 2169.775625
+  type: 'suite'
+  ...
+# Subtest: broken ward lockout (engine contract: canLaunchOrdinary)
+    # Subtest: a side whose ward is broken cannot launch ordinary spells or Soulfire, threats stay, and the final seal still resolves
+    ok 1 - a side whose ward is broken cannot launch ordinary spells or Soulfire, threats stay, and the final seal still resolves
+      ---
+      duration_ms: 984.094917
+      type: 'test'
+      ...
+    1..1
+ok 8 - broken ward lockout (engine contract: canLaunchOrdinary)
+  ---
+  duration_ms: 984.554875
+  type: 'suite'
+  ...
+# Subtest: leaving, disconnecting and expiry
+    # Subtest: a disconnect during the match ends it with a clear result for the other player; no reconnect
+    ok 1 - a disconnect during the match ends it with a clear result for the other player; no reconnect
+      ---
+      duration_ms: 21.343084
+      type: 'test'
+      ...
+    # Subtest: leave during the countdown ends it for the other player
+    ok 2 - leave during the countdown ends it for the other player
+      ---
+      duration_ms: 16.218166
+      type: 'test'
+      ...
+    # Subtest: leave after a finished match closes the room for the other player
+    ok 3 - leave after a finished match closes the room for the other player
+      ---
+      duration_ms: 483.651084
+      type: 'test'
+      ...
+    # Subtest: an idle lobby expires after 10 minutes and its sockets are closed
+    ok 4 - an idle lobby expires after 10 minutes and its sockets are closed
+      ---
+      duration_ms: 8.797083
+      type: 'test'
+      ...
+    # Subtest: activity keeps a room alive; a match with no input for 10 minutes ends with an idle result and no winner
+    ok 5 - activity keeps a room alive; a match with no input for 10 minutes ends with an idle result and no winner
+      ---
+      duration_ms: 47.715875
+      type: 'test'
+      ...
+    # Subtest: heartbeat drops a connection that stops answering pings, which ends the match for the other player
+    ok 6 - heartbeat drops a connection that stops answering pings, which ends the match for the other player
+      ---
+      duration_ms: 223.461167
+      type: 'test'
+      ...
+    1..6
+ok 9 - leaving, disconnecting and expiry
+  ---
+  duration_ms: 801.66825
+  type: 'suite'
+  ...
+# Subtest: privacy
+    # Subtest: lobby payloads hold only name and appearance enums; profile text is rejected and never echoed
+    ok 1 - lobby payloads hold only name and appearance enums; profile text is rejected and never echoed
+      ---
+      duration_ms: 5.7405
+      type: 'test'
+      ...
+    # Subtest: no match frame to either player contains profile fields, seeds or the other side hand; nothing typed remains after the room closes
+    ok 2 - no match frame to either player contains profile fields, seeds or the other side hand; nothing typed remains after the room closes
+      ---
+      duration_ms: 53.048708
+      type: 'test'
+      ...
+    1..2
+ok 10 - privacy
+  ---
+  duration_ms: 58.974125
+  type: 'suite'
+  ...
+# Subtest: cleanup
+    # Subtest: close() empties rooms and clients, closes sockets, removes the upgrade handler and stops the timer
+    ok 1 - close() empties rooms and clients, closes sockets, removes the upgrade handler and stops the timer
+      ---
+      duration_ms: 12.853875
+      type: 'test'
+      ...
+    # Subtest: with the real timer the server ticks by itself at about 20 Hz and a closed server stays silent
+    ok 2 - with the real timer the server ticks by itself at about 20 Hz and a closed server stays silent
+      ---
+      duration_ms: 1060.6385
+      type: 'test'
+      ...
+    1..2
+ok 11 - cleanup
+  ---
+  duration_ms: 1073.75025
+  type: 'suite'
+  ...
+1..11
+# tests 72
+# suites 11
+# pass 72
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 9451.987542

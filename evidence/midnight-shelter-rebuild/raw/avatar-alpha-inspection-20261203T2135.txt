@@ -1,0 +1,12 @@
+ember exec-f7ab9dcd-fce4-4fd3-8d0d-8a29f616c3c6.png 1024,1536,rgba alpha: 
+rowan exec-ffa97fb2-94fd-4d4c-b223-2737ee581bef.png 1024,1536,rgba alpha: 
+ash exec-26b49906-a2b8-4088-b50a-54b4f684dea8.png 1108,1420,rgba alpha: 
+morrow exec-41c70292-9079-4bb7-a318-f76e66f4c32a.png 1024,1536,rgba alpha: 
+ember alpha(0-255): lavfi.signalstats.YMIN=0 lavfi.signalstats.YAVG=155.193 lavfi.signalstats.YMAX=254 
+rowan alpha(0-255): lavfi.signalstats.YMIN=0 lavfi.signalstats.YAVG=158.581 lavfi.signalstats.YMAX=254 
+ash alpha(0-255): lavfi.signalstats.YMIN=0 lavfi.signalstats.YAVG=167.227 lavfi.signalstats.YMAX=255 
+morrow alpha(0-255): lavfi.signalstats.YMIN=0 lavfi.signalstats.YAVG=174.069 lavfi.signalstats.YMAX=254 
+ember 40:40:0:0=0 40:40:iw-40:0=0 40:40:0:ih-40=0 40:40:iw-40:ih-40=0 iw/5:ih/8:iw*2/5:ih/8=227.521
+rowan 40:40:0:0=0 40:40:iw-40:0=0 40:40:0:ih-40=0 40:40:iw-40:ih-40=21.3675 iw/5:ih/8:iw*2/5:ih/8=193.312
+ash 40:40:0:0=0 40:40:iw-40:0=0 40:40:0:ih-40=46.5194 40:40:iw-40:ih-40=0 iw/5:ih/8:iw*2/5:ih/8=231.422
+morrow 40:40:0:0=0 40:40:iw-40:0=0 40:40:0:ih-40=0 40:40:iw-40:ih-40=0 iw/5:ih/8:iw*2/5:ih/8=246.072

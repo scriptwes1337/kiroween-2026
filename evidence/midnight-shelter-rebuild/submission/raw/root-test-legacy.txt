@@ -1,0 +1,494 @@
+
+> midnight-shelter-launcher@0.1.0 test:legacy
+> node --test test/core.test.js test/ui-static.test.js test/trust.test.js test/generated.test.js test/hook.test.js
+
+TAP version 13
+# Subtest: stop code must be exactly five digits
+ok 1 - stop code must be exactly five digits
+  ---
+  duration_ms: 1.49075
+  type: 'test'
+  ...
+# Subtest: every scenario pairs with a known stop and a replay
+ok 2 - every scenario pairs with a known stop and a replay
+  ---
+  duration_ms: 0.791625
+  type: 'test'
+  ...
+# Subtest: after-midnight clock keeps its service date and gets an explicit calendar date
+ok 3 - after-midnight clock keeps its service date and gets an explicit calendar date
+  ---
+  duration_ms: 1.233334
+  type: 'test'
+  ...
+# Subtest: month and year rollover
+ok 4 - month and year rollover
+  ---
+  duration_ms: 0.148208
+  type: 'test'
+  ...
+# Subtest: missing or malformed service date or clock is unknown (null)
+ok 5 - missing or malformed service date or clock is unknown (null)
+  ---
+  duration_ms: 0.070917
+  type: 'test'
+  ...
+# Subtest: date grouping: rows group by the actual calendar date, with real date headings
+ok 6 - date grouping: rows group by the actual calendar date, with real date headings
+  ---
+  duration_ms: 0.957375
+  type: 'test'
+  ...
+# Subtest: two different service dates landing on the SAME actual date share one group
+ok 7 - two different service dates landing on the SAME actual date share one group
+  ---
+  duration_ms: 0.217333
+  type: 'test'
+  ...
+# Subtest: ONE service date spanning midnight is split into two actual-date groups
+ok 8 - ONE service date spanning midnight is split into two actual-date groups
+  ---
+  duration_ms: 0.198583
+  type: 'test'
+  ...
+# Subtest: unknown date or time stays in unknownRows, never in a dated group
+ok 9 - unknown date or time stays in unknownRows, never in a dated group
+  ---
+  duration_ms: 0.444625
+  type: 'test'
+  ...
+# Subtest: missing date or time is shown as unknown, never inferred, and never "no buses"
+ok 10 - missing date or time is shown as unknown, never inferred, and never "no buses"
+  ---
+  duration_ms: 0.452917
+  type: 'test'
+  ...
+# Subtest: when only unknown records remain the answer is "can't tell", not "no departures"
+ok 11 - when only unknown records remain the answer is "can't tell", not "no departures"
+  ---
+  duration_ms: 0.137625
+  type: 'test'
+  ...
+# Subtest: truly empty stop says nothing later in this demo data, not "no buses"
+ok 12 - truly empty stop says nothing later in this demo data, not "no buses"
+  ---
+  duration_ms: 0.229125
+  type: 'test'
+  ...
+# Subtest: loop return: arrival-only record never counts as a departure
+ok 13 - loop return: arrival-only record never counts as a departure
+  ---
+  duration_ms: 0.118917
+  type: 'test'
+  ...
+# Subtest: loop proof: 23:43 can board, 00:25 arrives only and cannot
+ok 14 - loop proof: 23:43 can board, 00:25 arrives only and cannot
+  ---
+  duration_ms: 0.222292
+  type: 'test'
+  ...
+# Subtest: after the last outbound boarding the loop terminus has no departure despite a later arrival
+ok 15 - after the last outbound boarding the loop terminus has no departure despite a later arrival
+  ---
+  duration_ms: 0.128958
+  type: 'test'
+  ...
+# Subtest: late replay or outage: proof never claims a departure from stale or timetable data
+ok 16 - late replay or outage: proof never claims a departure from stale or timetable data
+  ---
+  duration_ms: 1.348958
+  type: 'test'
+  ...
+# Subtest: stale priority: an earlier stale row beats a later fresh row, and its time is never headline or NEXT
+ok 17 - stale priority: an earlier stale row beats a later fresh row, and its time is never headline or NEXT
+  ---
+  duration_ms: 0.192125
+  type: 'test'
+  ...
+# Subtest: stale boundary: 5 min old is still ESTIMATED, 6 min is STALE
+ok 18 - stale boundary: 5 min old is still ESTIMATED, 6 min is STALE
+  ---
+  duration_ms: 0.072042
+  type: 'test'
+  ...
+# Subtest: feed outage: unconfirmed headline, no NEXT, old time and age only as evidence
+ok 19 - feed outage: unconfirmed headline, no NEXT, old time and age only as evidence
+  ---
+  duration_ms: 0.149916
+  type: 'test'
+  ...
+# Subtest: outage with no rows is still unconfirmed, never "no departures"
+ok 20 - outage with no rows is still unconfirmed, never "no departures"
+  ---
+  duration_ms: 0.050209
+  type: 'test'
+  ...
+# Subtest: fresh estimate is ESTIMATED, timetable-only is SCHEDULED (maybe, not confirmed)
+ok 21 - fresh estimate is ESTIMATED, timetable-only is SCHEDULED (maybe, not confirmed)
+  ---
+  duration_ms: 0.092375
+  type: 'test'
+  ...
+# Subtest: no copy claims live data or geography
+ok 22 - no copy claims live data or geography
+  ---
+  duration_ms: 0.361625
+  type: 'test'
+  ...
+# Subtest: outage on a fresh estimate: UNCONFIRMED evidence, no large estimate, no boarding claim, timetable stays timetable
+ok 23 - outage on a fresh estimate: UNCONFIRMED evidence, no large estimate, no boarding claim, timetable stays timetable
+  ---
+  duration_ms: 0.197708
+  type: 'test'
+  ...
+# Subtest: every shipped stop time declares boarding permission explicitly; loop returns are not_allowed
+ok 24 - every shipped stop time declares boarding permission explicitly; loop returns are not_allowed
+  ---
+  duration_ms: 0.076
+  type: 'test'
+  ...
+# Subtest: boardingOf: only the exact strings allowed / not_allowed are recognised, all else is unknown
+ok 25 - boardingOf: only the exact strings allowed / not_allowed are recognised, all else is unknown
+  ---
+  duration_ms: 0.054833
+  type: 'test'
+  ...
+# Subtest: missing or unrecognised permission is UNKNOWN even when a departure time exists
+ok 26 - missing or unrecognised permission is UNKNOWN even when a departure time exists
+  ---
+  duration_ms: 0.115458
+  type: 'test'
+  ...
+# Subtest: allowed pickup with a missing departure is UNKNOWN (missing data), not drop-off only
+ok 27 - allowed pickup with a missing departure is UNKNOWN (missing data), not drop-off only
+  ---
+  duration_ms: 0.045291
+  type: 'test'
+  ...
+# Subtest: explicit not_allowed is never a departure or NEXT, even with a departure time present
+ok 28 - explicit not_allowed is never a departure or NEXT, even with a departure time present
+  ---
+  duration_ms: 0.101458
+  type: 'test'
+  ...
+# Subtest: a known no-boarding arrival still explains 12:25 am drop-off only; unreadable arrival time is never guessed
+ok 29 - a known no-boarding arrival still explains 12:25 am drop-off only; unreadable arrival time is never guessed
+  ---
+  duration_ms: 0.087667
+  type: 'test'
+  ...
+# Subtest: a loop return whose permission is not declared would be UNKNOWN, never silently drop-off only
+ok 30 - a loop return whose permission is not declared would be UNKNOWN, never silently drop-off only
+  ---
+  duration_ms: 0.064667
+  type: 'test'
+  ...
+# Subtest: invalid or future fetchedAt never yields a fresh estimate; falls back to the timetable
+ok 31 - invalid or future fetchedAt never yields a fresh estimate; falls back to the timetable
+  ---
+  duration_ms: 0.871458
+  type: 'test'
+  ...
+# Subtest: fetchedAt equal to the replay clock is allowed (age 0)
+ok 32 - fetchedAt equal to the replay clock is allowed (age 0)
+  ---
+  duration_ms: 0.056834
+  type: 'test'
+  ...
+# Subtest: stale threshold uses exact elapsed time: 5:00 is fresh, 5:01 is stale (display age alone would say 5)
+ok 33 - stale threshold uses exact elapsed time: 5:00 is fresh, 5:01 is stale (display age alone would say 5)
+  ---
+  duration_ms: 0.550208
+  type: 'test'
+  ...
+# Subtest: outage with an invalid replay feed time does not invent a feed age
+ok 34 - outage with an invalid replay feed time does not invent a feed age
+  ---
+  duration_ms: 0.109167
+  type: 'test'
+  ...
+# Subtest: parseLocalIso rejects impossible dates and out-of-range clock fields
+ok 35 - parseLocalIso rejects impossible dates and out-of-range clock fields
+  ---
+  duration_ms: 0.160791
+  type: 'test'
+  ...
+# Subtest: an impossible fetchedAt that would normalise into a recent time is never a fresh estimate
+ok 36 - an impossible fetchedAt that would normalise into a recent time is never a fresh estimate
+  ---
+  duration_ms: 0.1505
+  type: 'test'
+  ...
+# Subtest: an impossible replay clock is explicit: unknown answer, no NEXT, no epoch guess
+ok 37 - an impossible replay clock is explicit: unknown answer, no NEXT, no epoch guess
+  ---
+  duration_ms: 0.525167
+  type: 'test'
+  ...
+# Subtest: generated check (400 runs, seed 20261202): outage never yields a next bus
+ok 38 - generated check (400 runs, seed 20261202): outage never yields a next bus
+  ---
+  duration_ms: 23.126666
+  type: 'test'
+  ...
+# Subtest: generated check (400 runs, seed 20261202): unknown or missing permission is never boardable
+ok 39 - generated check (400 runs, seed 20261202): unknown or missing permission is never boardable
+  ---
+  duration_ms: 11.980459
+  type: 'test'
+  ...
+# Subtest: generated check (400 runs, seed 20261202): not_allowed never appears as a departure, unknown row or NEXT
+ok 40 - generated check (400 runs, seed 20261202): not_allowed never appears as a departure, unknown row or NEXT
+  ---
+  duration_ms: 12.690708
+  type: 'test'
+  ...
+# Subtest: generated check (400 runs, seed 20261202): a fresh estimate needs a valid update time that is not in the future and at most 5 minutes old
+ok 41 - generated check (400 runs, seed 20261202): a fresh estimate needs a valid update time that is not in the future and at most 5 minutes old
+  ---
+  duration_ms: 12.029708
+  type: 'test'
+  ...
+# Subtest: generated check (400 runs, seed 20261202): only the first listed row can be NEXT, and only when it is not unconfirmed
+ok 42 - generated check (400 runs, seed 20261202): only the first listed row can be NEXT, and only when it is not unconfirmed
+  ---
+  duration_ms: 10.847625
+  type: 'test'
+  ...
+# Subtest: generated check: service date and clock resolve to the independently computed calendar date and time
+ok 43 - generated check: service date and clock resolve to the independently computed calendar date and time
+  ---
+  duration_ms: 2.260292
+  type: 'test'
+  ...
+# Subtest: generated check: unreadable or impossible service date resolves to null, never a guess
+ok 44 - generated check: unreadable or impossible service date resolves to null, never a guess
+  ---
+  duration_ms: 6.063
+  type: 'test'
+  ...
+# Subtest: generated check: parseLocalIso agrees with the independent oracle and never normalises an impossible timestamp
+ok 45 - generated check: parseLocalIso agrees with the independent oracle and never normalises an impossible timestamp
+  ---
+  duration_ms: 8.598625
+  type: 'test'
+  ...
+# Subtest: generated check: an impossible replay clock gives an unknown or unconfirmed answer, never a next bus
+ok 46 - generated check: an impossible replay clock gives an unknown or unconfirmed answer, never a next bus
+  ---
+  duration_ms: 9.446667
+  type: 'test'
+  ...
+# Subtest: generated check: every row group heading is the real calendar date of its rows
+ok 47 - generated check: every row group heading is the real calendar date of its rows
+  ---
+  duration_ms: 12.329084
+  type: 'test'
+  ...
+# Subtest: bad candidate "ignores the outage flag" yields a repeatable counterexample
+ok 48 - bad candidate "ignores the outage flag" yields a repeatable counterexample
+  ---
+  duration_ms: 1.9215
+  type: 'test'
+  ...
+# counterexample (seed 20261202, shrunk 3x): {"now":"2026-01-01T00:00:00","feedFetchedAt":"2025-12-31T23:59:00","feedOutage":true,"stopTimes":[]}
+# Subtest: bad candidate "treats missing permission as allowed" yields a repeatable counterexample
+ok 49 - bad candidate "treats missing permission as allowed" yields a repeatable counterexample
+  ---
+  duration_ms: 2.933958
+  type: 'test'
+  ...
+# counterexample (seed 20261202, shrunk 11x): {"now":"2026-01-01T00:00:00","feedFetchedAt":"2025-12-31T23:59:00","feedOutage":false,"stopTimes":[{"tripId":"T0","route":"R","serviceDate":"2026-01-01","stopCode":"10002","arrival":"00:00:00","departure":"00:00:00","estimate":null,"boarding":"yes"}]}
+# Subtest: bad candidate "lets forbidden boarding through when a departure exists" yields a repeatable counterexample
+ok 50 - bad candidate "lets forbidden boarding through when a departure exists" yields a repeatable counterexample
+  ---
+  duration_ms: 1.322667
+  type: 'test'
+  ...
+# counterexample (seed 20261202, shrunk 12x): {"now":"2026-01-01T00:00:00","feedFetchedAt":"2025-12-31T23:59:00","feedOutage":false,"stopTimes":[{"tripId":"T0","route":"R","serviceDate":"2026-01-01","stopCode":"10002","arrival":"00:00:00","departure":"00:00:00","estimate":null,"boarding":"not_allowed"}]}
+# Subtest: bad candidate "normalises an impossible update time into a real one" yields a repeatable counterexample
+ok 51 - bad candidate "normalises an impossible update time into a real one" yields a repeatable counterexample
+  ---
+  duration_ms: 233.70675
+  type: 'test'
+  ...
+# counterexample (seed 20261202, shrunk 28x): {"now":"2026-01-01T00:00:00","feedFetchedAt":"2025-12-31T23:59:00","feedOutage":false,"stopTimes":[{"tripId":"T0","route":"R","serviceDate":"2026-01-01","stopCode":"10002","arrival":null,"departure":"00:00:00","estimate":{"time":"00:00:00","fetchedAt":"2025-12-31T23:59:60"},"boarding":"allowed"}]}
+# Subtest: bad candidate "accepts any update time as fresh" yields a repeatable counterexample
+ok 52 - bad candidate "accepts any update time as fresh" yields a repeatable counterexample
+  ---
+  duration_ms: 2.952375
+  type: 'test'
+  ...
+# counterexample (seed 20261202, shrunk 18x): {"now":"2026-01-01T00:00:00","feedFetchedAt":"2025-12-31T23:59:00","feedOutage":false,"stopTimes":[{"tripId":"T0","route":"R","serviceDate":"2026-01-01","stopCode":"10002","arrival":"00:00:00","departure":"00:00:00","estimate":{"time":"00:00:00","fetchedAt":"2025-12-31T23:54:59"},"boarding":"allowed"}]}
+# Subtest: hook definition uses the documented v1 format, one local command, no tool or file triggers
+ok 53 - hook definition uses the documented v1 format, one local command, no tool or file triggers
+  ---
+  duration_ms: 2.047917
+  type: 'test'
+  ...
+# Subtest: event names are allow-listed; everything else becomes "unknown"
+ok 54 - event names are allow-listed; everything else becomes "unknown"
+  ---
+  duration_ms: 0.121625
+  type: 'test'
+  ...
+# Subtest: persisted line holds only timestamp, event, exit status and counts
+ok 55 - persisted line holds only timestamp, event, exit status and counts
+  ---
+  duration_ms: 0.986916
+  type: 'test'
+  ...
+# Subtest: the hook only runs this project's trust tests
+ok 56 - the hook only runs this project's trust tests
+  ---
+  duration_ms: 0.113667
+  type: 'test'
+  ...
+# Subtest: recursion guard: with the guard variable set the script does nothing and writes nothing
+ok 57 - recursion guard: with the guard variable set the script does nothing and writes nothing
+  ---
+  duration_ms: 85.413583
+  type: 'test'
+  ...
+# Subtest: the real decide() passes every challenge, with observed text for each
+ok 58 - the real decide() passes every challenge, with observed text for each
+  ---
+  duration_ms: 4.11525
+  type: 'test'
+  ...
+# Subtest: faulty candidate is detected: ignores the outage flag
+ok 59 - faulty candidate is detected: ignores the outage flag
+  ---
+  duration_ms: 0.5625
+  type: 'test'
+  ...
+# Subtest: faulty candidate is detected: treats missing permission as allowed
+ok 60 - faulty candidate is detected: treats missing permission as allowed
+  ---
+  duration_ms: 0.294875
+  type: 'test'
+  ...
+# Subtest: faulty candidate is detected: derives permission from a missing departure
+ok 61 - faulty candidate is detected: derives permission from a missing departure
+  ---
+  duration_ms: 0.225125
+  type: 'test'
+  ...
+# Subtest: faulty candidate is detected: ignores forbidden boarding
+ok 62 - faulty candidate is detected: ignores forbidden boarding
+  ---
+  duration_ms: 0.20025
+  type: 'test'
+  ...
+# Subtest: faulty candidate is detected: normalises an impossible update date
+ok 63 - faulty candidate is detected: normalises an impossible update date
+  ---
+  duration_ms: 1.33825
+  type: 'test'
+  ...
+# Subtest: faulty candidate is detected: trusts a future update time
+ok 64 - faulty candidate is detected: trusts a future update time
+  ---
+  duration_ms: 0.289166
+  type: 'test'
+  ...
+# Subtest: a candidate that throws is reported as FAIL, not as success
+ok 65 - a candidate that throws is reported as FAIL, not as success
+  ---
+  duration_ms: 0.137292
+  type: 'test'
+  ...
+# Subtest: the deliberately unsafe example fails at least the outage and unknown-permission checks
+ok 66 - the deliberately unsafe example fails at least the outage and unknown-permission checks
+  ---
+  duration_ms: 0.635167
+  type: 'test'
+  ...
+# Subtest: trust page: shared engine, no hardcoded verdicts, no eval, no network, accessible basics
+ok 67 - trust page: shared engine, no hardcoded verdicts, no eval, no network, accessible basics
+  ---
+  duration_ms: 1.690958
+  type: 'test'
+  ...
+# Subtest: a candidate that throws is FAIL on every case, including after a previous success
+ok 68 - a candidate that throws is FAIL on every case, including after a previous success
+  ---
+  duration_ms: 0.621416
+  type: 'test'
+  ...
+# Subtest: mobile-first document basics
+ok 69 - mobile-first document basics
+  ---
+  duration_ms: 1.006458
+  type: 'test'
+  ...
+# Subtest: first screen: demo banner, five-digit search, three one-click scenarios, no page-number prerequisite
+ok 70 - first screen: demo banner, five-digit search, three one-click scenarios, no page-number prerequisite
+  ---
+  duration_ms: 0.341291
+  type: 'test'
+  ...
+# Subtest: aria: polite status announcer, alert for errors, invalid state, pressed state
+ok 71 - aria: polite status announcer, alert for errors, invalid state, pressed state
+  ---
+  duration_ms: 0.120167
+  type: 'test'
+  ...
+# Subtest: keyboard: no positive tabindex, results render outside the controls so focus survives
+ok 72 - keyboard: no positive tabindex, results render outside the controls so focus survives
+  ---
+  duration_ms: 0.28275
+  type: 'test'
+  ...
+# Subtest: motion: nothing animates and nothing flashes
+ok 73 - motion: nothing animates and nothing flashes
+  ---
+  duration_ms: 0.401959
+  type: 'test'
+  ...
+# Subtest: touch targets >= 44px, visible focus ring, 320px safe layout
+ok 74 - touch targets >= 44px, visible focus ring, 320px safe layout
+  ---
+  duration_ms: 0.132
+  type: 'test'
+  ...
+# Subtest: no account, map, network, external URL or service worker in shipped code
+ok 75 - no account, map, network, external URL or service worker in shipped code
+  ---
+  duration_ms: 0.720042
+  type: 'test'
+  ...
+# Subtest: copy: demo label and source labels, no live claim
+ok 76 - copy: demo label and source labels, no live claim
+  ---
+  duration_ms: 0.105166
+  type: 'test'
+  ...
+# Subtest: help page matches the actual UI controls
+ok 77 - help page matches the actual UI controls
+  ---
+  duration_ms: 0.416167
+  type: 'test'
+  ...
+# Subtest: overnight rows are headed by the actual date, not a service night
+ok 78 - overnight rows are headed by the actual date, not a service night
+  ---
+  duration_ms: 0.348375
+  type: 'test'
+  ...
+# Subtest: icon is shipped and linked
+ok 79 - icon is shipped and linked
+  ---
+  duration_ms: 0.146041
+  type: 'test'
+  ...
+1..79
+# tests 79
+# suites 0
+# pass 79
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 480.266792
+exit 0

@@ -1,0 +1,30 @@
+{
+  "clown": {
+    "name": "Elias Grinwick",
+    "role": "The Quill Clown",
+    "before": "A carnival performer who made paper flowers for frightened children.",
+    "bargain": "When the town fell ill, he asked that the children never feel fear again. The Devil made him feed on fear instead.",
+    "rescue": "Breaking the carnival contract returns his own laughter and his name."
+  },
+  "undertaker": {
+    "name": "Tomas Vale",
+    "role": "The Pallbearer",
+    "before": "A volunteer gravedigger who stayed when everyone else fled the fever.",
+    "bargain": "He asked the Devil to bring his missing daughter home. The Devil promised a reunion, then made him bury every road out of town.",
+    "rescue": "Breaking the graveyard contract lets him search as a father, rather than a jailer."
+  },
+  "revenant": {
+    "name": "Mara Wren",
+    "role": "The Black Veil",
+    "before": "The town librarian, who sheltered neighbours between the shelves.",
+    "bargain": "She asked that the fire never reach the families inside. The Devil sealed the doors and preserved their names as prisoners in her ledger.",
+    "rescue": "Breaking the library contract frees the people behind the names."
+  },
+  "devil": {
+    "name": "The Devil",
+    "role": "Keeper of the First Contract",
+    "before": "An ancient collector who mistakes desperation for consent.",
+    "bargain": "He turns promises of rescue into ownership. Every revived enemy remains a person beneath the curse.",
+    "rescue": "Destroying the first contract releases every soul; losing adds the wizard to his collection."
+  }
+}

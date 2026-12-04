@@ -1,0 +1,85 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The source-only edits are done and both edited scripts pass `node --check`. I launched no Chrome and ran no build or server.
+
+**Log:** `/tmp/midnight-kiro-rebuild-integration-qa-prepare.log` is copied to `evidence/midnight-shelter-rebuild/kiro-owned4qa-prep.txt` (hashes match).
+
+**Spec decision applied**
+- **REQ-FDB-06 narrowed** (`requirements.md`):
+  - START AGAIN is for Bones and Storm, where the order truly restarts.
+  - An ordinary word typo keeps the typed word, shows the wrong key as pending red text, and uses the cue "FIX THE WORD: Backspace".
+  - That cue must not say START AGAIN.
+  - The old QA expectation is marked historical, and its failed run is still preserved.
+- **`design.md`** gets one table row recording this decision.
+- **REQ-FDB-08** now says active and typing text always needs 4.5:1, disabled controls are information only, gradients are judged by worst case, and image backgrounds are reported as unverified.
+- **`feedback.mjs`:** the failed-word check now asserts the "FIX THE WORD" cue, that the typed word is retained with the wrong key pending, and that the cue does not say START AGAIN. The bones/storm START AGAIN checks are unchanged.
+- **`tasks.md`:** a notes section was added. It checks no boxes, so T16 stays unchecked.
+
+**Real-blur probe (`keyboard-focus.mjs`, written but not run)**
+1. Section 2 first tries the headless `bringToFront` blur.
+2. If that fails, or `QA_FORCE_HEADFUL=1`, section 2b launches a dedicated headful Playwright Chrome with a temporary profile directory. That directory is deleted afterwards, and the user's Chrome is never touched.
+3. It disables CDP focus emulation and activates another tab. It accepts only `document.hasFocus() === false` plus a trusted `blur` event, or a hidden tab plus a trusted `visibilitychange`; synthetic events are not accepted.
+4. It then checks, in order:
+   - the pause dialog opens;
+   - nothing advances while away;
+   - focus returns with trusted events;
+   - there is no auto-resume;
+   - focus is inside the dialog;
+   - Resume restores typing;
+   - a separate hidden-lifecycle assertion passes.
+5. The result file carries `blurProbe: { headless, headful, visibilityHidden }`.
+6. If neither mode can blur the page, the verdict item fails labelled `UNVERIFIED ... NOT an app verdict` and the gap goes into `notReached`. The final pipeline therefore cannot claim all focus behaviour verified when no real blur was produced.
+7. `QA_NO_HEADFUL=1` skips the probe. That is reported as skipped, never as a pass. The headless Tab-trap checks are unchanged.
+
+**Evidence** (`integration-ui-qa.md`)
+- The old CSS, launch-text and cut-in candidates are marked historical, awaiting a stable production run.
+- The word-typo item is recorded as a spec decision.
+- The remaining items (dialog Tab trap, held Escape, stray pause, the shake-restart flake) stay unconfirmed until the final run.
+- It also lists the prepared production commands. They preserve the failing results first. Each script then runs on its own against `MS_BASE=http://127.0.0.1:4182` with `QA_MAX_MS=180000`.
+
+The four QA scripts and these spec edits are frozen, awaiting the final production aggregate. Sections 2/2b of `keyboard-focus.mjs` and the new `feedback.mjs` assertions have never been run, so the next run may expose script mistakes. No browser or server runs remain from my side, and nothing is staged or committed.

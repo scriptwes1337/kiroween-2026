@@ -1,0 +1,183 @@
+{
+  "name": "story-wins",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T21:58:05.601Z",
+  "passed": 22,
+  "failed": 0,
+  "items": [
+    {
+      "label": "chapter 1: the winning seal leads to this boss's finisher (kind finisher, outcome won)",
+      "pass": true,
+      "detail": "{\"kind\":\"finisher\",\"id\":\"finisher-clown\",\"beat\":\"seal\",\"paused\":false,\"ended\":false,\"media\":\"video\",\"mediaStatus\":\"delivered\",\"elapsed\":0,\"outcome\":\"won\",\"outcomeFrom\":\"data-outcome\",\"caption\":\"You raise your staff. The seal rune ignites between you and Grinwick.\",\"title\":null,\"actions\":[\"finale-pause\",\"finale-skip\"]}"
+    },
+    {
+      "label": "chapter 1: Skip (a click) leaves the finisher for the result",
+      "pass": true,
+      "detail": "{\"seen\":true,\"kind\":\"finisher\",\"id\":\"finisher-clown\",\"outcome\":\"won\",\"outcomeFrom\":\"data-outcome\",\"how\":\"click-skip\",\"gone\":true,\"after\":\"result\"}"
+    },
+    {
+      "label": "chapter 1 won by the bot",
+      "pass": true,
+      "detail": "{\"chapter\":1,\"bot\":{\"wpm\":110,\"err\":0.02},\"outcome\":\"won\",\"seconds\":30,\"keys\":197,\"wrongKeys\":3,\"hints\":3,\"curses\":[],\"ults\":0,\"memories\":1}"
+    },
+    {
+      "label": "after chapter 1 the player lands on the map",
+      "pass": true,
+      "detail": "map"
+    },
+    {
+      "label": "chapter 2: the winning seal leads to this boss's finisher (kind finisher, outcome won)",
+      "pass": true,
+      "detail": "{\"kind\":\"finisher\",\"id\":\"finisher-undertaker\",\"beat\":\"seal\",\"paused\":false,\"ended\":false,\"media\":\"video\",\"mediaStatus\":\"delivered\",\"elapsed\":0,\"outcome\":\"won\",\"outcomeFrom\":\"data-outcome\",\"caption\":\"You raise your staff. The seal rune ignites between you and the Pallbearer.\",\"title\":null,\"actions\":[\"finale-pause\",\"finale-skip\"]}"
+    },
+    {
+      "label": "chapter 2: Skip (a click) leaves the finisher for the result",
+      "pass": true,
+      "detail": "{\"seen\":true,\"kind\":\"finisher\",\"id\":\"finisher-undertaker\",\"outcome\":\"won\",\"outcomeFrom\":\"data-outcome\",\"how\":\"click-skip\",\"gone\":true,\"after\":\"result\"}"
+    },
+    {
+      "label": "chapter 2 won by the bot",
+      "pass": true,
+      "detail": "{\"chapter\":2,\"bot\":{\"wpm\":120,\"err\":0.015},\"outcome\":\"won\",\"seconds\":35,\"keys\":271,\"wrongKeys\":2,\"hints\":0,\"curses\":[],\"ults\":0,\"memories\":1}"
+    },
+    {
+      "label": "after chapter 2 the player lands on the map",
+      "pass": true,
+      "detail": "map"
+    },
+    {
+      "label": "chapter 3: the winning seal leads to this boss's finisher (kind finisher, outcome won)",
+      "pass": true,
+      "detail": "{\"kind\":\"finisher\",\"id\":\"finisher-revenant\",\"beat\":\"seal\",\"paused\":false,\"ended\":false,\"media\":\"video\",\"mediaStatus\":\"delivered\",\"elapsed\":0,\"outcome\":\"won\",\"outcomeFrom\":\"data-outcome\",\"caption\":\"You raise your staff. The seal rune ignites between you and the Black Veil.\",\"title\":null,\"actions\":[\"finale-pause\",\"finale-skip\"]}"
+    },
+    {
+      "label": "chapter 3: Skip (a click) leaves the finisher for the result",
+      "pass": true,
+      "detail": "{\"seen\":true,\"kind\":\"finisher\",\"id\":\"finisher-revenant\",\"outcome\":\"won\",\"outcomeFrom\":\"data-outcome\",\"how\":\"click-skip\",\"gone\":true,\"after\":\"result\"}"
+    },
+    {
+      "label": "chapter 3 won by the bot",
+      "pass": true,
+      "detail": "{\"chapter\":3,\"bot\":{\"wpm\":140,\"err\":0.01},\"outcome\":\"won\",\"seconds\":38,\"keys\":355,\"wrongKeys\":1,\"hints\":0,\"curses\":[],\"ults\":0,\"memories\":1}"
+    },
+    {
+      "label": "after chapter 3 the player lands on the map",
+      "pass": true,
+      "detail": "map"
+    },
+    {
+      "label": "Devil defeat (first story loss in the chapter): the complete defeat scene plays (no death finale)",
+      "pass": true,
+      "detail": "{\"scene\":\"defeat\"}"
+    },
+    {
+      "label": "Devil defeat: Escape (after the 400 ms guard) leaves the defeat scene for the result",
+      "pass": true,
+      "detail": "result"
+    },
+    {
+      "label": "Devil defeat: result panel with Retry focused and \"Watch the town fall\"",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Retry (Enter) goes straight to the Briefing, not a cinematic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 4: the winning seal leads to this boss's finisher (kind finisher, outcome won)",
+      "pass": true,
+      "detail": "{\"kind\":\"finisher\",\"id\":\"finisher-devil\",\"beat\":\"seal\",\"paused\":false,\"ended\":false,\"media\":\"video\",\"mediaStatus\":\"delivered\",\"elapsed\":0,\"outcome\":\"won\",\"outcomeFrom\":\"data-outcome\",\"caption\":\"You raise your staff. The seal rune ignites between you and the Devil.\",\"title\":null,\"actions\":[\"finale-pause\",\"finale-skip\"]}"
+    },
+    {
+      "label": "chapter 4: Skip (a click) leaves the finisher for the result",
+      "pass": true,
+      "detail": "{\"seen\":true,\"kind\":\"finisher\",\"id\":\"finisher-devil\",\"outcome\":\"won\",\"outcomeFrom\":\"data-outcome\",\"how\":\"click-skip\",\"gone\":true,\"after\":\"result\"}"
+    },
+    {
+      "label": "chapter 4 won by the bot",
+      "pass": true,
+      "detail": "{\"chapter\":4,\"bot\":{\"wpm\":170,\"err\":0.01},\"outcome\":\"won\",\"seconds\":58,\"keys\":607,\"wrongKeys\":3,\"hints\":0,\"curses\":[],\"ults\":1,\"memories\":2}"
+    },
+    {
+      "label": "after chapter 4 the player lands on credits",
+      "pass": true,
+      "detail": "credits"
+    },
+    {
+      "label": "no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "log": [
+    {
+      "chapter": 1,
+      "bot": {
+        "wpm": 110,
+        "err": 0.02
+      },
+      "outcome": "won",
+      "seconds": 30,
+      "keys": 197,
+      "wrongKeys": 3,
+      "hints": 3,
+      "curses": [],
+      "ults": 0,
+      "memories": 1
+    },
+    {
+      "chapter": 2,
+      "bot": {
+        "wpm": 120,
+        "err": 0.015
+      },
+      "outcome": "won",
+      "seconds": 35,
+      "keys": 271,
+      "wrongKeys": 2,
+      "hints": 0,
+      "curses": [],
+      "ults": 0,
+      "memories": 1
+    },
+    {
+      "chapter": 3,
+      "bot": {
+        "wpm": 140,
+        "err": 0.01
+      },
+      "outcome": "won",
+      "seconds": 38,
+      "keys": 355,
+      "wrongKeys": 1,
+      "hints": 0,
+      "curses": [],
+      "ults": 0,
+      "memories": 1
+    },
+    {
+      "chapter": 4,
+      "bot": {
+        "wpm": 170,
+        "err": 0.01
+      },
+      "outcome": "won",
+      "seconds": 58,
+      "keys": 607,
+      "wrongKeys": 3,
+      "hints": 0,
+      "curses": [],
+      "ults": 1,
+      "memories": 2
+    }
+  ],
+  "wallSeconds": 221,
+  "bot": "software keyboard controller at fixed WPM and error rate; not a human result"
+}

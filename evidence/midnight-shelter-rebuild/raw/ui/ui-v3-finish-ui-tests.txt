@@ -1,0 +1,22 @@
+✔ every one of the 30 spell cards has its own listed motif, and no listed id is unknown (2.391666ms)
+✔ motif and ornament are stable per id; cards that share a motif get different ornaments (0.441125ms)
+✔ cast difficulty pips follow the real incantation length at the band edges (0.165792ms)
+✔ health pulse: the latest Spirit change in the window, as a signed delta; zero impacts never pulse (0.17575ms)
+✔ clash mark sits between the two packets that met (0.139584ms)
+✔ wizard pose: panic wins over casting, a recent hit shows as hit, a recent launch as cast (0.181917ms)
+✔ rival HUD line names the move, its windup progress, the opening and a stagger; pace converts 5-char words (0.181125ms)
+✔ friendly numbers: seconds round up to a tenth, unknown waits are a dash, percentages never round up past a gate (0.087916ms)
+✔ seal accuracy status: shown only with a gate, a broken ward and accuracy below it; advice matches the engine (0.306833ms)
+✔ hint events are shown by their title, never by an internal id (REQ-FDB-03) (0.879167ms)
+✔ an urgent event is not replaced by a minor one within the hold time, but is after it (0.230958ms)
+✔ keys on a focused button: activation keys stay with the button, letters go to the battle (0.090917ms)
+✔ a finished card is one strip line: caster, spell, damage, target, pending arrival (and the heal) (0.176083ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 171.8305
+exit=0

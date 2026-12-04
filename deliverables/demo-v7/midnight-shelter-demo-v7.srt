@@ -1,0 +1,171 @@
+1
+00:00:00,440 --> 00:00:03,660
+Those creatures were our neighbours.
+
+2
+00:00:04,320 --> 00:00:09,420
+The Devil offered to save the people they loved.
+
+3
+00:00:10,520 --> 00:00:14,470
+He took their souls instead.
+
+4
+00:00:19,580 --> 00:00:23,110
+A wizard! Do a trick for me.
+
+5
+00:00:23,430 --> 00:00:26,440
+No soul left behind.
+
+6
+00:00:26,970 --> 00:00:28,790
+Choose a spell card.
+
+7
+00:00:29,330 --> 00:00:30,990
+Type the words on it.
+
+8
+00:00:31,610 --> 00:00:34,650
+Wrong keys cost Spirit—your health—
+
+9
+00:00:34,650 --> 00:00:37,030
+and help your enemy attack sooner.
+
+10
+00:00:37,890 --> 00:00:39,750
+Backspace to fix it.
+
+11
+00:00:40,130 --> 00:00:41,870
+Finish typing to cast.
+
+12
+00:00:42,130 --> 00:00:45,910
+Your spell flies across the battlefield and hits your enemy.
+
+13
+00:00:46,810 --> 00:00:49,430
+Casting spells charges Soulfire.
+
+14
+00:00:50,180 --> 00:00:52,800
+Enemies have powerful attacks too.
+
+15
+00:00:57,780 --> 00:01:01,060
+Press Shift + Enter to clear attacks and curses,
+
+16
+00:01:01,060 --> 00:01:03,880
+then blast back with Soulfire.
+
+17
+00:01:06,130 --> 00:01:07,710
+Empty their Spirit.
+
+18
+00:01:07,770 --> 00:01:10,450
+Type the final seal to defeat them.
+
+19
+00:01:10,911 --> 00:01:15,791
+Elias, your name is your own.
+
+20
+00:01:18,013 --> 00:01:19,893
+My name was Elias.
+
+21
+00:01:20,013 --> 00:01:23,943
+I dug a grave for every neighbour.
+
+22
+00:01:24,213 --> 00:01:26,843
+You preyed on their kindness.
+
+23
+00:01:33,613 --> 00:01:38,173
+Tomas, your family is waiting.
+
+24
+00:01:40,813 --> 00:01:42,693
+I am Tomas.
+
+25
+00:01:42,813 --> 00:01:44,423
+Shall I write yours next?
+
+26
+00:01:44,813 --> 00:01:49,893
+Then I will break his contracts.
+
+27
+00:01:53,613 --> 00:01:59,173
+Mara, no promise can own your soul.
+
+28
+00:02:00,813 --> 00:02:02,693
+My name is Mara.
+
+29
+00:02:02,813 --> 00:02:07,143
+You call them curses. I call them agreements.
+
+30
+00:02:07,663 --> 00:02:10,293
+Their debts end with me.
+
+31
+00:02:15,907 --> 00:02:21,087
+By this name, the last seal breaks.
+
+32
+00:02:23,413 --> 00:02:27,273
+Look! The sun! Elias, Tomas, Mara.
+
+33
+00:02:27,773 --> 00:02:29,473
+You are all here.
+
+34
+00:02:29,973 --> 00:02:32,183
+Kiro Town is alive again!
+
+35
+00:02:32,833 --> 00:02:34,493
+Battle your friends.
+
+36
+00:02:35,193 --> 00:02:36,813
+Share a room code.
+
+37
+00:02:37,313 --> 00:02:41,033
+Ready up and race to land the winning spell.
+
+38
+00:02:41,953 --> 00:02:44,573
+Kiro CLI built the battles.
+
+39
+00:02:44,633 --> 00:02:47,013
+Story screens and friend matches.
+
+40
+00:02:47,593 --> 00:02:49,613
+Specs described how they should work.
+
+41
+00:02:50,233 --> 00:02:52,373
+Steering kept the rules consistent.
+
+42
+00:02:52,553 --> 00:02:55,933
+A hook automatically checked the code and ran tests.
+
+43
+00:02:56,883 --> 00:02:59,343
+Four rivals. One keyboard.

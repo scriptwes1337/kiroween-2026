@@ -1,0 +1,521 @@
+{
+  "name": "layout",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T14:48:48.458Z",
+  "passed": 102,
+  "failed": 0,
+  "items": [
+    {
+      "label": "1280x720 title: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "1366x768 wizard: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "touch390x844 title: layout",
+      "pass": true,
+      "detail": "doc 390x874 in 390x844, vertical document scroll 874>844 (allowed on phone)"
+    },
+    {
+      "label": "touch390x844 wizard: layout",
+      "pass": true,
+      "detail": "doc 390x1524 in 390x844, vertical document scroll 1524>844 (allowed on phone)"
+    },
+    {
+      "label": "touch390x844 settings: layout",
+      "pass": true,
+      "detail": "doc 390x874 in 390x844, vertical document scroll 874>844 (allowed on phone)"
+    },
+    {
+      "label": "1280x720 wizard: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "1366x768 prologue: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "1366x768 title: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "touch390x844 prologue: layout",
+      "pass": true,
+      "detail": "doc 390x844 in 390x844"
+    },
+    {
+      "label": "1280x720 settings: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "touch390x844 gallery: layout",
+      "pass": true,
+      "detail": "doc 390x1396 in 390x844, vertical document scroll 1396>844 (allowed on phone)"
+    },
+    {
+      "label": "1280x720 prologue: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "1280x720 curse-swarm: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "touch390x844 curse-swarm: layout",
+      "pass": true,
+      "detail": "doc 390x1136 in 390x844, vertical document scroll 1136>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1366x768 curse-swarm: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1280x720 gallery: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "1366x768 settings: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "touch390x844 credits: layout",
+      "pass": true,
+      "detail": "doc 390x1185 in 390x844, vertical document scroll 1185>844 (allowed on phone)"
+    },
+    {
+      "label": "1280x720 credits: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "touch390x844 lesson-cast: layout",
+      "pass": true,
+      "detail": "doc 390x1700 in 390x844, vertical document scroll 1700>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1366x768 gallery: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "touch390x844 practice: layout",
+      "pass": true,
+      "detail": "doc 390x893 in 390x844, vertical document scroll 893>844 (allowed on phone)"
+    },
+    {
+      "label": "1366x768 lesson-cast: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1280x720 curse-ink: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "touch390x844 curse-ink: layout",
+      "pass": true,
+      "detail": "doc 390x1087 in 390x844, vertical document scroll 1087>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1366x768 credits: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "1366x768 curse-ink: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1280x720 practice: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "touch390x844 lesson-typo: layout",
+      "pass": true,
+      "detail": "doc 390x1750 in 390x844, vertical document scroll 1750>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1280x720 lesson-cast: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1366x768 lesson-typo: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1366x768 practice: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "touch390x844 lesson-heal: layout",
+      "pass": true,
+      "detail": "doc 390x1868 in 390x844, vertical document scroll 1868>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "touch390x844 result: layout",
+      "pass": true,
+      "detail": "doc 390x844 in 390x844"
+    },
+    {
+      "label": "touch390x844 statics: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "1280x720 lesson-typo: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "touch390x844 curse-bones: layout",
+      "pass": true,
+      "detail": "doc 390x1116 in 390x844, vertical document scroll 1116>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1366x768 lesson-heal: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1280x720 curse-bones: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1280x720 result: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "touch390x844 lesson-curse: layout",
+      "pass": true,
+      "detail": "doc 390x1696 in 390x844, vertical document scroll 1696>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1280x720 statics: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "1366x768 curse-bones: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1280x720 lesson-heal: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1366x768 result: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "touch390x844 lesson-memory: layout",
+      "pass": true,
+      "detail": "doc 390x1406 in 390x844, vertical document scroll 1406>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1366x768 lesson-curse: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1366x768 statics: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "1280x720 lesson-curse: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "touch390x844 curse-storm: layout",
+      "pass": true,
+      "detail": "doc 390x1140 in 390x844, vertical document scroll 1140>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1280x720 curse-storm: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "touch390x844 lesson-ultimate: layout",
+      "pass": true,
+      "detail": "doc 390x1582 in 390x844, vertical document scroll 1582>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1366x768 curse-storm: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1366x768 lesson-memory: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1280x720 lesson-memory: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "touch390x844 curse-mirror: layout",
+      "pass": true,
+      "detail": "doc 390x1087 in 390x844, vertical document scroll 1087>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "touch390x844 chapter-intro: layout",
+      "pass": true,
+      "detail": "doc 390x844 in 390x844"
+    },
+    {
+      "label": "1280x720 curse-mirror: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1366x768 lesson-ultimate: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1366x768 curse-mirror: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1280x720 lesson-ultimate: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1366x768 chapter-intro: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "1280x720 chapter-intro: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "touch390x844 briefing: layout",
+      "pass": true,
+      "detail": "doc 390x844 in 390x844"
+    },
+    {
+      "label": "touch390x844 battle-hand: layout",
+      "pass": true,
+      "detail": "doc 390x1436 in 390x844, vertical document scroll 1436>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1366x768 briefing: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "1280x720 briefing: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "touch390x844 battle-cast: layout",
+      "pass": true,
+      "detail": "doc 390x1144 in 390x844, vertical document scroll 1144>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1366x768 battle-hand: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1280x720 battle-hand: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "touch390x844 jinx-telegraph: layout",
+      "pass": true,
+      "detail": "doc 390x1309 in 390x844, vertical document scroll 1309>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "touch390x844 curses: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "1280x720 jinx-telegraph: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1280x720 curses: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "1280x720 battle-cast: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1366x768 battle-cast: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1366x768 jinx-telegraph: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1366x768 curses: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "touch390x844 hint: layout",
+      "pass": true,
+      "detail": "doc 390x1098 in 390x844, vertical document scroll 1098>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "touch390x844 memory-ready: layout",
+      "pass": true,
+      "detail": "doc 390x1098 in 390x844, vertical document scroll 1098>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "touch390x844 memory-study: layout",
+      "pass": true,
+      "detail": "doc 390x1098 in 390x844, vertical document scroll 1098>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1280x720 hint: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1366x768 hint: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1280x720 memory-ready: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1366x768 memory-ready: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1280x720 memory-study: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "touch390x844 memory-hidden: layout",
+      "pass": true,
+      "detail": "doc 390x1122 in 390x844, vertical document scroll 1122>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1366x768 memory-study: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "touch390x844 pause: layout",
+      "pass": true,
+      "detail": "doc 390x1122 in 390x844, vertical document scroll 1122>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "touch390x844 quit: layout",
+      "pass": true,
+      "detail": "doc 390x1122 in 390x844, vertical document scroll 1122>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "touch390x844 map: layout",
+      "pass": true,
+      "detail": "doc 390x1871 in 390x844, vertical document scroll 1871>844 (allowed on phone)"
+    },
+    {
+      "label": "touch390x844 journey: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "1280x720 memory-hidden: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1280x720 pause: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1366x768 memory-hidden: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1280x720 quit: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1366x768 pause: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1280x720 map: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "1280x720 journey: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "1366x768 quit: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1366x768 map: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "1366x768 journey: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "wallSeconds": 46,
+  "maxMs": 180000
+}

@@ -1,0 +1,331 @@
+Preserved 36 earlier result file(s) in /Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/results/previous/2026-12-03T21-29-27-555Z
+QA against http://127.0.0.1:4182, 4 scripts, sequential.
+
+=== layout (watchdog 180 s, hard kill 185 s) ===
+PASS  1366x768 title: layout  (doc 1366x768 in 1366x768)
+PASS  touch390x844 title: layout  (doc 390x874 in 390x844, vertical document scroll 874>844 (allowed on phone))
+PASS  touch390x844 opening: layout  (doc 390x844 in 390x844)
+PASS  1280x720 title: layout  (doc 1280x720 in 1280x720)
+PASS  1280x720 opening: layout  (doc 1280x720 in 1280x720)
+PASS  1366x768 opening: layout  (doc 1366x768 in 1366x768)
+PASS  touch390x844 settings: layout  (doc 390x874 in 390x844, vertical document scroll 874>844 (allowed on phone))
+PASS  1366x768 settings: layout  (doc 1366x768 in 1366x768)
+PASS  1280x720 curse-swarm: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  1280x720 settings: layout  (doc 1280x720 in 1280x720)
+PASS  1366x768 curse-swarm: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  touch390x844 curse-swarm: layout  (doc 390x1136 in 390x844, vertical document scroll 1136>844 (allowed on phone), 8 regions)
+PASS  touch390x844 prologue: layout  (doc 390x844 in 390x844)
+PASS  touch390x844 gallery: layout  (doc 390x1396 in 390x844, vertical document scroll 1396>844 (allowed on phone))
+PASS  1280x720 prologue: layout  (doc 1280x720 in 1280x720)
+PASS  1366x768 gallery: layout  (doc 1366x768 in 1366x768)
+PASS  1366x768 prologue: layout  (doc 1366x768 in 1366x768)
+PASS  1280x720 gallery: layout  (doc 1280x720 in 1280x720)
+PASS  touch390x844 credits: layout  (doc 390x1331 in 390x844, vertical document scroll 1331>844 (allowed on phone))
+PASS  1366x768 credits: layout  (doc 1366x768 in 1366x768)
+PASS  1280x720 credits: layout  (doc 1280x720 in 1280x720)
+PASS  1280x720 curse-ink: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  touch390x844 curse-ink: layout  (doc 390x1087 in 390x844, vertical document scroll 1087>844 (allowed on phone), 8 regions)
+PASS  touch390x844 practice: layout  (doc 390x893 in 390x844, vertical document scroll 893>844 (allowed on phone))
+PASS  1366x768 curse-ink: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  1366x768 practice: layout  (doc 1366x768 in 1366x768)
+PASS  1280x720 practice: layout  (doc 1280x720 in 1280x720)
+PASS  1280x720 curse-bones: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  touch390x844 lesson-cast: layout  (doc 390x1488 in 390x844, vertical document scroll 1488>844 (allowed on phone), 8 regions)
+PASS  1280x720 lesson-cast: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  touch390x844 result: layout  (doc 390x844 in 390x844)
+PASS  touch390x844 curse-bones: layout  (doc 390x1116 in 390x844, vertical document scroll 1116>844 (allowed on phone), 8 regions)
+PASS  1366x768 lesson-cast: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  touch390x844 statics: no page errors, no external requests
+PASS  1366x768 curse-bones: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  1366x768 result: layout  (doc 1366x768 in 1366x768)
+PASS  1280x720 result: layout  (doc 1280x720 in 1280x720)
+PASS  1366x768 statics: no page errors, no external requests
+PASS  1280x720 statics: no page errors, no external requests
+PASS  1280x720 curse-storm: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  touch390x844 curse-storm: layout  (doc 390x1140 in 390x844, vertical document scroll 1140>844 (allowed on phone), 8 regions)
+PASS  1366x768 curse-storm: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  1280x720 curse-mirror: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  touch390x844 curse-mirror: layout  (doc 390x1087 in 390x844, vertical document scroll 1087>844 (allowed on phone), 8 regions)
+PASS  1366x768 curse-mirror: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  1280x720 jinx-telegraph: layout  (doc 1280x720 in 1280x720, 8 regions)
+PASS  1280x720 curses: no page errors, no external requests
+PASS  touch390x844 jinx-telegraph: layout  (doc 390x1309 in 390x844, vertical document scroll 1309>844 (allowed on phone), 8 regions)
+PASS  touch390x844 curses: no page errors, no external requests
+PASS  1366x768 jinx-telegraph: layout  (doc 1366x768 in 1366x768, 8 regions)
+PASS  1366x768 curses: no page errors, no external requests
+FAIL  touch390x844 journey worker ran to the end  (locator.click: Timeout 10000ms exceeded. (screen=training))
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 lesson-typo  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 lesson-heal  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 lesson-long  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 lesson-counter  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 lesson-curse  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 lesson-curse-bones  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 lesson-curse-swarm  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 lesson-curse-mirror  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 lesson-curse-storm  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 lesson-memory  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 lesson-final  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 lesson-ultimate  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 lesson-boss  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 chapter-intro  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 briefing  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 battle-hand  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 battle-cast  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 hint  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 memory-ready  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 memory-study  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 memory-hidden  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 pause  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 quit  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): touch390x844 map  (not reached within the bounded run)
+FAIL  1280x720 journey worker ran to the end  (locator.click: Timeout 10000ms exceeded. (screen=training))
+FAIL  1366x768 journey worker ran to the end  (locator.click: Timeout 10000ms exceeded. (screen=training))
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 lesson-typo  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 lesson-heal  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 lesson-long  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 lesson-counter  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 lesson-curse  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 lesson-curse-bones  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 lesson-curse-swarm  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 lesson-curse-mirror  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 lesson-curse-storm  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 lesson-memory  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 lesson-final  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 lesson-ultimate  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 lesson-boss  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 chapter-intro  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 briefing  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 battle-hand  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 battle-cast  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 hint  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 memory-ready  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 memory-study  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 memory-hidden  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 pause  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 quit  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1280x720 map  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 lesson-typo  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 lesson-heal  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 lesson-long  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 lesson-counter  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 lesson-curse  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 lesson-curse-bones  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 lesson-curse-swarm  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 lesson-curse-mirror  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 lesson-curse-storm  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 lesson-memory  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 lesson-final  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 lesson-ultimate  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 lesson-boss  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 chapter-intro  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 briefing  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 battle-hand  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 battle-cast  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 hint  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 memory-ready  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 memory-study  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 memory-hidden  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 pause  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 quit  (not reached within the bounded run)
+FAIL  NOT REACHED (skipped, not a pass): 1366x768 map  (not reached within the bounded run)
+wall time 21s
+layout: 51 passed, 75 failed
+=== layout: failed (21.2 s)
+
+=== keyboard-focus (watchdog 240 s, hard kill 245 s) ===
+PASS  1 pause: a second Escape within 400 ms of opening does not close it (REQ-FLW-03 guard)  (dialog closed by the early Escape)
+PASS  1 pause: exactly one dialog is open  (pause)
+PASS  1 pause: focus is inside the dialog, on Resume  (button[resume])
+PASS  1 pause: Tab x6 never leaves the dialog  (button[pause-settings] > button[leave] > button[resume] > button[pause-settings] > button[leave] > button[resume])
+PASS  1 pause: Shift+Tab x6 never leaves the dialog  (button[leave] > button[pause-settings] > button[resume] > button[leave] > button[pause-settings] > button[resume])
+PASS  1 pause: Tab / Shift+Tab never reach an element of the page behind the dialog (background is inert)  (none (body = focus left the page document for the browser UI))
+PASS  1 pause: Tab reaches every control (3) inside the dialog  (3 distinct of 3)
+PASS  1 pause: every dialog control shows a visible focus ring >= 2 px when reached by Tab  (6 stops)
+PASS  1 pause Escape: after closing, no dialog is open and focus is the typing field within 2 frames  (dialogs none, active input[Typing field. Type t][typing])
+PASS  1 pause Escape: typing works again (a real key shows up in the page)  (pressed "H", typed "" -> "H" wrong "")
+PASS  1 pause: Enter on the focused Resume closes it (focus started on Resume)  (focus before Enter: button[resume])
+PASS  1 pause Enter: after closing, no dialog is open and focus is the typing field within 2 frames  (dialogs none, active input[Typing field. Type t][typing])
+PASS  1 pause Enter: typing works again (a real key shows up in the page)  (pressed "a", typed "H" -> "Ha" wrong "")
+PASS  1 settings: only the Settings dialog is open (no stacked pause dialog)  (settings)
+PASS  1 settings: focus is inside the dialog  (button[close-settings])
+PASS  1 settings: Tab x13 never leaves the dialog  (button[sound-toggle] > input[checkbox] > input[Master volume] > input[Music volume] > input[Effects and ambience] > input[Voice volume] > select[select-one] > input[checkbox] > button[reset-hints] > button[close-settings] > button[sound-toggle] > input[checkbox] > input[Master volume])
+PASS  1 settings: Shift+Tab x13 never leaves the dialog  (input[checkbox] > button[sound-toggle] > button[close-settings] > button[reset-hints] > input[checkbox] > select[select-one] > input[Voice volume] > input[Effects and ambience] > input[Music volume] > input[Master volume] > input[checkbox] > button[sound-toggle] > button[close-settings])
+PASS  1 settings: Tab / Shift+Tab never reach an element of the page behind the dialog (background is inert)  (none (body = focus left the page document for the browser UI))
+PASS  1 settings: Tab reaches every control (10) inside the dialog  (10 distinct of 10)
+    [3.6s] after Escape in settings: dialogs pause active button[resume]
+PASS  1 settings: Escape closes Settings and leaves exactly one dialog (the battle pause) with focus inside it  (dialogs pause, focus button[resume], inside true)
+PASS  1 settings: after closing, no dialog is open and focus is the typing field within 2 frames  (dialogs none, active input[Typing field. Type t][typing])
+PASS  1 settings: typing works again (a real key shows up in the page)  (pressed "H", typed "" -> "H" wrong "")
+PASS  1 quit: only the quit dialog is open  (quit)
+PASS  1 quit: focus is inside it, on "Stay and fight" (the safe choice)  (button[stay])
+PASS  1 quit: Tab x5 never leaves the dialog  (button[leave-confirm] > button[stay] > button[leave-confirm] > button[stay] > button[leave-confirm])
+PASS  1 quit: Shift+Tab x5 never leaves the dialog  (button[stay] > button[leave-confirm] > button[stay] > button[leave-confirm] > button[stay])
+PASS  1 quit: Tab / Shift+Tab never reach an element of the page behind the dialog (background is inert)  (none (body = focus left the page document for the browser UI))
+PASS  1 quit: Tab reaches every control (2) inside the dialog  (2 distinct of 2)
+    [5.9s] after Escape in quit: screen battle dialogs pause active button[resume]
+PASS  1 quit: Escape means stay: back in the battle, quit dialog gone (REQ-FLW-07)  (screen battle, dialogs pause)
+PASS  1 quit: at most one dialog open after Escape  (dialogs pause, focus button[resume])
+PASS  1 quit: after closing, no dialog is open and focus is the typing field within 2 frames  (dialogs none, active input[Typing field. Type t][typing])
+PASS  1 quit: typing works again (a real key shows up in the page)  (pressed "H", typed "" -> "H" wrong "")
+    [13.2s] hint opened after 6.4 s
+PASS  1 hint: only one dialog is open and focus is inside it on "Got it"  (hint focus button[hint-ok])
+PASS  1 hint: Tab x4 never leaves the dialog  (button[hint-ok] > button[hint-ok] > button[hint-ok] > button[hint-ok])
+PASS  1 hint: Shift+Tab x4 never leaves the dialog  (button[hint-ok] > button[hint-ok] > button[hint-ok] > button[hint-ok])
+PASS  1 hint: Tab / Shift+Tab never reach an element of the page behind the dialog (background is inert)  (none (body = focus left the page document for the browser UI))
+PASS  1 hint: Tab reaches every control (1) inside the dialog  (1 distinct of 1)
+PASS  1 hint: Escape does not dismiss the blocking hint and opens no second dialog (REQ-INS-03/04)  (dialogs hint)
+    [14.0s] window events during the hint test: []
+PASS  1 hint: closing the hint leaves no stray pause dialog (nothing paused it behind the hint)  (dialogs none; window blur events seen: 0)
+PASS  1 hint: after closing, no dialog is open and focus is the typing field within 2 frames  (dialogs none, active input[Typing field. Type t][typing])
+PASS  1 hint: typing works again (a real key shows up in the page)  (ghost "moon" typed "m")
+PASS  2 blur: control: the running battle moves (lane/rival-cast change over 0.9 s), so a freeze check means something  ({"lane":"","cast":"0"} -> {"lane":"","cast":"7"})
+    [17.0s] headless blur state: {"focus":false,"vis":"visible","ev":["blur"]}
+PASS  2 blur (headless): the browser really blurred the app page (document.hasFocus() false and a window blur event fired)  ({"focus":false,"vis":"visible","ev":["blur"]})
+PASS  2 blur: window blur opens the pause dialog (REQ-INP-05), exactly one dialog  (dialogs pause)
+PASS  2 blur: lane packets and rival-cast meter are frozen for 1 s while blurred  ({"lane":"","cast":"7"} -> {"lane":"","cast":"7"})
+PASS  2 blur: focus really returned (hasFocus true, focus event fired)  ({"focus":true,"ev":["blur","focus"]})
+PASS  2 blur: returning to the window does NOT auto-resume (dialog still open, battle still frozen)  (dialogs pause; {"lane":"","cast":"7"} -> {"lane":"","cast":"7"})
+PASS  2 blur: after return, focus is inside the pause dialog  (button[resume])
+PASS  2 blur Resume: after closing, no dialog is open and focus is the typing field within 2 frames  (dialogs none, active input[Typing field. Type t][typing])
+PASS  2 blur Resume: typing works again (a real key shows up in the page)  (pressed "H", typed "" -> "H" wrong "")
+PASS  2 blur: after Resume the battle runs again  ({"lane":"","cast":"10"} -> {"lane":"0.863","cast":"0"})
+PASS  2 blur: a REAL window blur or hidden tab was produced and observed (headless: blurred; headful isolated-profile probe: not needed (headless blur worked))  ({"headless":"blurred","headful":"not needed (headless blur worked)","visibilityHidden":"not-run"})
+PASS  5 quit guard: two Tab presses from Resume land on "Leave battle"  (button[leave])
+    [23.0s] held Enter on Leave battle, states seen: quit/quit; final quit/quit
+PASS  5 quit guard: held Enter on "Leave battle" opens the quit dialog and the held repeats do not dismiss it  (states: quit/quit; final quit/quit)
+    [25.2s] held Escape in battle: 68ms:pause
+PASS  5 held Escape: pause opens once and the key repeats do not close it  (dialogs over time: 68ms:pause; final pause)
+PASS  5 held Escape: the battle is never left frozen with no dialog on screen (no invisible pause)  (dialogs pause, screen battle, lane/rival {"lane":"","cast":"0"} -> {"lane":"","cast":"0"})
+    [28.2s] held Escape on the quit dialog from +100 ms: 66ms:quit/quit
+PASS  5 held Escape: a key pressed 100 ms after the quit dialog opened and then repeating does not dismiss it (REQ-FLW-03)  (states over time: 66ms:quit/quit (quit onEscape sends quit-cancel with hardcoded origin 'key' at BattleScreen.tsx:74))
+PASS  5 held Escape: the quit screen always has its dialog visible (not an invisible quit state)  (screen quit, dialogs quit, focus button[stay])
+    [29.8s] battle + goBack -> http://127.0.0.1:4182/?seed=11 screen battle dialogs pause (goBack returned null)
+PASS  7 Back in battle: stays on the app origin  (http://127.0.0.1:4182/?seed=11)
+PASS  7 Back in battle: still the battle screen, with the pause dialog open (REQ-FLW-08)  (url http://127.0.0.1:4182/?seed=11, screen battle, dialogs pause)
+PASS  7 Back in battle: the paused battle is frozen  ({"lane":"","cast":"2"} -> {"lane":"","cast":"2"})
+PASS  7 Back again in the pause dialog: still on the app origin, still one pause dialog  (http://127.0.0.1:4182/?seed=11 battle pause)
+PASS  7 Back then Resume: after closing, no dialog is open and focus is the typing field within 2 frames  (dialogs none, active input[Typing field. Type t][typing])
+PASS  7 Back then Resume: typing works again (a real key shows up in the page)  (pressed "H", typed "" -> "H" wrong "")
+PASS  7 Back on the title (3 presses): never leaves the app, still shows the title  (http://127.0.0.1:4182/?seed=11#title | http://127.0.0.1:4182/?seed=11#title | http://127.0.0.1:4182/?seed=11#title)
+PASS  7 Back on the Practice setup: stays on the app origin and shows an app screen  (http://127.0.0.1:4182/?seed=11 title)
+PASS  8 title: "Begin the story" has focus on load  (button[begin])
+    [33.7s] title tab order (DOM): sound > settings > begin > practice > duel > gallery > credits
+PASS  8 title: Begin is the first primary control in tab order  (sound > settings > begin > practice > duel > gallery > credits)
+PASS  8 title: every control reached by Tab shows a focus ring >= 2 px (outline or box-shadow spread) and matches :focus-visible  (8 stops: button[practice] > button[duel] > button[gallery] > button[credits] > body > button[sound] > button[settings] > button[begin])
+PASS  3 title: holding Enter for 1.5 s visits at most one new screen (REQ-FLW-03)  (screens seen: title > opening)
+PASS  3 title: a click on the primary control straight after the keyboard transition works (not delayed or dropped)  (466 ms, screen cinematic)
+PASS  4 cinematic: two distinct Enter presses 100 ms apart advance exactly one line (REQ-FLW-03 400 ms guard)  (line 0 -> 1 of 4)
+PASS  3 cinematic: holding Enter for 1.5 s advances at most one line and does not run through the scene  (line 1 -> 2 of 4, screens cinematic)
+    [42.2s] loss -> result; in-flight keys over 257 ms saw screens: result > result > result > result
+PASS  3 result: the battle ends in the result panel (loss reached by real typo input)  (result)
+PASS  3 result: Enter, Space, a letter and a held Enter arriving within 400 ms of the loss do not press Retry (REQ-FLW-03)  (screens result > result > result > result over 257 ms)
+PASS  6 loss: the result panel stays for >= 3 s with no automatic retry, restart or cinematic  (result)
+PASS  6 loss: Retry chapter is focused on the result panel (REQ-FLW-06)  (retry)
+PASS  6 retry: Retry (Practice) goes to the battle, never to a cinematic, and the screen stays put for 3 s  (battle)
+PASS  3 result: a click on Retry made immediately after the battle-end transition works (pointer is never guarded)  (loss -> result; click took 30 ms; screen battle)
+PASS  6 leave: Leave battle (confirmed) ends at one stable screen for 3 s, with no win or loss panel  (practice)
+PASS  no external requests
+PASS  no page errors
+NOT REACHED  2 blur: visibilitychange to hidden UNVERIFIED (not observed; headless Chrome keeps the tab "visible")
+NOT REACHED  2 blur: duel "you are away" banner is covered by qa/duel, not here
+NOT REACHED  6 retry: Story Retry -> Briefing (not an intro cinematic) is not exercised here (needs a full story run); see qa/loss-retry
+    [56.2s] wall time 56.2 s
+keyboard-focus: 82 passed, 0 failed
+=== keyboard-focus: passed (56.7 s)
+
+=== loss-retry (watchdog 180 s, hard kill 185 s) ===
+PASS  chapter 1: the first story loss plays the death finale (kind death, outcome lost)  ({"where":"finale","death":{"kind":"death","id":"death","beat":"falter","paused":false,"ended":false,"media":"video","mediaStatus":"delivered","elapsed":0,"outcome":"lost","outcomeFrom":"data-outcome","caption":"Your Spirit gives out. You stagger inside a closing occult ring.","title":null,"actions":["finale-pause","finale-skip"]}})
+PASS  chapter 1: watched to its end, Continue leaves the death finale for the result  ({"seen":true,"kind":"death","id":"death","outcome":"lost","outcomeFrom":"data-outcome","how":"watch","gone":true,"after":"result"})
+PASS  chapter 1: lost once, the result panel says why and shows accuracy  (Your Spirit is gone. / The Wayfarer has no Spirit left. Elias is still bound by his signature. Try again. / Accuracy 0.0% / 100 typos · pace 0 WPM / Your Spirit left: 0 · Grinwick's Spirit left: 60 of)
+PASS  chapter 1: Retry chapter has focus; Chapter map and Title are offered
+PASS  chapter 1: the defeat cue plays  (cue=true)
+PASS  chapter 1: nothing restarts by itself (still on the result panel after 2.5 s)
+PASS  chapter 1: the result panel does not replay the death chain (no new voice start in 2.5 s; finale voice starts 1)  ({"vResult":6,"vAfter":6,"since":[],"last":["warden-warning","player-ember-promise","clown-taunt"],"attrs":{"sound":"on","voice":"","ducked":"false"}})
+PASS  chapter 1: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice  ({"screen":"briefing","sound":"on","music":"menu","voice":"","ducked":"false","motion":"full"})
+PASS  chapter 1: a repeat loss goes straight to the result (no second death finale)  ({"again":"result","finale":null})
+PASS  chapter 1: the won retry plays the boss finisher (kind finisher, outcome won), then Skip leads to the result  ({"kind":"finisher","id":"finisher-clown","beat":"seal","paused":false,"ended":false,"media":"video","mediaStatus":"delivered","elapsed":0,"outcome":"won","outcomeFrom":"data-outcome","caption":"You raise your staff. The seal rune ignites between you and Grinwick.","title":null,"actions":["finale-pause","finale-skip"]})
+PASS  chapter 1: the retry can be won (177 keys)  (won)
+PASS  chapter 1: the victory cue plays on the result panel
+{"chapter":1,"id":"miso","loseSeconds":2,"finale":{"seen":true,"kind":"death","id":"death","outcome":"lost","outcomeFrom":"data-outcome","how":"watch","gone":true,"after":"result"},"finaleVoiceStarts":1,"panel":"Your Spirit is gone. / The Wayfarer has no Spirit left. Elias is still bound by his signature. Try again. / Accuracy 0.0% / 100 typos · pace 0 WPM / Your Spirit left: 0 · Grinwick's Spirit left: 60 of","defeatCue":true,"retryWon":true,"winKeys":177}
+PASS  chapter 1: after the release scene the player is on the map  (map)
+PASS  chapter 2: the first story loss plays the death finale (kind death, outcome lost)  ({"where":"finale","death":{"kind":"death","id":"death","beat":"falter","paused":false,"ended":false,"media":"video","mediaStatus":"delivered","elapsed":0,"outcome":"lost","outcomeFrom":"data-outcome","caption":"Your Spirit gives out. You stagger inside a closing occult ring.","title":null,"actions":["finale-pause","finale-skip"]}})
+PASS  chapter 2: Escape leaves the death finale for the result  ({"seen":true,"kind":"death","id":"death","outcome":"lost","outcomeFrom":"data-outcome","how":"key-skip","gone":true,"after":"result"})
+PASS  chapter 2: lost once, the result panel says why and shows accuracy  (Your Spirit is gone. / The Wayfarer has no Spirit left. Tomas still guards the graves. Try again. / Accuracy 0.0% / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Pallbearer's Spirit left: 90 of 90)
+PASS  chapter 2: Retry chapter has focus; Chapter map and Title are offered
+PASS  chapter 2: the defeat cue plays  (cue=true)
+PASS  chapter 2: nothing restarts by itself (still on the result panel after 2.5 s)
+PASS  chapter 2: the result panel does not replay the death chain (no new voice start in 2.5 s; finale voice starts 0)  ({"vResult":18,"vAfter":18,"since":[],"last":["warden-warning","player-ember-promise","clown-taunt"],"attrs":{"sound":"on","voice":"","ducked":"false"}})
+PASS  chapter 2: a held Enter on Retry goes to the briefing and stops there (does not start the battle)  (briefing)
+PASS  chapter 2: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice  ({"screen":"briefing","sound":"on","music":"menu","voice":"","ducked":"false","motion":"full"})
+PASS  chapter 2: the won retry plays the boss finisher (kind finisher, outcome won), then Skip leads to the result  ({"kind":"finisher","id":"finisher-undertaker","beat":"seal","paused":false,"ended":false,"media":"video","mediaStatus":"delivered","elapsed":0,"outcome":"won","outcomeFrom":"data-outcome","caption":"You raise your staff. The seal rune ignites between you and the Pallbearer.","title":null,"actions":["finale-pause","finale-skip"]})
+PASS  chapter 2: the retry can be won (241 keys)  (won)
+PASS  chapter 2: the victory cue plays on the result panel
+{"chapter":2,"id":"rattle","loseSeconds":1,"finale":{"seen":true,"kind":"death","id":"death","outcome":"lost","outcomeFrom":"data-outcome","how":"key-skip","gone":true,"after":"result"},"finaleVoiceStarts":0,"panel":"Your Spirit is gone. / The Wayfarer has no Spirit left. Tomas still guards the graves. Try again. / Accuracy 0.0% / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Pallbearer's Spirit left: 90 of 90","defeatCue":true,"retryWon":true,"winKeys":241}
+PASS  chapter 2: after the release scene the player is on the map  (map)
+PASS  chapter 3: the first story loss plays the death finale (kind death, outcome lost)  ({"where":"finale","death":{"kind":"death","id":"death","beat":"falter","paused":false,"ended":false,"media":"video","mediaStatus":"delivered","elapsed":0,"outcome":"lost","outcomeFrom":"data-outcome","caption":"Your Spirit gives out. You stagger inside a closing occult ring.","title":null,"actions":["finale-pause","finale-skip"]}})
+PASS  chapter 3: Escape leaves the death finale for the result  ({"seen":true,"kind":"death","id":"death","outcome":"lost","outcomeFrom":"data-outcome","how":"key-skip","gone":true,"after":"result"})
+PASS  chapter 3: lost once, the result panel says why and shows accuracy  (Your Spirit is gone. / The Wayfarer has no Spirit left. The names are still locked in the ledger. Try again. / Accuracy 0.0% / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Black Veil's Spirit lef)
+PASS  chapter 3: Retry chapter has focus; Chapter map and Title are offered
+PASS  chapter 3: the defeat cue plays  (cue=true)
+PASS  chapter 3: nothing restarts by itself (still on the result panel after 2.5 s)
+PASS  chapter 3: the result panel does not replay the death chain (no new voice start in 2.5 s; finale voice starts 0)  ({"vResult":29,"vAfter":29,"since":[],"last":["warden-warning","player-ember-promise","clown-taunt"],"attrs":{"sound":"on","voice":"","ducked":"false"}})
+PASS  chapter 3: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice  ({"screen":"briefing","sound":"on","music":"menu","voice":"","ducked":"false","motion":"full"})
+PASS  chapter 3: the won retry plays the boss finisher (kind finisher, outcome won), then Skip leads to the result  ({"kind":"finisher","id":"finisher-revenant","beat":"seal","paused":false,"ended":false,"media":"video","mediaStatus":"delivered","elapsed":0,"outcome":"won","outcomeFrom":"data-outcome","caption":"You raise your staff. The seal rune ignites between you and the Black Veil.","title":null,"actions":["finale-pause","finale-skip"]})
+PASS  chapter 3: the retry can be won (384 keys)  (won)
+PASS  chapter 3: the victory cue plays on the result panel
+{"chapter":3,"id":"moth","loseSeconds":1,"finale":{"seen":true,"kind":"death","id":"death","outcome":"lost","outcomeFrom":"data-outcome","how":"key-skip","gone":true,"after":"result"},"finaleVoiceStarts":0,"panel":"Your Spirit is gone. / The Wayfarer has no Spirit left. The names are still locked in the ledger. Try again. / Accuracy 0.0% / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Black Veil's Spirit lef","defeatCue":true,"retryWon":true,"winKeys":384}
+PASS  chapter 3: after the release scene the player is on the map  (map)
+PASS  chapter 4: the first Devil story loss plays the complete defeat scene (no death finale)  ({"where":"cinematic","scene":"defeat"})
+PASS  chapter 4: lost once, the result panel says why and shows accuracy  (Your Spirit is gone. / The Wayfarer has no Spirit left. Your name is in the ledger now. Try again. / Accuracy 0.0% / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Devil's Spirit left: 220 of 220 /)
+PASS  chapter 4: Retry chapter has focus; Chapter map and Title are offered
+PASS  Devil: "Watch the town fall" is offered
+PASS  chapter 4: the defeat cue plays (or the defeat scene already ended the story)  (cue=true)
+PASS  chapter 4: nothing restarts by itself (still on the result panel after 2.5 s)
+PASS  chapter 4: the result panel does not replay the death chain (no new voice start in 2.5 s; finale voice starts 1)  ({"vResult":42,"vAfter":42,"since":["player-ember-death"],"last":["player-ember-promise","clown-taunt","player-ember-death"],"attrs":{"sound":"on","voice":"","ducked":"false"}})
+PASS  Watch the town fall replays the soul-taken scene
+PASS  Esc from the replay returns to the same result panel (no loop)
+PASS  chapter 4: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice  ({"screen":"briefing","sound":"on","music":"menu","voice":"","ducked":"false","motion":"full"})
+PASS  no external requests
+PASS  no page errors
+beforeBegin1:on:briefing:begin-battle
+afterResult1:on:result:retry
+afterRetry1:on:briefing:begin-battle
+beforeBegin2:on:briefing:begin-battle
+afterResult2:on:result:retry
+afterRetry2:on:briefing:begin-battle
+beforeBegin3:on:briefing:begin-battle
+afterResult3:on:result:retry
+afterRetry3:on:briefing:begin-battle
+beforeBegin4:on:briefing:begin-battle
+afterResult4:on:result:retry
+afterRetry4:on:briefing:begin-battle
+PASS  sound stayed on for the whole journey (only the player toggles it; an Enter meant for the game never hits the Sound button)  (all on)
+loss-retry: 51 passed, 0 failed
+=== loss-retry: passed (29.8 s)
+
+=== v5-map (watchdog 300 s, hard kill 305 s) ===
+PASS  A: after the real chapter 1 win the wizard token walks to the cleared stop (data-map-travelling true, then false)  ({"t":{"travelling":true,"first":{"current":"miso","next":"rattle","travelling":"true","reduced":"false","status":"On the road from Kiro Town to Grinwick.","art":"loaded","img":{"src":"/v5/scenes/journey-map.webp","w":1600,"ok":true},"focus":"chapter-rattle","at":"town->miso"}},"a":{"current":"miso","next":"rattle","travelling":"false","reduced":"false","status":"Elias is free. Next destination: The Pallbearer.","art":"loaded","img":{"src":"/v5/scenes/journey-map.webp","w":1600,"ok":true},"focus":"chapter-rattle","at":"miso"}})
+PASS  A: the arrival is announced in the one polite status region (names Elias and the next destination)  (Elias is free. Next destination: The Pallbearer.)
+PASS  A: the painted map bitmap is loaded (data-map-art loaded, /v5/scenes/journey-map.webp decoded)  ({"src":"/v5/scenes/journey-map.webp","w":1600,"ok":true})
+PASS  A: keyboard focus starts on the next chapter button  (chapter-rattle)
+PASS  A: 1280x720: no document scroll at all, map buttons >= 44 px, every chapter button labelled  ({"docW":1280,"docH":720,"vw":1280,"vh":720,"small":[],"labels":["Play again","Continue chapter 2","Play","Play"]})
+PASS  A: 1366x768: no document scroll at all, map buttons >= 44 px, every chapter button labelled  ({"docW":1366,"docH":768,"vw":1366,"vh":768,"small":[],"labels":["Play again","Continue chapter 2","Play","Play"]})
+PASS  A: 1279x720: no horizontal overflow (vertical scroll allowed in the compact layout), map buttons >= 44 px, every chapter button labelled  ({"docW":1279,"docH":720,"vw":1279,"vh":720,"small":[],"labels":["Play again","Continue chapter 2","Play","Play"]})
+PASS  A: 1024x768: no horizontal overflow (vertical scroll allowed in the compact layout), map buttons >= 44 px, every chapter button labelled  ({"docW":1024,"docH":768,"vw":1024,"vh":768,"small":[],"labels":["Play again","Continue chapter 2","Play","Play"]})
+PASS  A: 390x844: no horizontal overflow (vertical scroll allowed in the compact layout), map buttons >= 44 px, every chapter button labelled  ({"docW":390,"docH":1673,"vw":390,"vh":844,"small":[],"labels":["Play again","Continue chapter 2","Play","Play"]})
+PASS  A: Tab moves through the map controls (chapter buttons and Title/Practice/Gallery are all reachable)  (map-title,map-practice,map-gallery,,sound,settings,chapter-miso,chapter-rattle,map-title,map-practice,map-gallery,sound)
+PASS  A: revisiting the map in the same session does not walk again
+FAIL  script ran without an exception  (locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-action=map]')[22m
+
+    at /Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/v5-map.mjs:100:40)
+v5-map: 11 passed, 1 failed
+=== v5-map: failed (73.9 s)
+
+Summary
+failed         layout            51 pass  75 fail  21.2 s
+passed         keyboard-focus    82 pass   0 fail  56.7 s
+passed         loss-retry        51 pass   0 fail  29.8 s
+failed         v5-map            11 pass   1 fail  73.9 s
+2/4 scripts passed.

@@ -1,0 +1,52 @@
+[
+  {
+    "key": "clown-intro",
+    "mp4": "video/clown-intro.mp4",
+    "poster": "video/clown-intro.webp"
+  },
+  {
+    "key": "clown-release",
+    "mp4": "video/clown-release.mp4",
+    "poster": "video/clown-release.webp"
+  },
+  {
+    "key": "devil-intro",
+    "mp4": "video/devil-intro.mp4",
+    "poster": "video/devil-intro.webp"
+  },
+  {
+    "key": "revenant-intro",
+    "mp4": "video/revenant-intro.mp4",
+    "poster": "video/revenant-intro.webp"
+  },
+  {
+    "key": "revenant-release",
+    "mp4": "video/revenant-release.mp4",
+    "poster": "video/revenant-release.webp"
+  },
+  {
+    "key": "soul-taken",
+    "mp4": "video/soul-taken.mp4",
+    "poster": "video/soul-taken.webp"
+  },
+  {
+    "key": "town-dawn",
+    "mp4": "video/town-dawn.mp4",
+    "poster": "video/town-dawn.webp"
+  },
+  {
+    "key": "town-night",
+    "mp4": "video/town-night.mp4",
+    "poster": "video/town-night.webp"
+  },
+  {
+    "key": "undertaker-intro",
+    "mp4": "video/undertaker-intro.mp4",
+    "poster": "video/undertaker-intro.webp"
+  },
+  {
+    "key": "undertaker-release",
+    "mp4": "video/undertaker-release.mp4",
+    "poster": "video/undertaker-release.webp"
+  }
+]

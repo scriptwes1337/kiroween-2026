@@ -1,0 +1,4 @@
+$ node scripts/verify-media.mjs public dist
+public: 101/101 files match
+dist: 101/101 files match
+exit=0

@@ -1,0 +1,74 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Combat v3 is in the engine and the source is now frozen. The focused engine and simulation tests pass: 160 of 160 in `raw/combat-v3-engine-tests.txt`, and `tsc --noEmit` is clean. One known break is outside my files: `tests/server.test.ts` still asserts the old `seal-flight` stage and the duel `done` lockout, around lines 864, 979 and 1000. I did not run it; root needs to update those assertions.
+
+**API for the UI** (exact types are at the top of `evidence/midnight-shelter-rebuild/combat-v3-engine.md`; every new field is optional)
+- **`effectivePace(b, side)`** returns `{ wpm, accuracy, nominalWpm, spanSeconds, keys }`. `wpm` and `accuracy` cover the last 10 s of battle time in standard 5-character words, idle time included. `nominalWpm` is the old lifetime `wpmOf`.
+- **`botMoveView(b)`** returns the rival's current move: name and kind, step (`windup`, `recovery` or `stagger`), characters typed out of needed, seconds left, damage, volley count, phase, and current characters per second. It returns null in a duel or once the rival's ward is broken.
+- **`pendingLethal(b, side)`** returns `{ packetId, secondsLeft, damage, finisher }`. It is advisory only and never blocks input.
+- **`sealInFlight(b, side)`** reports the player's own seal while it flies.
+- **`canLaunchOrdinary(b, side)`** is true until the battle has a result, including with a broken ward or a seal in flight.
+- Also exported: `planOf`, `BOSS_PLANS`, `charsPerSecond` and `unopposedDps`.
+- **Packets** carry `cardId`, `stars` and `moveId`; the seal's `cardId` is `final-seal`.
+- **Events** carry `packetId`, `cardId`, `otherPacketId`, `pos` (exact counter position, 0 to 1) and `removed` (strength taken from each packet). There are two new event kinds, `stagger` and `phase`.
+
+**What changed in play**
+- **Rival clock:** the rival types each move at its real pace, `wpm × 5 / 60` characters a second. A move launches only after its windup is fully typed, then the rival recovers.
+- **Counters:** a countered rival packet staggers the rival for a capped time, which gives the player an opening.
+- **Phases:** each chapter has its own moves and Spirit phases. The Devil goes from 4.0 to 4.3 to 5.3 damage a second if nothing is countered, with its Spirit unchanged.
+- **Curses:** the rival slows during a player's curse defence but is never frozen.
+- **Seal in flight:** the player gets a normal hand the moment the seal is typed, and stage `seal-flight` is never entered. A countered seal reopens right after the current card, which is kept.
+- **Duel:** a broken side keeps casting and can use Soulfire but cannot heal. As instructed, there is no anti-stall rule, so the broken side can still counter the winner's seal.
+- **`pressure` and `nextCastAt`:** they are now only a legacy mirror for the old HUD meter; use `botMoveView` instead.
+
+**Controller fix:** `tests/controller.ts` now schedules keys exactly, carrying the fraction between frames, with 1/60 s frames. Before, a 61 WPM and a 75 WPM controller played identically.
+
+**Devil at 98% key accuracy, 16 seeds per cell, 192 runs.** Each cell is WON / DEAD / CENSORED; CENSORED means alive at the 600 s cap and is not a loss. These are controller results, not human ones.
+
+| Strategy | 60 WPM | 61 WPM | 90 WPM | 120 WPM |
+|---|---|---|---|---|
+| strong (strongest card) | 0/16/0 | 0/16/0 | 13/3/0 | 16/0/0 |
+| medium (card near 24 characters) | 0/16/0 | 0/16/0 | 16/0/0 | 16/0/0 |
+| counter (shortest card, ward below 60) | 5/11/0 | 7/9/0 | 16/0/0 | 16/0/0 |
+
+- **61 WPM is no longer routine.** Before the change, the same controller at 60 WPM and 98% won 8 of 16.
+- **The counter strategy is strong.** At 61 WPM it wins 7 of 16 by cancelling about 44 Devil packets a fight. At 90 WPM and above, the counter and medium strategies leave the Devil almost no landed damage (0.29/s or less). If root thinks that is too strong, the lever is the Devil's stagger (0.8 s, capped at 1.5 s). I did not change balance to force a result.
+- **Effective pace runs far below key speed:** for example 45.6 for a 61 WPM controller and 86.4 at 120 WPM, because choosing, reacting and curses count as time.
+- **Rival clock measured:** the rival typed 6.9 to 9.3 characters a second while winding up. It spent 58 to 69% of the time in windup, 14 to 22% recovering and 11 to 28% staggered.
+- **At 97% key accuracy (the Devil gate), 8 seeds, 72 runs:** the 61 WPM controller won at most 1 of 8 with any strategy. The 4 CENSORED runs hovered at the gate with repeated seal recasts.
+- **Chapters 1 to 3** stay close to their old thresholds: Grinwick won 8 of 8 from 20 WPM, the Pallbearer from 30 WPM, and the Black Veil from 45 WPM.
+
+The partial interrupted sweep, the chapter sweep, the sweep scripts and byte copies of the plan and implementation logs are saved under `evidence/midnight-shelter-rebuild/` and its `raw/` folder.

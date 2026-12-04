@@ -1,0 +1,21 @@
+2026-12-03T16:39:47Z
+old pid 23010
+new pid 36837
+36837     1 /opt/homebrew/opt/node@22/bin/node --experimental-strip-types server/index.ts
+n/Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro
+node    36837 wellesley   14u  IPv4 0x669658a5088a9669      0t0  TCP 127.0.0.1:4182 (LISTEN)
+index-BmiIFo_r.js
+index-zT6_a0M0.css
+content-security-policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' ws://127.0.0.1:4182 wss://127.0.0.1:4182; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
+x-content-type-options: nosniff
+/v5/npc/warden-rowan.webp 200 image/webp 127724
+/v5/scenes/dawn-reunion.webp 200 image/webp 389332
+/v5/video/rowan-seal.mp4 200 video/mp4 1509650
+/audio/reactions-v4/devil-laugh-01.m4a 200 audio/mp4 49202
+/audio/voices-v4/warden-dawn.m4a 200 audio/mp4 142257
+/v4/video/death.mp4 200 video/mp4 2935332
+/assets/wizard/ember.webp 200 image/webp 196236
+HTTP/1.1 206 Partial Content
+content-range: bytes 0-99/1616711
+ok
+WS first message t=room code length 6

@@ -1,0 +1,42 @@
+9c9
+< //   checked against the manifest, and it is decoded with OfflineAudioContext (duration, non-zero RMS, peak). This proves
+---
+> //   checked against the manifest, and it is decoded with OfflineAudioContext (duration vs the recorded ingest duration, non-zero RMS, peak). This proves
+89c89,100
+< const rangeFor = path => /\/voices-v4\//.test(path) ? [1.0, 20] : /-laugh-\d+\.m4a$/.test(path) ? [1.5, 3.0] : [0.3, 1.5];
+---
+> // Durations (root policy v2): whole natural performances, so reaction lengths are only a SANITY range (0.15-5.0 s); the
+> // strict check is the decoded duration against the duration recorded at ingest (latest accepted ingest block), +-0.06 s.
+> // Story files are whole lines (recorded 2.92-14.27 s); sanity 1.0-20 s.
+> const rangeFor = path => /\/voices-v4\//.test(path) ? [1.0, 20] : [0.15, 5.0];
+> const EVD = join(ROOT, '..', 'evidence', 'midnight-shelter-rebuild');
+> const recorded = {};
+> for (const r of JSON.parse(readFileSync(join(EVD, 'v4-story-source-jobs.json'), 'utf8')).records) recorded[`audio/voices-v4/${r.key}.m4a`] = r.ingest?.durationSeconds;
+> for (const r of JSON.parse(readFileSync(join(EVD, 'v4-reaction-source-jobs.json'), 'utf8')).records) for (const o of r.outputs) {
+>   const blocks = Object.keys(o).filter(k => /^ingest/.test(k)).sort().map(k => o[k]).filter(b => b && b.status === 'accepted');
+>   const b = blocks[blocks.length - 1];
+>   if (b) recorded[`audio/reactions-v4/${o.key}.m4a`] = b.finalSeconds ?? b.durationSeconds;
+> }
+92,93c103,105
+<   c.ok(`file ${d.path}: served, hash matches, decodes natively, ${lo}-${hi} s, non-zero signal, peak <= -2 dBFS`,
+<     !d.error && d.status === 200 && d.shaOk && d.dur >= lo && d.dur <= hi && d.rmsDb > -60 && d.peakDb <= -1.9, JSON.stringify(d));
+---
+>   const rec = recorded[d.path];
+>   c.ok(`file ${d.path}: served, hash matches, decodes natively, duration matches the recorded ${rec ?? '?'} s (+-0.06, sanity ${lo}-${hi} s), non-zero signal, peak <= -2 dBFS`,
+>     !d.error && d.status === 200 && d.shaOk && typeof rec === 'number' && Math.abs(d.dur - rec) <= 0.06 && d.dur >= lo && d.dur <= hi && d.rmsDb > -60 && d.peakDb <= -1.9, JSON.stringify({ ...d, recorded: rec }));
+116,117c128,132
+< /** Waits real (wall) time until every reaction source started so far has ended or been stopped. Native events only. */
+< async function waitReactionsDone(maxWallMs = 4000) {
+---
+> /**
+>  * Waits real (wall) time until every reaction source started so far has ended or been stopped (native events only). The
+>  * bound comes from the actual buffer durations still playing (+1 s), capped at 6 s; no fixed take length is assumed.
+>  */
+> async function waitReactionsDone() {
+118a134,135
+>   const openNow = (await plays()).filter(x => isNV(x.url) && !x.endedWall && !x.stoppedWall);
+>   const maxWallMs = Math.min(6000, Math.max(1000, ...openNow.map(x => x.wall + x.dur * 1000 + 1000 - t0)));
+325c342
+< await until(p, n => window.__v4.plays.slice(n).some(x => /clown-laugh-\d\d/.test(x.url)), n0, 8000);
+---
+> await until(p, n => window.__v4.plays.slice(n).some(x => /clown-laugh-\d\d/.test(x.url)), n0, 10000); // death take (<= 5 s sanity) plays to its native end first

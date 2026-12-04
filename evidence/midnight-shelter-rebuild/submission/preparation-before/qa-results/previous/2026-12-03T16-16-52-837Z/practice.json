@@ -1,0 +1,109 @@
+{
+  "name": "practice",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T16:12:55.938Z",
+  "passed": 19,
+  "failed": 0,
+  "items": [
+    {
+      "label": "four rivals can be chosen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "pace presets include 10, 120 and 150",
+      "pass": true,
+      "detail": "10,32,60,90,120,150"
+    },
+    {
+      "label": "choosing the Devil sets the pace to 120",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the pace slider tops out at 150",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the pace slider bottoms out at 10",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the setup states no accuracy requirement and that story progress is not affected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "at 150 WPM the rival launches after about 0.96 s (its 12-character windup at 12.5 characters/s)",
+      "pass": true,
+      "detail": "1.02 s"
+    },
+    {
+      "label": "at 120 WPM the rival launches after about 1.20 s",
+      "pass": true,
+      "detail": "1.25 s"
+    },
+    {
+      "label": "the battle HUD and stats show no overall countdown and no accuracy requirement",
+      "pass": true,
+      "detail": "Accuracy -- Pace 0 WPM (last 1s)"
+    },
+    {
+      "label": "at 10 WPM the rival launches after about 14.4 s",
+      "pass": true,
+      "detail": "14.41 s"
+    },
+    {
+      "label": "practice is untimed: after 3 idle minutes the battle is still on (only Spirit can end it)",
+      "pass": true,
+      "detail": "battle, spirit 34"
+    },
+    {
+      "label": "the Peek control says it is free in practice",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Peek (Enter) re-shows the word and costs no Spirit in practice",
+      "pass": true,
+      "detail": "locked, 100 -> 100"
+    },
+    {
+      "label": "a practice win is possible below 90% accuracy, and the result shows accuracy as a score only (no \"needed N%\")",
+      "pass": true,
+      "detail": "outcome=won, accuracy=78.5, keys=248, wrong=43"
+    },
+    {
+      "label": "a practice battle can really be lost",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Retry in practice starts the same practice battle again (no briefing, no cinematic)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "story progress is unchanged by practice (no chapter completed, no scene seen)",
+      "pass": true,
+      "detail": "{\"completed\":[],\"trainingDone\":false,\"wizardSaved\":false,\"seenScenes\":[],\"seenHints\":[\"curse:bones\",\"curse:ink\",\"memory\",\"counter\",\"final\"]}"
+    },
+    {
+      "label": "no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "firstLaunch": {
+    "10": 14.41,
+    "120": 1.25,
+    "150": 1.02
+  }
+}

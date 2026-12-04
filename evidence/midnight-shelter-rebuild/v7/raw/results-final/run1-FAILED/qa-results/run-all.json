@@ -1,0 +1,482 @@
+{
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T22:56:51.349Z",
+  "scripts": 33,
+  "passed": 31,
+  "notPassed": 2,
+  "rows": [
+    {
+      "name": "media",
+      "file": "qa/media.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 8,
+      "passed": 20,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "cinematic",
+      "file": "qa/cinematic.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 33.9,
+      "passed": 75,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "first-use",
+      "file": "qa/first-use.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 17.6,
+      "passed": 25,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "battle-cards",
+      "file": "qa/battle-cards.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 8.6,
+      "passed": 16,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "feedback",
+      "file": "qa/feedback.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 9.4,
+      "passed": 140,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "memory-curses",
+      "file": "qa/memory-curses.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 57.6,
+      "passed": 56,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "counters",
+      "file": "qa/counters.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 6.8,
+      "passed": 20,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": [
+        "Final seal countered then recast: not reachable by real input in Story/Practice (see header). Covered only by tests/engine-final.test.ts and, for real play, by a duel."
+      ]
+    },
+    {
+      "name": "practice",
+      "file": "qa/practice.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "no-result",
+      "exit": 1,
+      "seconds": 37.6,
+      "passed": null,
+      "failed": null,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "layout",
+      "file": "qa/layout.mjs",
+      "args": [],
+      "capMs": 480000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 201.4,
+      "passed": 168,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "keyboard-focus",
+      "file": "qa/keyboard-focus.mjs",
+      "args": [],
+      "capMs": 240000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 56.7,
+      "passed": 82,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": [
+        "2 blur: visibilitychange to hidden UNVERIFIED (not observed; headless Chrome keeps the tab \"visible\")",
+        "2 blur: duel \"you are away\" banner is covered by qa/duel, not here",
+        "6 retry: Story Retry -> Briefing (not an intro cinematic) is not exercised here (needs a full story run); see qa/loss-retry"
+      ]
+    },
+    {
+      "name": "privacy",
+      "file": "qa/privacy.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 49,
+      "passed": 43,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "loss-retry",
+      "file": "qa/loss-retry.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 29,
+      "passed": 51,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "story-wins",
+      "file": "qa/story-wins.mjs",
+      "args": [],
+      "capMs": 375000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 221,
+      "passed": 22,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "v3-combat",
+      "file": "qa/v3-combat.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 17.8,
+      "passed": 37,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "v3-media",
+      "file": "qa/v3-media.mjs",
+      "args": [],
+      "capMs": 240000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 25.4,
+      "passed": 93,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "v4-audio",
+      "file": "qa/v4-audio.mjs",
+      "args": [],
+      "capMs": 425000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 74,
+      "passed": 129,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "v5-map",
+      "file": "qa/v5-map.mjs",
+      "args": [],
+      "capMs": 300000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 85.9,
+      "passed": 15,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "v7-flow",
+      "file": "qa/v7-flow.mjs",
+      "args": [],
+      "capMs": 300000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 163.9,
+      "passed": 41,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "v7-tutorial",
+      "file": "qa/v7-tutorial.mjs",
+      "args": [],
+      "capMs": 420000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 137.7,
+      "passed": 91,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "v7-layout",
+      "file": "qa/v7-layout.mjs",
+      "args": [],
+      "capMs": 420000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 45.5,
+      "passed": 15,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "v7-credits",
+      "file": "qa/v7-credits.mjs",
+      "args": [],
+      "capMs": 150000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 7.1,
+      "passed": 10,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "v7-duel",
+      "file": "qa/v7-duel.mjs",
+      "args": [],
+      "capMs": 200000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 35.9,
+      "passed": 11,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "v7-combat",
+      "file": "qa/v7-combat.mjs",
+      "args": [],
+      "capMs": 600000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 160.3,
+      "passed": 27,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "v7-seal",
+      "file": "qa/v7-seal.mjs",
+      "args": [],
+      "capMs": 330000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 127.5,
+      "passed": 10,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "v7-ult-land-miso",
+      "file": "qa/v7-ult.mjs",
+      "args": [
+        "land-miso"
+      ],
+      "capMs": 200000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 31.9,
+      "passed": 3,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "v7-ult-counter",
+      "file": "qa/v7-ult.mjs",
+      "args": [
+        "counter"
+      ],
+      "capMs": 240000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 221.7,
+      "passed": 1,
+      "failed": 2,
+      "failedChecks": [
+        "counter: a real spell met Curtain Call in the lane and countered it (the event is shown)",
+        "counter: no hit film, no -14 Spirit and no ink curse from it"
+      ],
+      "skipped": []
+    },
+    {
+      "name": "v7-ult-soulfire",
+      "file": "qa/v7-ult.mjs",
+      "args": [
+        "soulfire"
+      ],
+      "capMs": 300000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 83.8,
+      "passed": 7,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "v7-ult-lethal",
+      "file": "qa/v7-ult.mjs",
+      "args": [
+        "lethal"
+      ],
+      "capMs": 340000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 128.2,
+      "passed": 2,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "v7-ult-reduced",
+      "file": "qa/v7-ult.mjs",
+      "args": [
+        "reduced"
+      ],
+      "capMs": 200000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 30.5,
+      "passed": 2,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "duel",
+      "file": "qa/duel.mjs",
+      "args": [
+        "core"
+      ],
+      "capMs": 170000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 36.3,
+      "passed": 62,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "duel-lockout",
+      "file": "qa/duel.mjs",
+      "args": [
+        "lockout"
+      ],
+      "capMs": 120000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 23.6,
+      "passed": 25,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "duel-recast",
+      "file": "qa/duel.mjs",
+      "args": [
+        "recast"
+      ],
+      "capMs": 90000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 19.6,
+      "passed": 31,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "duel-phone",
+      "file": "qa/duel.mjs",
+      "args": [
+        "phone"
+      ],
+      "capMs": 60000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 6.3,
+      "passed": 18,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    }
+  ],
+  "retired": [
+    {
+      "file": "qa/wizard.mjs",
+      "covered": "wizard creation, live preview, voice choice, name length, HTML in fields, reload restore",
+      "replacement": "superseded: no editor exists. Fixed identity and old-identity migration: v7-flow A/B, privacy M/B/C; no chooser on any screen: v7-flow B, v3-media, v4-audio; wire name/look: privacy D, v7-duel, duel core; name bound: tests/server-protocol.test.ts"
+    },
+    {
+      "file": "qa/tutorial.mjs",
+      "covered": "5-lesson Training Hall played for real, skip paths, key guard, stored profile afterwards",
+      "replacement": "v7-tutorial (all 14 lessons, Start/action/guarded Continue, focus), layout and v7-layout (14 lesson texts visible), first-use (lesson 1, Back pause, skip to map), v7-flow A (profile holds nothing typed)"
+    },
+    {
+      "file": "qa/v4-cinematics.mjs",
+      "covered": "finisher only after a real seal, death only after a real loss, finale skip/pause/reduced motion, Soulfire cut-in 3 s, custom-wizard framing, native clip probes",
+      "replacement": "v7-seal and story-wins (finisher after the real seal, click skip), v7-flow D/E and loss-retry (first-loss townfall and neutral film, Esc skip, watch to end), v7-ult soulfire/reduced and duel core (cut-in film, reduced-motion still), cinematic (Space pause in story films), media + verify:media (all shipped clips). Custom-wizard framing: superseded. Space pause inside a real finale (timeline and native video hold, resume, Skip): v7-seal F. Soulfire cut-in held while paused (engine data-cutin-left and native clip frozen 1.4 s, Resume plays the remainder, full 3.0 s unpaused): v7-ult-soulfire"
+    }
+  ]
+}

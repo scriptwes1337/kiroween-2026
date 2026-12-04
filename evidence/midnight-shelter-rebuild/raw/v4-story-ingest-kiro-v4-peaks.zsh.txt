@@ -1,0 +1,11 @@
+#!/bin/zsh
+# Where are the peaks? Per 10 ms window peak levels for the clips whose gain was capped by the peak. Temporary helper.
+cd /tmp/kiro-v4-story-stage
+for k in player-ash-defy undertaker-memory warden-revenant revenant-release warden-curse; do
+  pk=($(ffmpeg -hide_banner -i $k.wav -af "asetnsamples=n=441:p=0,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.Peak_level:file=-" -f null - 2>/dev/null | grep Peak_level | cut -d= -f2 | awk '{print ($1=="-inf")?-120:$1}'))
+  top=$(printf '%s\n' $pk | sort -n | tail -1)
+  c6=$(printf '%s\n' $pk | awk -v t=$top '$1>t-6' | wc -l | tr -d ' ')
+  c10=$(printf '%s\n' $pk | awk -v t=$top '$1>t-10' | wc -l | tr -d ' ')
+  idx=0; for i in {1..$#pk}; do [[ $pk[i] == $top ]] && idx=$i; done
+  echo "$k: max10msPeak=$top dB at $(( (idx-1)*0.01 ))s; windows within 6 dB of max=$c6, within 10 dB=$c10 of $#pk"
+done

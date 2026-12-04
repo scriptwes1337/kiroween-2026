@@ -1,0 +1,371 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the content extraction. Let me look at legacy data structures I need.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Need to recreate typing.ts.
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Typecheck is real. Now curses, memory, jinx, ultimate tests.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now storage, input, content, media and provenance tests.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the activity record.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The file count is 17, not 15. I'll correct that in the activity record.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+T01–T05 are done and checked off. The foundation passes every check I ran: typecheck, `npm test`, `npm run build`, `verify:media` and `verify:provenance`. This is engine, content, flow and storage only. There is no playable UI, no duel server, no audio and no Chrome QA yet.
+
+## Plan corrections
+- **Privacy:** pronouns, biography and settings never leave the browser. Duel keystrokes do go to the same-origin server, because it is authoritative. They are used only for the match and never persisted. The lobby payload carries a name and appearance values only.
+- **Word jinx** is kept as `REQ-CHL-05`. It is a later-boss attack that telegraphs for 1 second and shows the old and new word. It rewrites only the unfinished word and keeps attempts and accuracy. Memory and the final seal resist it with a bounded, reported Spirit loss.
+- **Input guard:** the 400 ms guard applies to keyboard events only; clicks and taps are never delayed. A curse's timer runs; only hints, the ultimate cut-in and pause freeze clocks.
+- **`.kiro/README.md`** now says the rebuild specs were written before implementation. T00 is checked.
+- **Plan log:** `evidence/midnight-shelter-rebuild/kiro-plan.txt` is an identical copy of `/tmp/midnight-kiro-rebuild-plan.log` (same SHA-256 before and after).
+
+## Built in `midnight-shelter-kiro/`
+- **Scaffold:** exact-pinned dependencies with a lockfile, Vite + React + strict TypeScript 7.0.2, and a static server on port 4182. Path traversal returns 400 in a curl smoke test. The scripts are `typecheck`, `test`, `build`, `start`, `dev`, `qa`, `verify:media` and `verify:provenance`. `qa` exits 2 on purpose until QA scripts exist.
+- **Media:** all 101 files are copied byte-for-byte and verify 101/101 in both `public` and `dist`. I deliberately altered a copy, `verify:media` caught it, and after restoring the exact bytes it passed again.
+- **Content:** JSON extracted once from the baseline, with counts frozen in a snapshot: 30 spells, 10 videos, 39 voices, 4 bosses and 10 scenes. Credits separate MiniMax Design from built-in image generation and code art.
+- **Engine** (shared by Story, Practice and Training, and usable for the server-authoritative duel later):
+  - cards and seeded hands
+  - correct-before-commit typing with typo cost and rival assist
+  - wards that heal only on a full cast
+  - five curses
+  - locked memory with peek
+  - word jinx
+  - ultimate cut-in
+  - real ward break and final seal, with accuracy gate and recast
+  - practice at 10–150 WPM, with nonfatal training only
+  - hints that freeze the clocks
+- **Flow, storage and input:** a pure flow reducer, validated profile storage with corruption handling, and a keyboard-to-intent mapper. The reducer's input guard behaves as described under Plan corrections.
+- **Tests:** 196 tests in 17 files pass.
+  - Full-battle runs use a software controller (fixed WPM, seeded mistakes, reaction delay). It wins and loses all four chapters.
+  - A sloppy controller cannot pass the 97% accuracy gate.
+
+## Deviation from the accepted plan
+My first simulations showed rival attacks almost never landed. Linked-word packets filled the lane, and one-for-one cancel made player and rival packets wipe each other out. I removed linked-word packets, so only a finished card launches a spell. Packets now clash by strength: the smaller strength is subtracted from both, equal packets still cancel, and the stronger one carries on weakened. I also added per-boss Spirit of 60/90/130/220. This is recorded in `REQ-BAT-08`, `REQ-BAT-14` and design §13.
+
+## What the simulations show
+At 99% key accuracy over 8 fixed seeds:
+- The Devil is lost at 40 WPM and always won from 75 WPM up.
+- Chapters take 60–250 s for the controller, which may be too long.
+
+These numbers describe game balance, not human ability. Human tuning is still needed.
+
+## Failures I hit and fixed
+- The `sed -i` call failed on macOS and silently skipped `typing.ts`; I noticed the missing file and rewrote it.
+- A controller bug made every skill type at 240 WPM; I fixed it and discarded the first simulation table.
+- A test caught an engine bug: a NaN practice pace produced a NaN rival WPM. `createBattle` now handles it.
+- The first flow trap test reported false traps because the exploration cap cut off states. States are now merged for that check.
+
+## Next steps
+- T06: design system and layout shell.
+- T07: title, wizard, credits and gallery.
+- T08: cinematic screen and audio controller.
+- T09–T11: battle UI with Chrome QA.
+- T12–T13: story flow and practice.
+- T14–T15: duel server on the shared engine, plus the two-browser test.
+- T16–T18: keyboard and phone QA, production verification, docs.
+
+Everything is in `evidence/midnight-shelter-rebuild/`: `activity.md` is the record, and `raw/` holds the unedited command output. No legacy file changed, and nothing was committed, pushed or deployed.

@@ -1,0 +1,80 @@
+zsh:1: no matches found: --include=*.tsx
+// The customisable wizard, drawn in code (deterministic SVG). Written fresh for this app: no raster art, no legacy art code.
+import type { Look } from '../services/storage.ts';
+
+const SKIN = { porcelain: '#f1d9c8', sand: '#e0b88f', bronze: '#bd8250', umber: '#8a5a38[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] Run Command
+[tool] status: Pending
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+I recommend fixed painted wizard portraits as an alternative to the current drawn wizard, plus 10 new attack and hit sound effects. Both can be added without touching the 101 existing media files. I only read files and wrote the contract to `evidence/midnight-shelter-rebuild/media-upgrade-inspection.md`; no code or media changed. Raw notes are in `/tmp/kiro-player-audio-inspect.log`.
+
+**What exists now**
+- **Wizard:** drawn in code by `src/ui/WizardSvg.tsx`, wrapped as `WizardFace` in `Portraits.tsx`. It is rendered at 13 places in 7 files: `Hud`, `Stage`, `Cutin`, `WizardScreen`, `Cinematic`, `DuelSlot` (6 uses, one mirrored) and the `Portraits.tsx` wrapper.
+- **Bosses:** painted 683×1024 WebP images with a `-stress` version for being hit. The face crops come from the `FACE` table in `Portraits.tsx`.
+- **Sound effects today:** the player's cast plays `cast`. A rival attack plays only a voice line. Every damaging arrival plays the same `hit`. There is no boss-specific or player-specific sound effect.
+
+**Avatar recommendation**
+- **Two modes:** "Painted" is a fixed illustrated wizard, with 4 to 6 presets that vary skin, hair and build. "Drawn" is today's customisable wizard, unchanged.
+- **Honest wording:** the wizard screen should say painted portraits have a fixed look. In painted mode, the robe colour shows only as a code-drawn sigil badge and frame trim, not a repaint of the art.
+- **Files per preset**, at new paths under `public/assets/wizard/`: idle, `-stress` (being attacked), `-attack` (casting) and a square `-thumb`. They should match the bosses' 683×1024 size, and face right so mirroring still works.
+- **My component:** a new `src/ui/avatar/WizardArt.tsx` (with a face version). It shows the painted image in painted mode and the existing drawn wizard otherwise. It also falls back to the drawn wizard if an image fails to load. It uses `-stress` while panicked and `-attack` for 0.6 s after the player launches a spell.
+- **Needs other owners:**
+  - The UI owner would swap the 13 render sites to `WizardArt`, one line each; `DuelSlot.tsx` is the duel owner's.
+  - Someone has to add an `appearance` field (mode, preset, sigil) to the saved profile in `storage.ts`.
+  - For duels, either keep painted portraits solo-only at first, or have the server owner accept mode and preset as fixed choices in the join payload. Either way the payload stays name plus appearance choices only.
+
+**Sound recommendation**
+- **10 new files** under `public/audio/sfx/`: an attack and a hit sound for the player and for each of the 4 bosses.
+- **Mapping in my `director.ts`:** attack sounds play when a spell is launched, and hit sounds only when it arrives, which the requirements already demand.
+
+| Event | Today | Proposed |
+|---|---|---|
+| Player launches | `cast` | `sfx/player-attack` (keep `cast` as fallback) |
+| Boss launches | voice line only | `sfx/<boss>-attack` plus the existing voice line |
+| Player hit (damage > 0) | `hit` + hurt line | `sfx/player-hit` + hurt line |
+| Boss hit (damage > 0) | `hit` | `sfx/<boss>-hit` |
+
+Zero-damage arrivals, counters, curses and the ultimate stay as they are. In a duel the opponent is a wizard, so it would use the player sounds; that wiring is in the duel owner's code. No change to the audio controller is needed, because these file names already resolve to the right paths.
+
+**Media integrity:** the existing 101-file manifest and its test stay untouched. New files get their own hash manifest (`media-additions.sha256`) and a provenance file. The provenance records the real source tool, the prompt or brief, the date, who generated each file, that Kiro copied it in, and that nothing was human-reviewed. The shared media verifier would add the new manifest as a separate check. The credits would name the real sources.
+
+**Before I edit anything:** I need the generated files in a staging folder outside `public/` (for example `/tmp/midnight-media-upgrade/`) with their sources noted, plus the UI owner's agreement on the call-site swap and the `storage.ts` field. Then I would copy the bytes, write the manifest and provenance, add `WizardArt` and the new sound mapping, and run only the focused Node audio and director tests.
+xelHeight: 1024
+      54
+check-provenance.mjs
+copy-media.mjs
+verify-media.mjs
+17:export function verifyDir(dir, entries = readManifest()) {
+32:    const problems = verifyDir(resolve(root, d), entries);
+src/battle/Hud.tsx
+src/battle/Cutin.tsx
+src/battle/Stage.tsx
+src/ui/WizardSvg.tsx
+src/ui/Portraits.tsx
+src/screens/WizardScreen.tsx
+src/screens/DuelSlot.tsx
+src/screens/Cinematic.tsx
+src/battle/Hud.tsx:23:        <WizardFace className={styles.face} look={look} panic={a.panicLeft > 0} />
+src/battle/Cutin.tsx:10:      <WizardSvg className={styles.portrait} look={look} view="full" title={name} />
+src/battle/Stage.tsx:28:        <WizardSvg className={styles.art} look={look} panic={a.panicLeft > 0} title={names.a} />
+src/ui/Portraits.tsx:68:  return <WizardSvg className={className} look={look} view="bust" panic={panic} />;
+src/screens/WizardScreen.tsx:44:        <WizardSvg className={styles.art} look={w} panic={previewPanic} title={`${w.name || 'Your wizard'}`} />
+src/screens/DuelSlot.tsx:226:        <WizardFace className={styles.whoFace} look={look} />
+src/screens/DuelSlot.tsx:249:      <WizardFace className={styles.pface} look={p.look} />
+src/screens/DuelSlot.tsx:444:          <WizardFace className={hud.face} look={myLook} panic={a.panicLeft > 0} />
+src/screens/DuelSlot.tsx:464:          <WizardFace className={hud.face} look={foeLook} panic={foe.panic} />
+src/screens/DuelSlot.tsx:470:          <WizardSvg className={stage.art} look={myLook} panic={a.panicLeft > 0} title={names.a} />
+src/screens/DuelSlot.tsx:478:          <WizardSvg className={stage.art} look={foeLook} panic={foe.panic} flip title={names.b} />
+src/screens/Cinematic.tsx:26:  if (speaker === 'player') return <WizardFace className={className} look={app.wizard} />;
+85:  addEvent(b, 'launch', `${name(b, from)} casts ${label} at ${name(b, other(from))}. It lands in ${BALANCE.laneSeconds} seconds.`, { side: from, target: other(from), amount: damage });
+406:  addEvent(b, 'impact', lost > 0
+661:  return dist * BALANCE.laneSeconds;
+Thu Dec  3 21:17:08 +08 2026 wrote evidence/midnight-shelter-rebuild/media-upgrade-inspection.md (read-only inspection; no edits)

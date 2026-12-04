@@ -1,0 +1,106 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Sub-agent: general-task-execution
+[tool] status: InProgress
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now update the evidence record.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The source and Node WebSocket work is finished and frozen. I did not run any browser QA this round, so `qa/duel.mjs` is unrun after its rewrite. I request the root Chrome token for one acceptance run.
+
+## Cleanup
+- The stalled `qa/duel.mjs` (PID 86056), its shell (85970) and my temporary server (86045) were already dead, so I killed nothing.
+- The only matching process is this session's own `kiro-cli` (97398). The two other `server/index.ts` processes (28573, 53486) are not mine, and I left them alone.
+- I removed the temporary build and logs under `/tmp`.
+
+## Preserved logs
+All are byte-for-byte copies (checked with `cmp`):
+- `/tmp/duelqa.txt` is now `evidence/midnight-shelter-rebuild/raw/server-duel-qa-failed-lockout-run.txt`.
+- `/tmp/midnight-kiro-rebuild-duel-audit.log` is now `raw/server-duel-audit-log.txt`.
+- `/tmp/midnight-kiro-rebuild-server-resume.log` is now `kiro-duel-implementation.txt`.
+
+## Node WebSocket results
+| Command | Result |
+|---|---|
+| `tests/server-protocol.test.ts` and `tests/server.test.ts` | 72 of 72 pass |
+| `npm test` | 341 of 341 pass |
+| `tsc --noEmit` | exit 0 |
+| `check-provenance.mjs` | ok |
+
+I did not mutation-check the broken-ward test because the engine is frozen, so it is only known to pass against the frozen engine.
+
+## Source changes
+- **Broken ward:** `DuelSlot` now shows "Your ward is broken. Defend and wait." and disables the Soulfire button through `canLaunchOrdinary`. A real-socket test has A reach 100 Soulfire, B break A's ward, then A try `choose`, keys, `ultimate`, `peek` and `confirm`.
+  - The engine ignored all 13 intents and accepted none. A kept its Soulfire and launched nothing.
+  - B's final seal then resolved with accuracy of at least 94%.
+- **Rate:** the default is now burst 40 and 30 frames/s. 120 WPM and 240 WPM with corrections are never limited. The boundaries are tested exactly.
+- **Room codes:** 6 characters, drawn with `crypto.randomInt`, ASCII only.
+- **DNS rebinding:** every upgrade needs a `Host` in the allowlist. The default is exact `localhost`, `127.0.0.1` and `[::1]`. `MS_ALLOWED_HOSTS` adds deployment names, and the Origin must match the Host.
+- **Per-address bounds:** 16 connections, 8 rooms, a shared frame bucket and 20 failed joins a minute. `X-Forwarded-For` is never read. `perIp: false` turns them off behind a reverse proxy.
+- **Review fixes:** a security review of the new code led to a 2-hour absolute room lifetime and IPv6 /64 grouping for the per-address limits. Allowed origins are now case-folded, and entries in the allowed-hosts list are checked at startup.
+- **Not fixed:** strike and drop counters never decay, and the per-address table has no hard size cap.
+
+## The failed Chrome run and the harness rewrite
+- **Failed run:** 42 passed and 2 failed. The failure was in the lockout scene, after L had reached 100 Soulfire. W's background curse defender and W's own spell typing were pressing keys on the same page. W never reached the break, and the leftover loop kept node alive after the exception.
+- **Lockout scene:** it is now sequential. L casts cheap spells while W only defends. Then W alone types, curse first, until L's ward breaks. The assertions were not weakened.
+- **Harness:** a 180 s budget with a 175 s watchdog, per-phase deadlines, and a single `finish()` that cleans up on every exit path.
+- **Not yet verified in Chrome:** the 6-character codes, the lockout scene, the 1280×720 overlap checks, the 44 px controls and the 390×844 layouts. If the shared battle layout still hides the event strip behind the hand, the overlap check will fail. That would be a real finding, not a test to loosen.
+
+Everything is recorded in `evidence/midnight-shelter-rebuild/duel-completion.md`, including the pending browser acceptance. The shared engine, the UI-owned files, `dist/` and port 4182 were not touched.

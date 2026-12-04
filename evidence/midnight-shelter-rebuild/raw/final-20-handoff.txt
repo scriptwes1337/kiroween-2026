@@ -1,0 +1,48 @@
+handoff check at 2026-12-03T12:49:37Z (local Thu Dec  3 20:49:37 +08 2026)
+PID 
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+lsof: illegal process ID: -d
+lsof 4.91
+ latest revision: ftp://lsof.itap.purdue.edu/pub/tools/unix/lsof/
+ latest FAQ: ftp://lsof.itap.purdue.edu/pub/tools/unix/lsof/FAQ
+ latest man page: ftp://lsof.itap.purdue.edu/pub/tools/unix/lsof/lsof_man
+ usage: [-?abhlnNoOPRtUvVX] [+|-c c] [+|-d s] [+D D] [+|-f[cgG]]
+ [-F [f]] [-g [s]] [-i [i]] [+|-L [l]] [+|-M] [-o [o]] [-p s]
+ [+|-r [t]] [-s [p:s]] [-S [t]] [-T [t]] [-u s] [+|-w] [-x [fl]] [--] [names]
+Use the ``-h'' option to get more help information.
+cwd=
+index 000 
+grep: /tmp/idx.html: No such file or directory
+bundle refs in served index: 
+asset /assets/index-2f_xZQie.js 000  0
+media /video/town-dawn.mp4 000 0
+dist assets: archive.webp clown-stress.webp clown.webp crown.webp devil-stress.webp devil.webp familiar-cat-v2-stress.webp familiar-cat-v2.webp hat.webp index-2f_xZQie.js index-yT339BAI.css lantern.webp mailroom.webp miso-stress.webp miso.webp moth-stress.webp moth.webp rattle-stress.webp rattle.webp reception.webp revenant-stress.webp revenant.webp undertaker-stress.webp undertaker.webp 
+public: 101/101 files match
+dist: 101/101 files match
+--- git
+ M .kiro/steering/trust-and-rider.md
+ M README.md
+ M midnight-shelter/README.md
+staged:        0
+HEAD 0f3ffa3 branch kiro/ux-v2
+unpushed/remote:        0 remotes
+rebuild tracked files:        0
+--- account/secret files in new paths
+(end)
+
+=== finding: no process was listening on 4182 at 2026-12-03T12:49:51Z; the server started in the previous CLI session did NOT survive that session's exit.
+=== restart (no code or bundle change): new session via POSIX setsid, nohup, log raw/final-20-server.log
+restart check at 2026-12-03T12:49:54Z
+PID 68610
+  PID  PPID  PGID   SESS ELAPSED COMMAND
+68610 68608 68610      0   00:03 node --experimental-strip-types server/index.ts
+cwd=/Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro
+index 200 text/html; charset=utf-8
+bundle refs in served index: assets/index-2f_xZQie.js assets/index-yT339BAI.css 
+asset /assets/index-2f_xZQie.js 200 text/javascript; charset=utf-8 372371
+media /video/town-dawn.mp4 200 2875311
+Midnight Shelter (rebuild) on http://127.0.0.1:4182/

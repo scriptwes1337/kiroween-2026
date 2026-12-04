@@ -1,0 +1,110 @@
+{
+  "name": "duel-lockout",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T14:05:10.503Z",
+  "passed": 20,
+  "failed": 0,
+  "items": [
+    {
+      "label": "lockout room: both players reach the battle after the countdown",
+      "pass": true,
+      "detail": "room N43G6R"
+    },
+    {
+      "label": "L filled its Soulfire to 100 by casting cheap spells",
+      "pass": true,
+      "detail": "100"
+    },
+    {
+      "label": "L broke its own ward with real wrong keys (2 Spirit each), W typed no spell",
+      "pass": true,
+      "detail": "50 wrong keys; L Spirit 0"
+    },
+    {
+      "label": "L ward is broken with a full Soulfire (the lockout precondition)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "L sees \"Your ward is broken. Defend and wait.\" instead of an empty panel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "L has a full Soulfire but the Soulfire button is disabled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "L: 1280x720 ward-broken view has no overlap, clipping or covered text",
+      "pass": true,
+      "detail": "{\"docW\":1280,\"vw\":1280,\"innerW\":1280,\"wide\":[],\"docH\":720,\"vh\":720,\"overlaps\":[],\"clipped\":[],\"covered\":[]}"
+    },
+    {
+      "label": "no curse is left on L before the lockout keys are tried",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "L pressing 1 2 3, letters, Enter and Shift+Enter changes nothing: still waiting, Soulfire kept, no cut-in",
+      "pass": true,
+      "detail": "{\"stage\":\"done\",\"charge\":100,\"phase\":\"playing\"}"
+    },
+    {
+      "label": "L launched nothing: no packet from L is in the lane on either screen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the final seal resolved: W won, L lost, reason is the seal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the clients sent only create, join, ready, intent and leave",
+      "pass": true,
+      "detail": "create,ready,intent,join"
+    },
+    {
+      "label": "create and join carry only name and appearance enums",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "intents carry only seq, kind and key/choice (no side, damage, Spirit or time)",
+      "pass": true,
+      "detail": "268 intents"
+    },
+    {
+      "label": "pronouns and bio never appear in any frame sent or received",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "all sockets were same-origin /ws",
+      "pass": true,
+      "detail": "ws://127.0.0.1:4182/ws ws://127.0.0.1:4182/ws"
+    },
+    {
+      "label": "no request left the app origin",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "L: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "W: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the whole run finished inside the lockout budget (120 s)",
+      "pass": true,
+      "detail": "23 s"
+    }
+  ],
+  "elapsedSeconds": 23
+}

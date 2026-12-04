@@ -1,0 +1,13 @@
+restart at 2026-12-03T13:55:13Z
+old PID 69693 cmd: /opt/homebrew/opt/node@22/bin/node --experimental-strip-types server/index.ts cwd: /Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro
+new PID 18899 parent     1 cwd /Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro
+18899	0	local.midnight-shelter-kiro.preview
+node    18899 wellesley   14u  IPv4 0x3f69016f6a69727b      0t0  TCP localhost:4182 (LISTEN)
+index 200 text/html; charset=utf-8
+bundle: assets/index-DHfyxMyg.js assets/index-D_LB1OJp.css 
+/assets/index-DHfyxMyg.js 200 text/javascript; charset=utf-8 411976
+/assets/wizard/ember.webp 200 image/webp 196236
+/audio/sfx/player-attack.m4a 200 audio/mp4 20785
+/audio/voices/devil-taunt.m4a 200 audio/mp4 100294
+/video/devil-intro.mp4 200 video/mp4 1878898
+ws create ok: room 6 chars, look echoed "painted/ash"

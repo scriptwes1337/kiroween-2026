@@ -1,0 +1,71 @@
+{
+  "revision": 7,
+  "date": "2026-12-04",
+  "status": "export_verified_final_owner_review_pending",
+  "sourceProject": "/Users/wellesley/Movies/Midnight Shelter Demo v7",
+  "durationSeconds": 179.53333333333333,
+  "frames": 5386,
+  "sourceCandidate": {
+    "bundles": {
+      "index-B2dZBKql.js": "dd074798a122caf86c9ff18a2c3d1a7e49a37692967c1d1dab04dd09ed24459e",
+      "index-Cl7Lgv7I.css": "bc364e313a3058231b0194a711411ef8c9f375e8bb7003f1b84c7e389ac83f2d"
+    },
+    "releaseRecord": "evidence/midnight-shelter-rebuild/v7/FINAL-VERIFICATION.md",
+    "sameFinalClientForAllAppTakes": true,
+    "releaseTestsRerunForVideo": false
+  },
+  "gameCodeChanged": false,
+  "shippedMediaChanged": false,
+  "originalAssetFilesHashMatched": 60,
+  "newOriginFilms": 0,
+  "newNarrationTakes": 0,
+  "voiceAndMusicRate": 1,
+  "originFilmRate": 1,
+  "opening": "Three six-second MiniMax origin excerpts: human, deal, transformation. Demo-only story visualizations, labelled on screen. The new source films contain no audio track.",
+  "camera": "Editorial pans/zooms with quintic easing, gentler magnification, longer travel intervals and 3x spatial supersampling. This is not a new game feature.",
+  "finalBossEdit": {
+    "removedSourceRange": [
+      254.7,
+      256.3
+    ],
+    "retainedContinuousSourceRange": [
+      256.3,
+      265.0
+    ],
+    "reason": "Remove the full-screen Soulfire Convergence cut-in while keeping the final exchange, ward break and winning seal."
+  },
+  "gameCapture": {
+    "automatedInputs": true,
+    "gameStateInjection": false,
+    "gameClockAcceleration": false
+  },
+  "verification": {
+    "technical": "technical-checks.json",
+    "audio": "audio-alignment-check.json",
+    "playback": "continuous-playback-check.json",
+    "loudness": "loudness.json",
+    "humanListeningApproval": false,
+    "ownerApproval": "pending",
+    "visual": "visual-review.json"
+  },
+  "publication": {
+    "youtube": false,
+    "devpost": false,
+    "storePackageProduced": false
+  },
+  "sha256": {
+    "midnight-shelter-demo-v7.mp4": "5bf3ab729fef6ad81f9831638b95655d966f2436e4981b89311b65671fac706e",
+    "midnight-shelter-demo-v7-clean.mp4": "6f9aeaa5fe8646f8c0baa794b1b2d76c0151d17499ce51509eab03cab8ff78a2"
+  },
+  "reusedOriginFilms": 3,
+  "newReunionFilms": 1,
+  "changes": "Unique original Wayfarer reply for Tomas; animated reunion replaces the 2:31 still. All shot timings unchanged.",
+  "minimax": {
+    "compositionId": "cmp_64b94cfdb34a",
+    "finalVideoResource": "res_66a370bee2ac",
+    "finalVideoVersion": "ver_a7768eb6807c",
+    "cleanVersion": "ver_980f72dda407",
+    "captionsVersion": "ver_e775a9b57018",
+    "posterVersion": "ver_0671b831272f"
+  }
+}

@@ -1,0 +1,422 @@
+[
+  {
+    "asset": "finisher-revenant.mp4",
+    "sha256": "28ab3485247a91d20e6c44bd7dbbc8872f40fc00b54150f851626c8f656e2b8d",
+    "originalPublicPaths": [
+      "v7/video/finisher-revenant.mp4"
+    ]
+  },
+  {
+    "asset": "ember.webp",
+    "sha256": "5f8a796c062faaaceb328bc6b4ce9df6367f852f61c2528920c7bfe94d88e2d4",
+    "originalPublicPaths": [
+      "assets/wizard/ember.webp"
+    ]
+  },
+  {
+    "asset": "dawn-reunion.webp",
+    "sha256": "19c16022d8f3430b5ed850f8f8b2f63c11b61684f34b28ad8c85acde6bb91c82",
+    "originalPublicPaths": [
+      "v5/scenes/dawn-reunion.webp"
+    ]
+  },
+  {
+    "asset": "sfx-devil-hit.m4a",
+    "sha256": "bd0db4dc19f77d9aff26f9450fe50d142324b551d8ca2ff7dcf542532a2426f3",
+    "originalPublicPaths": [
+      "audio/sfx/devil-hit.m4a"
+    ]
+  },
+  {
+    "asset": "sfx-revenant-hit.m4a",
+    "sha256": "ce37e89a434e5b95851d864c5f8889aad34f0debfc487bc2d35f3bdfd89e70e6",
+    "originalPublicPaths": [
+      "audio/sfx/revenant-hit.m4a"
+    ]
+  },
+  {
+    "asset": "cast.m4a",
+    "sha256": "bd3d5c6392594457bd4b22ef8995c8175cdb3a38838496dd7d7b13ac62bae249",
+    "originalPublicPaths": [
+      "audio/cast.m4a"
+    ]
+  },
+  {
+    "asset": "player-ember-defy.m4a",
+    "sha256": "dca1d93333ac0da014a9f4847ab8ab706c540efe1815b2906b91148323379c86",
+    "originalPublicPaths": [
+      "audio/voices-v4/player-ember-defy.m4a"
+    ]
+  },
+  {
+    "asset": "undertaker-release.m4a",
+    "sha256": "98a0fad31ec01e36a500ed1a59105d9614e8f28f4bfe3d5fd393d743e136d2dd",
+    "originalPublicPaths": [
+      "audio/voices-v4/undertaker-release.m4a"
+    ]
+  },
+  {
+    "asset": "tomas.webp",
+    "sha256": "bbe8b959c6c057696cf50cc66a5a378754822d2ae2ca4f779693a2964eb97fe2",
+    "originalPublicPaths": [
+      "v5/npc/tomas.webp"
+    ]
+  },
+  {
+    "asset": "undertaker.webp",
+    "sha256": "2079767bc4dbf2384badc060d4c2145a3809e6c4e6dd81301103f967d6081642",
+    "originalPublicPaths": [
+      "assets/undertaker.webp"
+    ]
+  },
+  {
+    "asset": "Courier-Prime-OFL.txt",
+    "sha256": "9a755af092b494944c99f471be6fddd19b006a448fefdc4717e4ee0aa09a97b0",
+    "originalPublicPaths": [
+      "fonts/courier-prime/OFL.txt"
+    ]
+  },
+  {
+    "asset": "sfx-player-attack.m4a",
+    "sha256": "0fc2f2bef478146470abd4edb80bd4f6a7743bba23f8792522376adf1f48b25b",
+    "originalPublicPaths": [
+      "audio/sfx/player-attack.m4a"
+    ]
+  },
+  {
+    "asset": "mara.webp",
+    "sha256": "cf2caedd8928ae202a077e410bc43b34152d0989db27c681ae639ce8936058c5",
+    "originalPublicPaths": [
+      "v5/npc/mara.webp"
+    ]
+  },
+  {
+    "asset": "IM-Fell-OFL.txt",
+    "sha256": "2a3ca501fc4d5efcad9798531e3e06962b1e20c60e464f6cbd6c17630112c773",
+    "originalPublicPaths": [
+      "fonts/im-fell-english/OFL.txt"
+    ]
+  },
+  {
+    "asset": "undertaker-taunt.m4a",
+    "sha256": "7de829ed46ce70eec2d67ae75cf76c1e8886b49ca3ddf24b20f0efcf3ab6d16e",
+    "originalPublicPaths": [
+      "audio/voices-v4/undertaker-taunt.m4a"
+    ]
+  },
+  {
+    "asset": "warden-curse.m4a",
+    "sha256": "1025c9d222e20f7cb5cc3f73345f04a4f914850abce97d35feed7270a2b3ea8e",
+    "originalPublicPaths": [
+      "audio/voices-v4/warden-curse.m4a"
+    ]
+  },
+  {
+    "asset": "victory.m4a",
+    "sha256": "c13d1251782161b3dee46efb27165743a5aaeda55e72be73d6cb7d96fd3041eb",
+    "originalPublicPaths": [
+      "audio/victory.m4a"
+    ]
+  },
+  {
+    "asset": "sfx-player-hit.m4a",
+    "sha256": "df0022447d19534a7625d99f614de78449b5f2848a7881c37a8af5b3a13c6926",
+    "originalPublicPaths": [
+      "audio/sfx/player-hit.m4a"
+    ]
+  },
+  {
+    "asset": "curse.m4a",
+    "sha256": "6c1ce7671b612d09136fd231966672f531f775fc29ef745036d3d4ba17088579",
+    "originalPublicPaths": [
+      "audio/curse.m4a"
+    ]
+  },
+  {
+    "asset": "sfx-clown-hit.m4a",
+    "sha256": "d91ec802c3a82f6921c8ec32262f79a9a3624944f7547e9420b1a00e1496fe94",
+    "originalPublicPaths": [
+      "audio/sfx/clown-hit.m4a"
+    ]
+  },
+  {
+    "asset": "ambience.m4a",
+    "sha256": "74fb3f6188310293b16e6bfd35c34fb2e5b78ff64484bd726d1f24bcb58772b1",
+    "originalPublicPaths": [
+      "audio/ambience.m4a"
+    ]
+  },
+  {
+    "asset": "warden-rowan.webp",
+    "sha256": "87f2887d037f4f4159cfdf5d2ff1f7e1317e58bf65e2ac50186a15535bf75ac0",
+    "originalPublicPaths": [
+      "v5/npc/warden-rowan.webp"
+    ]
+  },
+  {
+    "asset": "seal-rattle.m4a",
+    "sha256": "ad2688964b4246742d98bd4258239dd562cac4aa4298b3a525a0a66afc8848c5",
+    "originalPublicPaths": [
+      "v7/audio/seal-rattle.m4a"
+    ]
+  },
+  {
+    "asset": "finisher-clown.mp4",
+    "sha256": "73148ab046bae3eb1e7e9e06f1a2772fbd974e535c7f7568a3f98652d1ccfd81",
+    "originalPublicPaths": [
+      "v7/video/finisher-clown.mp4"
+    ]
+  },
+  {
+    "asset": "sfx-clown-attack.m4a",
+    "sha256": "5f51a986735d23ab2d26e8e7f70410c2c4a21b78bd2724c763e5d1a862f889e2",
+    "originalPublicPaths": [
+      "audio/sfx/clown-attack.m4a"
+    ]
+  },
+  {
+    "asset": "revenant-taunt.m4a",
+    "sha256": "de5af4c3748d38140e60f1c4bdebd969b042a9934ae74ae24cc0608859cb0b03",
+    "originalPublicPaths": [
+      "audio/voices-v4/revenant-taunt.m4a"
+    ]
+  },
+  {
+    "asset": "seal-moth.m4a",
+    "sha256": "534fade64f0ba03db2109aad3cf62536fdffd6d2263341b2248b4ce2db10ada1",
+    "originalPublicPaths": [
+      "v7/audio/seal-moth.m4a"
+    ]
+  },
+  {
+    "asset": "town-night.webp",
+    "sha256": "0f75fcbbae77fd77305dd00ee0b84ab667ad99b8a68cb789754d44ae651ff9c1",
+    "originalPublicPaths": [
+      "video/town-night.webp"
+    ]
+  },
+  {
+    "asset": "seal-devil.m4a",
+    "sha256": "4b34a3a8b8ba02abfcfd78bef5528498dbdece14305f45fa0a4c106ca93d0099",
+    "originalPublicPaths": [
+      "v7/audio/seal-devil.m4a"
+    ]
+  },
+  {
+    "asset": "CourierPrime-Bold.ttf",
+    "sha256": "ff1f38786c849d1c41fa8e447960abdb2bd75fdfb0cfcdeb524fad65a5af3638",
+    "originalPublicPaths": [
+      "fonts/courier-prime/CourierPrime-Bold.ttf"
+    ]
+  },
+  {
+    "asset": "revenant-release.m4a",
+    "sha256": "bc194f55af91ec29e42e41db0b9190fe311a88c7d4aaceb55015a4644777a80e",
+    "originalPublicPaths": [
+      "audio/voices-v4/revenant-release.m4a"
+    ]
+  },
+  {
+    "asset": "sfx-undertaker-hit.m4a",
+    "sha256": "21b2a6ad692a5285b572e288cc24160311dec741539be4fd1646106c267a8663",
+    "originalPublicPaths": [
+      "audio/sfx/undertaker-hit.m4a"
+    ]
+  },
+  {
+    "asset": "ember-moth-release.mp4",
+    "sha256": "1946798e922880699818dd5dd4fa84e36852fc93eb0cf60351e37942b23cc13f",
+    "originalPublicPaths": [
+      "v7/story/ember-moth-release.mp4"
+    ]
+  },
+  {
+    "asset": "finisher-devil.mp4",
+    "sha256": "40043c06915d6016df59e1a38433bfc0103754e95350bad2e279e061c854db9f",
+    "originalPublicPaths": [
+      "v7/video/finisher-devil.mp4"
+    ]
+  },
+  {
+    "asset": "devil.webp",
+    "sha256": "a862865bf968697d5e327d0122253bafd4f370bb92cb24b13ca69ffb6db47f75",
+    "originalPublicPaths": [
+      "assets/devil.webp"
+    ]
+  },
+  {
+    "asset": "hit.m4a",
+    "sha256": "f375fea73c93d8b5749dafa5725e625c5fbce3463c768c884f7f192945270be2",
+    "originalPublicPaths": [
+      "audio/hit.m4a"
+    ]
+  },
+  {
+    "asset": "clown-release.m4a",
+    "sha256": "764782c5fb176b6eaae65ca52de55bcb5e156ab5f6c9a0ceee6623604c744d71",
+    "originalPublicPaths": [
+      "audio/voices-v4/clown-release.m4a"
+    ]
+  },
+  {
+    "asset": "clown-taunt.m4a",
+    "sha256": "f87ff0870e4d21b2d9052e13c1bfb6c5e4bcbf4795834347755910eeef2f2821",
+    "originalPublicPaths": [
+      "audio/voices-v4/clown-taunt.m4a"
+    ]
+  },
+  {
+    "asset": "ember-moth-intro.mp4",
+    "sha256": "65951722b9991914e01c35815fa19d20fa4b3973f2cadbd5584f4e7ec8923ba9",
+    "originalPublicPaths": [
+      "v7/story/ember-moth-intro.mp4"
+    ]
+  },
+  {
+    "asset": "ember-story-intro.mp4",
+    "sha256": "0f0219df7ba3cbf93b3b0e2a007e745688e0689670b8a3f2b83c930b1a82e5b4",
+    "originalPublicPaths": [
+      "v7/story/ember-story-intro.mp4"
+    ]
+  },
+  {
+    "asset": "opening-1.mp4",
+    "sha256": "f127f39a68303187ec3820c396a31fd8a969140bb1387ec8d9b86e1f889d16ff",
+    "originalPublicPaths": [
+      "v7/video/opening-1.mp4"
+    ]
+  },
+  {
+    "asset": "ultimate-clown.mp4",
+    "sha256": "867902985a666c5590b96d679368fa3c8678d9db6b2b6b10fae172ea3a710e8c",
+    "originalPublicPaths": [
+      "v7/video/ultimate-clown.mp4"
+    ]
+  },
+  {
+    "asset": "ember-rattle-intro.mp4",
+    "sha256": "e424a2b2d1adf9e39ffd1f27e9d0e979ca4263f5ac5ad953cd9aa0b55efddef7",
+    "originalPublicPaths": [
+      "v7/story/ember-rattle-intro.mp4"
+    ]
+  },
+  {
+    "asset": "ember-miso-release.mp4",
+    "sha256": "632a8fc7bfeba3c7d9b8cf4c8fd9b94e0c7980cd9f1a811cb30639b049c4e000",
+    "originalPublicPaths": [
+      "v7/story/ember-miso-release.mp4"
+    ]
+  },
+  {
+    "asset": "ember-devil-intro.mp4",
+    "sha256": "032aef8fb33528a3c7d4205cbcf0d3e290f93aaea065bfdc6450e07770c3bf29",
+    "originalPublicPaths": [
+      "v7/story/ember-devil-intro.mp4"
+    ]
+  },
+  {
+    "asset": "revenant.webp",
+    "sha256": "e95d2bea027dc66161ed8038deed745b97893d0fec932e9a8619f702b8cb6bf8",
+    "originalPublicPaths": [
+      "assets/revenant.webp"
+    ]
+  },
+  {
+    "asset": "devil-break.m4a",
+    "sha256": "d3e3152dc4898a412b7193c47b690180c7c7ad4bae9e412af9530991e8edb5ec",
+    "originalPublicPaths": [
+      "audio/voices-v4/devil-break.m4a"
+    ]
+  },
+  {
+    "asset": "finisher-undertaker.mp4",
+    "sha256": "0e2a72d010d798e9596b952eca2e9816e67728a0c9bf9b32691cab2d5e46b93e",
+    "originalPublicPaths": [
+      "v7/video/finisher-undertaker.mp4"
+    ]
+  },
+  {
+    "asset": "ultimate.m4a",
+    "sha256": "26c80070d8899c4d5c5bdb3b55879483963cb00c5d9be2937657eb1aba339d66",
+    "originalPublicPaths": [
+      "audio/ultimate.m4a"
+    ]
+  },
+  {
+    "asset": "player-ember-promise.m4a",
+    "sha256": "4d4ab6f4e022682b3f723cc1c5a8bac3c5b91247c5c14e92d9d867798612af09",
+    "originalPublicPaths": [
+      "audio/voices-v4/player-ember-promise.m4a"
+    ]
+  },
+  {
+    "asset": "clown.webp",
+    "sha256": "9c683225a51ec548ed072b7678e5f68e49a0a46779e9415629a5124121039dbc",
+    "originalPublicPaths": [
+      "assets/clown.webp"
+    ]
+  },
+  {
+    "asset": "ember-rattle-release.mp4",
+    "sha256": "c362a1e0aeebc805fc1fab9350fe7c43f1e090179cc2cb98d835903b65bc7582",
+    "originalPublicPaths": [
+      "v7/story/ember-rattle-release.mp4"
+    ]
+  },
+  {
+    "asset": "warden-dawn.m4a",
+    "sha256": "81760da108c9cc3e3d4e214708b36ff2f289fffc0eae2539b86c48f7a0909b5c",
+    "originalPublicPaths": [
+      "audio/voices-v4/warden-dawn.m4a"
+    ]
+  },
+  {
+    "asset": "IMFeENrm28P.ttf",
+    "sha256": "fe9705bbde51af802719246d4608d08d37bde956ab99d9a590da996a5221a24c",
+    "originalPublicPaths": [
+      "fonts/im-fell-english/IMFeENrm28P.ttf"
+    ]
+  },
+  {
+    "asset": "devil-taunt.m4a",
+    "sha256": "3593a140f8fc600bf84a34da57aeeaf17724e4cf890bdd6373d0d20db89a824f",
+    "originalPublicPaths": [
+      "audio/voices-v4/devil-taunt.m4a"
+    ]
+  },
+  {
+    "asset": "ember-victory.mp4",
+    "sha256": "a913a30dd41846074fe4564567faba96f2e21ad81080a293c338e9c7aa765092",
+    "originalPublicPaths": [
+      "v7/story/ember-victory.mp4"
+    ]
+  },
+  {
+    "asset": "ember-miso-intro.mp4",
+    "sha256": "399e741f88b9d3b23f3598b21558a4c8748ed03ebd1af00c5eb55a5c1eeaea43",
+    "originalPublicPaths": [
+      "v7/story/ember-miso-intro.mp4"
+    ]
+  },
+  {
+    "asset": "elias.webp",
+    "sha256": "ccb6c32ddd4928aae02faeab10b5270441d94495df95ec440517e3ae84b38dbf",
+    "originalPublicPaths": [
+      "v5/npc/elias.webp"
+    ]
+  },
+  {
+    "asset": "seal-miso.m4a",
+    "sha256": "b7b8d5a37db43ebd834fa0460e65e93053c91d0f7d11a59c2058e83034db0f80",
+    "originalPublicPaths": [
+      "v7/audio/seal-miso.m4a"
+    ]
+  },
+  {
+    "asset": "town-night.mp4",
+    "sha256": "39bac9dec5948a01e9ef87acca35ae368c6dd3e0015105bf6d24cbf195b34676",
+    "originalPublicPaths": [
+      "video/town-night.mp4"
+    ]
+  }
+]

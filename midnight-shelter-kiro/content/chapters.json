@@ -1,0 +1,162 @@
+[
+  {
+    "memoryWord": "lantern",
+    "interruptWord": "haunted",
+    "finalSeal": "Elias, your name is your own.",
+    "runeChain": [
+      "Once upon a midnight dreary,",
+      "Darkness there and nothing more."
+    ],
+    "id": "miso",
+    "index": 0,
+    "boss": "clown",
+    "bossName": "Grinwick",
+    "title": "Grinwick, the Quill Clown",
+    "legacyDescription": "A killer clown guards the reception. Every slip feeds his next spell.",
+    "person": "Elias Grinwick",
+    "role": "The Quill Clown",
+    "before": "A carnival performer who made paper flowers for frightened children.",
+    "bargain": "When the town fell ill, he asked that the children never feel fear again. The Devil made him feed on fear instead.",
+    "rescue": "Breaking the carnival contract returns his own laughter and his name.",
+    "art": {
+      "normal": "clown.webp",
+      "panic": "clown-stress.webp"
+    },
+    "passage": {
+      "title": "The Raven",
+      "author": "Edgar Allan Poe",
+      "year": 1845,
+      "url": "https://www.eapoe.org/works/harrison/jah07p43.htm",
+      "passage": "Once upon a midnight dreary, while I pondered, weak and weary, Over many a quaint and curious volume of forgotten lore - While I nodded, nearly napping, suddenly there came a tapping, As of some one gently rapping, rapping at my chamber door.",
+      "rune1": "Once upon a midnight dreary,",
+      "rune2": "Darkness there and nothing more."
+    },
+    "introScene": "miso-intro",
+    "releaseScene": "miso-release",
+    "mapSubtitle": "Elias's signature",
+    "objective": "Write Elias's true name back and break the first lock on the clock tower.",
+    "resultWin": "The first lock breaks. Elias remembers his name.",
+    "resultLoss": "Elias is still bound by his signature. Try again.",
+    "newHere": "New here: ink and bone curses."
+  },
+  {
+    "memoryWord": "roads",
+    "interruptWord": "apparition",
+    "finalSeal": "Tomas, your family is waiting.",
+    "runeChain": [
+      "the dull yellow eye of the creature open;",
+      "a convulsive motion agitated its limbs."
+    ],
+    "id": "rattle",
+    "index": 1,
+    "boss": "undertaker",
+    "bossName": "The Pallbearer",
+    "title": "The Pallbearer, Stitched Undertaker",
+    "legacyDescription": "A stitched undertaker rings the funeral bell. Break his bindings before they bury your words.",
+    "person": "Tomas Vale",
+    "role": "The Pallbearer",
+    "before": "A volunteer gravedigger who stayed when everyone else fled the fever.",
+    "bargain": "He asked the Devil to bring his missing daughter home. The Devil promised a reunion, then made him bury every road out of town.",
+    "rescue": "Breaking the graveyard contract lets him search as a father, rather than a jailer.",
+    "art": {
+      "normal": "undertaker.webp",
+      "panic": "undertaker-stress.webp"
+    },
+    "passage": {
+      "title": "Frankenstein",
+      "author": "Mary Shelley",
+      "year": 1818,
+      "url": "https://en.wikisource.org/wiki/Frankenstein,_or_the_Modern_Prometheus_(First_Edition,_1818)/Volume_1/Chapter_4",
+      "passage": "It was on a dreary night of November, that I beheld the accomplishment of my toils. With an anxiety that almost amounted to agony, I collected the instruments of life around me, that I might infuse a spark of being into the lifeless thing that lay at my feet.",
+      "rune1": "the dull yellow eye of the creature open;",
+      "rune2": "a convulsive motion agitated its limbs."
+    },
+    "introScene": "rattle-intro",
+    "releaseScene": "rattle-release",
+    "mapSubtitle": "Tomas's signature",
+    "objective": "The Devil made Tomas bury every road out of town. Free him and the roads open.",
+    "resultWin": "Two locks broken. The roads out of town are open.",
+    "resultLoss": "Tomas still guards the graves. Try again.",
+    "newHere": "New here: a memory ward, ghost swarms and mirror curses."
+  },
+  {
+    "memoryWord": "ledger",
+    "interruptWord": "phantasmagoria",
+    "finalSeal": "Mara, no promise can own your soul.",
+    "runeChain": [
+      "I felt doubts and fears crowding upon me.",
+      "the night air is chill,"
+    ],
+    "id": "moth",
+    "index": 2,
+    "boss": "revenant",
+    "bossName": "The Black Veil",
+    "title": "The Black Veil, Revenant Archivist",
+    "legacyDescription": "A veiled revenant seals the forbidden archive. Her longest incantations demand exact spelling.",
+    "person": "Mara Wren",
+    "role": "The Black Veil",
+    "before": "The town librarian, who sheltered neighbours between the shelves.",
+    "bargain": "She asked that the fire never reach the families inside. The Devil sealed the doors and preserved their names as prisoners in her ledger.",
+    "rescue": "Breaking the library contract frees the people behind the names.",
+    "art": {
+      "normal": "revenant.webp",
+      "panic": "revenant-stress.webp"
+    },
+    "passage": {
+      "title": "Dracula",
+      "author": "Bram Stoker",
+      "year": 1897,
+      "url": "https://en.wikisource.org/wiki/Dracula/Chapter_2",
+      "passage": "I stood in silence where I was, for I did not know what to do. Of bell or knocker there was no sign; through these frowning walls and dark window openings it was not likely that my voice could penetrate. The time I waited seemed endless, and I felt doubts and fears crowding upon me.",
+      "rune1": "I felt doubts and fears crowding upon me.",
+      "rune2": "the night air is chill,"
+    },
+    "introScene": "moth-intro",
+    "releaseScene": "moth-release",
+    "mapSubtitle": "Mara's signature",
+    "objective": "Every name in Mara's ledger is someone she tried to hide from the fire. Free her and the names are released.",
+    "resultWin": "Three locks broken. The clock tower is open.",
+    "resultLoss": "The names are still locked in the ledger. Try again.",
+    "newHere": "New here: word jinxes and storm curses."
+  },
+  {
+    "memoryWord": "midnight",
+    "interruptWord": "Excommunication",
+    "finalSeal": "By this name, the last seal breaks.",
+    "runeChain": [
+      "Do not trade your name for warmth.",
+      "Spell it right, break the covenant."
+    ],
+    "id": "devil",
+    "index": 3,
+    "boss": "devil",
+    "bossName": "The Devil",
+    "title": "The Devil, Final Adversary",
+    "legacyDescription": "The final adversary reads your debts aloud at 120 words per minute.",
+    "person": "The Devil",
+    "role": "Keeper of the First Contract",
+    "before": "An ancient collector who mistakes desperation for consent.",
+    "bargain": "He turns promises of rescue into ownership. Every revived enemy remains a person beneath the curse.",
+    "rescue": "Destroying the first contract releases every soul; losing adds the wizard to his collection.",
+    "art": {
+      "normal": "devil.webp",
+      "panic": "devil-stress.webp"
+    },
+    "passage": {
+      "title": "Infernal Covenant",
+      "author": "Original game text",
+      "year": 2026,
+      "url": "",
+      "passage": "The candles burned low and the shelter grew cold. Something old stood in the doorway, smiling, and it recited every secret we had tried to bury. Do not answer, I whispered. Do not trade your name for warmth. The floor opened like a ledger, and the Devil read our debts line by line in ash. Spell it right. Break the covenant before the last bell.",
+      "rune1": "Do not trade your name for warmth.",
+      "rune2": "Spell it right, break the covenant."
+    },
+    "introScene": "devil-intro",
+    "releaseScene": "victory",
+    "mapSubtitle": "The First Contract",
+    "objective": "All three locks are broken. Burn the First Contract and free the three lanterns.",
+    "resultWin": "The First Contract burns. The clock strikes dawn.",
+    "resultLoss": "Your name is in the ledger now. Try again.",
+    "newHere": "New here: 120 words a minute, every curse and jinx. There is no time limit."
+  }
+]

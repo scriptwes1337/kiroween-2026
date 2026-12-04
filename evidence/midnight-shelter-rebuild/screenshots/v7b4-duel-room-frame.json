@@ -1,0 +1,26 @@
+{
+  "t": "room",
+  "v": 1,
+  "code": "WRZT3H",
+  "you": "a",
+  "phase": "lobby",
+  "players": [
+    {
+      "side": "a",
+      "name": "East Wayfarer",
+      "look": {
+        "skin": "umber",
+        "hairStyle": "curls",
+        "hairColor": "black",
+        "height": "average",
+        "build": "average",
+        "robe": "oxblood",
+        "staff": "ember",
+        "gear": "none",
+        "avatarMode": "painted",
+        "portrait": "ember"
+      },
+      "ready": false
+    }
+  ]
+}

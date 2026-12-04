@@ -1,0 +1,176 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the finale CSS.
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Updating the flow tests for the new finale step and adding finale cases.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The finisher, death finale and 3.0 s ultimate are implemented and ready to take the real clips, but nothing has been run in a browser. Typecheck passes and 227 focused Node tests pass; I did not run the full `npm test`, a build, Chrome QA or the server.
+
+**Clip files in `public/v4/video/`:** while I worked, files appeared there that I did not write. They are `clown`, `undertaker`, `revenant` and `devil` (8.0 s each), `death` (6.0 s) and `ultimate` (3.0 s), all H.264 at 1344×768 with `.webp` posters. No one sent me their paths, so I have not wired them in or claimed them as delivered. To use them:
+1. Rename them to the manifest names (or change six paths in `src/cinematics/manifest.ts`).
+2. Set their status to `'delivered'`.
+3. Record the hashes.
+
+There are also six empty files with ffmpeg command lines as names (for example `" -ss 0.48 -i clown.mp4 …"`), probably from a mis-quoted command. A build would copy them into `dist/`. I left them because they aren't mine to delete; their owner should remove them.
+
+Until the clips are marked delivered, every finale shows a still image built from the existing original stills plus SVG/CSS layers, labelled "Still-image finale: the video is not delivered yet." No CSS animation is called video anywhere.
+
+**How the flow works now**
+- **Finisher:** a story win reaches the finisher only from the engine's real `won`. Progress is saved first, so closing the tab keeps the win. A 650 ms "The seal strikes" hold plays on the frozen battle, then the finisher, then the result. It plays once per win, and a repeated win event is ignored.
+- **Death:** a story loss goes to the death finale, then the result. For the Devil this replaces the automatic soul-taken scene, so two death scenes never play in a row; "Watch the town fall" still opens it. Retry still goes straight to the Briefing.
+- **Practice:** goes directly to the result. The flow supports optional replays from the Gallery or a result, but the buttons are yours to add, since those screens are root's.
+- **PvP:** only an identity-neutral "DUEL WON / DUEL LOST" banner, shown after the server's result. It doesn't block Rematch or Leave and decides nothing.
+
+**What the finisher shows**
+- The player's live painted or custom wizard, never a baked face; it holds the staff toward the boss and casts during the beam.
+- An occult circle, a staff beam to the boss's chest, ash, and a released soul for the three innocents; the Devil is slain, not redeemed.
+- Letterbox bars, one small camera punch, and at most 2 local flashes (unit-tested).
+
+**Finale controls**
+- Enter or Esc skips; held keys and anything in the first 400 ms are ignored; clicks act at once. Space pauses the timeline, clip and sound together. Browser Back skips.
+- Reduced motion shows a still and steps through the same captions with Enter.
+
+**Ultimate:** I changed `BALANCE.ultimate.cutinSeconds` from 1.2 to 3.0 and updated the timing tests; no other balance value changed. The clip follows the engine's own countdown. "Show still image" only swaps the picture, so the freeze still lasts the full 3.0 s. Pausing during the cut-in now holds both the engine and the clip.
+
+**Other battle effects added:** a gold glint when a word is committed, a boss phase banner when its phase changes, and a wider ember streak when the final seal is launched. The full state coverage matrix is in the evidence file.
+
+**QA:** I wrote `qa/v4-cinematics.mjs` but did not run it. It covers a real win into the finisher, Space pause, held-Enter skip, a real loss into the death finale and Retry to the Briefing, holding the cut-in while paused, and reduced motion. If the seeded run never shows a countered seal, that check reports "NOT REACHED" rather than passing. Several of your existing QA scripts (`story-wins`, `loss-retry`, `first-use`, `feedback`, `layout`) assume a win or loss goes straight to the result. They need to skip the finale first, with Enter or `[data-action=finale-skip]`.
+
+**Requests to the audio owner**
+- A way to cancel effect cues on skip (today only voices can be cancelled).
+- A music duck for the finale (I currently stop the music instead).
+- Original finale cue keys; until then the manifest uses existing ones like `hit`, `cast` and `victory`.
+- Whether the death cry and boss laugh should move from the result screen into the death finale.
+
+Everything is in `evidence/midnight-shelter-rebuild/v4/finisher-implementation.md`. The raw outputs are under `v4/raw/`, and both logs are copied to `v4/kiro-v4-finisher-plan.txt` and `v4/kiro-v4-finisher-implementation.txt`.

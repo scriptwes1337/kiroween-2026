@@ -1,0 +1,64 @@
+.battle { position: relative; display: grid; grid-template-rows: 72px minmax(160px, 1fr) 232px 84px var(--footer, 28px); height: 100%; min-height: 0; background: var(--bg); overflow: hidden; }
+.primary { padding: 6px 16px; min-height: 0; overflow: hidden; background: var(--bg); border-bottom: 2px solid var(--line); }
+.cutinWrap { position: absolute; left: 0; right: 0; top: 72px; bottom: calc(84px + var(--footer, 28px)); z-index: 5; }
+.footer { display: flex; align-items: center; padding: 0 16px; font-family: var(--font-mono); font-size: 18px; line-height: 24px; white-space: nowrap; color: var(--muted); background: var(--bg-2); border-top: 1px solid var(--line); min-height: 0; overflow: hidden; }
+/* Training: one in-flow instruction panel directly below the HUD and above the arena (no footer row, no overlay on
+   gameplay). It is not a data-region, so the focus blur never touches it. */
+.training { grid-template-rows: 72px var(--lesson, 128px) minmax(160px, 1fr) 232px 84px; }
+.lessonRow { min-height: 0; overflow: hidden; box-sizing: border-box; padding: 8px 16px; background: var(--bg-2); color: var(--ink);
+  border-top: 3px solid var(--gold); border-bottom: 3px solid var(--gold); display: flex; align-items: stretch; }
+@media (min-width: 761px) {
+  .training .cutinWrap, .training .holdWrap { top: calc(72px + var(--lesson, 128px)); }
+}
+.flight { height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; font-size: 26px; gap: 6px; }
+.sub { font-size: 20px; color: var(--muted); }
+@media (max-width: 760px) {
+  .battle { display: flex; flex-direction: column; height: auto; min-height: 100%; overflow: visible; }
+  .primary { min-height: 260px; overflow: visible; }
+  .cutinWrap { top: 0; bottom: auto; height: 100%; position: fixed; inset: 0; }
+  .footer { min-height: 28px; padding: 4px 10px; white-space: normal; }
+  .training { display: flex; }
+  .lessonRow { flex: 0 0 auto; overflow: visible; padding: 8px 12px; }
+  /* Overlays start below the panel (its live bottom edge is measured in BattleView). */
+  .training .cutinWrap { top: var(--lesson-bottom, 0px); bottom: 0; height: auto; }
+}
+
+/* v7 guided tutorial (batch 3): stage-aware. `data-focus-target` lists every target of the CURRENT action and
+   `data-focus-regions` every top-level region needed to perform it; only the others are blurred and dimmed. Outlines
+   are drawn INSIDE the target (negative offset) and arrows sit inside the card or button, so no parent with
+   overflow: hidden can clip them. Gold dashed frame (not colour alone). Reduced motion keeps frame and arrow, no bob. */
+.battle[data-focus-target~='hand'] [data-region='hand'] button,
+.battle[data-focus-target~='ward'] [data-effect='ward'],
+.battle[data-focus-target~='typing'] [data-region='typing'] [data-echo],
+.battle[data-focus-target~='curse'] [data-region='curse'],
+.battle[data-focus-target~='memory'] [data-region='memory'],
+.battle[data-focus-target~='ultimate'] [data-action='ultimate'],
+.battle[data-focus-target~='long'] [data-card][data-stars='3'],
+.battle[data-focus-target~='long'] [data-card][data-stars='4'],
+.battle[data-focus-target~='long'] [data-card][data-stars='5'],
+.battle[data-focus-target~='lane'] [data-region='lane'],
+.battle[data-focus-target~='cast'] [data-region='cast'],
+.battle[data-focus-target~='rival'] [role='meter'][aria-label='Rival casting'],
+.battle[data-focus-target~='rival'] [data-rival-ult] { outline: 4px dashed var(--gold); outline-offset: -4px; }
+.battle[data-focus-regions] > [data-region]:not([data-region='footer']) { filter: blur(2px) brightness(0.6); transition: filter 0.2s; }
+/* Same specificity as the blur rule above plus one attribute, so a needed region really stays sharp (batch 4 fix:
+   the blur rule's :not() made it more specific, and every region was blurred). */
+.battle[data-focus-regions~='primary'] > [data-region='primary']:not([data-region='footer']),
+.battle[data-focus-regions~='typing'] > [data-region='typing']:not([data-region='footer']),
+.battle[data-focus-regions~='stage'] > [data-region='stage']:not([data-region='footer']),
+.battle[data-focus-regions~='hud'] > [data-region='hud']:not([data-region='footer']) { filter: none; }
+.battle[data-focus-target~='hand'] [data-region='hand'] button::before,
+.battle[data-focus-target~='ward'] [data-effect='ward']::before,
+.battle[data-focus-target~='long'] [data-card][data-stars='3']::before,
+.battle[data-focus-target~='long'] [data-card][data-stars='4']::before,
+.battle[data-focus-target~='long'] [data-card][data-stars='5']::before,
+.battle[data-focus-target~='ultimate'] [data-action='ultimate']::before {
+  content: '▼'; position: absolute; top: 2px; left: 50%; translate: -50% 0; z-index: 4; color: var(--gold); font-size: 16px; line-height: 1; pointer-events: none;
+  text-shadow: 0 0 3px #000; animation: point 1s ease-in-out infinite alternate; }
+@keyframes point { from { translate: -50% 0; } to { translate: -50% 4px; } }
+:global([data-motion='reduce']) .battle[data-focus-regions] [data-region]::before, :global([data-motion='reduce']) .battle [data-card]::before,
+:global([data-motion='reduce']) .battle [data-action='ultimate']::before { animation: none; }
+.battle[data-focus-target~='ultimate'] [data-action='ultimate'] { position: relative; }
+/* v7: rival power-up and enemy-ultimate hit: one blocking layer over the stage and primary panel (like the cut-in). */
+.holdWrap { position: absolute; left: 0; right: 0; top: 72px; bottom: calc(84px + var(--footer, 28px)); z-index: 6; }
+@media (max-width: 760px) { .holdWrap { position: fixed; inset: 0; } .training .holdWrap { top: var(--lesson-bottom, 0px); } }

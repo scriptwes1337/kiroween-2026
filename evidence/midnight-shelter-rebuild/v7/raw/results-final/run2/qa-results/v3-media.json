@@ -1,0 +1,1058 @@
+{
+  "name": "v3-media",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T23:13:08.161Z",
+  "passed": 93,
+  "failed": 0,
+  "items": [
+    {
+      "label": "media-additions.sha256 lists 22 files: 12 WebP portraits and 10 AAC effects",
+      "pass": true,
+      "detail": "22: 12 webp, 10 m4a"
+    },
+    {
+      "label": "decode assets/wizard/ash-stress.webp (transparent corners)",
+      "pass": true,
+      "detail": "{\"path\":\"assets/wizard/ash-stress.webp\",\"status\":200,\"type\":\"image/webp\",\"w\":800,\"h\":1024,\"corners\":[0,0],\"centre\":254}"
+    },
+    {
+      "label": "decode assets/wizard/ash-thumb.webp",
+      "pass": true,
+      "detail": "{\"path\":\"assets/wizard/ash-thumb.webp\",\"status\":200,\"type\":\"image/webp\",\"w\":256,\"h\":256,\"corners\":[0,0],\"centre\":254}"
+    },
+    {
+      "label": "decode assets/wizard/ash.webp (transparent corners)",
+      "pass": true,
+      "detail": "{\"path\":\"assets/wizard/ash.webp\",\"status\":200,\"type\":\"image/webp\",\"w\":800,\"h\":1024,\"corners\":[0,0],\"centre\":254}"
+    },
+    {
+      "label": "decode assets/wizard/ember-stress.webp (transparent corners)",
+      "pass": true,
+      "detail": "{\"path\":\"assets/wizard/ember-stress.webp\",\"status\":200,\"type\":\"image/webp\",\"w\":682,\"h\":1024,\"corners\":[0,0],\"centre\":254}"
+    },
+    {
+      "label": "decode assets/wizard/ember-thumb.webp",
+      "pass": true,
+      "detail": "{\"path\":\"assets/wizard/ember-thumb.webp\",\"status\":200,\"type\":\"image/webp\",\"w\":256,\"h\":256,\"corners\":[0,0],\"centre\":255}"
+    },
+    {
+      "label": "decode assets/wizard/ember.webp (transparent corners)",
+      "pass": true,
+      "detail": "{\"path\":\"assets/wizard/ember.webp\",\"status\":200,\"type\":\"image/webp\",\"w\":682,\"h\":1024,\"corners\":[0,0],\"centre\":254}"
+    },
+    {
+      "label": "decode assets/wizard/morrow-stress.webp (transparent corners)",
+      "pass": true,
+      "detail": "{\"path\":\"assets/wizard/morrow-stress.webp\",\"status\":200,\"type\":\"image/webp\",\"w\":682,\"h\":1024,\"corners\":[0,0],\"centre\":254}"
+    },
+    {
+      "label": "decode assets/wizard/morrow-thumb.webp",
+      "pass": true,
+      "detail": "{\"path\":\"assets/wizard/morrow-thumb.webp\",\"status\":200,\"type\":\"image/webp\",\"w\":256,\"h\":256,\"corners\":[0,0],\"centre\":254}"
+    },
+    {
+      "label": "decode assets/wizard/morrow.webp (transparent corners)",
+      "pass": true,
+      "detail": "{\"path\":\"assets/wizard/morrow.webp\",\"status\":200,\"type\":\"image/webp\",\"w\":682,\"h\":1024,\"corners\":[0,0],\"centre\":254}"
+    },
+    {
+      "label": "decode assets/wizard/rowan-stress.webp (transparent corners)",
+      "pass": true,
+      "detail": "{\"path\":\"assets/wizard/rowan-stress.webp\",\"status\":200,\"type\":\"image/webp\",\"w\":682,\"h\":1024,\"corners\":[0,0],\"centre\":254}"
+    },
+    {
+      "label": "decode assets/wizard/rowan-thumb.webp",
+      "pass": true,
+      "detail": "{\"path\":\"assets/wizard/rowan-thumb.webp\",\"status\":200,\"type\":\"image/webp\",\"w\":256,\"h\":256,\"corners\":[0,0],\"centre\":255}"
+    },
+    {
+      "label": "decode assets/wizard/rowan.webp (transparent corners)",
+      "pass": true,
+      "detail": "{\"path\":\"assets/wizard/rowan.webp\",\"status\":200,\"type\":\"image/webp\",\"w\":682,\"h\":1024,\"corners\":[0,0],\"centre\":253}"
+    },
+    {
+      "label": "decode audio/sfx/clown-attack.m4a: AAC duration 0.5-1.5 s, non-zero signal, peak <= -2 dBFS",
+      "pass": true,
+      "detail": "{\"path\":\"audio/sfx/clown-attack.m4a\",\"status\":200,\"type\":\"audio/mp4\",\"dur\":1,\"ch\":2,\"rate\":44100,\"peakDb\":-8.149763509644739,\"rmsDb\":-27.455678396908205}"
+    },
+    {
+      "label": "decode audio/sfx/clown-hit.m4a: AAC duration 0.5-1.5 s, non-zero signal, peak <= -2 dBFS",
+      "pass": true,
+      "detail": "{\"path\":\"audio/sfx/clown-hit.m4a\",\"status\":200,\"type\":\"audio/mp4\",\"dur\":1,\"ch\":2,\"rate\":44100,\"peakDb\":-5.455969280685629,\"rmsDb\":-24.238059945645823}"
+    },
+    {
+      "label": "decode audio/sfx/devil-attack.m4a: AAC duration 0.5-1.5 s, non-zero signal, peak <= -2 dBFS",
+      "pass": true,
+      "detail": "{\"path\":\"audio/sfx/devil-attack.m4a\",\"status\":200,\"type\":\"audio/mp4\",\"dur\":1.5,\"ch\":2,\"rate\":44100,\"peakDb\":-11.854432788070163,\"rmsDb\":-21.004197461749527}"
+    },
+    {
+      "label": "decode audio/sfx/devil-hit.m4a: AAC duration 0.5-1.5 s, non-zero signal, peak <= -2 dBFS",
+      "pass": true,
+      "detail": "{\"path\":\"audio/sfx/devil-hit.m4a\",\"status\":200,\"type\":\"audio/mp4\",\"dur\":1.2,\"ch\":2,\"rate\":44100,\"peakDb\":-9.825549122409218,\"rmsDb\":-22.61040263542213}"
+    },
+    {
+      "label": "decode audio/sfx/player-attack.m4a: AAC duration 0.5-1.5 s, non-zero signal, peak <= -2 dBFS",
+      "pass": true,
+      "detail": "{\"path\":\"audio/sfx/player-attack.m4a\",\"status\":200,\"type\":\"audio/mp4\",\"dur\":1.2,\"ch\":2,\"rate\":44100,\"peakDb\":-10.266284329426885,\"rmsDb\":-27.34010841744933}"
+    },
+    {
+      "label": "decode audio/sfx/player-hit.m4a: AAC duration 0.5-1.5 s, non-zero signal, peak <= -2 dBFS",
+      "pass": true,
+      "detail": "{\"path\":\"audio/sfx/player-hit.m4a\",\"status\":200,\"type\":\"audio/mp4\",\"dur\":0.7,\"ch\":2,\"rate\":44100,\"peakDb\":-3.0200800220206676,\"rmsDb\":-25.01224428231474}"
+    },
+    {
+      "label": "decode audio/sfx/revenant-attack.m4a: AAC duration 0.5-1.5 s, non-zero signal, peak <= -2 dBFS",
+      "pass": true,
+      "detail": "{\"path\":\"audio/sfx/revenant-attack.m4a\",\"status\":200,\"type\":\"audio/mp4\",\"dur\":1.1,\"ch\":2,\"rate\":44100,\"peakDb\":-6.0999721713965736,\"rmsDb\":-29.921128508643523}"
+    },
+    {
+      "label": "decode audio/sfx/revenant-hit.m4a: AAC duration 0.5-1.5 s, non-zero signal, peak <= -2 dBFS",
+      "pass": true,
+      "detail": "{\"path\":\"audio/sfx/revenant-hit.m4a\",\"status\":200,\"type\":\"audio/mp4\",\"dur\":0.9,\"ch\":2,\"rate\":44100,\"peakDb\":-5.809304460029753,\"rmsDb\":-30.21544704213877}"
+    },
+    {
+      "label": "decode audio/sfx/undertaker-attack.m4a: AAC duration 0.5-1.5 s, non-zero signal, peak <= -2 dBFS",
+      "pass": true,
+      "detail": "{\"path\":\"audio/sfx/undertaker-attack.m4a\",\"status\":200,\"type\":\"audio/mp4\",\"dur\":1.3,\"ch\":2,\"rate\":44100,\"peakDb\":-9.705372024844575,\"rmsDb\":-29.584796947824493}"
+    },
+    {
+      "label": "decode audio/sfx/undertaker-hit.m4a: AAC duration 0.5-1.5 s, non-zero signal, peak <= -2 dBFS",
+      "pass": true,
+      "detail": "{\"path\":\"audio/sfx/undertaker-hit.m4a\",\"status\":200,\"type\":\"audio/mp4\",\"dur\":0.9,\"ch\":2,\"rate\":44100,\"peakDb\":-6.028356741050756,\"rmsDb\":-22.075425544292596}"
+    },
+    {
+      "label": "all 12 WebP and all 10 AAC files decode natively",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v7 manifests list 10 casting poses, 4 arenas and the neutral defeat film (mp4 + poster)",
+      "pass": true,
+      "detail": "{\"POSES\":[\"v6/poses/ember-prepare.webp\",\"v6/poses/ember-release.webp\",\"v6/poses/clown-prepare.webp\",\"v6/poses/clown-release.webp\",\"v6/poses/undertaker-prepare.webp\",\"v6/poses/undertaker-release.webp\",\"v6/poses/revenant-prepare.webp\",\"v6/poses/revenant-release.webp\",\"v6/poses/devil-prepare.webp\",\"v6/poses/devil-release.webp\"],\"ARENAS\":[\"v7/arenas/clown.webp\",\"v7/arenas/undertaker.webp\",\"v7/arenas/revenant.webp\",\"v7/arenas/devil.webp\"],\"NEUTRAL\":[\"v7/video/defeat-neutral.mp4\",\"v7/video/defeat-neutral.webp\"]}"
+    },
+    {
+      "label": "decode v6/poses/ember-prepare.webp",
+      "pass": true,
+      "detail": "{\"path\":\"v6/poses/ember-prepare.webp\",\"status\":200,\"w\":683,\"h\":1024}"
+    },
+    {
+      "label": "decode v6/poses/ember-release.webp",
+      "pass": true,
+      "detail": "{\"path\":\"v6/poses/ember-release.webp\",\"status\":200,\"w\":683,\"h\":1024}"
+    },
+    {
+      "label": "decode v6/poses/clown-prepare.webp",
+      "pass": true,
+      "detail": "{\"path\":\"v6/poses/clown-prepare.webp\",\"status\":200,\"w\":684,\"h\":1024}"
+    },
+    {
+      "label": "decode v6/poses/clown-release.webp",
+      "pass": true,
+      "detail": "{\"path\":\"v6/poses/clown-release.webp\",\"status\":200,\"w\":684,\"h\":1024}"
+    },
+    {
+      "label": "decode v6/poses/undertaker-prepare.webp",
+      "pass": true,
+      "detail": "{\"path\":\"v6/poses/undertaker-prepare.webp\",\"status\":200,\"w\":684,\"h\":1024}"
+    },
+    {
+      "label": "decode v6/poses/undertaker-release.webp",
+      "pass": true,
+      "detail": "{\"path\":\"v6/poses/undertaker-release.webp\",\"status\":200,\"w\":683,\"h\":1024}"
+    },
+    {
+      "label": "decode v6/poses/revenant-prepare.webp",
+      "pass": true,
+      "detail": "{\"path\":\"v6/poses/revenant-prepare.webp\",\"status\":200,\"w\":684,\"h\":1024}"
+    },
+    {
+      "label": "decode v6/poses/revenant-release.webp",
+      "pass": true,
+      "detail": "{\"path\":\"v6/poses/revenant-release.webp\",\"status\":200,\"w\":684,\"h\":1024}"
+    },
+    {
+      "label": "decode v6/poses/devil-prepare.webp",
+      "pass": true,
+      "detail": "{\"path\":\"v6/poses/devil-prepare.webp\",\"status\":200,\"w\":684,\"h\":1024}"
+    },
+    {
+      "label": "decode v6/poses/devil-release.webp",
+      "pass": true,
+      "detail": "{\"path\":\"v6/poses/devil-release.webp\",\"status\":200,\"w\":684,\"h\":1024}"
+    },
+    {
+      "label": "decode v7/arenas/clown.webp",
+      "pass": true,
+      "detail": "{\"path\":\"v7/arenas/clown.webp\",\"status\":200,\"w\":1280,\"h\":732}"
+    },
+    {
+      "label": "decode v7/arenas/undertaker.webp",
+      "pass": true,
+      "detail": "{\"path\":\"v7/arenas/undertaker.webp\",\"status\":200,\"w\":1280,\"h\":732}"
+    },
+    {
+      "label": "decode v7/arenas/revenant.webp",
+      "pass": true,
+      "detail": "{\"path\":\"v7/arenas/revenant.webp\",\"status\":200,\"w\":1280,\"h\":732}"
+    },
+    {
+      "label": "decode v7/arenas/devil.webp",
+      "pass": true,
+      "detail": "{\"path\":\"v7/arenas/devil.webp\",\"status\":200,\"w\":1280,\"h\":732}"
+    },
+    {
+      "label": "decode v7/video/defeat-neutral.webp",
+      "pass": true,
+      "detail": "{\"path\":\"v7/video/defeat-neutral.webp\",\"status\":200,\"w\":1344,\"h\":768}"
+    },
+    {
+      "label": "the neutral defeat film loads its metadata (about 6.6 s, has a picture)",
+      "pass": true,
+      "detail": "{\"d\":6.583333,\"w\":1344,\"h\":768}"
+    },
+    {
+      "label": "Sound on by a real click creates the audio context",
+      "pass": true,
+      "detail": "{\"screen\":\"title\",\"sound\":\"on\",\"music\":\"\",\"voice\":\"\",\"ducked\":\"false\",\"motion\":\"full\"}"
+    },
+    {
+      "label": "clown: the title has no wizard chooser or identity control (fixed hero)",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "label": "ember/clown: Practice pace set to 20 WPM with real keys",
+      "pass": true,
+      "detail": "20"
+    },
+    {
+      "label": "ember: the battle shows the painted ember portrait (normal image, decoded)",
+      "pass": true,
+      "detail": "{\"avatar\":\"painted\",\"portrait\":\"ember\",\"pose\":\"idle\",\"poseArt\":null,\"stress\":\"false\",\"panic\":\"false\",\"src\":\"/assets/wizard/ember.webp\",\"natural\":682}"
+    },
+    {
+      "label": "clown: the rival's launch plays sfx/clown-attack, no spoken line and no hit sound (v4: nonverbal only)",
+      "pass": true,
+      "detail": "/audio/clown.m4a, /audio/sfx/clown-attack.m4a, /audio/reactions-v4/clown-cast-03.m4a"
+    },
+    {
+      "label": "clown: the arrival on me plays sfx/player-hit only once it lands",
+      "pass": true,
+      "detail": "/audio/cast.m4a, /audio/sfx/player-hit.m4a, /audio/reactions-v4/player-ember-hurt-02.m4a"
+    },
+    {
+      "label": "ember: being hit swaps in the stress portrait (ember-stress.webp, decoded)",
+      "pass": true,
+      "detail": "{\"avatar\":\"painted\",\"portrait\":\"ember\",\"pose\":\"panic\",\"poseArt\":null,\"stress\":\"true\",\"panic\":\"true\",\"src\":\"/assets/wizard/ember-stress.webp\",\"natural\":682}"
+    },
+    {
+      "label": "ember: after about 1 s of panic the normal portrait returns",
+      "pass": true,
+      "detail": "{\"avatar\":\"painted\",\"portrait\":\"ember\",\"pose\":\"idle\",\"poseArt\":null,\"stress\":\"false\",\"panic\":\"false\",\"src\":\"/assets/wizard/ember.webp\",\"natural\":682}"
+    },
+    {
+      "label": "clown: while I type, the hero shows the delivered Ember prepare pose (/v6/poses/ember-prepare.webp, decoded)",
+      "pass": true,
+      "detail": "{\"avatar\":\"painted\",\"portrait\":\"ember\",\"pose\":\"prepare\",\"poseArt\":\"delivered\",\"stress\":\"false\",\"panic\":\"false\",\"src\":\"/v6/poses/ember-prepare.webp\",\"natural\":683}"
+    },
+    {
+      "label": "clown: my finished spell plays sfx/player-attack at launch and no clown-hit yet",
+      "pass": true,
+      "detail": "22 chars typed; /audio/sfx/player-attack.m4a"
+    },
+    {
+      "label": "clown: my spell's arrival (rival Spirit drops) plays sfx/clown-hit",
+      "pass": true,
+      "detail": "/audio/sfx/clown-hit.m4a, /audio/reactions-v4/clown-hurt-01.m4a"
+    },
+    {
+      "label": "undertaker: the title has no wizard chooser or identity control (fixed hero)",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "label": "ember/undertaker: Practice pace set to 20 WPM with real keys",
+      "pass": true,
+      "detail": "20"
+    },
+    {
+      "label": "ember: the battle shows the painted ember portrait (normal image, decoded)",
+      "pass": true,
+      "detail": "{\"avatar\":\"painted\",\"portrait\":\"ember\",\"pose\":\"idle\",\"poseArt\":null,\"stress\":\"false\",\"panic\":\"false\",\"src\":\"/assets/wizard/ember.webp\",\"natural\":682}"
+    },
+    {
+      "label": "undertaker: the rival's launch plays sfx/undertaker-attack, no spoken line and no hit sound (v4: nonverbal only)",
+      "pass": true,
+      "detail": "/audio/undertaker.m4a, /audio/sfx/undertaker-attack.m4a, /audio/reactions-v4/undertaker-cast-03.m4a"
+    },
+    {
+      "label": "undertaker: the arrival on me plays sfx/player-hit only once it lands",
+      "pass": true,
+      "detail": "/audio/cast.m4a, /audio/sfx/player-hit.m4a, /audio/reactions-v4/player-ember-hurt-01.m4a"
+    },
+    {
+      "label": "ember: being hit swaps in the stress portrait (ember-stress.webp, decoded)",
+      "pass": true,
+      "detail": "{\"avatar\":\"painted\",\"portrait\":\"ember\",\"pose\":\"panic\",\"poseArt\":null,\"stress\":\"true\",\"panic\":\"true\",\"src\":\"/assets/wizard/ember-stress.webp\",\"natural\":682}"
+    },
+    {
+      "label": "ember: after about 1 s of panic the normal portrait returns",
+      "pass": true,
+      "detail": "{\"avatar\":\"painted\",\"portrait\":\"ember\",\"pose\":\"idle\",\"poseArt\":null,\"stress\":\"false\",\"panic\":\"false\",\"src\":\"/assets/wizard/ember.webp\",\"natural\":682}"
+    },
+    {
+      "label": "undertaker: while I type, the hero shows the delivered Ember prepare pose (/v6/poses/ember-prepare.webp, decoded)",
+      "pass": true,
+      "detail": "{\"avatar\":\"painted\",\"portrait\":\"ember\",\"pose\":\"prepare\",\"poseArt\":\"delivered\",\"stress\":\"false\",\"panic\":\"false\",\"src\":\"/v6/poses/ember-prepare.webp\",\"natural\":683}"
+    },
+    {
+      "label": "undertaker: my finished spell plays sfx/player-attack at launch and no undertaker-hit yet",
+      "pass": true,
+      "detail": "5 chars typed; /audio/sfx/player-attack.m4a"
+    },
+    {
+      "label": "undertaker: my spell's arrival (rival Spirit drops) plays sfx/undertaker-hit",
+      "pass": true,
+      "detail": "/audio/sfx/undertaker-hit.m4a"
+    },
+    {
+      "label": "revenant: the title has no wizard chooser or identity control (fixed hero)",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "label": "ember/revenant: Practice pace set to 20 WPM with real keys",
+      "pass": true,
+      "detail": "20"
+    },
+    {
+      "label": "ember: the battle shows the painted ember portrait (normal image, decoded)",
+      "pass": true,
+      "detail": "{\"avatar\":\"painted\",\"portrait\":\"ember\",\"pose\":\"idle\",\"poseArt\":null,\"stress\":\"false\",\"panic\":\"false\",\"src\":\"/assets/wizard/ember.webp\",\"natural\":682}"
+    },
+    {
+      "label": "revenant: the rival's launch plays sfx/revenant-attack, no spoken line and no hit sound (v4: nonverbal only)",
+      "pass": true,
+      "detail": "/audio/revenant.m4a, /audio/reactions-v4/revenant-cast-01.m4a, /audio/sfx/revenant-attack.m4a"
+    },
+    {
+      "label": "revenant: the arrival on me plays sfx/player-hit only once it lands",
+      "pass": true,
+      "detail": "/audio/cast.m4a, /audio/reactions-v4/player-ember-hurt-02.m4a, /audio/sfx/player-hit.m4a"
+    },
+    {
+      "label": "ember: being hit swaps in the stress portrait (ember-stress.webp, decoded)",
+      "pass": true,
+      "detail": "{\"avatar\":\"painted\",\"portrait\":\"ember\",\"pose\":\"panic\",\"poseArt\":null,\"stress\":\"true\",\"panic\":\"true\",\"src\":\"/assets/wizard/ember-stress.webp\",\"natural\":682}"
+    },
+    {
+      "label": "ember: after about 1 s of panic the normal portrait returns",
+      "pass": true,
+      "detail": "{\"avatar\":\"painted\",\"portrait\":\"ember\",\"pose\":\"idle\",\"poseArt\":null,\"stress\":\"false\",\"panic\":\"false\",\"src\":\"/assets/wizard/ember.webp\",\"natural\":682}"
+    },
+    {
+      "label": "revenant: while I type, the hero shows the delivered Ember prepare pose (/v6/poses/ember-prepare.webp, decoded)",
+      "pass": true,
+      "detail": "{\"avatar\":\"painted\",\"portrait\":\"ember\",\"pose\":\"prepare\",\"poseArt\":\"delivered\",\"stress\":\"false\",\"panic\":\"false\",\"src\":\"/v6/poses/ember-prepare.webp\",\"natural\":683}"
+    },
+    {
+      "label": "revenant: my finished spell plays sfx/player-attack at launch and no revenant-hit yet",
+      "pass": true,
+      "detail": "23 chars typed; /audio/sfx/player-attack.m4a"
+    },
+    {
+      "label": "revenant: my spell's arrival (rival Spirit drops) plays sfx/revenant-hit",
+      "pass": true,
+      "detail": "/audio/sfx/revenant-hit.m4a, /audio/reactions-v4/revenant-hurt-02.m4a"
+    },
+    {
+      "label": "devil: the title has no wizard chooser or identity control (fixed hero)",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "label": "ember/devil: Practice pace set to 20 WPM with real keys",
+      "pass": true,
+      "detail": "20"
+    },
+    {
+      "label": "ember: the battle shows the painted ember portrait (normal image, decoded)",
+      "pass": true,
+      "detail": "{\"avatar\":\"painted\",\"portrait\":\"ember\",\"pose\":\"idle\",\"poseArt\":null,\"stress\":\"false\",\"panic\":\"false\",\"src\":\"/assets/wizard/ember.webp\",\"natural\":682}"
+    },
+    {
+      "label": "devil: the rival's launch plays sfx/devil-attack, no spoken line and no hit sound (v4: nonverbal only)",
+      "pass": true,
+      "detail": "/audio/devil.m4a, /audio/reactions-v4/devil-cast-02.m4a, /audio/sfx/devil-attack.m4a"
+    },
+    {
+      "label": "devil: the arrival on me plays sfx/player-hit only once it lands",
+      "pass": true,
+      "detail": "/audio/cast.m4a, /audio/reactions-v4/player-ember-hurt-01.m4a, /audio/sfx/player-hit.m4a"
+    },
+    {
+      "label": "ember: being hit swaps in the stress portrait (ember-stress.webp, decoded)",
+      "pass": true,
+      "detail": "{\"avatar\":\"painted\",\"portrait\":\"ember\",\"pose\":\"panic\",\"poseArt\":null,\"stress\":\"true\",\"panic\":\"true\",\"src\":\"/assets/wizard/ember-stress.webp\",\"natural\":682}"
+    },
+    {
+      "label": "ember: after about 1 s of panic the normal portrait returns",
+      "pass": true,
+      "detail": "{\"avatar\":\"painted\",\"portrait\":\"ember\",\"pose\":\"idle\",\"poseArt\":null,\"stress\":\"false\",\"panic\":\"false\",\"src\":\"/assets/wizard/ember.webp\",\"natural\":682}"
+    },
+    {
+      "label": "devil: while I type, the hero shows the delivered Ember prepare pose (/v6/poses/ember-prepare.webp, decoded)",
+      "pass": true,
+      "detail": "{\"avatar\":\"painted\",\"portrait\":\"ember\",\"pose\":\"prepare\",\"poseArt\":\"delivered\",\"stress\":\"false\",\"panic\":\"false\",\"src\":\"/v6/poses/ember-prepare.webp\",\"natural\":683}"
+    },
+    {
+      "label": "devil: my finished spell plays sfx/player-attack at launch and no devil-hit yet",
+      "pass": true,
+      "detail": "5 chars typed; /audio/sfx/player-attack.m4a"
+    },
+    {
+      "label": "devil: my spell's arrival (rival Spirit drops) plays sfx/devil-hit",
+      "pass": true,
+      "detail": "/audio/sfx/devil-hit.m4a"
+    },
+    {
+      "label": "all 10 effect files were played through real Practice events (player + 4 boss families)",
+      "pass": true,
+      "detail": "10: audio/sfx/clown-attack.m4a, audio/sfx/clown-hit.m4a, audio/sfx/devil-attack.m4a, audio/sfx/devil-hit.m4a, audio/sfx/player-attack.m4a, audio/sfx/player-hit.m4a, audio/sfx/revenant-attack.m4a, audio/sfx/revenant-hit.m4a, audio/sfx/undertaker-attack.m4a, audio/sfx/undertaker-hit.m4a"
+    },
+    {
+      "label": "reaction cooldown setup: Practice pace 32 and the second launch comes 5.5 s +- 0.3 s after the first (pie recovery + windup), inside the 6 s cast cooldown",
+      "pass": true,
+      "detail": "{\"pace\":\"32\",\"gapSeconds\":5.52,\"expectGap\":5.5,\"castCooldownS\":6,\"attacks\":2,\"castReactions\":1,\"voiceBusyAtSecondLaunch\":[],\"voicesMsFromFirstLaunch\":[{\"url\":\"/audio/reactions-v4/clown-cast-02.m4a\",\"at\":59,\"dur\":1.65},{\"url\":\"/audio/reactions-v4/player-ember-hurt-02.m4a\",\"at\":2787,\"dur\":1.06}]}"
+    },
+    {
+      "label": "no spoken line starts in the battle (v4: battle voice is nonverbal only)",
+      "pass": true,
+      "detail": "{\"pace\":\"32\",\"gapSeconds\":5.52,\"expectGap\":5.5,\"castCooldownS\":6,\"attacks\":2,\"castReactions\":1,\"voiceBusyAtSecondLaunch\":[],\"voicesMsFromFirstLaunch\":[{\"url\":\"/audio/reactions-v4/clown-cast-02.m4a\",\"at\":59,\"dur\":1.65},{\"url\":\"/audio/reactions-v4/player-ember-hurt-02.m4a\",\"at\":2787,\"dur\":1.06}]}"
+    },
+    {
+      "label": "reaction cooldown: no voice is playing at the second launch, so the cooldown alone decides the reaction",
+      "pass": true,
+      "detail": "{\"pace\":\"32\",\"gapSeconds\":5.52,\"expectGap\":5.5,\"castCooldownS\":6,\"attacks\":2,\"castReactions\":1,\"voiceBusyAtSecondLaunch\":[],\"voicesMsFromFirstLaunch\":[{\"url\":\"/audio/reactions-v4/clown-cast-02.m4a\",\"at\":59,\"dur\":1.65},{\"url\":\"/audio/reactions-v4/player-ember-hurt-02.m4a\",\"at\":2787,\"dur\":1.06}]}"
+    },
+    {
+      "label": "reaction cooldown: both launches play the attack effect, the clown cast reaction plays once (with the first launch) and is suppressed at the second",
+      "pass": true,
+      "detail": "{\"pace\":\"32\",\"gapSeconds\":5.52,\"expectGap\":5.5,\"castCooldownS\":6,\"attacks\":2,\"castReactions\":1,\"voiceBusyAtSecondLaunch\":[],\"voicesMsFromFirstLaunch\":[{\"url\":\"/audio/reactions-v4/clown-cast-02.m4a\",\"at\":59,\"dur\":1.65},{\"url\":\"/audio/reactions-v4/player-ember-hurt-02.m4a\",\"at\":2787,\"dur\":1.06}]}"
+    },
+    {
+      "label": "mute sets the master gain to 0",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "label": "unmute restores the master gain",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Sound off closes the context; after Sound on the effect is fetched and decoded again (cache dropped)",
+      "pass": true,
+      "detail": "{\"sound\":\"off\",\"closed\":1,\"fetchesBefore\":1,\"fetchesAfter\":2}"
+    },
+    {
+      "label": "across every battle in this run no spoken line started (all AudioBufferSourceNode starts traced)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "manifest": [
+    "assets/wizard/ash-stress.webp",
+    "assets/wizard/ash-thumb.webp",
+    "assets/wizard/ash.webp",
+    "assets/wizard/ember-stress.webp",
+    "assets/wizard/ember-thumb.webp",
+    "assets/wizard/ember.webp",
+    "assets/wizard/morrow-stress.webp",
+    "assets/wizard/morrow-thumb.webp",
+    "assets/wizard/morrow.webp",
+    "assets/wizard/rowan-stress.webp",
+    "assets/wizard/rowan-thumb.webp",
+    "assets/wizard/rowan.webp",
+    "audio/sfx/clown-attack.m4a",
+    "audio/sfx/clown-hit.m4a",
+    "audio/sfx/devil-attack.m4a",
+    "audio/sfx/devil-hit.m4a",
+    "audio/sfx/player-attack.m4a",
+    "audio/sfx/player-hit.m4a",
+    "audio/sfx/revenant-attack.m4a",
+    "audio/sfx/revenant-hit.m4a",
+    "audio/sfx/undertaker-attack.m4a",
+    "audio/sfx/undertaker-hit.m4a"
+  ],
+  "decode": {
+    "img": [
+      {
+        "path": "assets/wizard/ash-stress.webp",
+        "status": 200,
+        "type": "image/webp",
+        "w": 800,
+        "h": 1024,
+        "corners": [
+          0,
+          0
+        ],
+        "centre": 254
+      },
+      {
+        "path": "assets/wizard/ash-thumb.webp",
+        "status": 200,
+        "type": "image/webp",
+        "w": 256,
+        "h": 256,
+        "corners": [
+          0,
+          0
+        ],
+        "centre": 254
+      },
+      {
+        "path": "assets/wizard/ash.webp",
+        "status": 200,
+        "type": "image/webp",
+        "w": 800,
+        "h": 1024,
+        "corners": [
+          0,
+          0
+        ],
+        "centre": 254
+      },
+      {
+        "path": "assets/wizard/ember-stress.webp",
+        "status": 200,
+        "type": "image/webp",
+        "w": 682,
+        "h": 1024,
+        "corners": [
+          0,
+          0
+        ],
+        "centre": 254
+      },
+      {
+        "path": "assets/wizard/ember-thumb.webp",
+        "status": 200,
+        "type": "image/webp",
+        "w": 256,
+        "h": 256,
+        "corners": [
+          0,
+          0
+        ],
+        "centre": 255
+      },
+      {
+        "path": "assets/wizard/ember.webp",
+        "status": 200,
+        "type": "image/webp",
+        "w": 682,
+        "h": 1024,
+        "corners": [
+          0,
+          0
+        ],
+        "centre": 254
+      },
+      {
+        "path": "assets/wizard/morrow-stress.webp",
+        "status": 200,
+        "type": "image/webp",
+        "w": 682,
+        "h": 1024,
+        "corners": [
+          0,
+          0
+        ],
+        "centre": 254
+      },
+      {
+        "path": "assets/wizard/morrow-thumb.webp",
+        "status": 200,
+        "type": "image/webp",
+        "w": 256,
+        "h": 256,
+        "corners": [
+          0,
+          0
+        ],
+        "centre": 254
+      },
+      {
+        "path": "assets/wizard/morrow.webp",
+        "status": 200,
+        "type": "image/webp",
+        "w": 682,
+        "h": 1024,
+        "corners": [
+          0,
+          0
+        ],
+        "centre": 254
+      },
+      {
+        "path": "assets/wizard/rowan-stress.webp",
+        "status": 200,
+        "type": "image/webp",
+        "w": 682,
+        "h": 1024,
+        "corners": [
+          0,
+          0
+        ],
+        "centre": 254
+      },
+      {
+        "path": "assets/wizard/rowan-thumb.webp",
+        "status": 200,
+        "type": "image/webp",
+        "w": 256,
+        "h": 256,
+        "corners": [
+          0,
+          0
+        ],
+        "centre": 255
+      },
+      {
+        "path": "assets/wizard/rowan.webp",
+        "status": 200,
+        "type": "image/webp",
+        "w": 682,
+        "h": 1024,
+        "corners": [
+          0,
+          0
+        ],
+        "centre": 253
+      }
+    ],
+    "snd": [
+      {
+        "path": "audio/sfx/clown-attack.m4a",
+        "status": 200,
+        "type": "audio/mp4",
+        "dur": 1,
+        "ch": 2,
+        "rate": 44100,
+        "peakDb": -8.149763509644739,
+        "rmsDb": -27.455678396908205
+      },
+      {
+        "path": "audio/sfx/clown-hit.m4a",
+        "status": 200,
+        "type": "audio/mp4",
+        "dur": 1,
+        "ch": 2,
+        "rate": 44100,
+        "peakDb": -5.455969280685629,
+        "rmsDb": -24.238059945645823
+      },
+      {
+        "path": "audio/sfx/devil-attack.m4a",
+        "status": 200,
+        "type": "audio/mp4",
+        "dur": 1.5,
+        "ch": 2,
+        "rate": 44100,
+        "peakDb": -11.854432788070163,
+        "rmsDb": -21.004197461749527
+      },
+      {
+        "path": "audio/sfx/devil-hit.m4a",
+        "status": 200,
+        "type": "audio/mp4",
+        "dur": 1.2,
+        "ch": 2,
+        "rate": 44100,
+        "peakDb": -9.825549122409218,
+        "rmsDb": -22.61040263542213
+      },
+      {
+        "path": "audio/sfx/player-attack.m4a",
+        "status": 200,
+        "type": "audio/mp4",
+        "dur": 1.2,
+        "ch": 2,
+        "rate": 44100,
+        "peakDb": -10.266284329426885,
+        "rmsDb": -27.34010841744933
+      },
+      {
+        "path": "audio/sfx/player-hit.m4a",
+        "status": 200,
+        "type": "audio/mp4",
+        "dur": 0.7,
+        "ch": 2,
+        "rate": 44100,
+        "peakDb": -3.0200800220206676,
+        "rmsDb": -25.01224428231474
+      },
+      {
+        "path": "audio/sfx/revenant-attack.m4a",
+        "status": 200,
+        "type": "audio/mp4",
+        "dur": 1.1,
+        "ch": 2,
+        "rate": 44100,
+        "peakDb": -6.0999721713965736,
+        "rmsDb": -29.921128508643523
+      },
+      {
+        "path": "audio/sfx/revenant-hit.m4a",
+        "status": 200,
+        "type": "audio/mp4",
+        "dur": 0.9,
+        "ch": 2,
+        "rate": 44100,
+        "peakDb": -5.809304460029753,
+        "rmsDb": -30.21544704213877
+      },
+      {
+        "path": "audio/sfx/undertaker-attack.m4a",
+        "status": 200,
+        "type": "audio/mp4",
+        "dur": 1.3,
+        "ch": 2,
+        "rate": 44100,
+        "peakDb": -9.705372024844575,
+        "rmsDb": -29.584796947824493
+      },
+      {
+        "path": "audio/sfx/undertaker-hit.m4a",
+        "status": 200,
+        "type": "audio/mp4",
+        "dur": 0.9,
+        "ch": 2,
+        "rate": 44100,
+        "peakDb": -6.028356741050756,
+        "rmsDb": -22.075425544292596
+      }
+    ]
+  },
+  "rows": [
+    {
+      "preset": "ember",
+      "rival": "miso",
+      "boss": "clown",
+      "pace": "20",
+      "launch": [
+        "/audio/clown.m4a",
+        "/audio/sfx/clown-attack.m4a",
+        "/audio/reactions-v4/clown-cast-03.m4a"
+      ],
+      "arrive": [
+        "/audio/cast.m4a",
+        "/audio/sfx/player-hit.m4a",
+        "/audio/reactions-v4/player-ember-hurt-02.m4a"
+      ],
+      "stressDuring": {
+        "avatar": "painted",
+        "portrait": "ember",
+        "pose": "panic",
+        "poseArt": null,
+        "stress": "true",
+        "panic": "true",
+        "src": "/assets/wizard/ember-stress.webp",
+        "natural": 682
+      },
+      "typingPose": {
+        "avatar": "painted",
+        "portrait": "ember",
+        "pose": "prepare",
+        "poseArt": "delivered",
+        "stress": "false",
+        "panic": "false",
+        "src": "/v6/poses/ember-prepare.webp",
+        "natural": 683
+      },
+      "myLaunch": [
+        "/audio/sfx/player-attack.m4a"
+      ],
+      "myArrive": [
+        "/audio/sfx/clown-hit.m4a",
+        "/audio/reactions-v4/clown-hurt-01.m4a"
+      ]
+    },
+    {
+      "preset": "ember",
+      "rival": "rattle",
+      "boss": "undertaker",
+      "pace": "20",
+      "launch": [
+        "/audio/undertaker.m4a",
+        "/audio/sfx/undertaker-attack.m4a",
+        "/audio/reactions-v4/undertaker-cast-03.m4a"
+      ],
+      "arrive": [
+        "/audio/cast.m4a",
+        "/audio/sfx/player-hit.m4a",
+        "/audio/reactions-v4/player-ember-hurt-01.m4a"
+      ],
+      "stressDuring": {
+        "avatar": "painted",
+        "portrait": "ember",
+        "pose": "panic",
+        "poseArt": null,
+        "stress": "true",
+        "panic": "true",
+        "src": "/assets/wizard/ember-stress.webp",
+        "natural": 682
+      },
+      "typingPose": {
+        "avatar": "painted",
+        "portrait": "ember",
+        "pose": "prepare",
+        "poseArt": "delivered",
+        "stress": "false",
+        "panic": "false",
+        "src": "/v6/poses/ember-prepare.webp",
+        "natural": 683
+      },
+      "myLaunch": [
+        "/audio/sfx/player-attack.m4a"
+      ],
+      "myArrive": [
+        "/audio/sfx/undertaker-hit.m4a"
+      ]
+    },
+    {
+      "preset": "ember",
+      "rival": "moth",
+      "boss": "revenant",
+      "pace": "20",
+      "launch": [
+        "/audio/revenant.m4a",
+        "/audio/reactions-v4/revenant-cast-01.m4a",
+        "/audio/sfx/revenant-attack.m4a"
+      ],
+      "arrive": [
+        "/audio/cast.m4a",
+        "/audio/reactions-v4/player-ember-hurt-02.m4a",
+        "/audio/sfx/player-hit.m4a"
+      ],
+      "stressDuring": {
+        "avatar": "painted",
+        "portrait": "ember",
+        "pose": "panic",
+        "poseArt": null,
+        "stress": "true",
+        "panic": "true",
+        "src": "/assets/wizard/ember-stress.webp",
+        "natural": 682
+      },
+      "typingPose": {
+        "avatar": "painted",
+        "portrait": "ember",
+        "pose": "prepare",
+        "poseArt": "delivered",
+        "stress": "false",
+        "panic": "false",
+        "src": "/v6/poses/ember-prepare.webp",
+        "natural": 683
+      },
+      "myLaunch": [
+        "/audio/sfx/player-attack.m4a"
+      ],
+      "myArrive": [
+        "/audio/sfx/revenant-hit.m4a",
+        "/audio/reactions-v4/revenant-hurt-02.m4a"
+      ]
+    },
+    {
+      "preset": "ember",
+      "rival": "devil",
+      "boss": "devil",
+      "pace": "20",
+      "launch": [
+        "/audio/devil.m4a",
+        "/audio/reactions-v4/devil-cast-02.m4a",
+        "/audio/sfx/devil-attack.m4a"
+      ],
+      "arrive": [
+        "/audio/cast.m4a",
+        "/audio/reactions-v4/player-ember-hurt-01.m4a",
+        "/audio/sfx/player-hit.m4a"
+      ],
+      "stressDuring": {
+        "avatar": "painted",
+        "portrait": "ember",
+        "pose": "panic",
+        "poseArt": null,
+        "stress": "true",
+        "panic": "true",
+        "src": "/assets/wizard/ember-stress.webp",
+        "natural": 682
+      },
+      "typingPose": {
+        "avatar": "painted",
+        "portrait": "ember",
+        "pose": "prepare",
+        "poseArt": "delivered",
+        "stress": "false",
+        "panic": "false",
+        "src": "/v6/poses/ember-prepare.webp",
+        "natural": 683
+      },
+      "myLaunch": [
+        "/audio/sfx/player-attack.m4a"
+      ],
+      "myArrive": [
+        "/audio/sfx/devil-hit.m4a"
+      ]
+    }
+  ],
+  "log": [],
+  "audioRequests": [
+    "/audio/ambience.m4a",
+    "/audio/cast.m4a",
+    "/audio/clown.m4a",
+    "/audio/devil.m4a",
+    "/audio/menu.m4a",
+    "/audio/reactions-v4/clown-cast-02.m4a",
+    "/audio/reactions-v4/clown-cast-03.m4a",
+    "/audio/reactions-v4/clown-hurt-01.m4a",
+    "/audio/reactions-v4/devil-cast-02.m4a",
+    "/audio/reactions-v4/player-ember-hurt-01.m4a",
+    "/audio/reactions-v4/player-ember-hurt-02.m4a",
+    "/audio/reactions-v4/revenant-cast-01.m4a",
+    "/audio/reactions-v4/revenant-hurt-02.m4a",
+    "/audio/reactions-v4/undertaker-cast-03.m4a",
+    "/audio/revenant.m4a",
+    "/audio/sfx/clown-attack.m4a",
+    "/audio/sfx/clown-hit.m4a",
+    "/audio/sfx/devil-attack.m4a",
+    "/audio/sfx/devil-hit.m4a",
+    "/audio/sfx/player-attack.m4a",
+    "/audio/sfx/player-hit.m4a",
+    "/audio/sfx/revenant-attack.m4a",
+    "/audio/sfx/revenant-hit.m4a",
+    "/audio/sfx/undertaker-attack.m4a",
+    "/audio/sfx/undertaker-hit.m4a",
+    "/audio/undertaker.m4a"
+  ],
+  "decodeV7": {
+    "img": [
+      {
+        "path": "v6/poses/ember-prepare.webp",
+        "status": 200,
+        "w": 683,
+        "h": 1024
+      },
+      {
+        "path": "v6/poses/ember-release.webp",
+        "status": 200,
+        "w": 683,
+        "h": 1024
+      },
+      {
+        "path": "v6/poses/clown-prepare.webp",
+        "status": 200,
+        "w": 684,
+        "h": 1024
+      },
+      {
+        "path": "v6/poses/clown-release.webp",
+        "status": 200,
+        "w": 684,
+        "h": 1024
+      },
+      {
+        "path": "v6/poses/undertaker-prepare.webp",
+        "status": 200,
+        "w": 684,
+        "h": 1024
+      },
+      {
+        "path": "v6/poses/undertaker-release.webp",
+        "status": 200,
+        "w": 683,
+        "h": 1024
+      },
+      {
+        "path": "v6/poses/revenant-prepare.webp",
+        "status": 200,
+        "w": 684,
+        "h": 1024
+      },
+      {
+        "path": "v6/poses/revenant-release.webp",
+        "status": 200,
+        "w": 684,
+        "h": 1024
+      },
+      {
+        "path": "v6/poses/devil-prepare.webp",
+        "status": 200,
+        "w": 684,
+        "h": 1024
+      },
+      {
+        "path": "v6/poses/devil-release.webp",
+        "status": 200,
+        "w": 684,
+        "h": 1024
+      },
+      {
+        "path": "v7/arenas/clown.webp",
+        "status": 200,
+        "w": 1280,
+        "h": 732
+      },
+      {
+        "path": "v7/arenas/undertaker.webp",
+        "status": 200,
+        "w": 1280,
+        "h": 732
+      },
+      {
+        "path": "v7/arenas/revenant.webp",
+        "status": 200,
+        "w": 1280,
+        "h": 732
+      },
+      {
+        "path": "v7/arenas/devil.webp",
+        "status": 200,
+        "w": 1280,
+        "h": 732
+      },
+      {
+        "path": "v7/video/defeat-neutral.webp",
+        "status": 200,
+        "w": 1344,
+        "h": 768
+      }
+    ],
+    "film": {
+      "d": 6.583333,
+      "w": 1344,
+      "h": 768
+    }
+  },
+  "retired": [
+    {
+      "old": "<preset>: the wizard chooser selects Painted and the <preset> portrait with real clicks",
+      "now": "the title has no chooser (this suite, per rival); v7-flow B checks every reachable screen"
+    },
+    {
+      "old": "rowan/ash/morrow: the battle shows that painted portrait and its stress image",
+      "now": "their 6 files still decode in Part 1; the fixed Ember portrait, stress swap and return run against all 4 rivals here"
+    }
+  ]
+}

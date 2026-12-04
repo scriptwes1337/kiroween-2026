@@ -1,0 +1,11 @@
+1
+00:00:00,600 --> 00:00:04,940
+kirotown has not seen dawn in seven nights
+
+2
+00:00:05,640 --> 00:00:08,860
+we called for our finest wizard
+
+3
+00:00:10,320 --> 00:00:11,820
+thank you for coming

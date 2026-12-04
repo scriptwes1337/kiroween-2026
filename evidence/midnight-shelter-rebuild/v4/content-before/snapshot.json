@@ -1,0 +1,30 @@
+{
+  "note": "Frozen counts and digests of the authored content. Baseline extracted from the legacy app once; story and chapters re-baselined explicitly for v3 (2026-12-03) by the v3 story owner, never by re-running the legacy extractor. Previous digests are kept in previousDigests.",
+  "counts": {
+    "spells": 30,
+    "videos": 10,
+    "voices": 39,
+    "bosses": 4,
+    "scenes": 10
+  },
+  "starCounts": {
+    "1": 7,
+    "2": 7,
+    "3": 8,
+    "4": 4,
+    "5": 4
+  },
+  "wardCount": 5,
+  "digests": {
+    "spells": "095f02386dc7086f",
+    "story": "b1e8dd45e4ad9551",
+    "chapters": "09decc83c379d30f"
+  },
+  "previousDigests": {
+    "baseline": {
+      "spells": "095f02386dc7086f",
+      "story": "31345e8df28ea76d",
+      "chapters": "a911f77dc238b413"
+    }
+  }
+}

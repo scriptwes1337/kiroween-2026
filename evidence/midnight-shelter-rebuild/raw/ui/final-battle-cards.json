@@ -1,0 +1,89 @@
+{
+  "name": "battle-cards",
+  "base": "http://127.0.0.1:4192",
+  "at": "2026-12-03T11:34:44.491Z",
+  "passed": 16,
+  "failed": 0,
+  "items": [
+    {
+      "label": "three cards are drawn",
+      "pass": true,
+      "detail": "Hallowed Lantern Ward! | dirge | Cursed Candle, Burn Black!"
+    },
+    {
+      "label": "a card shows name, stars, exact text, length, damage and risk",
+      "pass": true,
+      "detail": "1 / Hallowed Ward / ★★★☆☆ 3/5 / Hallowed Lantern Ward! / Damage 12 · Heal 8 · 22 letters, 3 words / Ward: Spirit is full, heal wasted. Risk medium: typo −1."
+    },
+    {
+      "label": "the ward card says Spirit is full at 100 Spirit (tactical label)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "tapping a card chooses it (SELECTED label, incantation shown)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "typos show in red and cost Spirit",
+      "pass": true,
+      "detail": "100 -> 94"
+    },
+    {
+      "label": "a correct letter typed on top of pending wrong ones is not accepted as progress",
+      "pass": true,
+      "detail": "typed=\"\" wrong=7"
+    },
+    {
+      "label": "Backspace repairs the wrong characters without refunding Spirit",
+      "pass": true,
+      "detail": "93 -> 93"
+    },
+    {
+      "label": "a packet visibly travels along the lane",
+      "pass": true,
+      "detail": "37 samples"
+    },
+    {
+      "label": "the rival loses no Spirit while the packet is in flight",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the rival loses Spirit on arrival",
+      "pass": true,
+      "detail": "60 -> 54"
+    },
+    {
+      "label": "the next hand is drawn without repeating cards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "when hurt, the ward card states a concrete heal (not \"full\")",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no healing before the ward is finished",
+      "pass": true,
+      "detail": "93 -> 93"
+    },
+    {
+      "label": "Spirit rises once on completion and never above 100",
+      "pass": true,
+      "detail": "93 -> 100"
+    },
+    {
+      "label": "no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no external requests",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

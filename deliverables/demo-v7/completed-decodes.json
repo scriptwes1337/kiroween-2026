@@ -1,0 +1,20 @@
+{
+  "records": {
+    "midnight-shelter-demo-v7.mp4": {
+      "sha256": "5bf3ab729fef6ad81f9831638b95655d966f2436e4981b89311b65671fac706e",
+      "bytes": 115304059,
+      "videoFrames": 5386,
+      "duration": 179.533333,
+      "audioDuration": 179.533,
+      "fullDecodePassed": true
+    },
+    "midnight-shelter-demo-v7-clean.mp4": {
+      "sha256": "6f9aeaa5fe8646f8c0baa794b1b2d76c0151d17499ce51509eab03cab8ff78a2",
+      "bytes": 114904218,
+      "videoFrames": 5386,
+      "duration": 179.533333,
+      "audioDuration": 179.533,
+      "fullDecodePassed": true
+    }
+  }
+}

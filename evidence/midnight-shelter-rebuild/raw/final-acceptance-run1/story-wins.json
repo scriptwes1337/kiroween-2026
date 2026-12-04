@@ -1,0 +1,142 @@
+{
+  "name": "story-wins",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T12:00:03.579Z",
+  "passed": 13,
+  "failed": 0,
+  "items": [
+    {
+      "label": "chapter 1 won by the bot",
+      "pass": true,
+      "detail": "{\"chapter\":1,\"bot\":{\"wpm\":110,\"err\":0.02},\"outcome\":\"won\",\"seconds\":32,\"keys\":177,\"wrongKeys\":2,\"hints\":3,\"curses\":[],\"ults\":0,\"memories\":1}"
+    },
+    {
+      "label": "after chapter 1 the player lands on the map",
+      "pass": true,
+      "detail": "map"
+    },
+    {
+      "label": "chapter 2 won by the bot",
+      "pass": true,
+      "detail": "{\"chapter\":2,\"bot\":{\"wpm\":120,\"err\":0.015},\"outcome\":\"won\",\"seconds\":36,\"keys\":250,\"wrongKeys\":2,\"hints\":0,\"curses\":[],\"ults\":0,\"memories\":1}"
+    },
+    {
+      "label": "after chapter 2 the player lands on the map",
+      "pass": true,
+      "detail": "map"
+    },
+    {
+      "label": "chapter 3 won by the bot",
+      "pass": true,
+      "detail": "{\"chapter\":3,\"bot\":{\"wpm\":140,\"err\":0.01},\"outcome\":\"won\",\"seconds\":42,\"keys\":339,\"wrongKeys\":1,\"hints\":1,\"curses\":[\"storm\"],\"ults\":0,\"memories\":1}"
+    },
+    {
+      "label": "after chapter 3 the player lands on the map",
+      "pass": true,
+      "detail": "map"
+    },
+    {
+      "label": "Devil defeat: the soul-taken scene plays once",
+      "pass": true,
+      "detail": "defeat"
+    },
+    {
+      "label": "Devil defeat: result panel with Retry focused and \"Watch the town fall\"",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Retry (Enter) goes straight to the Briefing, not a cinematic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 4 won by the bot",
+      "pass": true,
+      "detail": "{\"chapter\":4,\"bot\":{\"wpm\":170,\"err\":0.01},\"outcome\":\"won\",\"seconds\":62,\"keys\":578,\"wrongKeys\":3,\"hints\":1,\"curses\":[\"mirror\"],\"ults\":1,\"memories\":2}"
+    },
+    {
+      "label": "after chapter 4 the player lands on credits",
+      "pass": true,
+      "detail": "credits"
+    },
+    {
+      "label": "no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "log": [
+    {
+      "chapter": 1,
+      "bot": {
+        "wpm": 110,
+        "err": 0.02
+      },
+      "outcome": "won",
+      "seconds": 32,
+      "keys": 177,
+      "wrongKeys": 2,
+      "hints": 3,
+      "curses": [],
+      "ults": 0,
+      "memories": 1
+    },
+    {
+      "chapter": 2,
+      "bot": {
+        "wpm": 120,
+        "err": 0.015
+      },
+      "outcome": "won",
+      "seconds": 36,
+      "keys": 250,
+      "wrongKeys": 2,
+      "hints": 0,
+      "curses": [],
+      "ults": 0,
+      "memories": 1
+    },
+    {
+      "chapter": 3,
+      "bot": {
+        "wpm": 140,
+        "err": 0.01
+      },
+      "outcome": "won",
+      "seconds": 42,
+      "keys": 339,
+      "wrongKeys": 1,
+      "hints": 1,
+      "curses": [
+        "storm"
+      ],
+      "ults": 0,
+      "memories": 1
+    },
+    {
+      "chapter": 4,
+      "bot": {
+        "wpm": 170,
+        "err": 0.01
+      },
+      "outcome": "won",
+      "seconds": 62,
+      "keys": 578,
+      "wrongKeys": 3,
+      "hints": 1,
+      "curses": [
+        "mirror"
+      ],
+      "ults": 1,
+      "memories": 2
+    }
+  ],
+  "wallSeconds": 222,
+  "bot": "software keyboard controller at fixed WPM and error rate; not a human result"
+}

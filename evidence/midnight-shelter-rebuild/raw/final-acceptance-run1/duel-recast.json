@@ -1,0 +1,70 @@
+{
+  "name": "duel-recast",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T12:02:07.834Z",
+  "passed": 11,
+  "failed": 1,
+  "items": [
+    {
+      "label": "recast room: both players reach the battle after the countdown",
+      "pass": true,
+      "detail": "room KHU9Y2"
+    },
+    {
+      "label": "A took itself to 2 Spirit with 49 wrong keys, repaired the card, and B (idle) is untouched at 100",
+      "pass": true,
+      "detail": "{\"b\":100,\"aSeenByB\":2,\"stage\":\"choose\"}"
+    },
+    {
+      "label": "A completed a strong ordinary spell: its packet is in flight before A broke its own ward",
+      "pass": true,
+      "detail": "power 32"
+    },
+    {
+      "label": "A broke its own ward (49 + 1 wrong keys): Spirit 0, \"Your ward is broken. Defend and wait.\"",
+      "pass": true,
+      "detail": "47 ms after the spell was completed"
+    },
+    {
+      "label": "A existing strong packet persists after the ward break and keeps travelling (position increases over 3+ samples)",
+      "pass": true,
+      "detail": "[0.023,0.041,0.041,0.06]"
+    },
+    {
+      "label": "B final seal opened only after A self-break",
+      "pass": true,
+      "detail": "31 ms after the wrong key"
+    },
+    {
+      "label": "B launched its seal inside A packet flight (under 2.8 s after A launch)",
+      "pass": true,
+      "detail": "1306 ms after A's launch key (engine run: about 1540)"
+    },
+    {
+      "label": "B own seal is visibly in flight on B lane (SEAL packet, stage seal-flight)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the seal and the strong packet clashed in mid-air (CLASH shown on B)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B sees the counter and a clear recast: \"final seal was countered\", final stage, nothing typed",
+      "pass": true,
+      "detail": "Bo's final seal was countered. Cast it again."
+    },
+    {
+      "label": "the countered packet carried on with power minus 5 and landed on B (clash rule)",
+      "pass": true,
+      "detail": "B 73, A card 32"
+    },
+    {
+      "label": "the duel run completed without an exception",
+      "pass": false,
+      "detail": "Error: timeout: B screen ended\n    at until (file:///Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/duel.mjs:89:33)\n    at runNextTicks (node:internal/process/task_queues:64:5)\n    at process.processImmediate (node:internal/timers:452:9)\n    at process.callbackTrampoline (node:internal/async_hooks:130:17)\n    at async Promise.all (index 1)\n    at async file:///Users/welle"
+    }
+  ],
+  "elapsedSeconds": 26
+}

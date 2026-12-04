@@ -1,0 +1,69 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now apply the edits.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The hook observation is recorded and the root and docs updates are done. I touched no app files, ran no game tests or Chrome, and left `HOOK_PAUSED` in place.
+
+**Root tests (raw output saved)**
+- **Launcher:** `npm run test:launcher` passed 18 of 18, exit 0 (14 hook-runner and 4 launcher tests).
+- **Legacy:** `npm run test:legacy` passed 79 of 79, exit 0. The one hook test that reads the archived hook path passes.
+- **Logs:** `submission/raw/root-test-launcher.txt` and `submission/raw/root-test-legacy.txt`. I grepped both for account paths and session IDs and found none.
+- **Links:** the link check covered 152 relative links in the current root docs, `.kiro/README.md`, the hook doc, the archive indexes and the submission records. None are broken. Archived snapshots were not rewritten, and `.kiro/steering/midnight-shelter-rebuild.md` line 8 still carries the old `trust-and-rider` link for the main owner.
+
+**Hook evidence (under `evidence/midnight-shelter-rebuild/submission/`)**
+- `hook-observation.json` is a byte copy of the sanitized summary.
+- `hook-verification.md` records the method: Kiro 3.8.1, three fresh tool-free sessions, an isolated source copy, Codex as the independent observer, and no raw protocols or identifiers. It lists the results:
+  - **Positive:** typecheck passed and 53 of 53 tests passed.
+  - **Corrected negative:** typecheck passed and 54 tests ran, 53 passed and 1 intentionally failed.
+  - **Agent turns:** they completed normally in all three sessions, including with the failing test, which shows the reporting-only behaviour.
+  - **Tool calls:** none in any session.
+- The two fingerprints in the observation (the runner and the hook definition) match the current repo files, so the sessions saw the post-fix runner.
+- The first negative probe, where a missing import broke both typecheck and tests, is kept and explained as a fixture error, never the live app.
+- The record also notes the limits: the live workspace copy stays paused, and the observation was three sessions on one version and machine.
+- `local-preparation-verification.md` lists the commands, counts and link result.
+
+**Docs updated**
+- **Hook status:** `.kiro/README.md`, `docs/MIDNIGHT_SHELTER_HOOK.md`, `KIRO_USAGE.md`, `SUBMISSION.md`, `HACKATHON_AUDIT.md` and `submission/README.md` now say firing was observed independently by Codex in isolated source copies. They say the live workspace hook stays paused until main QA ends.
+- **Checklist:** the hook probe box is checked with the evidence link, and the root test results are added.
+- **Demo script:** it now says "validates the inputs and owns the match state" instead of "neither browser can cheat". It requires a public YouTube URL and a video under three minutes. A skipped-ahead fight needs an on-screen "skipping ahead" label. Recording remains deferred.
+- **Rules wording:** the "copy exact rules" and "length unverified" clauses are removed.
+- **Bonus entries:** the checklist lists the requirements you supplied and claims none of them.
+- **Media terms:** they are stated as unreviewed, with no conclusion recorded.
+
+**Still open for the main owner:** the final v5 record and counts (no 24/24 claim anywhere), removing `HOOK_PAUSED` after QA, and the app-owned docs and steering. The remaining owner-only items are the public URL, repo, video and Devpost entry.

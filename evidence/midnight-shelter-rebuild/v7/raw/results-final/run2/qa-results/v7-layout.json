@@ -1,0 +1,85 @@
+{
+  "name": "v7-layout",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T23:21:36.391Z",
+  "passed": 15,
+  "failed": 0,
+  "items": [
+    {
+      "label": "T 1366x768: all 14 lesson briefs and tasks are fully visible in their own column, clear of the controls; no scroll",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B 1280x720: cast labels sit in their reserved row, clear of both figures, two lines, figures stay visible",
+      "pass": true,
+      "detail": "32 samples; "
+    },
+    {
+      "label": "B 1280x720: no document or nested scroll in battle",
+      "pass": true,
+      "detail": "{\"docH\":720,\"vh\":720,\"docW\":1280,\"vw\":1280,\"nested\":[]}"
+    },
+    {
+      "label": "B 1366x768: cast labels sit in their reserved row, clear of both figures, two lines, figures stay visible",
+      "pass": true,
+      "detail": "32 samples; "
+    },
+    {
+      "label": "B 1366x768: no document or nested scroll in battle",
+      "pass": true,
+      "detail": "{\"docH\":768,\"vh\":768,\"docW\":1366,\"vw\":1366,\"nested\":[]}"
+    },
+    {
+      "label": "B 390x844: cast labels sit in their reserved row, clear of both figures, two lines, figures stay visible",
+      "pass": true,
+      "detail": "32 samples; "
+    },
+    {
+      "label": "B 390x844: no horizontal overflow in battle",
+      "pass": true,
+      "detail": "{\"docH\":1112,\"vh\":844,\"docW\":390,\"vw\":390,\"nested\":[]}"
+    },
+    {
+      "label": "B 390x844: every battle touch target is at least 44 px",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: all four live battles stand in their empty arenas",
+      "pass": true,
+      "detail": "miso:ok | rattle:ok | moth:ok | devil:ok"
+    },
+    {
+      "label": "S 1280x720: title, opening, map, gallery (v7 thumbnails), cinematic, practice and duel menu: no scroll, visible keyboard focus",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "S 1280x720: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "S 1366x768: title, opening, map, gallery (v7 thumbnails), cinematic, practice and duel menu: no scroll, visible keyboard focus",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "S 1366x768: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "S 390x844: title, opening, map, gallery (v7 thumbnails), cinematic, practice and duel menu: no horizontal overflow, 44 px targets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "S 390x844: no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "wallSeconds": 45
+}

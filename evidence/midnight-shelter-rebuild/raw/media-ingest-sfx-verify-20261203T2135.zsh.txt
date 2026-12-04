@@ -1,0 +1,17 @@
+#!/bin/zsh
+# Verifies the 10 final SFX: ffprobe, a full PCM decode with no errors, signal stats, onset and tail. Temporary helper.
+cd /Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro
+L=/tmp/kiro-media-ingest.log
+echo "--- final verification" >> $L
+for f in public/audio/sfx/*.m4a; do
+  k=${f:t:r}
+  pr=$(ffprobe -v error -show_entries stream=codec_name,sample_rate,channels:format=duration -of csv=p=0 $f | tr '\n' ' ')
+  derr=$(ffmpeg -v error -i $f -f f32le -y /dev/null 2>&1 | wc -l | tr -d ' ')
+  st=$(ffmpeg -hide_banner -i $f -af "astats=metadata=1:reset=0,ametadata=print:file=-" -f null - 2>/dev/null | grep -E "Overall\.(Peak_level|RMS_level|Number_of_samples|Zero_crossings)=" | tail -4 | sed 's/lavfi.astats.Overall.//' | tr '\n' ' ')
+  env=($(ffmpeg -hide_banner -i $f -af "aformat=channel_layouts=mono,asetnsamples=n=441:p=0,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=-" -f null - 2>/dev/null | grep RMS_level | cut -d= -f2 | awk '{print ($1=="-inf")?-120:int($1)}'))
+  onset=-1; for i in {1..$#env}; do if (( env[i] > -50 )); then onset=$(( (i - 1) * 10 )); break; fi; done
+  echo "$k: $pr decodeErrors=$derr $st onset(>-50dB,10ms)=${onset}ms last10ms=${env[-1]}dB sha256=$(shasum -a 256 $f | cut -c1-64)" | tee -a $L
+done
+echo "distinct final hashes: $(shasum -a 256 public/audio/sfx/*.m4a | cut -c1-64 | sort -u | wc -l | tr -d ' ') of $(ls public/audio/sfx/*.m4a | wc -l | tr -d ' ')" | tee -a $L
+echo "distinct source hashes: $(shasum -a 256 "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/"ver_{e3493adec635,415a3fd9ebd6,7b918da7afa2,18cdb0589a0e,ce1b9f8a70c7,9eac24bdfe51,abfbf2d59b3c,a289da2f3145,cec25ed806ca,9775aac882ba}.mp3 | cut -c1-64 | sort -u | wc -l | tr -d ' ') of 10" | tee -a $L
+(cd public && shasum -a 256 -c ../../evidence/midnight-shelter-rebuild/media-manifest.sha256 --quiet && echo "101 originals byte-identical") | tee -a $L

@@ -1,0 +1,263 @@
+{
+  "name": "loss-retry",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T11:56:21.333Z",
+  "passed": 37,
+  "failed": 4,
+  "items": [
+    {
+      "label": "chapter 1: lost once, the result panel says why and shows accuracy",
+      "pass": true,
+      "detail": "Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 90%) / 100 typos · pace 0 WPM / Your Spirit left: 0 · Grinwick's Spirit left: 60 of 60 / Retry chapter / Chapter map / Title"
+    },
+    {
+      "label": "chapter 1: Retry chapter has focus; Chapter map and Title are offered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 1: the defeat cue plays",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 1: the result panel plays the wizard's death cry, then the boss laugh",
+      "pass": false,
+      "detail": "{\"death\":false,\"laugh\":false}"
+    },
+    {
+      "label": "chapter 1: nothing restarts by itself (still on the result panel after 2.5 s)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 1: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice",
+      "pass": true,
+      "detail": "{\"screen\":\"briefing\",\"sound\":\"on\",\"music\":\"menu\",\"voice\":\"\",\"ducked\":\"false\",\"motion\":\"full\"}"
+    },
+    {
+      "label": "chapter 1: the retry can be won (161 keys)",
+      "pass": true,
+      "detail": "won"
+    },
+    {
+      "label": "chapter 1: the victory cue plays on the result panel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 1: after the release scene the player is on the map",
+      "pass": true,
+      "detail": "map"
+    },
+    {
+      "label": "chapter 2: lost once, the result panel says why and shows accuracy",
+      "pass": true,
+      "detail": "Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 94%) / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Pallbearer's Spirit left: 90 of 90 / Retry chapter / Chapter map / "
+    },
+    {
+      "label": "chapter 2: Retry chapter has focus; Chapter map and Title are offered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 2: the defeat cue plays",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 2: the result panel plays the wizard's death cry, then the boss laugh",
+      "pass": false,
+      "detail": "{\"death\":false,\"laugh\":false}"
+    },
+    {
+      "label": "chapter 2: nothing restarts by itself (still on the result panel after 2.5 s)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 2: a held Enter on Retry goes to the briefing and stops there (does not start the battle)",
+      "pass": true,
+      "detail": "briefing"
+    },
+    {
+      "label": "chapter 2: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice",
+      "pass": true,
+      "detail": "{\"screen\":\"briefing\",\"sound\":\"on\",\"music\":\"menu\",\"voice\":\"\",\"ducked\":\"false\",\"motion\":\"full\"}"
+    },
+    {
+      "label": "chapter 2: the retry can be won (252 keys)",
+      "pass": true,
+      "detail": "won"
+    },
+    {
+      "label": "chapter 2: the victory cue plays on the result panel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 2: after the release scene the player is on the map",
+      "pass": true,
+      "detail": "map"
+    },
+    {
+      "label": "chapter 3: lost once, the result panel says why and shows accuracy",
+      "pass": true,
+      "detail": "Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 97%) / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Black Veil's Spirit left: 130 of 130 / Retry chapter / Chapter map "
+    },
+    {
+      "label": "chapter 3: Retry chapter has focus; Chapter map and Title are offered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 3: the defeat cue plays",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 3: the result panel plays the wizard's death cry, then the boss laugh",
+      "pass": false,
+      "detail": "{\"death\":false,\"laugh\":false}"
+    },
+    {
+      "label": "chapter 3: nothing restarts by itself (still on the result panel after 2.5 s)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 3: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice",
+      "pass": true,
+      "detail": "{\"screen\":\"briefing\",\"sound\":\"on\",\"music\":\"menu\",\"voice\":\"\",\"ducked\":\"false\",\"motion\":\"full\"}"
+    },
+    {
+      "label": "chapter 3: the retry can be won (334 keys)",
+      "pass": true,
+      "detail": "won"
+    },
+    {
+      "label": "chapter 3: the victory cue plays on the result panel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 3: after the release scene the player is on the map",
+      "pass": true,
+      "detail": "map"
+    },
+    {
+      "label": "Devil loss: the soul-taken scene plays first, and it is skippable",
+      "pass": true,
+      "detail": "cinematic"
+    },
+    {
+      "label": "chapter 4: lost once, the result panel says why and shows accuracy",
+      "pass": true,
+      "detail": "Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 97%) / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Devil's Spirit left: 220 of 220 / Retry chapter / Watch the town fa"
+    },
+    {
+      "label": "chapter 4: Retry chapter has focus; Chapter map and Title are offered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Devil: \"Watch the town fall\" is offered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 4: the defeat cue plays",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 4: the result panel plays the wizard's death cry, then the boss laugh",
+      "pass": false,
+      "detail": "{\"death\":false,\"laugh\":false}"
+    },
+    {
+      "label": "chapter 4: nothing restarts by itself (still on the result panel after 2.5 s)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Watch the town fall replays the soul-taken scene",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Esc from the replay returns to the same result panel (no loop)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "chapter 4: Retry goes straight to the Briefing (no cinematic) and cancels the defeat voice",
+      "pass": true,
+      "detail": "{\"screen\":\"briefing\",\"sound\":\"on\",\"music\":\"menu\",\"voice\":\"\",\"ducked\":\"false\",\"motion\":\"full\"}"
+    },
+    {
+      "label": "no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "sound stayed on for the whole journey (only the player toggles it; an Enter meant for the game never hits the Sound button)",
+      "pass": true,
+      "detail": "all on"
+    }
+  ],
+  "log": [
+    {
+      "chapter": 1,
+      "id": "miso",
+      "loseSeconds": 2,
+      "panel": "Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 90%) / 100 typos · pace 0 WPM / Your Spirit left: 0 · Grinwick's Spirit left: 60 of 60 / Retry chapter / Chapter map / Title",
+      "defeatCue": true,
+      "death": false,
+      "laugh": false,
+      "retryWon": true,
+      "winKeys": 161
+    },
+    {
+      "chapter": 2,
+      "id": "rattle",
+      "loseSeconds": 1,
+      "panel": "Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 94%) / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Pallbearer's Spirit left: 90 of 90 / Retry chapter / Chapter map / ",
+      "defeatCue": true,
+      "death": false,
+      "laugh": false,
+      "retryWon": true,
+      "winKeys": 252
+    },
+    {
+      "chapter": 3,
+      "id": "moth",
+      "loseSeconds": 1,
+      "panel": "Your Spirit is gone. / Wayfarer has no Spirit left. / Accuracy 0.0% (needed 97%) / 50 typos · pace 0 WPM / Your Spirit left: 0 · The Black Veil's Spirit left: 130 of 130 / Retry chapter / Chapter map ",
+      "defeatCue": true,
+      "death": false,
+      "laugh": false,
+      "retryWon": true,
+      "winKeys": 334
+    }
+  ],
+  "trail": [
+    "beforeBegin1:on:briefing:begin-battle",
+    "afterResult1:on:result:retry",
+    "afterRetry1:on:briefing:begin-battle",
+    "beforeBegin2:on:briefing:begin-battle",
+    "afterResult2:on:result:retry",
+    "afterRetry2:on:briefing:begin-battle",
+    "beforeBegin3:on:briefing:begin-battle",
+    "afterResult3:on:result:retry",
+    "afterRetry3:on:briefing:begin-battle",
+    "beforeBegin4:on:briefing:begin-battle",
+    "afterResult4:on:result:retry",
+    "afterRetry4:on:briefing:begin-battle"
+  ]
+}

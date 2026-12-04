@@ -1,0 +1,320 @@
+{
+  "name": "duel",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T22:56:01.873Z",
+  "passed": 62,
+  "failed": 0,
+  "items": [
+    {
+      "label": "the duel menu states what is sent and what never leaves the device",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the menu shows the fixed hero name, not the old saved name",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the host gets a 6-character room code",
+      "pass": true,
+      "detail": "RG7YPJ"
+    },
+    {
+      "label": "the host waits for a second player",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "a wrong code shows a clear message and stays in the menu",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "both players see both seat names (East and West Wayfarer), never the old saved names",
+      "pass": true,
+      "detail": "East Wayfarer (you) | West Wayfarer"
+    },
+    {
+      "label": "a third player is refused: the room holds two",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "one Ready does not start the match",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "both Ready starts a countdown on both screens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "after the countdown both players are in the battle with 100 Spirit each",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: duel battle has no document or nested scroll at 1280x720",
+      "pass": true,
+      "detail": "{\"docH\":720,\"vh\":720,\"docW\":1280,\"vw\":1280,\"nested\":[]}"
+    },
+    {
+      "label": "B: duel battle has no document or nested scroll at 1280x720",
+      "pass": true,
+      "detail": "{\"docH\":720,\"vh\":720,\"docW\":1280,\"vw\":1280,\"nested\":[]}"
+    },
+    {
+      "label": "A: 1280x720 hand view: no region overlaps, nothing clipped, event strip and typing field not covered",
+      "pass": true,
+      "detail": "{\"docW\":1280,\"vw\":1280,\"innerW\":1280,\"wide\":[\"img._img_u01dk_5 1158..1335 w177 ws=normal \\\"\\\"\"],\"docH\":720,\"vh\":720,\"overlaps\":[],\"clipped\":[],\"covered\":[]}"
+    },
+    {
+      "label": "A: every control in the battle is at least 44 px",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: 1280x720 hand view: no region overlaps, nothing clipped, event strip and typing field not covered",
+      "pass": true,
+      "detail": "{\"docW\":1280,\"vw\":1280,\"innerW\":1280,\"wide\":[\"img._img_u01dk_5 1158..1335 w177 ws=normal \\\"\\\"\"],\"docH\":720,\"vh\":720,\"overlaps\":[],\"clipped\":[],\"covered\":[]}"
+    },
+    {
+      "label": "B: every control in the battle is at least 44 px",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "each player sees their own three cards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: 1280x720 cast view has no overlap, clipping or covered text",
+      "pass": true,
+      "detail": "{\"docW\":1280,\"vw\":1280,\"innerW\":1280,\"wide\":[\"img._img_u01dk_5 1158..1335 w177 ws=normal \\\"\\\"\"],\"docH\":720,\"vh\":720,\"overlaps\":[],\"clipped\":[],\"covered\":[]}"
+    },
+    {
+      "label": "three wrong keys cost the typist 6 Spirit, the rival sees it, and the rival gains 12 Soulfire",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Backspace repairs the wrong keys without refunding Spirit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "both packets travelled the same lane at once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the two packets clashed in mid-air (CLASH shown / counter reported)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the server applied exactly the clash difference (strength rule), not client numbers",
+      "pass": true,
+      "detail": "A cast 12, B cast 6; A 100/88, B 88/100"
+    },
+    {
+      "label": "25 wrong keys by B filled A Soulfire and cost B 50 Spirit (server-side)",
+      "pass": true,
+      "detail": "B 88 -> 38"
+    },
+    {
+      "label": "Soulfire Convergence shows a cut-in to both players",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "cut-in, caster A: the Ember ultimate film actually plays (advancing, no error) and follows the server cut-in clock",
+      "pass": true,
+      "detail": "{\"a1\":{\"film\":\"wizard-ember-ultimate\",\"media\":\"video\",\"left\":2.9,\"video\":{\"src\":\"/v5/video/ember-ultimate.mp4\",\"t\":0.051071,\"paused\":false,\"rs\":1,\"err\":null},\"img\":null},\"a2\":{\"film\":\"wizard-ember-ultimate\",\"media\":\"video\",\"left\":2.4,\"video\":{\"src\":\"/v5/video/ember-ultimate.mp4\",\"t\":0.4894,\"paused\":false,\"rs\":4,\"err\":null},\"img\":null}}"
+    },
+    {
+      "label": "cut-in, viewer B with reduced motion: the caster's Ember still (no video), and the cut-in clock still counts down",
+      "pass": true,
+      "detail": "{\"b1\":{\"film\":\"wizard-ember-ultimate\",\"media\":\"still\",\"left\":2.9,\"video\":null,\"img\":\"/v5/video/ember-ultimate.webp\"},\"b2\":{\"film\":\"wizard-ember-ultimate\",\"media\":\"still\",\"left\":2.4,\"video\":null,\"img\":\"/v5/video/ember-ultimate.webp\"}}"
+    },
+    {
+      "label": "the Soulfire wave is not instant and lands for 25 (Spirit floor 0: expected 13)",
+      "pass": true,
+      "detail": "B 38 -> 13"
+    },
+    {
+      "label": "A broke the rival ward through real damage and the final seal opened",
+      "pass": true,
+      "detail": "By this name, the last seal breaks."
+    },
+    {
+      "label": "core: A sees the winner finale (kind duel-won, data-outcome won) after the real seal",
+      "pass": true,
+      "detail": "{\"kind\":\"duel-won\",\"id\":\"duel-won\",\"beat\":\"seal\",\"paused\":false,\"ended\":false,\"media\":\"video\",\"mediaStatus\":\"delivered\",\"elapsed\":0,\"outcome\":\"won\",\"outcomeFrom\":\"data-outcome\",\"caption\":\"Your seal breaks West Wayfarer's ward. West Wayfarer staggers inside the ring.\",\"title\":null,\"actions\":[\"finale-pause\",\"finale-skip\"]}"
+    },
+    {
+      "label": "core: B sees the loser finale (kind duel-lost, data-outcome lost) after the real seal",
+      "pass": true,
+      "detail": "{\"kind\":\"duel-lost\",\"id\":\"duel-lost\",\"beat\":\"falter\",\"paused\":false,\"ended\":false,\"media\":\"still\",\"mediaStatus\":\"delivered\",\"elapsed\":0,\"outcome\":\"lost\",\"outcomeFrom\":\"data-outcome\",\"caption\":\"Your rival's seal breaks your ward. You stagger inside the ring.\",\"title\":null,\"actions\":[\"finale-next\",\"finale-skip\"]}"
+    },
+    {
+      "label": "core: Skip on B leads to the plain duel result panel",
+      "pass": true,
+      "detail": "{\"seen\":true,\"kind\":\"duel-lost\",\"id\":\"duel-lost\",\"outcome\":\"lost\",\"outcomeFrom\":\"data-outcome\",\"how\":\"click-skip\",\"gone\":true,\"after\":\"duel\"}"
+    },
+    {
+      "label": "core: Skip on A leads to the plain duel result panel",
+      "pass": true,
+      "detail": "{\"seen\":true,\"kind\":\"duel-won\",\"id\":\"duel-won\",\"outcome\":\"won\",\"outcomeFrom\":\"data-outcome\",\"how\":\"click-skip\",\"gone\":true,\"after\":\"duel\"}"
+    },
+    {
+      "label": "B was cursed while defending and could answer from the screen",
+      "pass": true,
+      "detail": "ink"
+    },
+    {
+      "label": "the final seal arrived: A won and B lost, on both screens",
+      "pass": true,
+      "detail": "won / lost"
+    },
+    {
+      "label": "the result says why and shows accuracy for both",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the result screen has no scroll at 1280x720",
+      "pass": true,
+      "detail": "{\"docH\":720,\"vh\":720,\"docW\":1280,\"vw\":1280,\"nested\":[]}"
+    },
+    {
+      "label": "a rematch request is shown to the other player",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the rematch starts fresh: 100 Spirit each, nothing in the lane",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "a blurred window shows \"You are away. The duel keeps running.\"",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Escape opens a leave dialog and the match keeps running (B can still act)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "opponent left: no finale for B (not a sealed result); the plain result shows",
+      "pass": true,
+      "detail": "null"
+    },
+    {
+      "label": "when A leaves, B gets a clear result: A left, B wins",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "after an opponent leaves there is no rematch button",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "second room: both players reach the battle after the countdown",
+      "pass": true,
+      "detail": "room 6TGGDV"
+    },
+    {
+      "label": "disconnect: no finale for A (not a sealed result); the plain result shows",
+      "pass": true,
+      "detail": "null"
+    },
+    {
+      "label": "when B’s browser disappears, A gets a disconnect result",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "there is no reconnect or Internet claim on the result",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "nothing typed in the duel was written to localStorage",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the clients sent only create, join, ready, intent and leave",
+      "pass": true,
+      "detail": "create,ready,intent,leave,join"
+    },
+    {
+      "label": "create and join carry only name and appearance enums",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "v7 fixed hero: both players send the seat name and the painted Ember look, whatever their old saves held",
+      "pass": true,
+      "detail": "{\"a\":{\"name\":\"East Wayfarer\",\"look\":{\"skin\":\"umber\",\"hairStyle\":\"curls\",\"hairColor\":\"black\",\"height\":\"average\",\"build\":\"average\",\"robe\":\"oxblood\",\"staff\":\"ember\",\"gear\":\"none\",\"avatarMode\":\"painted\",\"portrait\":\"ember\"}},\"b\":{\"name\":\"West Wayfarer\",\"look\":{\"skin\":\"umber\",\"hairStyle\":\"curls\",\"hairColor\":\"black\",\"height\":\"average\",\"build\":\"average\",\"robe\":\"oxblood\",\"staff\":\"ember\",\"gear\":\"none\",\"avatarMode\":\"painted\",\"portrait\":\"ember\"}}}"
+    },
+    {
+      "label": "v7 fixed hero: the server echoes the same validated Ember look for both seats in the start frame",
+      "pass": true,
+      "detail": "{\"a\":{\"skin\":\"umber\",\"hairStyle\":\"curls\",\"hairColor\":\"black\",\"height\":\"average\",\"build\":\"average\",\"robe\":\"oxblood\",\"staff\":\"ember\",\"gear\":\"none\",\"avatarMode\":\"painted\",\"portrait\":\"ember\"},\"b\":{\"skin\":\"umber\",\"hairStyle\":\"curls\",\"hairColor\":\"black\",\"height\":\"average\",\"build\":\"average\",\"robe\":\"oxblood\",\"staff\":\"ember\",\"gear\":\"none\",\"avatarMode\":\"painted\",\"portrait\":\"ember\"}}"
+    },
+    {
+      "label": "intents carry only seq, kind and key/choice (no side, damage, Spirit or time)",
+      "pass": true,
+      "detail": "208 intents; other keys: none"
+    },
+    {
+      "label": "enough real play went over the wire to make that payload check meaningful",
+      "pass": true,
+      "detail": "208 intents"
+    },
+    {
+      "label": "pronouns and bio never appear in any frame sent or received",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "all sockets were same-origin /ws",
+      "pass": true,
+      "detail": "ws://127.0.0.1:4182/ws ws://127.0.0.1:4182/ws ws://127.0.0.1:4182/ws ws://127.0.0.1:4182/ws ws://127.0.0.1:4182/ws ws://127.0.0.1:4182/ws"
+    },
+    {
+      "label": "no request left the app origin",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "C: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the whole run finished inside the core budget (170 s)",
+      "pass": true,
+      "detail": "36 s"
+    }
+  ],
+  "elapsedSeconds": 36
+}

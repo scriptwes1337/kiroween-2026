@@ -1,0 +1,87 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Check owned QA processes; read screenshot review
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read cast note, stage and footer CSS
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read training instruction markup and app layout
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Back up files; read duel actor markup
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Reserve label row; two-column wrapping instruction
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] List spell powers and heals
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] List spell powers and heals
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Add containment helpers and tutorial assertions
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Build and run layout suite
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Probe which element lacks a focus ring
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Rerun layout suite
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now view the recaptured cast-label and tutorial shots.
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run tutorial suite with containment checks
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run land and counter ultimate scenarios
+[tool] status: InProgress
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: Completed
+[tool] Read counter scenario event sequence
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Hold only strong cards; rerun counter and land
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Keep the counter outcome visible over hint text
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Rebuild; run counter, soulfire, lethal
+[tool] status: InProgress
+[tool] status: InProgress

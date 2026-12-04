@@ -1,0 +1,119 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Neither failure is an app bug. Both are races in the observer, `qa/v4-audio.mjs`. Line references are to that file unless noted. In both cases the app played the right sounds in the right order. Raw log lines 336 and 366 are from the same run as `qa/results/v4-audio.json` (written 16:09Z), and I used that file's `plays` and `rows`.
+
+## Failure 1 (raw log line 336): Undertaker arrival shows no hit or hurt
+
+**What the app did:** `plays` shows the arrival sounds came 5 ms apart, right when the spell landed:
+- `player-ember-cast-02` started at 50501 ms page time and lasts 2.70 s, so it ended naturally at about 53201 ms.
+- `undertaker-hurt-02` started at 53255 ms and `sfx/undertaker-hit` at 53260 ms.
+- The spell launched at 50458 ms, so it flew for about 2.8 s, almost exactly the length of that cast take.
+
+**Where the harness goes wrong:**
+- Line 268 calls `waitReactionsDone()`, a real-time wait for every reaction to end. The page clock keeps running in real time during that wait (`qa/lib/chrome.mjs:34-37`), so the spell lands inside it. The hit and hurt start 54 ms after the cast ends, during one of the wait's 100 ms polls.
+- Only after that does line 269 read `foe0`, the rival's HP, and set `n0`, the play-list index, so the hit has already happened. `stepUntil(hudFoe() < foe0, 5000)` then times out, `landed` is false and `ev` is empty. That is why the FAIL line has no detail.
+- The graph check passes because it slices from `start` (the whole battle) with `wetSince(start)`, not from `n0`.
+- The clown, revenant and devil battles pass only because their flight time or take length happened to leave a gap.
+
+**Is the wait needed?** No. Reaction priority is relevant here: `REACTION_PRIORITY` (`src/services/audio/reactions.ts:16`) ranks hurt at 3 and cast at 2. `controller.reaction()` (`src/services/audio/controller.ts:284-296`) cancels a lower-priority reaction in favour of a higher one, so a hurt plays even while the cast is still sounding.
+
+**Smallest fix:** take the arrival snapshot before the wait, so it can't miss an arrival that happens during it. Move `const foe0 = await hudFoe(); n0 = (await plays()).length;` above line 268, or delete line 268. The assertion stays exactly as strict.
+
+## Failure 2 (raw log line 366): death `ended: null`, yet the laugh has a start time
+
+**What the app did** (`plays`, in page time):
+
+| Time | Sound | Notes |
+|---|---|---|
+| 189888 | `clown-laugh-01` | A battle laugh from the director's typo rule (`src/services/audio/director.ts:52`). The QA defeat loop types `#`. |
+| 190531 | `player-ember-death-01` | Result death (`src/screens/Result.tsx:28`), later stopped. |
+| 190542 | `defeat.m4a` | Result defeat cue. |
+| 190592 | `player-ember-death-01` | Finale death (`src/cinematics/FinaleScreen.tsx:32`), after the QA clicked "Replay the death". Later stopped by skip. |
+| 190594 | `clown.m4a` | Music. |
+
+No Result laugh ever started.
+
+**Where the harness goes wrong:**
+- Line 373 sets `n0` before the defeat loop at line 374, so the window includes battle reactions.
+- Line 386, `until(... clown-laugh ...)`, is satisfied at once by the 189888 battle laugh, and line 389 picks that same laugh.
+- So the check at line 391 runs about 0 to 60 ms after the Result death started. The death's `endedWall` is still null because it is still playing.
+- The QA then clicks "Replay the death". App cleanup (`src/app/App.tsx:88`, `cancelVoice`) stops the Result death, which is correct, and the finale plays its own death.
+
+**The `ended` listener:** the tracer's `addEventListener('ended')` (line 63) works. Chrome fires `ended` asynchronously, after the buffer plays out or after `stop()`. The controller clearing `onended = null` does not remove the tracer's listener, and the final dump shows `ended: true` for both deaths. The `null` only shows the snapshot was taken too early.
+
+**Smallest fix:** make line 386 wait for a laugh after the death, not just any laugh:
+```js
+until(p, n => { const a = window.__v4.plays.slice(n); const i = a.findIndex(x => /player-ember-death-\d\d/.test(x.url)); return i >= 0 && a.slice(i + 1).some(x => /clown-laugh-\d\d/.test(x.url)); }, n0, 10000)
+```
+Then at line 389, search for the laugh only after the death record: `chain.slice(chain.indexOf(death) + 1).find(...)`. Moving `n0` to just after the screen becomes `result` also works. The assertion at line 391 stays unchanged, and stricter in effect.
+
+## Not established
+- These runs don't show that the Result laugh plays after a natural death end in the browser. That waits on a re-run with the fix above.
+- The other FAIL lines in that raw file (163–166, 431, 451) are outside this request and I did not look at them.
+
+I wrote nothing.

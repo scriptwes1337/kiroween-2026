@@ -1,0 +1,75 @@
+{
+  "name": "duel-lockout",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T12:01:41.710Z",
+  "passed": 11,
+  "failed": 2,
+  "items": [
+    {
+      "label": "lockout room: both players reach the battle after the countdown",
+      "pass": true,
+      "detail": "room VDFVBP"
+    },
+    {
+      "label": "L filled its Soulfire to 100 by casting cheap spells",
+      "pass": true,
+      "detail": "100"
+    },
+    {
+      "label": "L ward broke through W real damage",
+      "pass": false,
+      "detail": "no break by the deadline; L 48 Spirit, W stage done"
+    },
+    {
+      "label": "the final seal resolved: W won, L lost, reason is the seal",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "label": "the clients sent only create, join, ready, intent and leave",
+      "pass": true,
+      "detail": "create,ready,intent,join"
+    },
+    {
+      "label": "create and join carry only name and appearance enums",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "intents carry only seq, kind and key/choice (no side, damage, Spirit or time)",
+      "pass": true,
+      "detail": "270 intents"
+    },
+    {
+      "label": "pronouns and bio never appear in any frame sent or received",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "all sockets were same-origin /ws",
+      "pass": true,
+      "detail": "ws://127.0.0.1:4182/ws ws://127.0.0.1:4182/ws"
+    },
+    {
+      "label": "no request left the app origin",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "L: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "W: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the whole run finished inside the lockout budget (120 s)",
+      "pass": true,
+      "detail": "65 s"
+    }
+  ],
+  "elapsedSeconds": 65
+}

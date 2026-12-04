@@ -1,0 +1,5 @@
+
+> midnight-shelter-kiro@0.1.0 start
+> NODE_ENV=production node --experimental-strip-types server/index.ts
+
+Midnight Shelter (rebuild) on http://127.0.0.1:4182/

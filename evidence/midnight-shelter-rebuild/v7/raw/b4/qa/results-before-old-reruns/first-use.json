@@ -1,0 +1,136 @@
+{
+  "name": "first-use",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T16:41:03.274Z",
+  "passed": 25,
+  "failed": 0,
+  "items": [
+    {
+      "label": "title shows \"Begin the story\" focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "held Enter from the title reaches the wizard and stops there",
+      "pass": true,
+      "detail": "wizard"
+    },
+    {
+      "label": "Back: wizard -> title",
+      "pass": true,
+      "detail": "title"
+    },
+    {
+      "label": "Back: still on the app origin",
+      "pass": true,
+      "detail": "http://127.0.0.1:4182/"
+    },
+    {
+      "label": "a click straight after a keyboard transition works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "held Enter advances one prologue line, not all three",
+      "pass": true,
+      "detail": "0 -> 1"
+    },
+    {
+      "label": "Back: cinematic goes to the previous line",
+      "pass": true,
+      "detail": "line 0"
+    },
+    {
+      "label": "prologue leads to the Training Hall (not straight to a battle)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "training screen has no scroll at 1280x720",
+      "pass": true,
+      "detail": "{\"docH\":720,\"vh\":720,\"docW\":1280,\"vw\":1280,\"nested\":[]}"
+    },
+    {
+      "label": "Back: training opens the pause dialog and stays in the lesson",
+      "pass": true,
+      "detail": "pause training"
+    },
+    {
+      "label": "Resume returns to the same lesson",
+      "pass": true,
+      "detail": "cast"
+    },
+    {
+      "label": "lesson 1 completes by casting a real spell",
+      "pass": true,
+      "detail": "25 keys"
+    },
+    {
+      "label": "Enter continues to lesson 2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "skip training goes to the chapter 1 intro cinematic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "briefing shows at most three lines and a Begin button",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Back: briefing -> chapter map",
+      "pass": true,
+      "detail": "map"
+    },
+    {
+      "label": "the map reopens the chapter 1 briefing without replaying the intro",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "battle starts at the card choice",
+      "pass": true,
+      "detail": "choose"
+    },
+    {
+      "label": "Back: battle opens the pause dialog (still in the battle)",
+      "pass": true,
+      "detail": "pause battle"
+    },
+    {
+      "label": "the battle clocks are stopped while paused by Back",
+      "pass": true,
+      "detail": "|WINDUP · Custard Pie 2/12 vs |WINDUP · Custard Pie 2/12"
+    },
+    {
+      "label": "Leave battle asks for confirmation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Back: the quit confirmation stays open (no leave, no result)",
+      "pass": true,
+      "detail": "quit quit"
+    },
+    {
+      "label": "Stay and fight returns to the same battle, nothing recorded",
+      "pass": true,
+      "detail": "battle dialog=null"
+    },
+    {
+      "label": "no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "wallSeconds": 17,
+  "notCovered": "Back on the title (leaves the app), result, map, practice, gallery, credits and duel screens"
+}

@@ -1,0 +1,103 @@
+{
+  "provider": "MiniMax Design",
+  "capabilityId": "generate_video:MiniMax-H3",
+  "params": {
+    "mode": "reference",
+    "aspect_ratio": "16:9",
+    "audio": false,
+    "duration": 6,
+    "resolution": "2k"
+  },
+  "compositionId": "cmp_64b94cfdb34a",
+  "scope": "Three new editorial origin films for the demo only. Existing game films and game source are unchanged.",
+  "originalMediaUntouched": true,
+  "films": [
+    {
+      "key": "elias",
+      "prompt": "Global baseline: A complete six-second gothic fantasy origin film for The Midnight Shelter. @\u56fe\u72471 locks the human identity elias; @\u56fe\u72472 locks the Devil's identity; @\u56fe\u72473 locks the final transformed enemy identity. Respect every reference's face, silhouette, clothing and material detail without showing a reference board. Painterly cinematic realism, distressed cloth, warm candlelight against deep architectural shadows, drifting dust, measured physical movement. Natural even skin tone. Setting: a deserted village playhouse at night. Show one understandable causal sequence: human, voluntary contract with the Devil, magical transformation. No gore, no logos, no written captions, no split screen. Silent picture only; existing narration and score will be mixed separately.\n\u3010\u955c\u59341\u3011 Medium shot at human eye level. Camera gently approaches from the room entrance and ends with the human visible waist-up. Elias holds the flower from his portrait and looks towards the empty children's seats, determined to protect them. Curtains and candle flames move subtly as a shadow reaches the room. Silence, no dialogue, no sound effects, no music.\n\u3010\u955c\u59342\u3011 Close shot over the human's shoulder, moving gently from the Devil's offered contract to the human's signing hand. the Devil slides an old parchment contract onto the stage table; Elias hesitates, then signs it with a quill, trusting the promise to save the children. The parchment lifts slightly in the unnatural draft; the Devil's hand holds it steady. Cut on the completed signing movement, preserving the table and character positions. Silence, no dialogue, no sound effects, no music.\n\u3010\u955c\u59343\u3011 Medium-wide shot from the same side of the room, smoothly easing backward to reveal the full result. letters lift from the signed page and wrap around Elias as spectral ribbons; he reels, the flower falls, his costume and face magically transform into Grinwick exactly as in the third reference; he ends facing the camera, no longer the gentle performer. The contract releases the magical threads that visibly cause the transformation, then falls still; hold the unmistakable final demon silhouette for the last half-second. Transform the human into the demon, do not replace them through a hard cut. Silence, no dialogue, no sound effects, no music.",
+      "taskId": "tsk_1c176fdc0245",
+      "versionId": "ver_55f0c23dfede",
+      "resourceId": "res_53d68302fc1c",
+      "name": "Midnight Shelter V6 \u2014 elias pact and transformation",
+      "nativeDurationSeconds": 6.583333,
+      "selectedSeconds": [
+        0,
+        6
+      ],
+      "nativeSpeed": 1,
+      "references": [
+        {
+          "versionId": "ver_98de69cd20d7"
+        },
+        {
+          "versionId": "ver_f58ceb649b46"
+        },
+        {
+          "versionId": "ver_0ba25b62af5b"
+        }
+      ],
+      "localFile": "/Users/wellesley/Movies/Midnight Shelter Demo v6/films/elias-origin.mp4",
+      "sha256": "a8d238e0ac979b182d2b8cc5c58bb28a44c3d97b05cdba05e730d52d3f65ea24",
+      "sourceAudioPresent": false,
+      "visualReview": "Human identity, contract signing and recognizable transformed form inspected in sampled frames. No human motion/listening approval claimed."
+    },
+    {
+      "key": "tomas",
+      "prompt": "Global baseline: A complete six-second gothic fantasy origin film for The Midnight Shelter. @\u56fe\u72471 locks the human identity tomas; @\u56fe\u72472 locks the Devil's identity; @\u56fe\u72473 locks the final transformed enemy identity. Respect every reference's face, silhouette, clothing and material detail without showing a reference board. Painterly cinematic realism, distressed cloth, warm candlelight against deep architectural shadows, drifting dust, measured physical movement. Natural even skin tone. Setting: a candlelit village house during a deadly fever. Show one understandable causal sequence: human, voluntary contract with the Devil, magical transformation. No gore, no logos, no written captions, no split screen. Silent picture only; existing narration and score will be mixed separately.\n\u3010\u955c\u59341\u3011 Medium shot at human eye level. Camera gently approaches from the room entrance and ends with the human visible waist-up. Tomas clutches his hat from his portrait beside his daughter's closed bedroom door, exhausted and desperate to bring her home. Curtains and candle flames move subtly as a shadow reaches the room. Silence, no dialogue, no sound effects, no music.\n\u3010\u955c\u59342\u3011 Close shot over the human's shoulder, moving gently from the Devil's offered contract to the human's signing hand. the Devil presents an old parchment contract across a small table; Tomas reaches for the pen and signs, believing his daughter will be saved. The parchment lifts slightly in the unnatural draft; the Devil's hand holds it steady. Cut on the completed signing movement, preserving the table and character positions. Silence, no dialogue, no sound effects, no music.\n\u3010\u955c\u59343\u3011 Medium-wide shot from the same side of the room, smoothly easing backward to reveal the full result. the signature burns into floating script that coils around Tomas; he staggers as his familiar coat becomes the Pallbearer's robes and his shape transforms to match the third reference; he slowly raises his bell, alone in the doorway. The contract releases the magical threads that visibly cause the transformation, then falls still; hold the unmistakable final demon silhouette for the last half-second. Transform the human into the demon, do not replace them through a hard cut. Silence, no dialogue, no sound effects, no music.",
+      "taskId": "tsk_4b6dbec74ea9",
+      "versionId": "ver_0e7f8fd6f99c",
+      "resourceId": "res_b05f9a6f215a",
+      "name": "Midnight Shelter V6 \u2014 tomas pact and transformation",
+      "nativeDurationSeconds": 6.583333,
+      "selectedSeconds": [
+        0,
+        6
+      ],
+      "nativeSpeed": 1,
+      "references": [
+        {
+          "versionId": "ver_28099ecb1fb1"
+        },
+        {
+          "versionId": "ver_f58ceb649b46"
+        },
+        {
+          "versionId": "ver_45b0b478932e"
+        }
+      ],
+      "localFile": "/Users/wellesley/Movies/Midnight Shelter Demo v6/films/tomas-origin.mp4",
+      "sha256": "b8e70afc9ec89884da1f1a4dfe65d607498d3597631cc8ae195292309d28fe57",
+      "sourceAudioPresent": false,
+      "visualReview": "Human identity, contract signing and recognizable transformed form inspected in sampled frames. No human motion/listening approval claimed."
+    },
+    {
+      "key": "mara",
+      "prompt": "Global baseline: A complete six-second gothic fantasy origin film for The Midnight Shelter. @\u56fe\u72471 locks the human identity mara; @\u56fe\u72472 locks the Devil's identity; @\u56fe\u72473 locks the final transformed enemy identity. Respect every reference's face, silhouette, clothing and material detail without showing a reference board. Painterly cinematic realism, distressed cloth, warm candlelight against deep architectural shadows, drifting dust, measured physical movement. Natural even skin tone. Setting: an old village library with firelight beyond the windows. Show one understandable causal sequence: human, voluntary contract with the Devil, magical transformation. No gore, no logos, no written captions, no split screen. Silent picture only; existing narration and score will be mixed separately.\n\u3010\u955c\u59341\u3011 Medium shot at human eye level. Camera gently approaches from the room entrance and ends with the human visible waist-up. Mara hugs the book from her portrait and glances back towards the sheltered families' dark aisle, determined to keep them safe. Curtains and candle flames move subtly as a shadow reaches the room. Silence, no dialogue, no sound effects, no music.\n\u3010\u955c\u59342\u3011 Close shot over the human's shoulder, moving gently from the Devil's offered contract to the human's signing hand. the Devil offers a parchment contract on the library desk; Mara signs with a quill, believing he will keep the fire away. The parchment lifts slightly in the unnatural draft; the Devil's hand holds it steady. Cut on the completed signing movement, preserving the table and character positions. Silence, no dialogue, no sound effects, no music.\n\u3010\u955c\u59343\u3011 Medium-wide shot from the same side of the room, smoothly easing backward to reveal the full result. the written signature unravels into spectral threads; the library doors slam shut as the threads curl around Mara; her clothing and silhouette transform into the Black Veil exactly as in the third reference; she rises slightly from the floor, book falling from her hands. The contract releases the magical threads that visibly cause the transformation, then falls still; hold the unmistakable final demon silhouette for the last half-second. Transform the human into the demon, do not replace them through a hard cut. Silence, no dialogue, no sound effects, no music.",
+      "taskId": "tsk_73338f1da083",
+      "versionId": "ver_ebcfec846f88",
+      "resourceId": "res_927da86f84cc",
+      "name": "Midnight Shelter V6 \u2014 mara pact and transformation",
+      "nativeDurationSeconds": 6.583333,
+      "selectedSeconds": [
+        0,
+        6
+      ],
+      "nativeSpeed": 1,
+      "references": [
+        {
+          "versionId": "ver_510567a10129"
+        },
+        {
+          "versionId": "ver_f58ceb649b46"
+        },
+        {
+          "versionId": "ver_0b4f2c27806a"
+        }
+      ],
+      "localFile": "/Users/wellesley/Movies/Midnight Shelter Demo v6/films/mara-origin.mp4",
+      "sha256": "0c8bfa823b2d6de1ba6882b69e6676d7d1e8f5a12b6983f0e1179a3f99320aca",
+      "sourceAudioPresent": false,
+      "visualReview": "Human identity, contract signing and recognizable transformed form inspected in sampled frames. No human motion/listening approval claimed."
+    }
+  ]
+}

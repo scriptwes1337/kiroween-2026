@@ -1,0 +1,27 @@
+{
+  "method": "Fresh tool-free Kiro CLI v3 session in the actual workspace after pause removal. No agent tools or tests requested; observer checked automatic Stop event count.",
+  "agentExit": 0,
+  "toolCallEvents": 0,
+  "agentCompleted": true,
+  "beforeEvents": 4,
+  "afterEvents": 5,
+  "newEvents": [
+    {
+      "timestamp": "2026-12-03T16:42:30.956Z",
+      "event": "Stop",
+      "result": "passed",
+      "typecheck": {
+        "status": "passed",
+        "exit": 0
+      },
+      "tests": {
+        "status": "passed",
+        "exit": 0,
+        "files": 4,
+        "tests": 53,
+        "pass": 53,
+        "fail": 0
+      }
+    }
+  ]
+}

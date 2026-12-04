@@ -1,0 +1,521 @@
+{
+  "name": "layout",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T11:53:22.950Z",
+  "passed": 83,
+  "failed": 19,
+  "items": [
+    {
+      "label": "1280x720 title: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "1366x768 wizard: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "touch390x844 title: layout",
+      "pass": true,
+      "detail": "doc 390x874 in 390x844, vertical document scroll 874>844 (allowed on phone)"
+    },
+    {
+      "label": "1366x768 title: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "touch390x844 wizard: layout",
+      "pass": true,
+      "detail": "doc 390x1395 in 390x844, vertical document scroll 1395>844 (allowed on phone)"
+    },
+    {
+      "label": "1280x720 settings: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "1280x720 wizard: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "1280x720 curse-swarm: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1366x768 prologue: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "touch390x844 settings: layout",
+      "pass": true,
+      "detail": "doc 390x874 in 390x844, vertical document scroll 874>844 (allowed on phone)"
+    },
+    {
+      "label": "touch390x844 prologue: layout",
+      "pass": true,
+      "detail": "doc 390x844 in 390x844"
+    },
+    {
+      "label": "1280x720 prologue: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "1280x720 gallery: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "1366x768 settings: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "touch390x844 gallery: layout",
+      "pass": true,
+      "detail": "doc 390x1396 in 390x844, vertical document scroll 1396>844 (allowed on phone)"
+    },
+    {
+      "label": "1366x768 curse-swarm: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "touch390x844 curse-swarm: layout",
+      "pass": true,
+      "detail": "doc 390x1123 in 390x844, vertical document scroll 1123>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "touch390x844 credits: layout",
+      "pass": true,
+      "detail": "doc 390x1185 in 390x844, vertical document scroll 1185>844 (allowed on phone)"
+    },
+    {
+      "label": "1280x720 credits: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "1366x768 gallery: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "1366x768 lesson-cast: layout",
+      "pass": false,
+      "detail": "text cut: p._title_1am2y_2 \"Choose a spell: press 1,\" text 16,405..394,428 clipped to 16,406..394,428 | p._title_1am2y_2 \"Grinwick\" text 394,405..463,428 clipped to 394,406..463,428"
+    },
+    {
+      "label": "touch390x844 lesson-cast: layout",
+      "pass": false,
+      "detail": "box cuts its content: button._card_1am2y_3 y scroll 158 > client 60 | button._card_1am2y_3 y scroll 136 > client 60 | button._card_1am2y_3._low_1am2y_6 y scroll 136 > client 60 ;; text cut: span._text_1am2y_11 \"Phantasmagorical Excommu\" text 30,688..267,730 clipped to 30,688..267,696 | span._stats_1am2y_12 \"Damage\" text 30,733..89,749 clipped to 30,733..89,696 | span._stats_1am2y_12 \"32\" text 89,733..106,749 clipped to 89,733..106,696 | span._stats_1am2y_12 \"·\" text 106,733..131,749 clipped to 106,733..131,696 | +36 more ;; clipped (practice.mjs): button.card 158>60 | button.card 136>60 | button.card 136>60"
+    },
+    {
+      "label": "1280x720 lesson-cast: layout",
+      "pass": false,
+      "detail": "text cut: p._title_1am2y_2 \"Choose a spell: press 1,\" text 16,357..394,380 clipped to 16,358..394,380 | p._title_1am2y_2 \"Grinwick\" text 394,357..463,380 clipped to 394,358..463,380"
+    },
+    {
+      "label": "1366x768 credits: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "1280x720 curse-ink: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "touch390x844 practice: layout",
+      "pass": true,
+      "detail": "doc 390x893 in 390x844, vertical document scroll 893>844 (allowed on phone)"
+    },
+    {
+      "label": "1280x720 practice: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "touch390x844 lesson-typo: layout",
+      "pass": false,
+      "detail": "box cuts its content: button._card_1am2y_3 y scroll 136 > client 60 | button._card_1am2y_3._low_1am2y_6 y scroll 136 > client 60 | button._card_1am2y_3 y scroll 136 > client 60 ;; text cut: span._text_1am2y_11 \"Sepulchral Apparition!\" text 30,172..267,192 clipped to 30,172..267,180 | span._stats_1am2y_12 \"Damage\" text 30,195..89,211 clipped to 30,195..89,180 | span._stats_1am2y_12 \"20\" text 89,195..106,211 clipped to 89,195..106,180 | span._stats_1am2y_12 \"·\" text 106,195..131,211 clipped to 106,195..131,180 | +36 more ;; clipped (practice.mjs): button.card 136>60 | button.card 136>60 | button.card 136>60"
+    },
+    {
+      "label": "1366x768 lesson-typo: layout",
+      "pass": false,
+      "detail": "text cut: p._title_1am2y_2 \"Choose a spell: press 1,\" text 16,405..394,428 clipped to 16,406..394,428 | p._title_1am2y_2 \"Grinwick\" text 394,405..463,428 clipped to 394,406..463,428"
+    },
+    {
+      "label": "touch390x844 curse-ink: layout",
+      "pass": true,
+      "detail": "doc 390x1075 in 390x844, vertical document scroll 1075>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1366x768 curse-ink: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1280x720 lesson-typo: layout",
+      "pass": false,
+      "detail": "text cut: p._title_1am2y_2 \"Choose a spell: press 1,\" text 16,357..394,380 clipped to 16,358..394,380 | p._title_1am2y_2 \"Grinwick\" text 394,357..463,380 clipped to 394,358..463,380"
+    },
+    {
+      "label": "touch390x844 lesson-heal: layout",
+      "pass": false,
+      "detail": "box cuts its content: button._card_1am2y_3 y scroll 136 > client 60 | button._card_1am2y_3 y scroll 136 > client 60 | button._card_1am2y_3 y scroll 158 > client 60 ;; text cut: span._text_1am2y_11 \"lantern ward\" text 30,172..160,192 clipped to 30,172..160,180 | span._stats_1am2y_12 \"Damage\" text 30,195..89,211 clipped to 30,195..89,180 | span._stats_1am2y_12 \"7\" text 89,195..97,211 clipped to 89,195..97,180 | span._stats_1am2y_12 \"· Heal 8\" text 97,195..173,211 clipped to 97,195..173,180 | +36 more ;; clipped (practice.mjs): button.card 136>60 | button.card 136>60 | button.card 158>60"
+    },
+    {
+      "label": "1366x768 lesson-heal: layout",
+      "pass": false,
+      "detail": "text cut: p._title_1am2y_2 \"Choose a spell: press 1,\" text 16,405..394,428 clipped to 16,406..394,428 | p._title_1am2y_2 \"Grinwick\" text 394,405..463,428 clipped to 394,406..463,428"
+    },
+    {
+      "label": "1366x768 practice: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "1280x720 lesson-heal: layout",
+      "pass": false,
+      "detail": "text cut: p._title_1am2y_2 \"Choose a spell: press 1,\" text 16,357..394,380 clipped to 16,358..394,380 | p._title_1am2y_2 \"Grinwick\" text 394,357..463,380 clipped to 394,358..463,380"
+    },
+    {
+      "label": "touch390x844 result: layout",
+      "pass": true,
+      "detail": "doc 390x844 in 390x844"
+    },
+    {
+      "label": "touch390x844 lesson-curse: layout",
+      "pass": false,
+      "detail": "box cuts its content: button._card_1am2y_3 y scroll 158 > client 60 | button._card_1am2y_3._low_1am2y_6 y scroll 136 > client 60 | button._card_1am2y_3 y scroll 136 > client 60 ;; text cut: span._text_1am2y_11 \"Chthonic Transfiguration\" text 30,176..300,218 clipped to 30,176..300,184 | span._stats_1am2y_12 \"Damage\" text 30,221..89,237 clipped to 30,221..89,184 | span._stats_1am2y_12 \"32\" text 89,221..106,237 clipped to 89,221..106,184 | span._stats_1am2y_12 \"·\" text 106,221..131,237 clipped to 106,221..131,184 | +36 more ;; clipped (practice.mjs): button.card 158>60 | button.card 136>60 | button.card 136>60"
+    },
+    {
+      "label": "1280x720 result: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "touch390x844 statics: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "1366x768 lesson-curse: layout",
+      "pass": false,
+      "detail": "text cut: p._title_1am2y_2 \"Choose a spell: press 1,\" text 16,405..394,428 clipped to 16,406..394,428 | p._title_1am2y_2 \"Grinwick\" text 394,405..463,428 clipped to 394,406..463,428"
+    },
+    {
+      "label": "1280x720 statics: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "1280x720 curse-bones: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1366x768 result: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "touch390x844 lesson-memory: layout",
+      "pass": true,
+      "detail": "doc 390x1404 in 390x844, vertical document scroll 1404>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1280x720 lesson-curse: layout",
+      "pass": false,
+      "detail": "text cut: p._title_1am2y_2 \"Choose a spell: press 1,\" text 16,357..394,380 clipped to 16,358..394,380 | p._title_1am2y_2 \"Grinwick\" text 394,357..463,380 clipped to 394,358..463,380"
+    },
+    {
+      "label": "1366x768 lesson-memory: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "touch390x844 curse-bones: layout",
+      "pass": false,
+      "detail": "control clipped by ancestor: button._btn_285h4_1._ghost_285h4_13[action=ultimate] box 281,129..394,173 clipped to 281,129..390,173 ;; box cuts its content: body x scroll 404 > client 390"
+    },
+    {
+      "label": "1366x768 curse-bones: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1366x768 statics: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "touch390x844 lesson-ultimate: layout",
+      "pass": false,
+      "detail": "box cuts its content: button._card_1am2y_3._low_1am2y_6 y scroll 136 > client 60 | button._card_1am2y_3 y scroll 136 > client 60 | button._card_1am2y_3 y scroll 136 > client 60 ;; text cut: span._text_1am2y_11 \"lantern ward\" text 30,268..160,288 clipped to 30,268..160,276 | span._stats_1am2y_12 \"Damage\" text 30,291..89,307 clipped to 30,291..89,276 | span._stats_1am2y_12 \"7\" text 89,291..97,307 clipped to 89,291..97,276 | span._stats_1am2y_12 \"· Heal 8\" text 97,291..173,307 clipped to 97,291..173,276 | +36 more ;; clipped (practice.mjs): button.card 136>60 | button.card 136>60 | button.card 136>60"
+    },
+    {
+      "label": "1280x720 lesson-memory: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1366x768 lesson-ultimate: layout",
+      "pass": false,
+      "detail": "text cut: p._title_1am2y_2 \"Choose a spell: press 1,\" text 16,405..394,428 clipped to 16,406..394,428 | p._title_1am2y_2 \"Grinwick\" text 394,405..463,428 clipped to 394,406..463,428"
+    },
+    {
+      "label": "touch390x844 chapter-intro: layout",
+      "pass": true,
+      "detail": "doc 390x844 in 390x844"
+    },
+    {
+      "label": "1280x720 curse-storm: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1280x720 lesson-ultimate: layout",
+      "pass": false,
+      "detail": "text cut: p._title_1am2y_2 \"Choose a spell: press 1,\" text 16,357..394,380 clipped to 16,358..394,380 | p._title_1am2y_2 \"Grinwick\" text 394,357..463,380 clipped to 394,358..463,380"
+    },
+    {
+      "label": "touch390x844 curse-storm: layout",
+      "pass": true,
+      "detail": "doc 390x1113 in 390x844, vertical document scroll 1113>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1366x768 chapter-intro: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "1366x768 curse-storm: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "touch390x844 briefing: layout",
+      "pass": true,
+      "detail": "doc 390x844 in 390x844"
+    },
+    {
+      "label": "1280x720 chapter-intro: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "1280x720 curse-mirror: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "touch390x844 battle-hand: layout",
+      "pass": false,
+      "detail": "box cuts its content: button._card_1am2y_3 y scroll 158 > client 60 | button._card_1am2y_3 y scroll 136 > client 60 | button._card_1am2y_3._low_1am2y_6 y scroll 136 > client 60 ;; text cut: span._text_1am2y_11 \"Phantasmagorical Excommu\" text 30,688..267,730 clipped to 30,688..267,696 | span._stats_1am2y_12 \"Damage\" text 30,733..89,749 clipped to 30,733..89,696 | span._stats_1am2y_12 \"32\" text 89,733..106,749 clipped to 89,733..106,696 | span._stats_1am2y_12 \"·\" text 106,733..131,749 clipped to 106,733..131,696 | +36 more ;; clipped (practice.mjs): button.card 158>60 | button.card 136>60 | button.card 136>60"
+    },
+    {
+      "label": "touch390x844 curse-mirror: layout",
+      "pass": true,
+      "detail": "doc 390x1075 in 390x844, vertical document scroll 1075>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1366x768 briefing: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "1366x768 curse-mirror: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "touch390x844 battle-cast: layout",
+      "pass": true,
+      "detail": "doc 390x1095 in 390x844, vertical document scroll 1095>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1280x720 briefing: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "1366x768 battle-hand: layout",
+      "pass": false,
+      "detail": "text cut: p._title_1am2y_2 \"Choose a spell: press 1,\" text 16,429..394,452 clipped to 16,430..394,452 | p._title_1am2y_2 \"Grinwick\" text 394,429..463,452 clipped to 394,430..463,452"
+    },
+    {
+      "label": "1280x720 jinx-telegraph: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1280x720 curses: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "1280x720 battle-hand: layout",
+      "pass": false,
+      "detail": "text cut: p._title_1am2y_2 \"Choose a spell: press 1,\" text 16,381..394,404 clipped to 16,382..394,404 | p._title_1am2y_2 \"Grinwick\" text 394,381..463,404 clipped to 394,382..463,404"
+    },
+    {
+      "label": "1366x768 battle-cast: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "touch390x844 jinx-telegraph: layout",
+      "pass": true,
+      "detail": "doc 390x1173 in 390x844, vertical document scroll 1173>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "touch390x844 curses: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "1366x768 jinx-telegraph: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1366x768 curses: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "1280x720 battle-cast: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "touch390x844 hint: layout",
+      "pass": true,
+      "detail": "doc 390x1067 in 390x844, vertical document scroll 1067>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "touch390x844 memory-ready: layout",
+      "pass": true,
+      "detail": "doc 390x1067 in 390x844, vertical document scroll 1067>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "touch390x844 memory-study: layout",
+      "pass": true,
+      "detail": "doc 390x1086 in 390x844, vertical document scroll 1086>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1366x768 hint: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1366x768 memory-ready: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1280x720 hint: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1366x768 memory-study: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1280x720 memory-ready: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "touch390x844 memory-hidden: layout",
+      "pass": true,
+      "detail": "doc 390x1086 in 390x844, vertical document scroll 1086>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "1280x720 memory-study: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "touch390x844 pause: layout",
+      "pass": true,
+      "detail": "doc 390x1086 in 390x844, vertical document scroll 1086>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "touch390x844 quit: layout",
+      "pass": true,
+      "detail": "doc 390x1086 in 390x844, vertical document scroll 1086>844 (allowed on phone), 8 regions"
+    },
+    {
+      "label": "touch390x844 map: layout",
+      "pass": true,
+      "detail": "doc 390x1609 in 390x844, vertical document scroll 1609>844 (allowed on phone)"
+    },
+    {
+      "label": "1366x768 memory-hidden: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "touch390x844 journey: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "1366x768 pause: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1280x720 memory-hidden: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1280x720 pause: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1366x768 quit: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768, 8 regions"
+    },
+    {
+      "label": "1366x768 map: layout",
+      "pass": true,
+      "detail": "doc 1366x768 in 1366x768"
+    },
+    {
+      "label": "1366x768 journey: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "1280x720 quit: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720, 8 regions"
+    },
+    {
+      "label": "1280x720 map: layout",
+      "pass": true,
+      "detail": "doc 1280x720 in 1280x720"
+    },
+    {
+      "label": "1280x720 journey: no page errors, no external requests",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "wallSeconds": 61,
+  "maxMs": 180000
+}

@@ -1,0 +1,276 @@
+FLAG   devil-death-01: starts in sustained voice (first 50 ms mean -47.3 dB vs active median -43.7)
+ACCEPT devil-ultimate-01: whole performance vocal [0.35, 1.78] (1.43 s) keep [0.3, 1.78] gain -4.7 dB -> -22.1 LUFS, peak -6.4 dBFS; edge artefacts excluded []
+ACCEPT devil-hurt-01: whole performance vocal [0.3, 2.23] (1.93 s) keep [0.25, 2.38] gain 13.3 dB -> -22.1 LUFS, peak -6.1 dBFS; edge artefacts excluded [[2.63, 2.76, -14.7]]
+ACCEPT devil-hurt-02: whole performance vocal [0.75, 1.5] (0.75 s) keep [0.7, 1.5] gain -9.7 dB -> -22.1 LUFS, peak -9.7 dBFS; edge artefacts excluded [[0.0, 0.01, -47.0]]
+ACCEPT devil-laugh-01: whole performance vocal [0.0, 3.08] (3.08 s) keep [0.0, 3.08] gain -6.4 dB -> -22.1 LUFS, peak -7.9 dBFS; edge artefacts excluded []
+ACCEPT devil-laugh-02: whole performance vocal [0.0, 1.58] (1.58 s) keep [0.0, 1.73] gain 20.4 dB -> -22.0 LUFS, peak -3.2 dBFS; edge artefacts excluded [[2.56, 2.68, -9.3]]
+ACCEPT devil-cast-02: whole performance vocal [0.9, 1.28] (0.38 s) keep [0.85, 1.28] gain 7.0 dB -> -22.1 LUFS, peak -10.1 dBFS; edge artefacts excluded [[0.0, 0.06, -36.6]]
+ACCEPT devil-cast-03: whole performance vocal [0.44, 1.5] (1.06 s) keep [0.39, 1.5] gain -11.6 dB -> -22.0 LUFS, peak -11.8 dBFS; edge artefacts excluded []
+ACCEPT revenant-ultimate-01: whole performance vocal [0.83, 1.77] (0.94 s) keep [0.78, 1.78] gain 1.9 dB -> -22.0 LUFS, peak -4.8 dBFS; edge artefacts excluded [[0.0, 0.18, -38.8]]
+ACCEPT revenant-hurt-02: whole performance vocal [0.82, 2.75] (1.93 s) keep [0.77, 2.78] gain 4.7 dB -> -26.8 LUFS, peak -2.5 dBFS; edge artefacts excluded [[0.0, 0.02, -44.8]]
+FLAG   revenant-laugh-01: starts in sustained voice (first 50 ms mean -45.1 dB vs active median -41.8)
+FLAG   undertaker-death-01: whole performance 0.11 s is outside 0.2-3.0 s and no single complete event fits
+ACCEPT undertaker-laugh-01: whole performance vocal [1.68, 2.5] (0.82 s) keep [1.63, 2.5] gain 18.3 dB -> -22.0 LUFS, peak -4.9 dBFS; edge artefacts excluded [[0.01, 0.05, -43.1]]
+FLAG   undertaker-laugh-02: isolated spike 34.8 dB over the active median (1 x 10 ms), beyond gentle cleanup
+FLAG   revenant-cast-02: starts in sustained voice (first 50 ms mean -38.0 dB vs active median -40.8)
+FLAG   undertaker-ultimate-01: whole performance 3.63 s is outside 0.2-3.0 s and no single complete event fits
+ACCEPT undertaker-hurt-01: whole performance vocal [0.01, 2.99] (2.98 s; above report bound) keep [0.0, 3.14] gain 13.2 dB -> -22.0 LUFS, peak -7.5 dBFS; edge artefacts excluded []
+ACCEPT undertaker-hurt-02: whole performance vocal [0.04, 0.72] (0.68 s) keep [0.0, 0.87] gain 9.2 dB -> -22.0 LUFS, peak -6.7 dBFS; edge artefacts excluded [[1.66, 1.78, -18.5]]
+ACCEPT undertaker-cast-01: whole performance vocal [0.13, 2.0] (1.87 s) keep [0.08, 2.0] gain -9.8 dB -> -22.0 LUFS, peak -10.1 dBFS; edge artefacts excluded []
+ACCEPT undertaker-cast-02: whole performance vocal [1.29, 2.57] (1.28 s) keep [1.24, 2.72] gain 5.8 dB -> -22.1 LUFS, peak -6.4 dBFS; edge artefacts excluded [[0.0, 0.02, -41.7]]
+FLAG   undertaker-cast-03: whole performance 3.47 s is outside 0.2-3.0 s and no single complete event fits
+FLAG   clown-death-01: starts in sustained voice (first 50 ms mean -46.5 dB vs active median -58.3)
+ACCEPT clown-laugh-01: whole performance vocal [0.09, 3.73] (3.64 s) keep [0.04, 3.88] gain 10.9 dB -> -24.1 LUFS, peak -2.5 dBFS; edge artefacts excluded []
+ACCEPT player-ash-ultimate-01: whole performance vocal [0.87, 2.06] (1.19 s) keep [0.82, 2.21] gain -4.5 dB -> -22.0 LUFS, peak -9.4 dBFS; edge artefacts excluded [[2.66, 2.7, -11.2]]
+ACCEPT player-ash-hurt-01: whole performance vocal [1.25, 3.09] (1.84 s) keep [1.2, 3.24] gain 10.4 dB -> -22.1 LUFS, peak -3.9 dBFS; edge artefacts excluded [[3.73, 3.77, -5.3]]
+ACCEPT player-ash-hurt-02: whole performance vocal [0.48, 1.49] (1.01 s) keep [0.43, 1.64] gain 9.6 dB -> -22.9 LUFS, peak -2.6 dBFS; edge artefacts excluded [[2.39, 2.5, -23.9]]
+FLAG   player-ash-laugh-02: ends in sustained, non-decaying voice (last 50 ms mean -29.5 dB vs active median -31.3)
+FLAG   clown-hurt-01: starts in sustained voice (first 50 ms mean -55.4 dB vs active median -58.6)
+ACCEPT clown-cast-02: whole performance vocal [0.8, 1.2] (0.4 s) keep [0.75, 1.2] gain -1.1 dB -> -22.1 LUFS, peak -12.3 dBFS; edge artefacts excluded []
+ACCEPT clown-cast-03: whole performance vocal [0.46, 3.09] (2.63 s; above report bound) keep [0.41, 3.24] gain 2.8 dB -> -22.0 LUFS, peak -10.7 dBFS; edge artefacts excluded [[0.0, 0.14, -49.5], [3.4, 3.48, -14.9]]
+ACCEPT player-ash-death-01: whole performance vocal [0.22, 1.7] (1.48 s) keep [0.17, 1.7] gain 11.1 dB -> -22.0 LUFS, peak -4.3 dBFS; edge artefacts excluded []
+ACCEPT player-ash-cast-01: whole performance vocal [0.55, 2.9] (2.35 s) keep [0.5, 2.9] gain 2.5 dB -> -22.0 LUFS, peak -5.1 dBFS; edge artefacts excluded []
+ACCEPT player-ash-cast-02: whole performance vocal [0.46, 2.9] (2.44 s) keep [0.41, 2.9] gain 3.0 dB -> -25.8 LUFS, peak -2.5 dBFS; edge artefacts excluded []
+ACCEPT player-ember-death-01: whole performance vocal [0.8, 2.87] (2.07 s) keep [0.75, 3.0] gain 9.5 dB -> -23.0 LUFS, peak -2.5 dBFS; edge artefacts excluded []
+ACCEPT player-ember-hurt-02: one complete event out of 4 (whole performance 4.54 s) vocal [0.46, 1.32] (0.86 s) keep [0.41, 1.47] gain 9.5 dB -> -22.1 LUFS, peak -3.4 dBFS; edge artefacts excluded []
+ACCEPT player-ember-ultimate-01: whole performance vocal [0.5, 2.61] (2.11 s) keep [0.45, 2.76] gain 3.4 dB -> -22.0 LUFS, peak -6.0 dBFS; edge artefacts excluded []
+ACCEPT player-ember-laugh-01: whole performance vocal [0.13, 2.64] (2.51 s) keep [0.08, 2.79] gain 6.2 dB -> -22.0 LUFS, peak -3.2 dBFS; edge artefacts excluded []
+FLAG   player-ember-laugh-02: starts in sustained voice (first 50 ms mean -38.1 dB vs active median -34.9)
+ACCEPT player-ember-cast-01: whole performance vocal [0.52, 1.6] (1.08 s) keep [0.47, 1.6] gain 2.3 dB -> -22.5 LUFS, peak -2.4 dBFS; edge artefacts excluded []
+ACCEPT player-ember-cast-02: whole performance vocal [0.0, 2.49] (2.49 s) keep [0.0, 2.5] gain 7.3 dB -> -22.1 LUFS, peak -3.7 dBFS; edge artefacts excluded []
+ACCEPT player-ember-cast-03: whole performance vocal [0.5, 0.93] (0.43 s) keep [0.45, 1.08] gain 2.1 dB -> -22.0 LUFS, peak -8.1 dBFS; edge artefacts excluded [[0.0, 0.15, -38.1]]
+accepted now 30, flagged 11
+--- rerun v2b (absolute edge rule added; first-pass outputs deleted)
+FLAG   devil-death-01: starts in sustained voice (first 50 ms mean -47.3 dB vs active median -43.7)
+ACCEPT devil-ultimate-01: whole performance vocal [0.35, 1.78] (1.43 s) keep [0.3, 1.78] gain -4.7 dB -> -22.1 LUFS, peak -6.4 dBFS; edge artefacts excluded []
+ACCEPT devil-hurt-01: whole performance vocal [0.3, 2.23] (1.93 s) keep [0.25, 2.38] gain 13.3 dB -> -22.1 LUFS, peak -6.1 dBFS; edge artefacts excluded [[2.63, 2.76, -14.7]]
+ACCEPT devil-hurt-02: whole performance vocal [0.75, 1.5] (0.75 s) keep [0.7, 1.5] gain -9.7 dB -> -22.1 LUFS, peak -9.7 dBFS; edge artefacts excluded [[0.0, 0.01, -47.0]]
+ACCEPT devil-laugh-01: whole performance vocal [0.0, 3.08] (3.08 s) keep [0.0, 3.08] gain -6.4 dB -> -22.1 LUFS, peak -7.9 dBFS; edge artefacts excluded []
+ACCEPT devil-laugh-02: whole performance vocal [0.0, 1.58] (1.58 s) keep [0.0, 1.73] gain 20.4 dB -> -22.0 LUFS, peak -3.2 dBFS; edge artefacts excluded [[2.56, 2.68, -9.3]]
+ACCEPT devil-cast-02: whole performance vocal [0.9, 1.28] (0.38 s) keep [0.85, 1.28] gain 7.0 dB -> -22.1 LUFS, peak -10.1 dBFS; edge artefacts excluded [[0.0, 0.06, -36.6]]
+ACCEPT devil-cast-03: whole performance vocal [0.44, 1.5] (1.06 s) keep [0.39, 1.5] gain -11.6 dB -> -22.0 LUFS, peak -11.8 dBFS; edge artefacts excluded []
+ACCEPT revenant-ultimate-01: whole performance vocal [0.83, 1.77] (0.94 s) keep [0.78, 1.78] gain 1.9 dB -> -22.0 LUFS, peak -4.8 dBFS; edge artefacts excluded [[0.0, 0.18, -38.8]]
+ACCEPT revenant-hurt-02: whole performance vocal [0.82, 2.75] (1.93 s) keep [0.77, 2.78] gain 4.7 dB -> -26.8 LUFS, peak -2.5 dBFS; edge artefacts excluded [[0.0, 0.02, -44.8]]
+FLAG   revenant-laugh-01: starts in sustained voice (first 50 ms mean -45.1 dB vs active median -41.8)
+FLAG   undertaker-death-01: whole performance 0.11 s is outside 0.2-3.0 s and no single complete event fits
+ACCEPT undertaker-laugh-01: whole performance vocal [1.68, 2.5] (0.82 s) keep [1.63, 2.5] gain 18.3 dB -> -22.0 LUFS, peak -4.9 dBFS; edge artefacts excluded [[0.01, 0.05, -43.1]]
+FLAG   undertaker-laugh-02: isolated spike 34.8 dB over the active median (1 x 10 ms), beyond gentle cleanup
+FLAG   revenant-cast-02: starts in sustained voice (first 50 ms mean -38.0 dB vs active median -40.8)
+FLAG   undertaker-ultimate-01: whole performance 3.63 s is outside 0.2-3.0 s and no single complete event fits
+ACCEPT undertaker-hurt-01: whole performance vocal [0.01, 2.99] (2.98 s; above report bound) keep [0.0, 3.14] gain 13.2 dB -> -22.0 LUFS, peak -7.5 dBFS; edge artefacts excluded []
+ACCEPT undertaker-hurt-02: whole performance vocal [0.04, 0.72] (0.68 s) keep [0.0, 0.87] gain 9.2 dB -> -22.0 LUFS, peak -6.7 dBFS; edge artefacts excluded [[1.66, 1.78, -18.5]]
+ACCEPT undertaker-cast-01: whole performance vocal [0.13, 2.0] (1.87 s) keep [0.08, 2.0] gain -9.8 dB -> -22.0 LUFS, peak -10.1 dBFS; edge artefacts excluded []
+ACCEPT undertaker-cast-02: whole performance vocal [1.29, 2.57] (1.28 s) keep [1.24, 2.72] gain 5.8 dB -> -22.1 LUFS, peak -6.4 dBFS; edge artefacts excluded [[0.0, 0.02, -41.7]]
+FLAG   undertaker-cast-03: whole performance 3.47 s is outside 0.2-3.0 s and no single complete event fits
+FLAG   clown-death-01: starts in sustained voice (first 50 ms mean -46.5 dB vs active median -58.3)
+ACCEPT clown-laugh-01: whole performance vocal [0.09, 3.73] (3.64 s) keep [0.04, 3.88] gain 10.9 dB -> -24.1 LUFS, peak -2.5 dBFS; edge artefacts excluded []
+ACCEPT player-ash-ultimate-01: whole performance vocal [0.87, 2.06] (1.19 s) keep [0.82, 2.21] gain -4.5 dB -> -22.0 LUFS, peak -9.4 dBFS; edge artefacts excluded [[2.66, 2.7, -11.2]]
+ACCEPT player-ash-hurt-01: whole performance vocal [1.25, 3.09] (1.84 s) keep [1.2, 3.24] gain 10.4 dB -> -22.1 LUFS, peak -3.9 dBFS; edge artefacts excluded [[3.73, 3.77, -5.3]]
+ACCEPT player-ash-hurt-02: whole performance vocal [0.48, 1.49] (1.01 s) keep [0.43, 1.64] gain 9.6 dB -> -22.9 LUFS, peak -2.6 dBFS; edge artefacts excluded [[2.39, 2.5, -23.9]]
+FLAG   player-ash-laugh-02: ends in sustained, non-decaying voice (last 50 ms mean -29.5 dB vs active median -31.3)
+FLAG   clown-hurt-01: starts in sustained voice (first 50 ms mean -55.4 dB vs active median -58.6)
+ACCEPT clown-cast-02: whole performance vocal [0.8, 1.2] (0.4 s) keep [0.75, 1.2] gain -1.1 dB -> -22.1 LUFS, peak -12.3 dBFS; edge artefacts excluded []
+ACCEPT clown-cast-03: whole performance vocal [0.46, 3.09] (2.63 s; above report bound) keep [0.41, 3.24] gain 2.8 dB -> -22.0 LUFS, peak -10.7 dBFS; edge artefacts excluded [[0.0, 0.14, -49.5], [3.4, 3.48, -14.9]]
+ACCEPT player-ash-death-01: whole performance vocal [0.22, 1.7] (1.48 s) keep [0.17, 1.7] gain 11.1 dB -> -22.0 LUFS, peak -4.3 dBFS; edge artefacts excluded []
+ACCEPT player-ash-cast-01: whole performance vocal [0.55, 2.9] (2.35 s) keep [0.5, 2.9] gain 2.5 dB -> -22.0 LUFS, peak -5.1 dBFS; edge artefacts excluded []
+ACCEPT player-ash-cast-02: whole performance vocal [0.46, 2.9] (2.44 s) keep [0.41, 2.9] gain 3.0 dB -> -25.8 LUFS, peak -2.5 dBFS; edge artefacts excluded []
+ACCEPT player-ember-death-01: whole performance vocal [0.8, 2.87] (2.07 s) keep [0.75, 3.0] gain 9.5 dB -> -23.0 LUFS, peak -2.5 dBFS; edge artefacts excluded []
+ACCEPT player-ember-hurt-02: one complete event out of 4 (whole performance 4.54 s) vocal [0.46, 1.32] (0.86 s) keep [0.41, 1.47] gain 9.5 dB -> -22.1 LUFS, peak -3.4 dBFS; edge artefacts excluded []
+ACCEPT player-ember-ultimate-01: whole performance vocal [0.5, 2.61] (2.11 s) keep [0.45, 2.76] gain 3.4 dB -> -22.0 LUFS, peak -6.0 dBFS; edge artefacts excluded []
+ACCEPT player-ember-laugh-01: whole performance vocal [0.13, 2.64] (2.51 s) keep [0.08, 2.79] gain 6.2 dB -> -22.0 LUFS, peak -3.2 dBFS; edge artefacts excluded []
+FLAG   player-ember-laugh-02: starts in sustained voice (first 50 ms mean -38.1 dB vs active median -34.9)
+ACCEPT player-ember-cast-01: whole performance vocal [0.52, 1.6] (1.08 s) keep [0.47, 1.6] gain 2.3 dB -> -22.5 LUFS, peak -2.4 dBFS; edge artefacts excluded []
+ACCEPT player-ember-cast-02: whole performance vocal [0.0, 2.49] (2.49 s) keep [0.0, 2.5] gain 7.3 dB -> -22.1 LUFS, peak -3.7 dBFS; edge artefacts excluded []
+ACCEPT player-ember-cast-03: whole performance vocal [0.5, 0.93] (0.43 s) keep [0.45, 1.08] gain 2.1 dB -> -22.0 LUFS, peak -8.1 dBFS; edge artefacts excluded [[0.0, 0.15, -38.1]]
+accepted now 30, flagged 11
+--- rerun v2b (sequential; the previous rerun had used the unpatched script)
+FLAG   devil-death-01: voice already sounding at the file start (first 10 ms -33.5 dB, threshold -58.2)
+FLAG   devil-ultimate-01: voice still sounding at the file end (last 10 ms -25.3 dB, threshold -53.3)
+ACCEPT devil-hurt-01: whole performance vocal [0.3, 2.23] (1.93 s) keep [0.25, 2.38] gain 13.3 dB -> -22.1 LUFS, peak -6.1 dBFS; edge artefacts excluded [[2.63, 2.76, -14.7]]
+FLAG   devil-hurt-02: voice still sounding at the file end (last 10 ms -27.0 dB, threshold -48.2)
+FLAG   devil-laugh-01: voice already sounding at the file start (first 10 ms -29.9 dB, threshold -45)
+ACCEPT devil-laugh-02: whole performance vocal [0.0, 1.58] (1.58 s) keep [0.0, 1.73] gain 20.4 dB -> -22.0 LUFS, peak -3.2 dBFS; edge artefacts excluded [[2.56, 2.68, -9.3]]
+FLAG   devil-cast-02: voice still sounding at the file end (last 10 ms -37.8 dB, threshold -62)
+FLAG   devil-cast-03: voice still sounding at the file end (last 10 ms -21.0 dB, threshold -50.2)
+ACCEPT revenant-ultimate-01: whole performance vocal [0.83, 1.77] (0.94 s) keep [0.78, 1.78] gain 1.9 dB -> -22.0 LUFS, peak -4.8 dBFS; edge artefacts excluded [[0.0, 0.18, -38.8]]
+ACCEPT revenant-hurt-02: whole performance vocal [0.82, 2.75] (1.93 s) keep [0.77, 2.78] gain 4.7 dB -> -26.8 LUFS, peak -2.5 dBFS; edge artefacts excluded [[0.0, 0.02, -44.8]]
+FLAG   revenant-laugh-01: voice already sounding at the file start (first 10 ms -39.2 dB, threshold -54.1)
+FLAG   undertaker-death-01: whole performance 0.11 s is outside 0.2-3.0 s and no single complete event fits
+FLAG   undertaker-laugh-01: voice still sounding at the file end (last 10 ms -37.2 dB, threshold -55.2)
+FLAG   undertaker-laugh-02: isolated spike 34.8 dB over the active median (1 x 10 ms), beyond gentle cleanup
+FLAG   revenant-cast-02: voice already sounding at the file start (first 10 ms -38.2 dB, threshold -53.4)
+FLAG   undertaker-ultimate-01: whole performance 3.63 s is outside 0.2-3.0 s and no single complete event fits
+ACCEPT undertaker-hurt-01: whole performance vocal [0.01, 2.99] (2.98 s; above report bound) keep [0.0, 3.14] gain 13.2 dB -> -22.0 LUFS, peak -7.5 dBFS; edge artefacts excluded []
+ACCEPT undertaker-hurt-02: whole performance vocal [0.04, 0.72] (0.68 s) keep [0.0, 0.87] gain 9.2 dB -> -22.0 LUFS, peak -6.7 dBFS; edge artefacts excluded [[1.66, 1.78, -18.5]]
+FLAG   undertaker-cast-01: voice still sounding at the file end (last 10 ms -30.3 dB, threshold -45)
+ACCEPT undertaker-cast-02: whole performance vocal [1.29, 2.57] (1.28 s) keep [1.24, 2.72] gain 5.8 dB -> -22.1 LUFS, peak -6.4 dBFS; edge artefacts excluded [[0.0, 0.02, -41.7]]
+FLAG   undertaker-cast-03: whole performance 3.47 s is outside 0.2-3.0 s and no single complete event fits
+FLAG   clown-death-01: voice already sounding at the file start (first 10 ms -35.1 dB, threshold -62)
+ACCEPT clown-laugh-01: whole performance vocal [0.09, 3.73] (3.64 s) keep [0.04, 3.88] gain 10.9 dB -> -24.1 LUFS, peak -2.5 dBFS; edge artefacts excluded []
+ACCEPT player-ash-ultimate-01: whole performance vocal [0.87, 2.06] (1.19 s) keep [0.82, 2.21] gain -4.5 dB -> -22.0 LUFS, peak -9.4 dBFS; edge artefacts excluded [[2.66, 2.7, -11.2]]
+ACCEPT player-ash-hurt-01: whole performance vocal [1.25, 3.09] (1.84 s) keep [1.2, 3.24] gain 10.4 dB -> -22.1 LUFS, peak -3.9 dBFS; edge artefacts excluded [[3.73, 3.77, -5.3]]
+ACCEPT player-ash-hurt-02: whole performance vocal [0.48, 1.49] (1.01 s) keep [0.43, 1.64] gain 9.6 dB -> -22.9 LUFS, peak -2.6 dBFS; edge artefacts excluded [[2.39, 2.5, -23.9]]
+FLAG   player-ash-laugh-02: voice still sounding at the file end (last 10 ms -32.1 dB, threshold -50.6)
+FLAG   clown-hurt-01: voice already sounding at the file start (first 10 ms -38.3 dB, threshold -62)
+FLAG   clown-cast-02: voice still sounding at the file end (last 10 ms -41.6 dB, threshold -54.5)
+ACCEPT clown-cast-03: whole performance vocal [0.46, 3.09] (2.63 s; above report bound) keep [0.41, 3.24] gain 2.8 dB -> -22.0 LUFS, peak -10.7 dBFS; edge artefacts excluded [[0.0, 0.14, -49.5], [3.4, 3.48, -14.9]]
+FLAG   player-ash-death-01: voice still sounding at the file end (last 10 ms -35.5 dB, threshold -51.3)
+FLAG   player-ash-cast-01: voice still sounding at the file end (last 10 ms -32.3 dB, threshold -49.1)
+FLAG   player-ash-cast-02: voice still sounding at the file end (last 10 ms -42.3 dB, threshold -62)
+ACCEPT player-ember-death-01: whole performance vocal [0.8, 2.87] (2.07 s) keep [0.75, 3.0] gain 9.5 dB -> -23.0 LUFS, peak -2.5 dBFS; edge artefacts excluded []
+FLAG   player-ember-hurt-02: voice still sounding at the file end (last 10 ms -24.9 dB, threshold -50.5)
+ACCEPT player-ember-ultimate-01: whole performance vocal [0.5, 2.61] (2.11 s) keep [0.45, 2.76] gain 3.4 dB -> -22.0 LUFS, peak -6.0 dBFS; edge artefacts excluded []
+ACCEPT player-ember-laugh-01: whole performance vocal [0.13, 2.64] (2.51 s) keep [0.08, 2.79] gain 6.2 dB -> -22.0 LUFS, peak -3.2 dBFS; edge artefacts excluded []
+FLAG   player-ember-laugh-02: voice already sounding at the file start (first 10 ms -33.4 dB, threshold -45)
+FLAG   player-ember-cast-01: voice still sounding at the file end (last 10 ms -37.6 dB, threshold -45.3)
+FLAG   player-ember-cast-02: voice already sounding at the file start (first 10 ms -38.2 dB, threshold -47.5)
+ACCEPT player-ember-cast-03: whole performance vocal [0.5, 0.93] (0.43 s) keep [0.45, 1.08] gain 2.1 dB -> -22.0 LUFS, peak -8.1 dBFS; edge artefacts excluded [[0.0, 0.15, -38.1]]
+accepted now 16, flagged 25
+--- rerun v2c (one complete event considered before flagging an edge problem)
+FLAG   devil-death-01: voice already sounding at the file start (first 10 ms -33.5 dB, threshold -58.2)
+FLAG   devil-ultimate-01: voice still sounding at the file end (last 10 ms -25.3 dB, threshold -53.3)
+ACCEPT devil-hurt-01: whole performance vocal [0.3, 2.23] (1.93 s) keep [0.25, 2.38] gain 13.3 dB -> -22.1 LUFS, peak -6.1 dBFS; edge artefacts excluded [[2.63, 2.76, -14.7]]
+FLAG   devil-hurt-02: voice still sounding at the file end (last 10 ms -27.0 dB, threshold -48.2)
+FLAG   devil-laugh-01: voice already sounding at the file start (first 10 ms -29.9 dB, threshold -45)
+ACCEPT devil-laugh-02: whole performance vocal [0.0, 1.58] (1.58 s) keep [0.0, 1.73] gain 20.4 dB -> -22.0 LUFS, peak -3.2 dBFS; edge artefacts excluded [[2.56, 2.68, -9.3]]
+FLAG   devil-cast-02: voice still sounding at the file end (last 10 ms -37.8 dB, threshold -62)
+FLAG   devil-cast-03: voice still sounding at the file end (last 10 ms -21.0 dB, threshold -50.2)
+ACCEPT revenant-ultimate-01: whole performance vocal [0.83, 1.77] (0.94 s) keep [0.78, 1.78] gain 1.9 dB -> -22.0 LUFS, peak -4.8 dBFS; edge artefacts excluded [[0.0, 0.18, -38.8]]
+ACCEPT revenant-hurt-02: whole performance vocal [0.82, 2.75] (1.93 s) keep [0.77, 2.78] gain 4.7 dB -> -26.8 LUFS, peak -2.5 dBFS; edge artefacts excluded [[0.0, 0.02, -44.8]]
+FLAG   revenant-laugh-01: voice already sounding at the file start (first 10 ms -39.2 dB, threshold -54.1)
+FLAG   undertaker-death-01: whole performance 0.11 s is outside 0.2-3.0 s and no single complete event fits
+FLAG   undertaker-laugh-01: voice still sounding at the file end (last 10 ms -37.2 dB, threshold -55.2)
+FLAG   undertaker-laugh-02: isolated spike 34.8 dB over the active median (1 x 10 ms), beyond gentle cleanup
+FLAG   revenant-cast-02: voice already sounding at the file start (first 10 ms -38.2 dB, threshold -53.4)
+FLAG   undertaker-ultimate-01: whole performance 3.63 s is outside 0.2-3.0 s and no single complete event fits
+ACCEPT undertaker-hurt-01: whole performance vocal [0.01, 2.99] (2.98 s; above report bound) keep [0.0, 3.14] gain 13.2 dB -> -22.0 LUFS, peak -7.5 dBFS; edge artefacts excluded []
+ACCEPT undertaker-hurt-02: whole performance vocal [0.04, 0.72] (0.68 s) keep [0.0, 0.87] gain 9.2 dB -> -22.0 LUFS, peak -6.7 dBFS; edge artefacts excluded [[1.66, 1.78, -18.5]]
+FLAG   undertaker-cast-01: voice still sounding at the file end (last 10 ms -30.3 dB, threshold -45)
+ACCEPT undertaker-cast-02: whole performance vocal [1.29, 2.57] (1.28 s) keep [1.24, 2.72] gain 5.8 dB -> -22.1 LUFS, peak -6.4 dBFS; edge artefacts excluded [[0.0, 0.02, -41.7]]
+FLAG   undertaker-cast-03: whole performance 3.47 s is outside 0.2-3.0 s and no single complete event fits
+FLAG   clown-death-01: voice already sounding at the file start (first 10 ms -35.1 dB, threshold -62)
+ACCEPT clown-laugh-01: whole performance vocal [0.09, 3.73] (3.64 s) keep [0.04, 3.88] gain 10.9 dB -> -24.1 LUFS, peak -2.5 dBFS; edge artefacts excluded []
+ACCEPT player-ash-ultimate-01: whole performance vocal [0.87, 2.06] (1.19 s) keep [0.82, 2.21] gain -4.5 dB -> -22.0 LUFS, peak -9.4 dBFS; edge artefacts excluded [[2.66, 2.7, -11.2]]
+ACCEPT player-ash-hurt-01: whole performance vocal [1.25, 3.09] (1.84 s) keep [1.2, 3.24] gain 10.4 dB -> -22.1 LUFS, peak -3.9 dBFS; edge artefacts excluded [[3.73, 3.77, -5.3]]
+ACCEPT player-ash-hurt-02: whole performance vocal [0.48, 1.49] (1.01 s) keep [0.43, 1.64] gain 9.6 dB -> -22.9 LUFS, peak -2.6 dBFS; edge artefacts excluded [[2.39, 2.5, -23.9]]
+ACCEPT player-ash-laugh-02: one complete event out of 2 (voice still sounding at the file end (last 10 ms -32.1 dB, threshold -50.6)) vocal [0.05, 0.92] (0.87 s) keep [0.0, 1.07] gain 7.9 dB -> -22.0 LUFS, peak -8.0 dBFS; edge artefacts excluded []
+FLAG   clown-hurt-01: voice already sounding at the file start (first 10 ms -38.3 dB, threshold -62)
+FLAG   clown-cast-02: voice still sounding at the file end (last 10 ms -41.6 dB, threshold -54.5)
+ACCEPT clown-cast-03: whole performance vocal [0.46, 3.09] (2.63 s; above report bound) keep [0.41, 3.24] gain 2.8 dB -> -22.0 LUFS, peak -10.7 dBFS; edge artefacts excluded [[0.0, 0.14, -49.5], [3.4, 3.48, -14.9]]
+ACCEPT player-ash-death-01: one complete event out of 2 (voice still sounding at the file end (last 10 ms -35.5 dB, threshold -51.3)) vocal [0.22, 0.6] (0.38 s) keep [0.17, 0.75] gain 9.3 dB -> -22.1 LUFS, peak -6.1 dBFS; edge artefacts excluded []
+FLAG   player-ash-cast-01: voice still sounding at the file end (last 10 ms -32.3 dB, threshold -49.1)
+FLAG   player-ash-cast-02: voice still sounding at the file end (last 10 ms -42.3 dB, threshold -62)
+ACCEPT player-ember-death-01: whole performance vocal [0.8, 2.87] (2.07 s) keep [0.75, 3.0] gain 9.5 dB -> -23.0 LUFS, peak -2.5 dBFS; edge artefacts excluded []
+ACCEPT player-ember-hurt-02: one complete event out of 4 (voice still sounding at the file end (last 10 ms -24.9 dB, threshold -50.5)) vocal [0.46, 1.32] (0.86 s) keep [0.41, 1.47] gain 9.5 dB -> -22.1 LUFS, peak -3.4 dBFS; edge artefacts excluded []
+ACCEPT player-ember-ultimate-01: whole performance vocal [0.5, 2.61] (2.11 s) keep [0.45, 2.76] gain 3.4 dB -> -22.0 LUFS, peak -6.0 dBFS; edge artefacts excluded []
+ACCEPT player-ember-laugh-01: whole performance vocal [0.13, 2.64] (2.51 s) keep [0.08, 2.79] gain 6.2 dB -> -22.0 LUFS, peak -3.2 dBFS; edge artefacts excluded []
+FLAG   player-ember-laugh-02: voice already sounding at the file start (first 10 ms -33.4 dB, threshold -45)
+FLAG   player-ember-cast-01: voice still sounding at the file end (last 10 ms -37.6 dB, threshold -45.3)
+FLAG   player-ember-cast-02: voice already sounding at the file start (first 10 ms -38.2 dB, threshold -47.5)
+ACCEPT player-ember-cast-03: whole performance vocal [0.5, 0.93] (0.43 s) keep [0.45, 1.08] gain 2.1 dB -> -22.0 LUFS, peak -8.1 dBFS; edge artefacts excluded [[0.0, 0.15, -38.1]]
+accepted now 19, flagged 22
+--- rerun v2d (edge artefact window 50 ms)
+FLAG   devil-death-01: voice already sounding at the file start (first 10 ms -33.5 dB, threshold -58.2)
+FLAG   devil-ultimate-01: voice still sounding at the file end (last 10 ms -25.3 dB, threshold -53.3)
+ACCEPT devil-hurt-01: whole performance vocal [0.3, 2.23] (1.93 s) keep [0.25, 2.38] gain 13.3 dB -> -22.1 LUFS, peak -6.1 dBFS; edge artefacts excluded [[2.63, 2.76, -14.7]]
+FLAG   devil-hurt-02: voice still sounding at the file end (last 10 ms -27.0 dB, threshold -48.2)
+FLAG   devil-laugh-01: voice already sounding at the file start (first 10 ms -29.9 dB, threshold -45)
+ACCEPT devil-laugh-02: whole performance vocal [0.0, 1.58] (1.58 s) keep [0.0, 1.73] gain 20.4 dB -> -22.0 LUFS, peak -3.2 dBFS; edge artefacts excluded [[2.56, 2.68, -9.3]]
+FLAG   devil-cast-02: voice still sounding at the file end (last 10 ms -37.8 dB, threshold -62)
+FLAG   devil-cast-03: voice still sounding at the file end (last 10 ms -21.0 dB, threshold -50.2)
+ACCEPT revenant-ultimate-01: whole performance vocal [0.83, 1.77] (0.94 s) keep [0.78, 1.78] gain 1.9 dB -> -22.0 LUFS, peak -4.8 dBFS; edge artefacts excluded [[0.0, 0.18, -38.8]]
+ACCEPT revenant-hurt-02: whole performance vocal [0.82, 1.48] (0.66 s) keep [0.77, 1.63] gain 8.8 dB -> -22.1 LUFS, peak -6.3 dBFS; edge artefacts excluded [[0.0, 0.02, -44.8], [2.73, 2.75, -17.7]]
+FLAG   revenant-laugh-01: voice already sounding at the file start (first 10 ms -39.2 dB, threshold -54.1)
+FLAG   undertaker-death-01: whole performance 0.11 s is outside 0.2-3.0 s and no single complete event fits
+FLAG   undertaker-laugh-01: voice still sounding at the file end (last 10 ms -37.2 dB, threshold -55.2)
+FLAG   undertaker-laugh-02: isolated spike 34.8 dB over the active median (1 x 10 ms), beyond gentle cleanup
+FLAG   revenant-cast-02: voice already sounding at the file start (first 10 ms -38.2 dB, threshold -53.4)
+FLAG   undertaker-ultimate-01: whole performance 3.63 s is outside 0.2-3.0 s and no single complete event fits
+ACCEPT undertaker-hurt-01: whole performance vocal [0.01, 2.99] (2.98 s; above report bound) keep [0.0, 3.14] gain 13.2 dB -> -22.0 LUFS, peak -7.5 dBFS; edge artefacts excluded []
+ACCEPT undertaker-hurt-02: whole performance vocal [0.04, 0.72] (0.68 s) keep [0.0, 0.87] gain 9.2 dB -> -22.0 LUFS, peak -6.7 dBFS; edge artefacts excluded [[1.66, 1.78, -18.5]]
+FLAG   undertaker-cast-01: voice still sounding at the file end (last 10 ms -30.3 dB, threshold -45)
+ACCEPT undertaker-cast-02: whole performance vocal [1.29, 2.57] (1.28 s) keep [1.24, 2.72] gain 5.8 dB -> -22.1 LUFS, peak -6.4 dBFS; edge artefacts excluded [[0.0, 0.02, -41.7]]
+ACCEPT undertaker-cast-03: whole performance vocal [0.0, 2.92] (2.92 s; above report bound) keep [0.0, 3.07] gain 12.0 dB -> -22.0 LUFS, peak -10.0 dBFS; edge artefacts excluded [[3.45, 3.47, -20.1]]
+FLAG   clown-death-01: voice already sounding at the file start (first 10 ms -35.1 dB, threshold -62)
+ACCEPT clown-laugh-01: whole performance vocal [0.09, 3.73] (3.64 s) keep [0.04, 3.88] gain 10.9 dB -> -24.1 LUFS, peak -2.5 dBFS; edge artefacts excluded []
+ACCEPT player-ash-ultimate-01: whole performance vocal [0.87, 2.06] (1.19 s) keep [0.82, 2.21] gain -4.5 dB -> -22.0 LUFS, peak -9.4 dBFS; edge artefacts excluded [[2.66, 2.7, -11.2]]
+ACCEPT player-ash-hurt-01: whole performance vocal [1.25, 3.09] (1.84 s) keep [1.2, 3.24] gain 10.4 dB -> -22.1 LUFS, peak -3.9 dBFS; edge artefacts excluded [[3.73, 3.77, -5.3]]
+ACCEPT player-ash-hurt-02: whole performance vocal [0.48, 1.49] (1.01 s) keep [0.43, 1.64] gain 9.6 dB -> -22.9 LUFS, peak -2.6 dBFS; edge artefacts excluded [[2.39, 2.5, -23.9]]
+ACCEPT player-ash-laugh-02: one complete event out of 2 (voice still sounding at the file end (last 10 ms -32.1 dB, threshold -50.6)) vocal [0.05, 0.92] (0.87 s) keep [0.0, 1.07] gain 7.9 dB -> -22.0 LUFS, peak -8.0 dBFS; edge artefacts excluded []
+FLAG   clown-hurt-01: voice already sounding at the file start (first 10 ms -38.3 dB, threshold -62)
+FLAG   clown-cast-02: voice still sounding at the file end (last 10 ms -41.6 dB, threshold -54.5)
+ACCEPT clown-cast-03: whole performance vocal [0.46, 3.09] (2.63 s; above report bound) keep [0.41, 3.24] gain 2.8 dB -> -22.0 LUFS, peak -10.7 dBFS; edge artefacts excluded [[0.0, 0.14, -49.5], [3.4, 3.48, -14.9]]
+ACCEPT player-ash-death-01: one complete event out of 2 (voice still sounding at the file end (last 10 ms -35.5 dB, threshold -51.3)) vocal [0.22, 0.6] (0.38 s) keep [0.17, 0.75] gain 9.3 dB -> -22.1 LUFS, peak -6.1 dBFS; edge artefacts excluded []
+FLAG   player-ash-cast-01: voice still sounding at the file end (last 10 ms -32.3 dB, threshold -49.1)
+FLAG   player-ash-cast-02: voice still sounding at the file end (last 10 ms -42.3 dB, threshold -62)
+ACCEPT player-ember-death-01: whole performance vocal [0.8, 2.87] (2.07 s) keep [0.75, 3.0] gain 9.5 dB -> -23.0 LUFS, peak -2.5 dBFS; edge artefacts excluded []
+ACCEPT player-ember-hurt-02: one complete event out of 4 (voice still sounding at the file end (last 10 ms -24.9 dB, threshold -50.5)) vocal [0.46, 1.32] (0.86 s) keep [0.41, 1.47] gain 9.5 dB -> -22.1 LUFS, peak -3.4 dBFS; edge artefacts excluded []
+ACCEPT player-ember-ultimate-01: whole performance vocal [0.5, 2.61] (2.11 s) keep [0.45, 2.76] gain 3.4 dB -> -22.0 LUFS, peak -6.0 dBFS; edge artefacts excluded []
+ACCEPT player-ember-laugh-01: whole performance vocal [0.13, 2.64] (2.51 s) keep [0.08, 2.79] gain 6.2 dB -> -22.0 LUFS, peak -3.2 dBFS; edge artefacts excluded []
+FLAG   player-ember-laugh-02: voice already sounding at the file start (first 10 ms -33.4 dB, threshold -45)
+FLAG   player-ember-cast-01: voice still sounding at the file end (last 10 ms -37.6 dB, threshold -45.3)
+FLAG   player-ember-cast-02: voice already sounding at the file start (first 10 ms -38.2 dB, threshold -47.5)
+ACCEPT player-ember-cast-03: whole performance vocal [0.5, 0.93] (0.43 s) keep [0.45, 1.08] gain 2.1 dB -> -22.0 LUFS, peak -8.1 dBFS; edge artefacts excluded [[0.0, 0.15, -38.1]]
+accepted now 20, flagged 21
+--- final checks
+media-manifest.sha256: OK
+media-additions.sha256: OK
+25 story files unchanged: True []
+13 earlier accepts unchanged: True
+accepted reaction files: 33, distinct hashes 33, all mono AAC 44.1 kHz with 0 decode errors and signal
+reaction verification reel: /Users/wellesley/Movies/Hub/Projects/Untitled Project/inputs/v4-reactions-verification.wav 185.02 s sha 596c4662169edbf4
+  clown-cast-01                 1.000    2.500
+  clown-cast-02                 3.500    4.700
+  clown-cast-03                 5.700    9.200
+  clown-death-01               10.200   11.700
+  clown-hurt-01                12.700   14.980
+  clown-hurt-02                15.980   17.480
+  clown-laugh-01               18.480   22.560
+  clown-laugh-02               23.560   26.140
+  clown-ultimate-01            27.140   29.140
+  devil-cast-01                30.140   31.640
+  devil-cast-02                32.640   33.920
+  devil-cast-03                34.920   36.420
+  devil-death-01               37.420   38.920
+  devil-hurt-01                39.920   42.700
+  devil-hurt-02                43.700   45.200
+  devil-laugh-01               46.200   49.280
+  devil-laugh-02               50.280   52.980
+  devil-ultimate-01            53.980   55.760
+  player-ash-cast-01           56.760   59.660
+  player-ash-cast-02           60.660   63.560
+  player-ash-cast-03           64.560   66.060
+  player-ash-death-01          67.060   68.760
+  player-ash-hurt-01           69.760   73.540
+  player-ash-hurt-02           74.540   77.040
+  player-ash-laugh-01          78.040   82.340
+  player-ash-laugh-02          83.340   85.740
+  player-ash-ultimate-01       86.740   89.440
+  player-ember-cast-01         90.440   92.040
+  player-ember-cast-02         93.040   95.540
+  player-ember-cast-03         96.540   97.820
+  player-ember-death-01        98.820  101.820
+  player-ember-hurt-01        102.820  105.320
+  player-ember-hurt-02        106.320  111.320
+  player-ember-laugh-01       112.320  115.320
+  player-ember-laugh-02       116.320  118.720
+  player-ember-ultimate-01    119.720  122.720
+  revenant-cast-01            123.720  125.000
+  revenant-cast-02            126.000  129.000
+  revenant-cast-03            130.000  131.500
+  revenant-death-01           132.500  134.000
+  revenant-hurt-01            135.000  136.500
+  revenant-hurt-02            137.500  140.280
+  revenant-laugh-01           141.280  143.680
+  revenant-laugh-02           144.680  147.180
+  revenant-ultimate-01        148.180  149.960
+  undertaker-cast-01          150.960  152.960
+  undertaker-cast-02          153.960  156.960
+  undertaker-cast-03          157.960  161.460
+  undertaker-death-01         162.460  164.340
+  undertaker-hurt-01          165.340  169.640
+  undertaker-hurt-02          170.640  172.420
+  undertaker-laugh-01         173.420  175.920
+  undertaker-laugh-02         176.920  179.320
+  undertaker-ultimate-01      180.320  184.020
+evidence updated: accepted 33, flagged 21

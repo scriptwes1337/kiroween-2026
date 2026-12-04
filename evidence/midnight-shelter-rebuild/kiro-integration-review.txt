@@ -1,0 +1,246 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Sub-agent: general-task-execution
+[tool] status: InProgress
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Sub-agent: general-task-execution
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Sub-agent: general-task-execution
+[tool] status: InProgress
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Sub-agent: general-task-execution
+[tool] status: InProgress
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+I wrote the integration checklist and updated the `.kiro/README.md` index. I ran no build, test or server, and the legacy app is untouched. The 101 media files still match their hashes (checked with a read-only hash check). No files outside the authorized ones were edited.
+
+The checklist is `evidence/midnight-shelter-rebuild/integration-checklist.md`. I delegated four read-only sub-agent audits: test coverage, flow/privacy/avatar, battle UI layout, and duel/engine/provenance. The line numbers below come from those audits and may have drifted while the other sessions kept editing.
+
+## Logs
+- `/tmp/midnight-kiro-rebuild-ui.log` was already copied as `kiro-ui-partial.txt`, and the hashes match.
+- `/tmp/midnight-kiro-rebuild-server.log` is now `evidence/midnight-shelter-rebuild/kiro-server-partial.txt`.
+- I did not copy the resume/QA logs or this session's own log. They were still being written.
+
+## Where things stand
+- **Tasks:** only T00–T05 are checked. T06–T18 are unchecked.
+- **UI QA:** the UI session's saved Chrome results are first-use 13/13, battle-cards 16/16, story-wins 10/10 and memory-curses 17/20.
+- **Failing results committed:** the three memory-curses failures are saved as-is. That conflicts with `REQ-QUA-03`.
+- **Duel:** `server/duels.ts` runs the shared engine, with frame limits, whitelisted fields, a `/ws` origin check and an end-on-disconnect rule. The duel screen is still a placeholder. There is no net client, no `ws`-level server test and no two-browser test.
+
+## Defects for the other sessions (I fixed none)
+- **UI session**
+  1. `BattleScreen.tsx` (~l.80): the "Stay and fight" button and the quit dialog's Escape hardcode `origin:'pointer'`. A held Enter can close the quit dialog unguarded.
+  2. `TypingStrip.module.css`: the stats column wraps to three lines and breaks the 84 px typing strip.
+  3. Raw hint ids such as "New: curse:bones" appear in the event strip.
+  4. A failed cast word shows no START AGAIN cue.
+  5. The 232 px primary panel may clip memory plus jinx, or a three-line incantation.
+  6. The wizard bust crops out the staff, and the wizard never faces the boss.
+  7. Incoming packets show no source or "damage" word, and the jinx telegraph says "becomes" rather than "old → new".
+- **QA session**
+  1. `memory-curses` fails on typing the memory word from memory, bones START AGAIN, and "all five curses met" (4 of 5 appeared in 8 Practice battles). The bones result shows Spirit unchanged, which needs diagnosis rather than a looser assertion.
+  2. `qa/lib/chrome.mjs` flags only `http*` requests, so a cross-origin `ws://` would not be caught.
+- **Engine, decision needed (duel):** a player with a broken ward can keep casting. A spell of strength 6 or more beats the 5-strength seal, so a broken-ward player can keep countering the winner's finisher and stall a match.
+- **Docs:** `CREDITS.md` is missing. The requirements header still says `midnight-shelter-kiro/` does not exist, and `REQ-FLW-03` wording is stale.
+- **Wording:** name, pronouns and bio are saved in localStorage. The wording must stay "stays on this device", never "nothing is stored".
+
+## Integration risks
+1. The shared engine files changed after my 196-test baseline, so the full suite and simulations must be re-run.
+2. Port 4182 is shared between the dev server, QA and `npm start`. Run final verification with nothing else listening.
+3. `qa/run-all.mjs` must start and stop its own production server.
+4. Committed QA result files come from different builds, so one final run should overwrite them all.
+5. Coverage for cinematics, layout, feedback, focus and duels is still missing.
+6. Everything is Chrome-only. Safari, Firefox, screen readers, real phones, human playtests and listening review remain unverified and must stay unclaimed.
+
+## Final verification commands
+Run these from `midnight-shelter-kiro/` only after every session is idle:
+
+```sh
+npm ci
+npm run typecheck
+npm test
+npm run build
+npm run verify:media && node scripts/verify-media.mjs public dist
+npm run verify:provenance
+npm start &
+npm run qa
+kill %1
+git -C .. diff --stat -- midnight-shelter
+git -C .. status --short
+```
+
+Save each command's raw output under `evidence/midnight-shelter-rebuild/raw/`, including failed runs. Tick `tasks.md` boxes only for tasks whose acceptance command actually passed. The checklist file also lists the minimum browser coverage still needed before T17.

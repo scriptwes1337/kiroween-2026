@@ -1,0 +1,23 @@
+PASS  A: the title menu offers Play game, Practice and Private duel  (Sound: off | Settings | Play game | Practice | Private duel | Gallery | Credits)
+PASS  A: no customization, voice, hurt-face or drawn-mode control on the title
+PASS  A: Play game has focus
+PASS  A: held Enter reaches the opening and stops on passage 1  ({"id":"opening-1","paused":"false","ended":"false","narration":"idle","text":"Seven nights... no dawn. In Kiro Town, mercy became a bargain. A father, a performer, a keeper of names... each signed to save another. The Devil kept every promise... and every soul.","hint":true,"storyboard":false})
+PASS  A: the old storyboard is gone (no shot cards, roll-call cards or storyboard label)
+PASS  A: passage 1 shows the full narration script as text, and says Sound is needed for narration  (Seven nights... no dawn. In Kiro Town, mercy became a bargain. A father, a performer, a keeper of names... each signed to save another. The Devil kept every promise... and every soul.)
+PASS  A: the opening film plays (not looping), whole frame (contain)  ({"src":"/v7/video/opening-1.mp4","t":0.6081,"d":15.083333,"paused":false,"ended":false,"loop":false,"err":null,"w":1344,"h":768,"fit":"contain"})
+PASS  A: with Sound off nothing is requested for narration
+PASS  A: switching Sound on during passage 1 starts its Warden narration (v7:opening-1)  ({"screen":"opening","motion":"full","sound":"on","music":"","voice":"v7:opening-1","seal":"","ducked":"true"})
+PASS  A: the narration file is requested once  (/v7/audio/opening-1.m4a)
+FAIL  A: Space pauses the film and stops the narration (no late speech), the words stay  ({"o":{"id":"opening-1","paused":"false","ended":"false","narration":"playing","text":"Seven nights... no dawn. In Kiro Town, mercy became a bargain. A father, a performer, a keeper of names... each signed to save another. The Devil kept every promise... and every soul.","hint":true,"storyboard":false},"vp":{"src":"/v7/video/opening-1.mp4","t":1.3805,"d":15.083333,"paused":false,"ended":false,"loop":false,"err":null,"w":1344,"h":768,"fit":"contain"},"voice":""})
+PASS  A: nothing speaks while paused
+PASS  A: the film reaches its end and holds the last frame (no restart, no auto-advance)  ({"vEnd":{"src":"/v7/video/opening-1.mp4","t":15.083333,"d":15.083333,"paused":true,"ended":true,"loop":false,"err":null,"w":1344,"h":768,"fit":"contain"},"vHold":{"src":"/v7/video/opening-1.mp4","t":15.083333,"d":15.083333,"paused":true,"ended":true,"loop":false,"err":null,"w":1344,"h":768,"fit":"contain"},"o":{"id":"opening-1","paused":"false","ended":"true","narration":"playing","text":"Seven nights... no dawn. In Kiro Town, mercy became a bargain. A father, a performer, a keeper of names... each signed to save another. The Devil kept every promise... and every soul.","hint":false,"storyboard":false}})
+FAIL  A: Enter goes to passage 2 and its full text
+FAIL  A: a held Enter inside the guard does not skip passage 2  (opening-1)
+FAIL  script ran without an exception  (locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-action=opening-back]')[22m
+[2m    - locator resolved to <button disabled type="button" data-action="opening-back" class="_btn_285h4_1 _ghost_285h4_13">Back</button>[22m
+[2m  - attempting click action[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is not enabled)
+v7-flow: 12 passed, 4 failed

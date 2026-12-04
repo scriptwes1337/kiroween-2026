@@ -1,0 +1,11 @@
+PASS  S: the story seal wins at low accuracy (no gate)  (ended=stopWhen accuracy=88)
+PASS  S: the recitation file is requested once (preloaded at the seal start), decoded and started once per real launch  ({"net":["/v7/audio/seal-miso.m4a"],"starts":[{"id":117,"loop":false,"dur":5,"at":40769.19999998808,"bus":"voice","stopped":false}],"countered":false})
+PASS  S: the recitation carries into the finisher; Skip stops it at once and nothing speaks late; impact did not replay it  ({"launches":0,"seen":[],"atFinale":"seal-miso","afterSkip":"","starts":[{"id":117,"loop":false,"dur":5,"at":40769.19999998808,"bus":"voice","stopped":false}],"countered":false,"late":1})
+PASS  S: no page errors
+PASS  S: Esc (pause) after the seal launch cancels the recitation; resume never restarts it (no late speech)  ({"at":"seal-miso","during":"","afterResume":""})
+PASS  F: a Practice battle with no typing is really lost and goes straight to the Result (no finale)  (ended=stopWhen outcome=lost)
+PASS  F: Space pauses the real finale: timeline (data-elapsed) and native video hold still for 1.4 s  ({"f0":{"kind":"death","paused":"false","elapsed":0.7,"ended":"false","focus":"BODY","video":{"src":"/v7/video/defeat-neutral.mp4","t":0.6031,"paused":false,"err":null}},"f1":{"kind":"death","paused":"true","elapsed":0.7,"ended":"false","focus":"BODY","video":{"src":"/v7/video/defeat-neutral.mp4","t":0.6048,"paused":true,"err":null}},"f2":{"kind":"death","paused":"true","elapsed":0.7,"ended":"false","focus":"BODY","video":{"src":"/v7/video/defeat-neutral.mp4","t":0.6048,"paused":true,"err":null}}})
+PASS  F: Space again resumes: timeline and native video both advance from where they stopped  ({"f2":{"kind":"death","paused":"true","elapsed":0.7,"ended":"false","focus":"BODY","video":{"src":"/v7/video/defeat-neutral.mp4","t":0.6048,"paused":true,"err":null}},"f3":{"kind":"death","paused":"false","elapsed":1.5,"ended":"false","focus":"BODY","video":{"src":"/v7/video/defeat-neutral.mp4","t":1.4075,"paused":false,"err":null}}})
+PASS  F: Skip still works after the pause: the finale closes and the Result is back  ({"screen":"result","finale":false})
+PASS  F: no page errors
+v7-seal: 10 passed, 0 failed

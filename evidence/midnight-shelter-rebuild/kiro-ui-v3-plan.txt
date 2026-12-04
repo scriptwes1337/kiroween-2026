@@ -1,0 +1,37 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+I wrote the plan to `evidence/midnight-shelter-rebuild/ui-v3-visual-plan.md` and edited no source. I ran no browser, test, build or server, and used no sub-agents this turn.
+
+**What the plan covers:**
+- **Cards:** each of the 30 cards gets an engraved SVG motif from 16 families (candle, lantern, gravestone, wisp, seal and others). A rarity frame runs from iron (1★) to ember gold (5★), and wards get a teal shield. Damage and heal are 18 px chips, and five difficulty pips (from the letter count) sit beside the real letter and word counts. Everything still fits the 192 px card at 1280×720, and phone cards stack at natural height.
+- **Choosing:** the chosen card lifts for 120 ms, then flips into the casting panel over 220 ms, which shows the same card header. Typing is live from the first frame; the animation is decoration only.
+- **Launch vs impact:** a launch is a gold streak from the staff tip with a small spark burst (red from the boss's hand for rival spells). A clash is a starburst at the exact meeting point. An impact is shards, a brief actor recoil and a "−N" number at the target. Each effect plays where it happens and lasts 160–600 ms, with no full-screen flashing. With reduced motion only a static outline and the same text remain.
+- **Health bars:** a hit gives a red pulse with a "−N" chip and a short trailing segment so the loss reads; a heal gives the teal version with "+N".
+- **Lethal spells:** while a lethal spell is in flight its packet shows a "LETHAL" tag. Input stays live until the engine reports a win or loss.
+- **Readability:** the footer hint goes from 14 px to 18 px, the cut-in effect text stays one sentence, and no text sits directly on images or gradients. Existing QA selectors are preserved.
+
+**What I would own next phase:** the battle components and CSS, new `src/battle/cards/*` and `src/battle/fx/*` folders, `Meter`, `Stars` and UI unit tests. The props of the components `DuelSlot` imports will stay backward compatible.
+
+**Requests to the engine agent (all optional, additive fields):**
+- Card id and stars on each packet, so the lane token shows the right motif and frame.
+- Packet ids on launch, impact and clash events, so each effect plays exactly once per event.
+- The clash position on the lane and the amount removed in the clash.
+- A lethal flag on packets, or a pending-lethal selector, for the "LETHAL" tag.
+- A short statement of the new lethal rule: whether the final seal still exists, whether the ward still breaks at 0 Spirit, and what won/lost mean while packets are in flight. I need this so the UI doesn't assume the old rule.
+
+**Requests to the media agent:**
+- Exported anchor points: the wizard's staff tip and chest, and each boss's hand and chest. The streaks and shards start and land there.
+- An optional `pose` prop on `WizardSvg` ('idle', 'cast', 'hit', 'panic').
+- No new images are needed; everything else is SVG or CSS.

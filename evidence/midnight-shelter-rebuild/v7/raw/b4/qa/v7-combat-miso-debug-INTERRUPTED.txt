@@ -1,0 +1,5 @@
+FAIL  script ran without an exception  (page.evaluate: Target page, context or browser has been closed
+    at readState (/Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/lib/bot.mjs:46:39)
+    at playBattle (/Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/lib/bot.mjs:71:21)
+    at async file:///Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/v7-combat.mjs:56:15)
+v7-combat: 0 passed, 1 failed

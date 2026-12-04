@@ -1,0 +1,822 @@
+{
+ "at": "2026-12-03T23:08:07.422Z",
+ "base": "http://127.0.0.1:4182",
+ "soloRequests": 70,
+ "requests": [
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/",
+   "rtype": "document",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/index-B2dZBKql.js",
+   "rtype": "script",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/index-Cl7Lgv7I.css",
+   "rtype": "stylesheet",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/video/town-night.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/im-fell-english/IMFeENrm28P.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/courier-prime/CourierPrime-Bold.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/courier-prime/CourierPrime-Regular.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/",
+   "rtype": "document",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/index-B2dZBKql.js",
+   "rtype": "script",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/index-Cl7Lgv7I.css",
+   "rtype": "stylesheet",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/video/town-night.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/im-fell-english/IMFeENrm28P.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/courier-prime/CourierPrime-Bold.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/courier-prime/CourierPrime-Regular.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v7/video/opening-1.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v7/video/opening-1.mp4",
+   "rtype": "media",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v7/story/ember-story-intro.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v5/npc/warden-rowan.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v7/story/ember-story-intro.mp4",
+   "rtype": "media",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v7/arenas/clown.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/wizard/ember.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/clown.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v5/scenes/journey-map.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/undertaker.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/revenant.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/devil.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v7/story/ember-miso-intro.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/",
+   "rtype": "document",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/index-B2dZBKql.js",
+   "rtype": "script",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/index-Cl7Lgv7I.css",
+   "rtype": "stylesheet",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/video/town-night.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/im-fell-english/IMFeENrm28P.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/courier-prime/CourierPrime-Bold.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/courier-prime/CourierPrime-Regular.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/clown.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/undertaker.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/revenant.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/devil.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/wizard/ember.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v7/arenas/clown.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v6/poses/clown-prepare.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v6/poses/ember-prepare.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v6/poses/ember-release.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v6/poses/clown-release.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/wizard/ember-stress.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/clown-stress.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v6/poses/clown-prepare.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v6/poses/ember-prepare.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/clown-stress.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v6/poses/clown-prepare.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/undertaker.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/revenant.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/devil.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/",
+   "rtype": "document",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/index-B2dZBKql.js",
+   "rtype": "script",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/index-Cl7Lgv7I.css",
+   "rtype": "stylesheet",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/video/town-night.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/im-fell-english/IMFeENrm28P.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/courier-prime/CourierPrime-Bold.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/courier-prime/CourierPrime-Regular.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v7/story/ember-story-intro.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v7/story/ember-miso-intro.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v7/story/ember-miso-release.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v7/story/ember-rattle-intro.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v7/story/ember-rattle-release.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v7/story/ember-moth-intro.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v7/story/ember-moth-release.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v7/story/ember-devil-intro.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v7/story/ember-victory.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v7/story/ember-defeat.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/",
+   "rtype": "document",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/index-B2dZBKql.js",
+   "rtype": "script",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/index-Cl7Lgv7I.css",
+   "rtype": "stylesheet",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/video/town-night.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/im-fell-english/IMFeENrm28P.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/courier-prime/CourierPrime-Bold.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "solo",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/courier-prime/CourierPrime-Regular.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/",
+   "rtype": "document",
+   "bodyLen": 0
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/index-B2dZBKql.js",
+   "rtype": "script",
+   "bodyLen": 0
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/index-Cl7Lgv7I.css",
+   "rtype": "stylesheet",
+   "bodyLen": 0
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/video/town-night.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/im-fell-english/IMFeENrm28P.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/courier-prime/CourierPrime-Bold.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/courier-prime/CourierPrime-Regular.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/",
+   "rtype": "document",
+   "bodyLen": 0
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/index-B2dZBKql.js",
+   "rtype": "script",
+   "bodyLen": 0
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/index-Cl7Lgv7I.css",
+   "rtype": "stylesheet",
+   "bodyLen": 0
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/video/town-night.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/im-fell-english/IMFeENrm28P.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/courier-prime/CourierPrime-Bold.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/fonts/courier-prime/CourierPrime-Regular.ttf",
+   "rtype": "font",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/wizard/ember.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/assets/wizard/ember.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v7/arenas/revenant.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v7/arenas/revenant.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v6/poses/ember-prepare.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v6/poses/ember-prepare.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v6/poses/ember-release.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  },
+  {
+   "who": "A",
+   "phase": "duel",
+   "method": "GET",
+   "url": "http://127.0.0.1:4182/v6/poses/ember-release.webp",
+   "rtype": "image",
+   "bodyLen": 0
+  }
+ ],
+ "sockets": [
+  {
+   "who": "A",
+   "phase": "duel",
+   "url": "ws://127.0.0.1:4182/ws",
+   "sent": 7,
+   "received": 29
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "url": "ws://127.0.0.1:4182/ws",
+   "sent": 1,
+   "received": 1
+  },
+  {
+   "who": "B",
+   "phase": "duel",
+   "url": "ws://127.0.0.1:4182/ws",
+   "sent": 9,
+   "received": 30
+  }
+ ]
+}

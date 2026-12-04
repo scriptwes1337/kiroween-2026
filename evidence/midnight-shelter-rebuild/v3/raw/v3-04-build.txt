@@ -1,0 +1,16 @@
+$ npm run build (2026-12-03T13:54:37Z)
+
+> midnight-shelter-kiro@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.1 building client environment for production...
+transforming...
+✓ 120 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.44 kB │ gzip:   0.28 kB
+dist/assets/index-D_LB1OJp.css   49.31 kB │ gzip:  10.50 kB
+dist/assets/index-DHfyxMyg.js   411.97 kB │ gzip: 130.15 kB
+
+✓ built in 476ms
+exit=0

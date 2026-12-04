@@ -1,0 +1,84 @@
+{
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T15:00:56.047Z",
+  "scripts": 5,
+  "passed": 4,
+  "notPassed": 1,
+  "rows": [
+    {
+      "name": "v4-cinematics",
+      "file": "qa/v4-cinematics.mjs",
+      "args": [],
+      "capMs": 255000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 111.1,
+      "passed": 25,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "duel",
+      "file": "qa/duel.mjs",
+      "args": [
+        "core"
+      ],
+      "capMs": 170000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 24.9,
+      "passed": 25,
+      "failed": 1,
+      "failedChecks": [
+        "the duel run completed without an exception"
+      ],
+      "skipped": []
+    },
+    {
+      "name": "duel-lockout",
+      "file": "qa/duel.mjs",
+      "args": [
+        "lockout"
+      ],
+      "capMs": 120000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 27.7,
+      "passed": 24,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "duel-recast",
+      "file": "qa/duel.mjs",
+      "args": [
+        "recast"
+      ],
+      "capMs": 90000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 21.6,
+      "passed": 30,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "duel-phone",
+      "file": "qa/duel.mjs",
+      "args": [
+        "phone"
+      ],
+      "capMs": 60000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 6.6,
+      "passed": 17,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    }
+  ]
+}

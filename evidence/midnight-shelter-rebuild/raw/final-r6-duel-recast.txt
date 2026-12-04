@@ -1,0 +1,34 @@
+QA against http://127.0.0.1:4182, 1 scripts, sequential.
+
+=== duel-recast (watchdog 90 s, hard kill 95 s) ===
+PASS  recast room: both players reach the battle after the countdown  (room PPU9YT)
+PASS  A took itself to 2 Spirit with 49 wrong keys, repaired the card, and B (idle) is untouched at 100  ({"b":100,"aSeenByB":2,"stage":"choose"})
+PASS  A completed a strong ordinary spell: its packet is in flight before A broke its own ward  (power 20; ["▶ 20 dmg"] before the break key)
+PASS  A broke its own ward (49 + 1 wrong keys): Spirit 0, "Your ward is broken. Defend and wait."  (54 ms after the spell was completed)
+PASS  A existing strong packet persists after the ward break and keeps travelling (position increases over 3+ samples)  ([0.031,0.049,0.067,0.067])
+PASS  B final seal opened only after A self-break  (45 ms after the wrong key)
+PASS  B launched its seal inside A packet flight (under 2.8 s after A launch)  (1380 ms after A's launch key (engine run: about 1540))
+PASS  B own seal is visibly in flight on B lane (SEAL packet, stage seal-flight)
+PASS  the seal and the strong packet clashed in mid-air (CLASH shown on B)
+PASS  B sees the counter and a clear recast: "final seal was countered", final stage, nothing typed  (Bo's final seal was countered. Cast it again.)
+PASS  the countered packet carried on with power minus 5 and landed on B (clash rule)  (B 85, A card 20)
+PASS  the recast seal arrived once the lane was clear: B won, A lost, reason final seal
+PASS  B typed with 100% accuracy and 0 mistakes (A accuracy is irrelevant)  (100% / 0)
+PASS  client A: at most 30 frames in any second (the server limit)  (22 peak, 127 frames)
+PASS  client B: at most 30 frames in any second (the server limit)  (27 peak, 72 frames)
+PASS  timeline recorded  ({"aLaunchToBreakKeyMs":9,"aLaunchToSealLaunchMs":1380,"aLaunchToCounterVisibleMs":2095,"recastTypedMs":2733})
+PASS  the clients sent only create, join, ready, intent and leave  (create,ready,intent,join)
+PASS  create and join carry only name and appearance enums
+PASS  intents carry only seq, kind and key/choice (no side, damage, Spirit or time)  (195 intents)
+PASS  pronouns and bio never appear in any frame sent or received
+PASS  all sockets were same-origin /ws  (ws://127.0.0.1:4182/ws ws://127.0.0.1:4182/ws)
+PASS  no request left the app origin
+PASS  A: no page errors
+PASS  B: no page errors
+PASS  the whole run finished inside the recast budget (90 s)  (19 s)
+duel-recast: 25 passed, 0 failed
+=== duel-recast: passed (20.2 s)
+
+Summary
+passed         duel-recast       25 pass   0 fail  20.2 s
+1/1 scripts passed.

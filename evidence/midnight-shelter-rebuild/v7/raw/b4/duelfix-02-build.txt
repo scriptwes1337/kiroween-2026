@@ -1,0 +1,15 @@
+
+> midnight-shelter-kiro@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.1 building client environment for production...
+transforming...
+✓ 151 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.44 kB │ gzip:   0.28 kB
+dist/assets/index-CjJh67MP.css   65.40 kB │ gzip:  13.54 kB
+dist/assets/index-hVTE41r4.js   483.84 kB │ gzip: 154.75 kB
+
+✓ built in 1.23s
+exit 0

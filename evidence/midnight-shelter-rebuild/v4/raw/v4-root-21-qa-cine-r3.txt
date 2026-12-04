@@ -1,0 +1,48 @@
+Preserved 23 earlier result file(s) in /Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/results/previous/2026-12-03T15-09-25-030Z
+QA against http://127.0.0.1:4182, 1 scripts, sequential.
+
+=== v4-cinematics (watchdog 255 s, hard kill 260 s) ===
+PASS  A: after the real winning seal the finisher opens (story)  (finale after 358 keys)
+PASS  A: the finale says the outcome is a win
+PASS  A: the finisher followed the real winning seal arrival, not a forecast  (last battle line: "Wayfarer's final seal arrives. The contract breaks.")
+PASS  A: a failed seal (accuracy under the 90 % gate, reached by real wrong keys) did not open the finisher: the battle went on  (failure events seen in battle samples: 12, outside the battle: 0, sabotage done)
+PASS  A: in the real flow the clown finisher video actually plays (no error, readyState >= 2, not paused, currentTime +0.3 s over 0.5 s wall)  ({"status":"delivered","ok":true,"a":{"src":"/v4/video/clown.mp4","paused":false,"readyState":1,"t":0.187099,"dur":8,"w":1344,"h":768,"error":null},"b":{"src":"/v4/video/clown.mp4","paused":false,"readyState":4,"t":0.5381,"dur":8,"w":1344,"h":768,"error":null}})
+PASS  A: the live custom wizard is drawn over the finale (no baked face)
+PASS  A: during the beam the wizard casts  (beam)
+PASS  A: Space pauses the finale timeline  (3.6 -> 3.6)
+PASS  A: Enter skips to the won result, and a held Enter does not go further  (result)
+PASS  B: the first real story loss of the chapter opens the death finale
+PASS  B: the live wizard is drawn in the death finale
+PASS  B: in the real flow the death video actually plays (no error, readyState >= 2, not paused, currentTime advancing)  ({"ok":true,"a":{"src":"/v4/video/death.mp4","paused":false,"readyState":4,"t":0.0279,"dur":6,"w":1344,"h":768,"error":null},"b":{"src":"/v4/video/death.mp4","paused":false,"readyState":4,"t":0.5302,"dur":6,"w":1344,"h":768,"error":null}})
+PASS  B: skip goes to the lost result, with Retry focused
+PASS  B: Retry goes straight to the briefing (no cinematic, no second death finale)
+PASS  B: a repeated loss goes straight to the result (no automatic death)  (result)
+PASS  B: Replay the death opens it on request
+PASS  B: Esc returns to the same lost result
+PASS  A+B: no page errors, no external requests
+PASS  C: the Training Hall Soulfire lesson is reached
+PASS  C: the delivered 3.0 s ultimate clip is used (or an honest still if Chrome refuses it)
+PASS  C: the ultimate video actually plays in the cut-in (no error, readyState >= 2, not paused, currentTime advancing)  ({"ok":true,"a":{"src":"/v4/video/ultimate.mp4","paused":false,"readyState":4,"t":0.0186,"dur":3,"w":1344,"h":768,"error":null},"b":{"src":"/v4/video/ultimate.mp4","paused":false,"readyState":4,"t":0.522,"dur":3,"w":1344,"h":768,"error":null}})
+PASS  C: pausing during the cut-in holds its clock (engine and clip together)  (2.2 -> 2.2)
+PASS  C: while paused the native video is paused and its currentTime does not move  ({"v1":{"src":"/v4/video/ultimate.mp4","paused":true,"readyState":4,"t":0.8245,"dur":3,"w":1344,"h":768,"error":null},"v2":{"src":"/v4/video/ultimate.mp4","paused":true,"readyState":4,"t":0.8245,"dur":3,"w":1344,"h":768,"error":null}})
+PASS  C: the clip time matches the engine cut-in elapsed time (3.0 - data-cutin-left, within 0.25 s)  (video 0.82 s, engine elapsed 0.80 s)
+PASS  C: the cut-in lasted at least 3.0 s of play plus the pause  (4.93 s wall)
+PASS  C: no page errors
+PASS  D: reduced motion shows a still and no video
+PASS  D: every caption can be stepped with Enter and the title appears  (The final seal strikes home. | An occult circle closes around the cursed shell. | Soulfire pours through your staff. | The possessed shell cracks and shatters into ash. | The paint falls away. Elias breathes again. | A soul walks free.)
+PASS  D: no page errors
+PASS  E: /v4/video/clown.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1344x768, 8 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented  ({"played":"resolved","error":null,"readyState":4,"w":1344,"h":768,"dur":8,"paused":false,"advanced":0.5014000000000001,"wallMs":501,"frames":13})
+PASS  E: /v4/video/undertaker.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1344x768, 8 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented  ({"played":"resolved","error":null,"readyState":4,"w":1344,"h":768,"dur":8,"paused":false,"advanced":0.502,"wallMs":502,"frames":12})
+PASS  E: /v4/video/revenant.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1344x768, 8 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented  ({"played":"resolved","error":null,"readyState":4,"w":1344,"h":768,"dur":8,"paused":false,"advanced":0.5018,"wallMs":502,"frames":13})
+PASS  E: /v4/video/devil.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1344x768, 8 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented  ({"played":"resolved","error":null,"readyState":4,"w":1344,"h":768,"dur":8,"paused":false,"advanced":0.5007,"wallMs":501,"frames":13})
+PASS  E: /v4/video/death.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1344x768, 6 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented  ({"played":"resolved","error":null,"readyState":4,"w":1344,"h":768,"dur":6,"paused":false,"advanced":0.5008,"wallMs":501,"frames":13})
+PASS  E: /v4/video/ultimate.mp4 decodes and plays natively: play() resolved, no error, readyState >= 2, 1344x768, 3 s +-0.05, not paused, currentTime +0.3 s in 0.5 s wall, frames presented  ({"played":"resolved","error":null,"readyState":4,"w":1344,"h":768,"dur":3,"paused":false,"advanced":0.5007,"wallMs":501,"frames":13})
+PASS  E: no page errors, no external requests
+PASS  F: with death.mp4 aborted, the death finale shows a loaded still (no video), status failed, an honest still label and its caption  ({"kind":"death","media":"still","status":"failed","video":false,"poster":"/video/soul-taken.webp","posterLoaded":true,"label":"Still image with authored effects: the video could not be played.","caption":"Your Spirit gives out."})
+PASS  F: Skip still works in the fallback and leads to the lost result  (result)
+v4-cinematics: 38 passed, 0 failed
+=== v4-cinematics: passed (126.6 s)
+
+Summary
+passed         v4-cinematics     38 pass   0 fail  126.6 s
+1/1 scripts passed.

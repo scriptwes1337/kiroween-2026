@@ -1,0 +1,31 @@
+{
+  "method": "30fps sampling of actual authored crop trajectories with old center clamping vs revised valid-crop interpolation. Geometric diagnostic, not human smoothness approval.",
+  "results": [
+    {
+      "camera": "camera.json",
+      "previous": {
+        "maxCropTravelSourcePixelsPerFrame": 33.6435580702846,
+        "maximumZoom": 1.65,
+        "supersample": 1
+      },
+      "revised": {
+        "maxCropTravelSourcePixelsPerFrame": 10.92838879168276,
+        "maximumZoom": 1.5,
+        "supersample": 3
+      }
+    },
+    {
+      "camera": "camera-seal.json",
+      "previous": {
+        "maxCropTravelSourcePixelsPerFrame": 45.62636730671085,
+        "maximumZoom": 1.6,
+        "supersample": 1
+      },
+      "revised": {
+        "maxCropTravelSourcePixelsPerFrame": 24.257408666663988,
+        "maximumZoom": 1.46,
+        "supersample": 3
+      }
+    }
+  ]
+}

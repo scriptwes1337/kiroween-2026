@@ -1,0 +1,125 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+I reworked the four QA scripts to be bounded and clean up after themselves, and wrote `evidence/midnight-shelter-rebuild/integration-ui-qa.md`. I launched no Chrome this turn. I only syntax-checked the scripts with `node --check`, and the new contrast code has not run yet. The files are frozen and ready for one serialized production aggregate on 4182.
+
+**Interruption and cleanup**
+- No `qa/{layout,keyboard-focus,privacy,feedback}.mjs` process or Playwright browser of mine was still running, so I killed nothing.
+- An unrelated Chrome and the other Kiro sessions were left alone.
+- `/tmp/midnight-kiro-rebuild-integration-uiqa.log` is copied unchanged to `raw/qa-interrupted-integration-uiqa-sigint130.txt`.
+- My integration-run result files are preserved in `raw/qa-owned4-integration-run-20261203/`. The earlier snapshots are in `raw/qa-owned4-before-final-20261203/`.
+
+**Observed counts** (mutable dev server on 4192; mixed times, all working snapshots):
+
+| Script | Sub-agent run | My integration run |
+|---|---|---|
+| layout | 81 pass / 21 fail | 69 / 33 |
+| keyboard-focus | 66 / 15 | 71 / 9 |
+| privacy | 30 / 1 | 30 / 1 |
+| feedback | 133 / 8 | 131 / 10 |
+
+- The one privacy failure is the deliberate DEFERRED duel item.
+- I found no saved keyboard-focus result with the 51/21 you quoted; the file on disk says 71/9.
+- Sub-agent reports are recorded separately and not blended into mine.
+
+**Delegation:** four real `general-task-execution` sub-agents each wrote one of the four scripts. I reviewed them, ran them one at a time, and made the harness changes myself.
+
+## Harness changes
+- Each script has a global wall limit, `QA_MAX_MS` (default 150 s, feedback 120 s). On timeout, SIGINT, SIGTERM or an uncaught error it saves a failure result, closes only the browsers it launched, and exits.
+- Launches go through a tracked wrapper with a 10 s action timeout, so a failed locator cannot keep node alive.
+- Loops stop when the run is cancelled. The old `feedback` hard-timeout that exited without closing browsers is gone.
+- While adding the wrapper I introduced an infinite-recursion bug in its own launch call. I caught it by counting call sites before any run and fixed it.
+- **Contrast:** opacity is now composited into the colours. Gradients are measured by worst case over their stops plus interpolated samples. Image backgrounds are reported as unverified instead of failing or passing.
+- **Disabled controls** (the Soulfire button) are reported as information, not a pass or fail. WCAG 1.4.3 exempts them, but `REQ-FDB-08` as written has no exception, so the spec owner must decide.
+- **Blur:** if `bringToFront` doesn't really blur the page, the script records a `HARNESS CAPABILITY (not an app verdict)` failure and marks the blur observations inconclusive. A CDP page-lifecycle test is planned, not written.
+- Enabled text still has to reach 4.5:1. The clipping and modal Tab-trap checks are unchanged.
+- The Practice-retry check is labelled as the Practice path; `qa/loss-retry.mjs` owns the Story path.
+
+## Candidate UI defects for the UI owner
+- **Phone (390×844):** battle header text and chips clip, the stage overflows horizontally in the ink/mirror curses, and the settings dialog scrolls horizontally.
+- **Dialogs:** Tab and Shift+Tab leave pause, settings, quit and hint, so there is no focus trap.
+- **Held Escape:** it closes a native `<dialog>` behind the app's back. The sub-agent saw this; my last run did not.
+- **Launch text:** the event strip says "finishes <spell>" instead of damage and "lands in 2.8 seconds".
+- **Failed cast word:** the cue reads "FIX THE WORD", not START AGAIN.
+- **Cut-in:** the sub-line is two sentences where the spec wants one.
+- **Dim next letter:** it measured 2.95:1 earlier, but that used the old opacity math, so I'm not calling it a defect until re-measured.
+- **Unresolved:** a second wrong key did not restart the shake in my last run. The cause could be harness timing or a UI change.
+
+## Coverage gaps
+- **Not verified:**
+  - Duel WebSocket frames: duel privacy section D did not run on 4192 and still fails as `DEFERRED (not a pass)` until a real run on 4182.
+  - Browser Back (`REQ-FLW-08`) and the shared-duel hand height patch are not browser-verified.
+  - `visibilitychange` to hidden.
+  - 1440×900 and 125% zoom.
+  - Safari, Firefox, screen readers and physical phones.
+- **Layout:** only 3 of 93 layout screenshots and 2 feedback screenshots were looked at; the rest were checked by numbers only.
+
+**T16 is not passed.** To run a script: `MS_BASE=http://127.0.0.1:4182 node qa/<name>.mjs` (add `QA_MAX_MS=180000` if needed). The doc has the full list.

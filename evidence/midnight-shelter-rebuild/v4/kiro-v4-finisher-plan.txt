@@ -1,0 +1,55 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+The plan is in `evidence/midnight-shelter-rebuild/v4-finisher-plan.md`. This turn I only wrote that file; nothing else was changed, built or run.
+
+**Where it hooks in.** Today the engine only reports a win when the final seal really arrives with enough accuracy; a countered or failed seal is queued again. The battle screen reports that win once (it sends `battle-won`), and the flow goes straight to the result. The plan adds a `finisher` screen in between:
+
+`battle → (battle-won, progress recorded as today) → finisher → (done or skip) → result`
+
+- **No early win:** the finisher can only be reached from the engine's real win, and it never reads or changes the battle.
+- **No double play:** it is entered once per win, and nothing leads back to it from the result. Gallery replays record nothing.
+- **Win kept:** progress is still saved at `battle-won`, so closing the tab mid-finisher keeps the win.
+- **Seal-strike hold:** a 600 ms "seal strikes" freeze plays on the finished battle before handing off; it can be skipped.
+- **Story only:** a Practice win goes straight to the result, as now.
+- **Root's part:** a new screen type and two guarded events in `flow.ts`, plus rendering and Back-as-skip in `App.tsx`.
+
+**Storyboard.** About 8 seconds, one shared timeline for all four bosses:
+1. Seal hold with letterbox bars and a single, small camera punch.
+2. An occult circle draws under the boss.
+3. A beam runs from the player's live staff to the boss's chest.
+4. The possessed form cracks into a silhouette and shatters into ash.
+5. The soul escapes: Elias, Tomas and Mara rise freed. The Devil instead burns out to embers, with first dawn light in the tower.
+6. Title card: "CONTRACT BROKEN", or "THE FIRST CONTRACT ENDS" for the Devil.
+
+At most 3 brightness changes per second, at most 2 local blooms on the boss, and no full-screen flash.
+
+**Player portrait.** The player is always drawn live in the UI from their own look, painted or custom, with the cast pose during the beam. No video ever contains a baked player face; the video prompts ask for an empty left third where the live wizard stands.
+
+**New assets (v4 paths only; the 101 originals and v3 assets stay untouched):**
+- `public/v4/finisher/<boss>-finisher.mp4`, plus a `.webp` poster grabbed from each delivered clip.
+- Six cue sounds in `public/v4/audio/`.
+- A content manifest, a jobs and provenance log, and a hash file.
+
+**If MiniMax video doesn't arrive:** the finisher runs the same storyboard over the existing boss, stress and release stills with SVG and CSS layers. It is labelled a still-image finisher, never video.
+
+**Controls and accessibility:**
+- **Skip and pause:** Enter or Esc skips to the result, guarded against held keys for 400 ms; clicks are never delayed. Space pauses video, timeline and sound together. Browser Back also skips.
+- **Reduced motion:** a static poster with the same captions, stepped with Enter.
+- **Captions:** always in a polite status region, so the meaning never depends on sound or video.
+- **Portraits:** the boss shows its stress art until it shatters; the player shows the cast pose during the beam and is never in panic.
+
+Tests are planned for later: flow and timing unit tests, and a Chrome check that the finisher appears only after the real win, skips and pauses correctly, and matches in reduced motion.
+
+**Order once ownership is granted:**
+1. The flow hook with the still-image fallback, which can be tested without video.
+2. The sound cues.
+3. The real clips, swapped in when they're delivered.
+4. QA.

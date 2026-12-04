@@ -1,0 +1,56 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The current `dist/` was rebuilt at 00:59:07 after the QA run, and two source files changed after the tested build. I'm checking this before writing anything.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+`media.json` and `wizard.json` were overwritten at 17:00Z, after the final run, so main is re-running suites on the new bundle. I'll look for the final-run copies of those two.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The final-run copies of `media.json` and `wizard.json` are in `previous/2026-12-03T16-59-52-863Z/`. I'll build the snapshot from the run-all aggregate, the 22 top-level suite files and those 2.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Main has just overwritten `cinematic.json` too, so I'm taking it from the same `previous/` folder if it's there.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+All 24 suite JSONs in the snapshot now come from the final run window and add up to 1179 checks with 0 failures. Next I'm reading the earlier 23/24 record and computing fingerprints.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command

@@ -1,0 +1,97 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now I'll rewrite first-use with Back checks, bounded with a hard timeout and cleanup in `finally`.
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now story-wins (360 s ceiling). Let me check its cleanup handling first.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+All four of my scripts pass on their final runs against the frozen source on the 4192 dev server (not the production build on 4182). I released the token, nothing of mine is still running, and my source and the four scripts are frozen.
+
+| Script | Final result | Wall time |
+|---|---|---|
+| `first-use.mjs` | 25 pass, 0 fail | 24 s |
+| `battle-cards.mjs` | 16 pass, 0 fail | 18 s |
+| `memory-curses.mjs` | 56 pass, 0 fail | 62 s |
+| `story-wins.mjs` | 13 pass, 0 fail | 247 s |
+
+- **Browser Back in `first-use.mjs`:** these cases pass:
+  - The wizard goes back to the title and stays on the app's own address.
+  - A cinematic goes back one line and stays in the scene.
+  - Training opens the pause dialog, and Resume returns to the same lesson.
+  - The briefing goes back to the chapter map, which reopens the briefing without replaying the intro.
+  - The battle opens the pause dialog and the rival's casting meter stops.
+  - Back leaves the "Leave this battle?" confirmation open, and Stay and fight returns to the same battle with nothing recorded.
+
+  My first run's "clocks stopped" check compared two zero readings, so it proved nothing. The second run waits until the meter has moved before comparing; both logs are kept.
+- **Not tested by my scripts:** Back on the title, result, practice, gallery, credits and duel screens.
+- **`story-wins.mjs`:** this is the first run that completed the Devil defeat step. The bot won chapters 1–3, then lost to the Devil on purpose. The soul-taken scene played once and the result panel showed Retry focused plus "Watch the town fall". Retry went straight to the Briefing with no intro replay, then the bot won the Devil and landed on credits. There were no external requests and no page errors.
+- **First `story-wins` run:** it failed after chapter 2, but not because of the app. The shared `qa/lib/chrome.mjs` now stops every script after 90 seconds by default. My script now passes your 360-second ceiling explicitly; I did not edit `chrome.mjs`.
+
+I found no real app bug, so I made no source changes. The only edits were to my own scripts: the Back checks, timeouts, and cleanup that always closes the browser.
+
+The bot is a software typist at fixed speeds (110 to 170 WPM) and seeds, not a human result. These runs cover headless Chrome at 1280×720 only. The 1366×768 and phone layouts are in the QA session's `layout.mjs`, which I did not run.
+
+Earlier results were saved to `raw/ui/pre-final-results/` before being overwritten. Every final log and result is under `evidence/midnight-shelter-rebuild/raw/ui/final-*`, and screenshots are in `evidence/midnight-shelter-rebuild/screenshots/`. The full record is in `ui-completion.md`, and this session's log is copied to `kiro-ui-final-qa.txt`.

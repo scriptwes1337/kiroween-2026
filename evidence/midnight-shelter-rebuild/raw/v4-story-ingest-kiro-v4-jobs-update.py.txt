@@ -1,0 +1,67 @@
+# Adds Kiro's ingest results and the verification-WAV offset table to v4-story-source-jobs.json. Temporary helper.
+import json, re, hashlib
+ROOT = '/Users/wellesley/hackathons/last-bus-teletext-v2/'
+J = ROOT + 'evidence/midnight-shelter-rebuild/v4-story-source-jobs.json'
+d = json.load(open(J))
+story = json.load(open(ROOT + 'midnight-shelter-kiro/content/story.json'))
+text = {}
+for sc in story['scenes'].values():
+    for l in sc['lines']:
+        v = l.get('voice')
+        if v:
+            for vv in ([v.replace('{voice}', 'ember'), v.replace('{voice}', 'ash')] if '{voice}' in v else [v]):
+                text[vv] = l['text']
+samples = dict((a, int(b)) for a, b in (l.split() for l in open('/tmp/kiro-v4-samples.txt')))
+log = open('/tmp/kiro-v4-story-ingest.log', encoding='utf-8', errors='replace').read()
+import subprocess
+def ff(args):
+    return subprocess.run(['ffmpeg', '-hide_banner'] + args, capture_output=True, text=True, errors='replace')
+def lufs(f):
+    out = ff(['-i', f, '-af', 'ebur128=peak=sample', '-f', 'null', '-']).stderr
+    i = re.findall(r'^\s+I:\s+([-0-9.]+) LUFS', out, re.M)[-1]
+    pk = re.findall(r'^\s+Peak:\s+([-0-9.]+) dBFS', out, re.M)[-1]
+    return float(i), float(pk)
+def trim(src):
+    out = ff(['-i', src, '-af', 'aformat=channel_layouts=mono,asetnsamples=n=441:p=0,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=-', '-f', 'null', '-']).stdout
+    env = [(-120.0 if v == '-inf' else float(v)) for v in re.findall(r'RMS_level=(\S+)', out)]
+    n = len(env)
+    first = next(i for i in range(n) if env[i] > -55) + 1
+    last = next(i for i in range(n - 1, -1, -1) if env[i] > -55) + 1
+    return [round(max(0, (first - 1) * 0.01 - 0.05), 2), round(min(n * 0.01, last * 0.01 + 0.25), 2)]
+
+SR = 44100
+t = SR
+rows = []
+for k in sorted(samples):
+    s = t
+    e = t + samples[k]
+    rows.append({'key': k, 'start': round(s / SR, 3), 'end': round(e / SR, 3), 'exactExpectedText': text[k]})
+    t = e + SR
+total = t / SR
+limited = {'player-ash-defy': 9.4, 'undertaker-memory': 11.9, 'warden-revenant': 2.6, 'revenant-release': 2.4, 'warden-curse': 2.2}
+for r in d['records']:
+    k = r['key']
+    f = ROOT + f'midnight-shelter-kiro/public/audio/voices-v4/{k}.m4a'
+    m = re.search(rf'{re.escape(k)}: aac,44100,1 ([0-9.]+) +decodeErrors=(\d+) Peak_level=([-0-9.]+) RMS_level=([-0-9.]+)', log)
+    lm = lufs(f)
+    trs = trim(r['path'])
+    r['ingest'] = {
+        'output': f'public/audio/voices-v4/{k}.m4a', 'sha256': hashlib.sha256(open(f, 'rb').read()).hexdigest(),
+        'sourceSha256': hashlib.sha256(open(r['path'], 'rb').read()).hexdigest(),
+        'trimSeconds': trs, 'durationSeconds': float(m.group(1)), 'decodeErrors': int(m.group(2)),
+        'peakDbfs': float(m.group(3)), 'rmsDb': float(m.group(4)), 'integratedLufs': float(lm[0]), 'samplePeakDbfs': float(lm[1]),
+        'format': 'AAC 128 kb/s, 44.1 kHz, mono',
+        'processing': 'silence-only trim (50 ms before onset, 250 ms after last sound, clamped to the file), 5 ms fade-in, 50 ms fade-out, mono downmix, linear gain'
+                      + (f', short peak limiter at -2.5 dBFS (loudest transient reduced by about {limited[k]} dB)' if k in limited else '')
+                      + '; no pitch, speed, EQ or voice filter',
+        'promptTextMatchesStory': True,
+    }
+d['verificationWav'] = {
+    'path': '/Users/wellesley/Movies/Hub/Projects/Untitled Project/inputs/v4-story-verification.wav', 'format': 'PCM 16-bit, 44.1 kHz, mono',
+    'durationSeconds': round(total, 3), 'layout': '1 s silence, then each final clip decoded in key order (alphabetical), each followed by 1 s silence; no spoken labels',
+    'sha256': re.search(r'verification wav: [^\n]* sha256=([0-9a-f]+)', log).group(1), 'offsets': rows,
+}
+json.dump(d, open(J, 'w'), ensure_ascii=False, indent=1)
+print('verification duration', round(total, 3), 'rows', len(rows))
+for r in rows:
+    print(f"{r['key']:22} {r['start']:8.3f} {r['end']:8.3f}  {r['exactExpectedText']}")

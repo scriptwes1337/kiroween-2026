@@ -1,0 +1,8 @@
+player-ember-promise ver_685739158d0b tsk_20c6826a0f0b: pcm_s16le,44100,2,16 8.680000  decodeErrors=0 Peak_level=-7.300974 RMS_level=-25.453250 Flat_factor=0.000000 Peak_count=2.000000 Number_of_samples=382788.000000  sha=b732fb446a03f781
+devil-taunt ver_852f179c9c87 tsk_2b77712430f0: pcm_s16le,44100,2,16 12.600000  decodeErrors=0 Peak_level=-8.204663 RMS_level=-30.350396 Flat_factor=0.000000 Peak_count=2.000000 Number_of_samples=555660.000000  sha=6db13a4850dea8f6
+clown-cast-01 ver_a4895b4f6e50 tsk_5e6b17b10a25: pcm_s16le,44100,2,16 1.780000  decodeErrors=0 Peak_level=-16.037243 RMS_level=-32.046962 Flat_factor=0.000000 Peak_count=2.000000 Number_of_samples=78498.000000  sha=019bb8e0d1747822
+tsc exit 0
+ℹ tests 88
+ℹ pass 88
+ℹ fail 0
+ℹ skipped 0

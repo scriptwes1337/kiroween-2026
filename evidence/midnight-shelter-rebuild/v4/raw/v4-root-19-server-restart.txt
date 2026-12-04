@@ -1,0 +1,6 @@
+2026-12-03T15:03:53Z
+old pid 73179
+new pid 78285
+78285     1 /opt/homebrew/opt/node@22/bin/node --experimental-strip-types server/index.ts
+index-Bgik60dt.js
+index-C5AANhEj.css

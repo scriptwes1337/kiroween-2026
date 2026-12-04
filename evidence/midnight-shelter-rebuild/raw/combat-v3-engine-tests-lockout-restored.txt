@@ -1,0 +1,1270 @@
+TAP version 13
+# Subtest: seeded hands (REQ-BAT-04)
+    # Subtest: draws three distinct cards: a 1-2 star strike, a ward and a strong strike
+    ok 1 - draws three distinct cards: a 1-2 star strike, a ward and a strong strike
+      ---
+      duration_ms: 3.350125
+      type: 'test'
+      ...
+    # Subtest: is deterministic for the same inputs and varies with seed and round
+    ok 2 - is deterministic for the same inputs and varies with seed and round
+      ---
+      duration_ms: 0.536667
+      type: 'test'
+      ...
+    # Subtest: the next hand never repeats a card of the previous hand (sampled over many seeds)
+    ok 3 - the next hand never repeats a card of the previous hand (sampled over many seeds)
+      ---
+      duration_ms: 6.595541
+      type: 'test'
+      ...
+    # Subtest: a live battle deals a fresh hand after each cast and excludes the previous one
+    ok 4 - a live battle deals a fresh hand after each cast and excludes the previous one
+      ---
+      duration_ms: 3.323
+      type: 'test'
+      ...
+    # Subtest: different battle seeds give different opening hands
+    ok 5 - different battle seeds give different opening hands
+      ---
+      duration_ms: 1.203417
+      type: 'test'
+      ...
+    # Subtest: duel sides get different slot orders from the same seed but both are valid hands
+    ok 6 - duel sides get different slot orders from the same seed but both are valid hands
+      ---
+      duration_ms: 0.163833
+      type: 'test'
+      ...
+    # Subtest: the catalog has 30 cards with the star power table
+    ok 7 - the catalog has 30 cards with the star power table
+      ---
+      duration_ms: 0.071708
+      type: 'test'
+      ...
+    1..7
+ok 1 - seeded hands (REQ-BAT-04)
+  ---
+  duration_ms: 16.914375
+  type: 'suite'
+  ...
+# Subtest: healing wards (REQ-BAT-06)
+    # Subtest: selecting or partially typing a ward does not heal
+    ok 1 - selecting or partially typing a ward does not heal
+      ---
+      duration_ms: 1.155458
+      type: 'test'
+      ...
+    # Subtest: heals 8 Spirit once, only when the whole card is complete
+    ok 2 - heals 8 Spirit once, only when the whole card is complete
+      ---
+      duration_ms: 1.250458
+      type: 'test'
+      ...
+    # Subtest: a mistake before completion still heals afterwards, but the typo cost is not refunded
+    ok 3 - a mistake before completion still heals afterwards, but the typo cost is not refunded
+      ---
+      duration_ms: 47.787084
+      type: 'test'
+      ...
+    # Subtest: is capped at 100 Spirit
+    ok 4 - is capped at 100 Spirit
+      ---
+      duration_ms: 0.761875
+      type: 'test'
+      ...
+    # Subtest: at full Spirit a ward heals nothing and says so
+    ok 5 - at full Spirit a ward heals nothing and says so
+      ---
+      duration_ms: 1.3505
+      type: 'test'
+      ...
+    # Subtest: never revives a wizard at zero Spirit (duel ward-broken side)
+    ok 6 - never revives a wizard at zero Spirit (duel ward-broken side)
+      ---
+      duration_ms: 15.65325
+      type: 'test'
+      ...
+    # Subtest: a ward still launches its damage packet; it charges the ultimate 10 and a strike charges 12
+    ok 7 - a ward still launches its damage packet; it charges the ultimate 10 and a strike charges 12
+      ---
+      duration_ms: 13.717834
+      type: 'test'
+      ...
+    1..7
+ok 2 - healing wards (REQ-BAT-06)
+  ---
+  duration_ms: 87.589584
+  type: 'suite'
+  ...
+# Subtest: rival clock is real standard-word typing (wpm x 5 / 60 characters a second)
+    # Subtest: miso: in pure windup the rival types exactly 2.6666666666666665 characters a second
+    ok 1 - miso: in pure windup the rival types exactly 2.6666666666666665 characters a second
+      ---
+      duration_ms: 31.774375
+      type: 'test'
+      ...
+    # Subtest: rattle: in pure windup the rival types exactly 3.3333333333333335 characters a second
+    ok 2 - rattle: in pure windup the rival types exactly 3.3333333333333335 characters a second
+      ---
+      duration_ms: 0.562208
+      type: 'test'
+      ...
+    # Subtest: moth: in pure windup the rival types exactly 4 characters a second
+    ok 3 - moth: in pure windup the rival types exactly 4 characters a second
+      ---
+      duration_ms: 0.44375
+      type: 'test'
+      ...
+    # Subtest: devil: in pure windup the rival types exactly 10 characters a second
+    ok 4 - devil: in pure windup the rival types exactly 10 characters a second
+      ---
+      duration_ms: 0.53325
+      type: 'test'
+      ...
+    # Subtest: a move launches only when its windup is fully typed, then the rival recovers before the next windup
+    ok 5 - a move launches only when its windup is fully typed, then the rival recovers before the next windup
+      ---
+      duration_ms: 16.771834
+      type: 'test'
+      ...
+    # Subtest: a typo adds 2 characters (0.4 standard words) to the rival windup
+    ok 6 - a typo adds 2 characters (0.4 standard words) to the rival windup
+      ---
+      duration_ms: 0.660084
+      type: 'test'
+      ...
+    # Subtest: the rival slows to its defence tempo while the player defends an active curse (it is never frozen)
+    ok 7 - the rival slows to its defence tempo while the player defends an active curse (it is never frozen)
+      ---
+      duration_ms: 1.438875
+      type: 'test'
+      ...
+    # Subtest: countering a rival packet staggers the rival (capped), so counters open a real window
+    ok 8 - countering a rival packet staggers the rival (capped), so counters open a real window
+      ---
+      duration_ms: 3.990542
+      type: 'test'
+      ...
+    # Subtest: phases change at Spirit thresholds and the Devil escalates without gaining Spirit
+    ok 9 - phases change at Spirit thresholds and the Devil escalates without gaining Spirit
+      ---
+      duration_ms: 11.308791
+      type: 'test'
+      ...
+    # Subtest: every chapter has its own moves and at least two phases; training keeps the generic single move
+    ok 10 - every chapter has its own moves and at least two phases; training keeps the generic single move
+      ---
+      duration_ms: 4.779375
+      type: 'test'
+      ...
+    1..10
+ok 3 - rival clock is real standard-word typing (wpm x 5 / 60 characters a second)
+  ---
+  duration_ms: 74.414833
+  type: 'suite'
+  ...
+# Subtest: no idle locks: the final seal flies while its caster keeps playing
+    # Subtest: after typing the seal the caster gets an ordinary hand, can cast during the flight, and wins only on arrival
+    ok 1 - after typing the seal the caster gets an ordinary hand, can cast during the flight, and wins only on arrival
+      ---
+      duration_ms: 34.156833
+      type: 'test'
+      ...
+    # Subtest: a countered seal is queued: the card being typed is kept and the seal reopens right after it
+    ok 2 - a countered seal is queued: the card being typed is kept and the seal reopens right after it
+      ---
+      duration_ms: 16.3785
+      type: 'test'
+      ...
+    # Subtest: the ward-broken rival stops starting new moves, but packets it already launched still land
+    ok 3 - the ward-broken rival stops starting new moves, but packets it already launched still land
+      ---
+      duration_ms: 3.24425
+      type: 'test'
+      ...
+    # Subtest: pendingLethal is advisory: it names the killing packet and never blocks input
+    ok 4 - pendingLethal is advisory: it names the killing packet and never blocks input
+      ---
+      duration_ms: 2.690375
+      type: 'test'
+      ...
+    1..4
+ok 4 - no idle locks: the final seal flies while its caster keeps playing
+  ---
+  duration_ms: 56.690417
+  type: 'suite'
+  ...
+# Subtest: duel: launched packets, counters and recasts still resolve (the broken-side lockout is in engine-duel-broken)
+    # Subtest: the living winner keeps a normal hand while its own seal flies, and canLaunchOrdinary stays true for it
+    ok 1 - the living winner keeps a normal hand while its own seal flies, and canLaunchOrdinary stays true for it
+      ---
+      duration_ms: 2.671208
+      type: 'test'
+      ...
+    # Subtest: a packet the broken side launched BEFORE its break can counter the winner seal; the winner recasts and wins
+    ok 2 - a packet the broken side launched BEFORE its break can counter the winner seal; the winner recasts and wins
+      ---
+      duration_ms: 7.576125
+      type: 'test'
+      ...
+    # Subtest: both wards broken: both sides get the seal; equal seals cancel and both recast; deterministic
+    ok 3 - both wards broken: both sides get the seal; equal seals cancel and both recast; deterministic
+      ---
+      duration_ms: 41.110542
+      type: 'test'
+      ...
+    1..3
+ok 5 - duel: launched packets, counters and recasts still resolve (the broken-side lockout is in engine-duel-broken)
+  ---
+  duration_ms: 51.55525
+  type: 'suite'
+  ...
+# Subtest: UI contract fields
+    # Subtest: cast packets carry cardId and stars; launch and impact events carry packetId and cardId; heal reports its amount
+    ok 1 - cast packets carry cardId and stars; launch and impact events carry packetId and cardId; heal reports its amount
+      ---
+      duration_ms: 4.322667
+      type: 'test'
+      ...
+    # Subtest: effectivePace: recent standard-word pace and accuracy over battle time, separate from the lifetime nominal pace
+    ok 2 - effectivePace: recent standard-word pace and accuracy over battle time, separate from the lifetime nominal pace
+      ---
+      duration_ms: 18.990833
+      type: 'test'
+      ...
+    1..2
+ok 6 - UI contract fields
+  ---
+  duration_ms: 23.453
+  type: 'suite'
+  ...
+# Subtest: practice keeps the chapter moves at the chosen pace
+    # Subtest: practice at 60 WPM types at 5 characters a second with the chapter plan
+    ok 1 - practice at 60 WPM types at 5 characters a second with the chapter plan
+      ---
+      duration_ms: 2.032292
+      type: 'test'
+      ...
+    1..1
+ok 7 - practice keeps the chapter moves at the chosen pace
+  ---
+  duration_ms: 2.099333
+  type: 'suite'
+  ...
+# Subtest: five defensive curses (REQ-CHL-01)
+    # Subtest: a curse arrives as a lane packet, then telegraphs for 1 second with the lane frozen
+    ok 1 - a curse arrives as a lane packet, then telegraphs for 1 second with the lane frozen
+      ---
+      duration_ms: 45.615917
+      type: 'test'
+      ...
+    # Subtest: input during the telegraph is ignored and not charged
+    ok 2 - input during the telegraph is ignored and not charged
+      ---
+      duration_ms: 0.433042
+      type: 'test'
+      ...
+    # Subtest: ink: typing the word breaks it on the last character (no Space), adds 20 charge and a grace period
+    ok 3 - ink: typing the word breaks it on the last character (no Space), adds 20 charge and a grace period
+      ---
+      duration_ms: 1.513583
+      type: 'test'
+      ...
+    # Subtest: ink: a wrong letter costs 1 Spirit, helps the rival and must be repaired first
+    ok 4 - ink: a wrong letter costs 1 Spirit, helps the rival and must be repaired first
+      ---
+      duration_ms: 7.67675
+      type: 'test'
+      ...
+    # Subtest: mirror: the target is the shown word reversed
+    ok 5 - mirror: the target is the shown word reversed
+      ---
+      duration_ms: 44.508958
+      type: 'test'
+      ...
+    # Subtest: bones: J K L in order; a wrong key restarts from the first key and costs Spirit
+    ok 6 - bones: J K L in order; a wrong key restarts from the first key and costs Spirit
+      ---
+      duration_ms: 5.063167
+      type: 'test'
+      ...
+    # Subtest: bones ignores keys that are not J/K/L without charging
+    ok 7 - bones ignores keys that are not J/K/L without charging
+      ---
+      duration_ms: 1.46725
+      type: 'test'
+      ...
+    # Subtest: storm: arrow keys in order, a wrong arrow restarts
+    ok 8 - storm: arrow keys in order, a wrong arrow restarts
+      ---
+      duration_ms: 22.510416
+      type: 'test'
+      ...
+    # Subtest: swarm: any remaining ghost name, cleared on its last character with no Space, in any order
+    ok 9 - swarm: any remaining ghost name, cleared on its last character with no Space, in any order
+      ---
+      duration_ms: 13.320917
+      type: 'test'
+      ...
+    # Subtest: swarm: a letter that matches no remaining name is wrong; Backspace repairs a partial name for free
+    ok 10 - swarm: a letter that matches no remaining name is wrong; Backspace repairs a partial name for free
+      ---
+      duration_ms: 7.656708
+      type: 'test'
+      ...
+    # Subtest: timeout: the window runs, then the curse fails for the chapter value and clears
+    ok 11 - timeout: the window runs, then the curse fails for the chapter value and clears
+      ---
+      duration_ms: 13.938167
+      type: 'test'
+      ...
+    # Subtest: every kind times out the same way: the chapter failure cost, a cleared curse and a grace period
+    ok 12 - every kind times out the same way: the chapter failure cost, a cleared curse and a grace period
+      ---
+      duration_ms: 54.7225
+      type: 'test'
+      ...
+    # Subtest: only one defence challenge at a time: a second curse arriving during the first fizzles
+    ok 13 - only one defence challenge at a time: a second curse arriving during the first fizzles
+      ---
+      duration_ms: 0.971292
+      type: 'test'
+      ...
+    # Subtest: the cast in progress survives a curse and resumes afterwards
+    ok 14 - the cast in progress survives a curse and resumes afterwards
+      ---
+      duration_ms: 4.625834
+      type: 'test'
+      ...
+    # Subtest: every kind builds a valid challenge
+    ok 15 - every kind builds a valid challenge
+      ---
+      duration_ms: 9.299416
+      type: 'test'
+      ...
+    # Subtest: the training curse is nonfatal: failing it never drops Spirit below 1
+    ok 16 - the training curse is nonfatal: failing it never drops Spirit below 1
+      ---
+      duration_ms: 10.67475
+      type: 'test'
+      ...
+    1..16
+ok 8 - five defensive curses (REQ-CHL-01)
+  ---
+  duration_ms: 249.004416
+  type: 'suite'
+  ...
+# Subtest: broken-ward duel side cannot start or finish new ordinary spells
+    # Subtest: side a: breaking while choosing leaves stage done; choose 1-3, keys and ultimate return the same state
+    ok 1 - side a: breaking while choosing leaves stage done; choose 1-3, keys and ultimate return the same state
+      ---
+      duration_ms: 56.364583
+      type: 'test'
+      ...
+    # Subtest: side b: breaking while choosing leaves stage done; choose 1-3, keys and ultimate return the same state
+    ok 2 - side b: breaking while choosing leaves stage done; choose 1-3, keys and ultimate return the same state
+      ---
+      duration_ms: 7.09
+      type: 'test'
+      ...
+    # Subtest: breaking in the middle of a cast: the unfinished spell fizzles (reported) and later letters do nothing
+    ok 3 - breaking in the middle of a cast: the unfinished spell fizzles (reported) and later letters do nothing
+      ---
+      duration_ms: 1.989292
+      type: 'test'
+      ...
+    # Subtest: FIXTURE: a broken side holding an ordinary task at its last letter cannot type or complete it
+    ok 4 - FIXTURE: a broken side holding an ordinary task at its last letter cannot type or complete it
+      ---
+      duration_ms: 0.749125
+      type: 'test'
+      ...
+    # Subtest: a broken side cannot heal: no ward card can be chosen or finished
+    ok 5 - a broken side cannot heal: no ward card can be chosen or finished
+      ---
+      duration_ms: 3.164
+      type: 'test'
+      ...
+    # Subtest: the opponent keeps every ability, including Soulfire
+    ok 6 - the opponent keeps every ability, including Soulfire
+      ---
+      duration_ms: 0.314583
+      type: 'test'
+      ...
+    1..6
+ok 9 - broken-ward duel side cannot start or finish new ordinary spells
+  ---
+  duration_ms: 70.645375
+  type: 'suite'
+  ...
+# Subtest: what a broken side keeps
+    # Subtest: a curse already active on the broken side keeps its timer and its defence keys
+    ok 1 - a curse already active on the broken side keeps its timer and its defence keys
+      ---
+      duration_ms: 3.45075
+      type: 'test'
+      ...
+    # Subtest: a timed-out curse on a broken side leaves Spirit at 0 and the match going
+    ok 2 - a timed-out curse on a broken side leaves Spirit at 0 and the match going
+      ---
+      duration_ms: 8.370291
+      type: 'test'
+      ...
+    # Subtest: a packet launched before the break keeps flying and lands with its strength
+    ok 3 - a packet launched before the break keeps flying and lands with its strength
+      ---
+      duration_ms: 2.869417
+      type: 'test'
+      ...
+    # Subtest: a ward broken by a failed curse obeys the same rule and the opponent is offered the seal
+    ok 4 - a ward broken by a failed curse obeys the same rule and the opponent is offered the seal
+      ---
+      duration_ms: 13.21075
+      type: 'test'
+      ...
+    1..4
+ok 10 - what a broken side keeps
+  ---
+  duration_ms: 28.343208
+  type: 'suite'
+  ...
+# Subtest: both wards broken: valid seals and recasts only
+    # Subtest: both sides end in the final stage with the seal text, deterministically
+    ok 1 - both sides end in the final stage with the seal text, deterministically
+      ---
+      duration_ms: 2.4265
+      type: 'test'
+      ...
+    # Subtest: neither side can launch an ordinary spell or Soulfire, only the seal
+    ok 2 - neither side can launch an ordinary spell or Soulfire, only the seal
+      ---
+      duration_ms: 1.454667
+      type: 'test'
+      ...
+    # Subtest: equal seals in flight cancel; both recast; a later clean seal wins
+    ok 3 - equal seals in flight cancel; both recast; a later clean seal wins
+      ---
+      duration_ms: 8.164042
+      type: 'test'
+      ...
+    # Subtest: the side broken first joins the final stage when the second ward breaks
+    ok 4 - the side broken first joins the final stage when the second ward breaks
+      ---
+      duration_ms: 0.404667
+      type: 'test'
+      ...
+    1..4
+ok 11 - both wards broken: valid seals and recasts only
+  ---
+  duration_ms: 12.633333
+  type: 'suite'
+  ...
+# Subtest: Story and Practice are unaffected
+    # Subtest: canLaunchOrdinary is true for both sides and the player loses at once at zero Spirit
+    ok 1 - canLaunchOrdinary is true for both sides and the player loses at once at zero Spirit
+      ---
+      duration_ms: 2.621667
+      type: 'test'
+      ...
+    # Subtest: activeCurse helper still works on story
+    ok 2 - activeCurse helper still works on story
+      ---
+      duration_ms: 0.990334
+      type: 'test'
+      ...
+    1..2
+ok 12 - Story and Practice are unaffected
+  ---
+  duration_ms: 3.69625
+  type: 'suite'
+  ...
+# Subtest: ward break and the final seal (REQ-BAT-10)
+    # Subtest: zero rival Spirit breaks the ward, opens the seal at once and stops new rival launches
+    ok 1 - zero rival Spirit breaks the ward, opens the seal at once and stops new rival launches
+      ---
+      duration_ms: 39.27975
+      type: 'test'
+      ...
+    # Subtest: existing rival packets and curses keep running after the break
+    ok 2 - existing rival packets and curses keep running after the break
+      ---
+      duration_ms: 2.017708
+      type: 'test'
+      ...
+    # Subtest: a cast in progress finishes first, then the seal opens
+    ok 3 - a cast in progress finishes first, then the seal opens
+      ---
+      duration_ms: 30.155166
+      type: 'test'
+      ...
+    # Subtest: victory needs the final packet to ARRIVE, not just be typed
+    ok 4 - victory needs the final packet to ARRIVE, not just be typed
+      ---
+      duration_ms: 3.63375
+      type: 'test'
+      ...
+    # Subtest: a rival spell weaker than the fragile seal does not counter it
+    ok 5 - a rival spell weaker than the fragile seal does not counter it
+      ---
+      duration_ms: 23.955542
+      type: 'test'
+      ...
+    # Subtest: a countered final seal returns to casting and must be recast
+    ok 6 - a countered final seal returns to casting and must be recast
+      ---
+      duration_ms: 25.087709
+      type: 'test'
+      ...
+    # Subtest: low accuracy: the seal arrives but fails the gate, and a clean recast can still pass
+    ok 7 - low accuracy: the seal arrives but fails the gate, and a clean recast can still pass
+      ---
+      duration_ms: 6.996959
+      type: 'test'
+      ...
+    # Subtest: gates are 90/94/97/97 percent
+    ok 8 - gates are 90/94/97/97 percent
+      ---
+      duration_ms: 25.819917
+      type: 'test'
+      ...
+    # Subtest: practice has no accuracy gate
+    ok 9 - practice has no accuracy gate
+      ---
+      duration_ms: 8.379375
+      type: 'test'
+      ...
+    1..9
+ok 13 - ward break and the final seal (REQ-BAT-10)
+  ---
+  duration_ms: 167.564916
+  type: 'suite'
+  ...
+# Subtest: defeat
+    # Subtest: story and practice end in real defeat when Spirit reaches zero
+    ok 1 - story and practice end in real defeat when Spirit reaches zero
+      ---
+      duration_ms: 0.662792
+      type: 'test'
+      ...
+    # Subtest: only the Training Hall is nonfatal
+    ok 2 - only the Training Hall is nonfatal
+      ---
+      duration_ms: 21.661417
+      type: 'test'
+      ...
+    # Subtest: a rival packet can kill; the loss happens on arrival, not on launch
+    ok 3 - a rival packet can kill; the loss happens on arrival, not on launch
+      ---
+      duration_ms: 2.253291
+      type: 'test'
+      ...
+    1..3
+ok 14 - defeat
+  ---
+  duration_ms: 24.776042
+  type: 'suite'
+  ...
+# Subtest: word jinx (REQ-CHL-05)
+    # Subtest: telegraphs for 1 second, showing old and new word, with the lane frozen
+    ok 1 - telegraphs for 1 second, showing old and new word, with the lane frozen
+      ---
+      duration_ms: 8.012292
+      type: 'test'
+      ...
+    # Subtest: rewrites only the unfinished word: earlier words stay typed, partial input of this word is cleared
+    ok 2 - rewrites only the unfinished word: earlier words stay typed, partial input of this word is cleared
+      ---
+      duration_ms: 1.439291
+      type: 'test'
+      ...
+    # Subtest: preserves accuracy and attempt history across the rewrite
+    ok 3 - preserves accuracy and attempt history across the rewrite
+      ---
+      duration_ms: 8.953875
+      type: 'test'
+      ...
+    # Subtest: after the rewrite the player can finish the new word and the cast
+    ok 4 - after the rewrite the player can finish the new word and the cast
+      ---
+      duration_ms: 3.792416
+      type: 'test'
+      ...
+    # Subtest: a word that only lacks its Space counts as finished, so the next word is rewritten
+    ok 5 - a word that only lacks its Space counts as finished, so the next word is rewritten
+      ---
+      duration_ms: 1.153625
+      type: 'test'
+      ...
+    # Subtest: waits while no word is being typed and lands on the next cast
+    ok 6 - waits while no word is being typed and lands on the next cast
+      ---
+      duration_ms: 0.363208
+      type: 'test'
+      ...
+    # Subtest: never runs during an active curse; it waits and starts after the curse
+    ok 7 - never runs during an active curse; it waits and starts after the curse
+      ---
+      duration_ms: 3.3095
+      type: 'test'
+      ...
+    # Subtest: memory text is never rewritten: the jinx deals bounded, reported Spirit damage instead
+    ok 8 - memory text is never rewritten: the jinx deals bounded, reported Spirit damage instead
+      ---
+      duration_ms: 3.609208
+      type: 'test'
+      ...
+    # Subtest: the final seal is never rewritten either
+    ok 9 - the final seal is never rewritten either
+      ---
+      duration_ms: 1.587459
+      type: 'test'
+      ...
+    # Subtest: the damage from a resisted jinx never exceeds the Spirit left
+    ok 10 - the damage from a resisted jinx never exceeds the Spirit left
+      ---
+      duration_ms: 2.939334
+      type: 'test'
+      ...
+    # Subtest: first jinx shows a frozen hint before its telegraph runs
+    ok 11 - first jinx shows a frozen hint before its telegraph runs
+      ---
+      duration_ms: 1.843125
+      type: 'test'
+      ...
+    # Subtest: replacement is deterministic, different from the original, and defined for 1-letter and repeated-letter words
+    ok 12 - replacement is deterministic, different from the original, and defined for 1-letter and repeated-letter words
+      ---
+      duration_ms: 0.184917
+      type: 'test'
+      ...
+    # Subtest: rewriteUnfinished leaves committed words alone
+    ok 13 - rewriteUnfinished leaves committed words alone
+      ---
+      duration_ms: 0.06
+      type: 'test'
+      ...
+    1..13
+ok 15 - word jinx (REQ-CHL-05)
+  ---
+  duration_ms: 38.182041
+  type: 'suite'
+  ...
+# Subtest: lane clash and arrival (REQ-BAT-08)
+    # Subtest: crossing takes the configured 2.8 seconds and nothing arrives early
+    ok 1 - crossing takes the configured 2.8 seconds and nothing arrives early
+      ---
+      duration_ms: 2.468458
+      type: 'test'
+      ...
+    # Subtest: equal opposing packets clash at the midpoint of the gap, at the exact time they meet, and both vanish
+    ok 2 - equal opposing packets clash at the midpoint of the gap, at the exact time they meet, and both vanish
+      ---
+      duration_ms: 2.063833
+      type: 'test'
+      ...
+    # Subtest: a stronger packet survives a clash weakened by the weaker one, then still has to arrive
+    ok 3 - a stronger packet survives a clash weakened by the weaker one, then still has to arrive
+      ---
+      duration_ms: 0.595792
+      type: 'test'
+      ...
+    # Subtest: a packet with no strength cannot clash
+    ok 4 - a packet with no strength cannot clash
+      ---
+      duration_ms: 0.176333
+      type: 'test'
+      ...
+    # Subtest: a long dt cannot let opposing packets tunnel through each other
+    ok 5 - a long dt cannot let opposing packets tunnel through each other
+      ---
+      duration_ms: 0.291708
+      type: 'test'
+      ...
+    # Subtest: events are sorted by time, mixing clashes and arrivals
+    ok 6 - events are sorted by time, mixing clashes and arrivals
+      ---
+      duration_ms: 0.23025
+      type: 'test'
+      ...
+    # Subtest: packets that already crossed, and packets moving the same way, never clash
+    ok 7 - packets that already crossed, and packets moving the same way, never clash
+      ---
+      duration_ms: 0.325209
+      type: 'test'
+      ...
+    # Subtest: a packet is consumed in order: one a-packet facing two b-packets clashes with the nearest first
+    ok 8 - a packet is consumed in order: one a-packet facing two b-packets clashes with the nearest first
+      ---
+      duration_ms: 0.677167
+      type: 'test'
+      ...
+    # Subtest: a strong packet can clash with several weak ones in a row
+    ok 9 - a strong packet can clash with several weak ones in a row
+      ---
+      duration_ms: 0.51525
+      type: 'test'
+      ...
+    # Subtest: is deterministic and does not mutate its input
+    ok 10 - is deterministic and does not mutate its input
+      ---
+      duration_ms: 0.968083
+      type: 'test'
+      ...
+    1..10
+ok 16 - lane clash and arrival (REQ-BAT-08)
+  ---
+  duration_ms: 10.146875
+  type: 'suite'
+  ...
+# Subtest: lane in a battle
+    # Subtest: a cast travels for 2.8 s and its damage lands only on arrival
+    ok 1 - a cast travels for 2.8 s and its damage lands only on arrival
+      ---
+      duration_ms: 8.98825
+      type: 'test'
+      ...
+    # Subtest: an equal rival spell and player spell counter each other in mid-air: no damage to either side
+    ok 2 - an equal rival spell and player spell counter each other in mid-air: no damage to either side
+      ---
+      duration_ms: 5.954
+      type: 'test'
+      ...
+    # Subtest: a big spell beats a small one: it carries on weakened and the damage on arrival is what is left
+    ok 3 - a big spell beats a small one: it carries on weakened and the damage on arrival is what is left
+      ---
+      duration_ms: 5.822875
+      type: 'test'
+      ...
+    # Subtest: a cheap spell can counter an incoming curse (equal or greater strength)
+    ok 4 - a cheap spell can counter an incoming curse (equal or greater strength)
+      ---
+      duration_ms: 2.014875
+      type: 'test'
+      ...
+    # Subtest: a cast is dropped from the lane once it holds the maximum, so the lane stays bounded; typing is unaffected
+    ok 5 - a cast is dropped from the lane once it holds the maximum, so the lane stays bounded; typing is unaffected
+      ---
+      duration_ms: 2.459458
+      type: 'test'
+      ...
+    1..5
+ok 17 - lane in a battle
+  ---
+  duration_ms: 25.572458
+  type: 'suite'
+  ...
+# Subtest: memory ward (REQ-CHL-02)
+    # Subtest: starts locked and waiting: input is refused, the rival and the lane are frozen
+    ok 1 - starts locked and waiting: input is refused, the rival and the lane are frozen
+      ---
+      duration_ms: 27.854875
+      type: 'test'
+      ...
+    # Subtest: Enter starts a free 3-second study; the field stays locked until the word hides
+    ok 2 - Enter starts a free 3-second study; the field stays locked until the word hides
+      ---
+      duration_ms: 11.077667
+      type: 'test'
+      ...
+    # Subtest: after hiding, the word can be typed from memory and completes with a packet and charge
+    ok 3 - after hiding, the word can be typed from memory and completes with a packet and charge
+      ---
+      duration_ms: 2.352375
+      type: 'test'
+      ...
+    # Subtest: a peek (Enter or the peek intent) costs 4 Spirit in Story and shows the word for 2 seconds
+    ok 4 - a peek (Enter or the peek intent) costs 4 Spirit in Story and shows the word for 2 seconds
+      ---
+      duration_ms: 6.23175
+      type: 'test'
+      ...
+    # Subtest: practice peeks are free
+    ok 5 - practice peeks are free
+      ---
+      duration_ms: 1.796167
+      type: 'test'
+      ...
+    # Subtest: typed progress survives a peek
+    ok 6 - typed progress survives a peek
+      ---
+      duration_ms: 2.664916
+      type: 'test'
+      ...
+    # Subtest: refuses a peek that would kill the wizard
+    ok 7 - refuses a peek that would kill the wizard
+      ---
+      duration_ms: 2.83075
+      type: 'test'
+      ...
+    # Subtest: a wrong letter during recall is a normal typo (cost, assist, pending text)
+    ok 8 - a wrong letter during recall is a normal typo (cost, assist, pending text)
+      ---
+      duration_ms: 2.395791
+      type: 'test'
+      ...
+    # Subtest: a curse takes priority during recall and memory resumes afterwards
+    ok 9 - a curse takes priority during recall and memory resumes afterwards
+      ---
+      duration_ms: 4.608875
+      type: 'test'
+      ...
+    1..9
+ok 18 - memory ward (REQ-CHL-02)
+  ---
+  duration_ms: 63.518209
+  type: 'suite'
+  ...
+# Subtest: first-occurrence hints freeze the clock (REQ-INS-03)
+    # Subtest: the memory hint opens before the study, freezes everything and persists as seen
+    ok 1 - the memory hint opens before the study, freezes everything and persists as seen
+      ---
+      duration_ms: 0.955583
+      type: 'test'
+      ...
+    # Subtest: a hint already seen is not shown again
+    ok 2 - a hint already seen is not shown again
+      ---
+      duration_ms: 0.105167
+      type: 'test'
+      ...
+    # Subtest: a curse hint opens before the telegraph; the curse timer itself is never frozen by a hint
+    ok 3 - a curse hint opens before the telegraph; the curse timer itself is never frozen by a hint
+      ---
+      duration_ms: 1.391792
+      type: 'test'
+      ...
+    # Subtest: while a curse is active no hint dialog is pending for it
+    ok 4 - while a curse is active no hint dialog is pending for it
+      ---
+      duration_ms: 0.22475
+      type: 'test'
+      ...
+    1..4
+ok 19 - first-occurrence hints freeze the clock (REQ-INS-03)
+  ---
+  duration_ms: 2.839125
+  type: 'suite'
+  ...
+# Subtest: rival pace is real (REQ-BAT-01, REQ-BAT-09)
+    # Subtest: story rival windup grows at exactly 32/40/48/120 five-character words per minute (combat v3 character clock)
+    ok 1 - story rival windup grows at exactly 32/40/48/120 five-character words per minute (combat v3 character clock)
+      ---
+      duration_ms: 148.203458
+      type: 'test'
+      ...
+    # Subtest: the Devil casts far more often than the first rival, driven by the same virtual words
+    ok 2 - the Devil casts far more often than the first rival, driven by the same virtual words
+      ---
+      duration_ms: 151.078833
+      type: 'test'
+      ...
+    # Subtest: the rival never casts during the briefing, a hint, a pause or while the player is locked in memory
+    ok 3 - the rival never casts during the briefing, a hint, a pause or while the player is locked in memory
+      ---
+      duration_ms: 0.369375
+      type: 'test'
+      ...
+    # Subtest: story has no overall countdown: a long idle battle with a harmless rival never times out
+    ok 4 - story has no overall countdown: a long idle battle with a harmless rival never times out
+      ---
+      duration_ms: 70.798208
+      type: 'test'
+      ...
+    # Subtest: every typo adds 0.4 rival words, which makes the rival cast sooner
+    ok 5 - every typo adds 0.4 rival words, which makes the rival cast sooner
+      ---
+      duration_ms: 9.097292
+      type: 'test'
+      ...
+    # Subtest: the chapter table matches the requirements
+    ok 6 - the chapter table matches the requirements
+      ---
+      duration_ms: 0.813042
+      type: 'test'
+      ...
+    1..6
+ok 20 - rival pace is real (REQ-BAT-01, REQ-BAT-09)
+  ---
+  duration_ms: 387.391584
+  type: 'suite'
+  ...
+# Subtest: practice (REQ-BAT-12)
+    # Subtest: runs the real selected pace from 10 to 150 WPM, including 120
+    ok 1 - runs the real selected pace from 10 to 150 WPM, including 120
+      ---
+      duration_ms: 34.389917
+      type: 'test'
+      ...
+    # Subtest: clamps the pace into 10-150
+    ok 2 - clamps the pace into 10-150
+      ---
+      duration_ms: 0.390125
+      type: 'test'
+      ...
+    # Subtest: has no accuracy gate, free peeks and real damage
+    ok 3 - has no accuracy gate, free peeks and real damage
+      ---
+      duration_ms: 0.224667
+      type: 'test'
+      ...
+    1..3
+ok 21 - practice (REQ-BAT-12)
+  ---
+  duration_ms: 35.320375
+  type: 'suite'
+  ...
+# Subtest: training (nonfatal only here)
+    # Subtest: has a configuration for every step, all nonfatal, none using story or practice settings
+    ok 1 - has a configuration for every step, all nonfatal, none using story or practice settings
+      ---
+      duration_ms: 0.234417
+      type: 'test'
+      ...
+    # Subtest: the typo step has a slow visible rival, the heal step starts hurt, the ultimate step starts charged
+    ok 2 - the typo step has a slow visible rival, the heal step starts hurt, the ultimate step starts charged
+      ---
+      duration_ms: 0.223208
+      type: 'test'
+      ...
+    # Subtest: training can win the first lesson by typing a card, and heal lesson heals
+    ok 3 - training can win the first lesson by typing a card, and heal lesson heals
+      ---
+      duration_ms: 0.550625
+      type: 'test'
+      ...
+    1..3
+ok 22 - training (nonfatal only here)
+  ---
+  duration_ms: 1.073833
+  type: 'suite'
+  ...
+# Subtest: bounded input, events and time
+    # Subtest: step ignores non-finite, zero and negative dt and never advances more than 1 s per call
+    ok 1 - step ignores non-finite, zero and negative dt and never advances more than 1 s per call
+      ---
+      duration_ms: 0.189792
+      type: 'test'
+      ...
+    # Subtest: the event log and pending wrong text stay bounded under key spam
+    ok 2 - the event log and pending wrong text stay bounded under key spam
+      ---
+      duration_ms: 4.569584
+      type: 'test'
+      ...
+    # Subtest: is deterministic: the same seed and the same inputs give an identical battle
+    ok 3 - is deterministic: the same seed and the same inputs give an identical battle
+      ---
+      duration_ms: 44.415042
+      type: 'test'
+      ...
+    # Subtest: never mutates the state it is given
+    ok 4 - never mutates the state it is given
+      ---
+      duration_ms: 0.294333
+      type: 'test'
+      ...
+    # Subtest: malformed intents are no-ops that return the same object
+    ok 5 - malformed intents are no-ops that return the same object
+      ---
+      duration_ms: 0.215083
+      type: 'test'
+      ...
+    # Subtest: pause freezes everything and resume restores the same phase; story and practice may pause, duels may not
+    ok 6 - pause freezes everything and resume restores the same phase; story and practice may pause, duels may not
+      ---
+      duration_ms: 0.210167
+      type: 'test'
+      ...
+    # Subtest: panic lasts exactly one second of active time and is frozen by pause
+    ok 7 - panic lasts exactly one second of active time and is frozen by pause
+      ---
+      duration_ms: 0.73325
+      type: 'test'
+      ...
+    # Subtest: a duel is two human sides: both must confirm before it starts, and either may type
+    ok 8 - a duel is two human sides: both must confirm before it starts, and either may type
+      ---
+      duration_ms: 0.152375
+      type: 'test'
+      ...
+    1..8
+ok 23 - bounded input, events and time
+  ---
+  duration_ms: 50.917208
+  type: 'suite'
+  ...
+# Subtest: the shared engine is pure (REQ-QUA, design §4)
+    # Subtest: no clocks, randomness, timers, DOM, storage, Node or React in src/shared
+    ok 1 - no clocks, randomness, timers, DOM, storage, Node or React in src/shared
+      ---
+      duration_ms: 4.669125
+      type: 'test'
+      ...
+    # Subtest: the engine only reaches outside src/shared for authored content
+    ok 2 - the engine only reaches outside src/shared for authored content
+      ---
+      duration_ms: 0.993542
+      type: 'test'
+      ...
+    1..2
+ok 24 - the shared engine is pure (REQ-QUA, design §4)
+  ---
+  duration_ms: 7.413792
+  type: 'suite'
+  ...
+# Subtest: typing a card (REQ-BAT-02, REQ-BAT-03)
+    # Subtest: a wrong key costs Spirit, helps the rival by 0.4 words, shows pending text and starts panic
+    ok 1 - a wrong key costs Spirit, helps the rival by 0.4 words, shows pending text and starts panic
+      ---
+      duration_ms: 5.361416
+      type: 'test'
+      ...
+    # Subtest: typo damage follows the chapter table 1/2/2/2
+    ok 2 - typo damage follows the chapter table 1/2/2/2
+      ---
+      duration_ms: 1.429792
+      type: 'test'
+      ...
+    # Subtest: must correct before committing: the right key is refused until Backspace removes the wrong one
+    ok 3 - must correct before committing: the right key is refused until Backspace removes the wrong one
+      ---
+      duration_ms: 0.385167
+      type: 'test'
+      ...
+    # Subtest: Backspace repairs text but never erases the attempt history or refunds Spirit
+    ok 4 - Backspace repairs text but never erases the attempt history or refunds Spirit
+      ---
+      duration_ms: 1.180792
+      type: 'test'
+      ...
+    # Subtest: Space inside an unfinished word is a wrong submit; Space at a word start is an ignored empty boundary
+    ok 5 - Space inside an unfinished word is a wrong submit; Space at a word start is an ignored empty boundary
+      ---
+      duration_ms: 0.391584
+      type: 'test'
+      ...
+    # Subtest: a Space after a finished word commits it and counts the word, but only the finished card launches a spell
+    ok 6 - a Space after a finished word commits it and counts the word, but only the finished card launches a spell
+      ---
+      duration_ms: 0.529625
+      type: 'test'
+      ...
+    # Subtest: the final character registers the cast with no Space needed
+    ok 7 - the final character registers the cast with no Space needed
+      ---
+      duration_ms: 0.875917
+      type: 'test'
+      ...
+    # Subtest: is case-sensitive
+    ok 8 - is case-sensitive
+      ---
+      duration_ms: 0.253792
+      type: 'test'
+      ...
+    # Subtest: ignores non-playable input: modifiers, function keys, multi-character strings, non-ASCII
+    ok 9 - ignores non-playable input: modifiers, function keys, multi-character strings, non-ASCII
+      ---
+      duration_ms: 1.889208
+      type: 'test'
+      ...
+    # Subtest: bounds pending wrong text and does not charge for keys beyond the bound
+    ok 10 - bounds pending wrong text and does not charge for keys beyond the bound
+      ---
+      duration_ms: 2.678584
+      type: 'test'
+      ...
+    # Subtest: reports accuracy and WPM from the ledger and typing time
+    ok 11 - reports accuracy and WPM from the ledger and typing time
+      ---
+      duration_ms: 1.764916
+      type: 'test'
+      ...
+    # Subtest: typeKey is pure and does not mutate its input
+    ok 12 - typeKey is pure and does not mutate its input
+      ---
+      duration_ms: 0.081625
+      type: 'test'
+      ...
+    # Subtest: input is refused outside a casting stage
+    ok 13 - input is refused outside a casting stage
+      ---
+      duration_ms: 0.146334
+      type: 'test'
+      ...
+    1..13
+ok 25 - typing a card (REQ-BAT-02, REQ-BAT-03)
+  ---
+  duration_ms: 30.120833
+  type: 'suite'
+  ...
+# Subtest: Soulfire Convergence (REQ-BAT-11)
+    # Subtest: needs a full charge
+    ok 1 - needs a full charge
+      ---
+      duration_ms: 3.080833
+      type: 'test'
+      ...
+    # Subtest: opens a 1.2 s cut-in that freezes lane, rival pressure, time and typing
+    ok 2 - opens a 1.2 s cut-in that freezes lane, rival pressure, time and typing
+      ---
+      duration_ms: 5.670375
+      type: 'test'
+      ...
+    # Subtest: the cut-in lasts at least the configured 1.2 seconds
+    ok 3 - the cut-in lasts at least the configured 1.2 seconds
+      ---
+      duration_ms: 0.846542
+      type: 'test'
+      ...
+    # Subtest: clears incoming packets, the current curse and a queued jinx, then launches a counterable 25-damage wave
+    ok 4 - clears incoming packets, the current curse and a queued jinx, then launches a counterable 25-damage wave
+      ---
+      duration_ms: 3.199584
+      type: 'test'
+      ...
+    # Subtest: the wave can be countered in mid-air and only damages on arrival
+    ok 5 - the wave can be countered in mid-air and only damages on arrival
+      ---
+      duration_ms: 6.859459
+      type: 'test'
+      ...
+    # Subtest: is unavailable while the memory field is locked
+    ok 6 - is unavailable while the memory field is locked
+      ---
+      duration_ms: 0.294958
+      type: 'test'
+      ...
+    # Subtest: a cleared final seal must be cast again
+    ok 7 - a cleared final seal must be cast again
+      ---
+      duration_ms: 1.011083
+      type: 'test'
+      ...
+    # Subtest: one step() call is bounded to 1 second, so the cut-in needs a second call, and the rival never runs inside it
+    ok 8 - one step() call is bounded to 1 second, so the cut-in needs a second call, and the rival never runs inside it
+      ---
+      duration_ms: 0.397125
+      type: 'test'
+      ...
+    1..8
+ok 26 - Soulfire Convergence (REQ-BAT-11)
+  ---
+  duration_ms: 22.542375
+  type: 'suite'
+  ...
+# Subtest: story simulations: all four chapters can be WON by the controller
+    # Subtest: miso: the 40-WPM controller wins every sampled seed through cards, curses, memory and the final seal
+    ok 1 - miso: the 40-WPM controller wins every sampled seed through cards, curses, memory and the final seal
+      ---
+      duration_ms: 332.095
+      type: 'test'
+      ...
+    # Subtest: rattle: the 50-WPM controller wins every sampled seed through cards, curses, memory and the final seal
+    ok 2 - rattle: the 50-WPM controller wins every sampled seed through cards, curses, memory and the final seal
+      ---
+      duration_ms: 387.014542
+      type: 'test'
+      ...
+    # Subtest: moth: the 60-WPM controller wins every sampled seed through cards, curses, memory and the final seal
+    ok 3 - moth: the 60-WPM controller wins every sampled seed through cards, curses, memory and the final seal
+      ---
+      duration_ms: 490.66425
+      type: 'test'
+      ...
+    # Subtest: devil: the 120-WPM controller wins every sampled seed through cards, curses, memory and the final seal
+    ok 4 - devil: the 120-WPM controller wins every sampled seed through cards, curses, memory and the final seal
+      ---
+      duration_ms: 674.106666
+      type: 'test'
+      ...
+    1..4
+ok 27 - story simulations: all four chapters can be WON by the controller
+  ---
+  duration_ms: 1884.636583
+  type: 'suite'
+  ...
+# Subtest: story simulations: all four chapters can be LOST
+    # Subtest: miso: the 4-WPM controller is defeated on every sampled seed
+    ok 1 - miso: the 4-WPM controller is defeated on every sampled seed
+      ---
+      duration_ms: 413.106458
+      type: 'test'
+      ...
+    # Subtest: rattle: the 8-WPM controller is defeated on every sampled seed
+    ok 2 - rattle: the 8-WPM controller is defeated on every sampled seed
+      ---
+      duration_ms: 383.434875
+      type: 'test'
+      ...
+    # Subtest: moth: the 15-WPM controller is defeated on every sampled seed
+    ok 3 - moth: the 15-WPM controller is defeated on every sampled seed
+      ---
+      duration_ms: 294.461791
+      type: 'test'
+      ...
+    # Subtest: devil: the 40-WPM controller is defeated on every sampled seed
+    ok 4 - devil: the 40-WPM controller is defeated on every sampled seed
+      ---
+      duration_ms: 257.147708
+      type: 'test'
+      ...
+    # Subtest: the Devil at 120 WPM is a real escalation: a 60-WPM controller has a clearly worse record than a 120-WPM one
+    ok 5 - the Devil at 120 WPM is a real escalation: a 60-WPM controller has a clearly worse record than a 120-WPM one
+      ---
+      duration_ms: 1681.614584
+      type: 'test'
+      ...
+    1..5
+ok 28 - story simulations: all four chapters can be LOST
+  ---
+  duration_ms: 3030.440125
+  type: 'suite'
+  ...
+# Subtest: accuracy gate in a played battle
+    # Subtest: a fast but sloppy controller (85% key accuracy) cannot pass the 97% gate of the Black Veil
+    ok 1 - a fast but sloppy controller (85% key accuracy) cannot pass the 97% gate of the Black Veil
+      ---
+      duration_ms: 592.271042
+      type: 'test'
+      ...
+    1..1
+ok 29 - accuracy gate in a played battle
+  ---
+  duration_ms: 592.361
+  type: 'suite'
+  ...
+# Subtest: practice and training simulations
+    # Subtest: practice at the real 120 WPM rival pace is winnable by a fast controller and has no accuracy gate
+    ok 1 - practice at the real 120 WPM rival pace is winnable by a fast controller and has no accuracy gate
+      ---
+      duration_ms: 38.867792
+      type: 'test'
+      ...
+    # Subtest: practice has real defeat: a 150-WPM rival beats a very slow controller
+    ok 2 - practice has real defeat: a 150-WPM rival beats a very slow controller
+      ---
+      duration_ms: 33.870292
+      type: 'test'
+      ...
+    # Subtest: training is nonfatal: even a hopeless controller never loses in 90 seconds
+    ok 3 - training is nonfatal: even a hopeless controller never loses in 90 seconds
+      ---
+      duration_ms: 157.878292
+      type: 'test'
+      ...
+    1..3
+ok 30 - practice and training simulations
+  ---
+  duration_ms: 230.748417
+  type: 'suite'
+  ...
+1..30
+# tests 175
+# suites 30
+# pass 175
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6684.122958

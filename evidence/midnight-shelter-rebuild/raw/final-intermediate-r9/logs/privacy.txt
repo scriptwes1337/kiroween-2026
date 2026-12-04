@@ -1,0 +1,41 @@
+PASS  solo: wizard, prologue and training lesson 1 played with real keys  (25 keys, ended stopWhen)
+PASS  solo: practice battle played with real typing  (103 keys, ended timeout, 10 distinct card/cast texts)
+PASS  A: every HTTP(S) request goes to the app origin only  (origins: http://127.0.0.1:4182; 78 requests (Playwright 39, CDP 39); other schemes: none)
+request categories: {"document":6,"assets":24,"video":30,"fonts":18}
+PASS  A: request path categories are only static app assets (+vite dev modules)  ({"document":6,"assets":24,"video":30,"fonts":18})
+PASS  A: every request is GET (no POST/PUT/beacon)  ({"GET":78})
+PASS  A: no request carries a body  (78 checked)
+PASS  A: no Ping/beacon, Fetch-to-elsewhere or Preflight request types  ({"Document":3,"Script":3,"Stylesheet":3,"Image":20,"Font":9,"Media":1})
+PASS  A: no service worker registered or used
+PASS  A: no request URL, body or header contains the markers (name, pronouns, bio)  (78 requests scanned)
+PASS  A: no request contains any typed battle sentence  (10 texts checked)
+PASS  A: solo play opens no game WebSocket (/ws)  (game sockets 0; other sockets: none)
+PASS  A: any other socket is only the same-origin Vite HMR channel and carries no marker or typed text  (no sockets at all)
+PASS  B: profile key holds the wizard name, pronouns and bio markers (local-only by design)  ({"name":"PRIVMARK_NAME_7q","pronouns":"PRIVMARK_PRONOUN_7q","bio":"PRIVMARK_BIO_7q lamp-keeper of nowhere","skin":"sand","hairStyle":"short","hairColor":"brown")
+PASS  B: documented shape: top keys v,wizard,settings,progress
+PASS  B: wizard keys = name, pronouns, bio, voice + 8 look enums  (["bio","build","gear","hairColor","hairStyle","height","name","pronouns","robe","skin","staff","voice"])
+PASS  B: settings keys  (["effects","master","music","muted","reducedMotion","typoAssist","voice"])
+PASS  B: progress keys  (["completed","seenHints","seenScenes","trainingDone","wizardSaved"])
+PASS  B: localStorage has exactly the one profile key; nothing in sessionStorage, cookies, IndexedDB, CacheStorage or service workers  ({"ls":["midnightShelterKiro.profile.v1"],"ss":[],"cookies":0,"idb":[],"caches":[],"sw":[]})
+PASS  B: no typed battle sentence or typed word (>= 4 chars) is stored anywhere  (10 texts, 21 distinct words checked; words equal to profile vocabulary (not typed text): none)
+PASS  B: after a reload the saved profile is restored in the wizard  (["PRIVMARK_NAME_7q","PRIVMARK_PRONOUN_7q","PRIVMARK_BIO_7q lamp-keeper of nowhere"])
+PASS  E: wrong room code shows a plain-text message, no HTML, stack trace or internal path  (text="No room has that code. Check it with your friend.")
+PASS  D: both clients opened a same-origin ws(s)://host/ws socket  (A:ws://127.0.0.1:4182/ws B:ws://127.0.0.1:4182/ws B:ws://127.0.0.1:4182/ws)
+PASS  D: create/join frames carry only t, (code), name and look with the 8 appearance keys  (A:{"t":"create","name":"PRIVMARK_NAME_7q","look":{"skin":"sand","hairStyle":"short","hairColor":"brown","height":"average","build":"average"," || B:{"t":"join","code":"ZZZZZZ","name":"PRIVB","look":{"skin":"sand","hairStyle":"short","hairColor":"brown","height":"average","build":"average || B:{"t":"join","code":"K57APR","name":"PRIVB","look":{"skin":"sand","hairStyle":"short","hairColor":"brown","height":"average","build":"average)
+PASS  D: no outgoing frame contains pronouns, bio, voice, progress or settings  (19 outgoing frames)
+PASS  D: no received frame contains pronouns, bio, voice, progress or settings  (63 received frames)
+PASS  D: after ready, outgoing frames are only create/join/ready/intent/leave; intents carry only seq, kind, key/n  ({"create":1,"ready":2,"intent":13,"leave":1,"join":2})
+PASS  D: duel phase made no cross-origin HTTP request, and no request body or marker  (32 requests)
+PASS  D: after leaving, A's storage has no typed duel text (11 key intents were sent, none stored)  (5 card/cast texts checked)
+PASS  D: after leaving, B's storage has no typed duel text (11 key intents were sent, none stored)  (5 card/cast texts checked)
+PASS  C: the name input stops at 20 characters, both in the field and in the saved profile  (typed 46 chars -> field 20; saved name "<b>x</b><img src=x>" (19))
+PASS  C: markup in the wizard stays inside the fields; nothing injected, __pwned undefined  ({"imgs":0,"bold":0})
+PASS  C: the duel menu shows the markup name as literal text  (<b>x</b><img src=x>)
+PASS  C: the battle HUD shows the markup name as literal text; no element injected  ({"t":"<b>x</b><img src=x>\nSpirit 100/100\nRival casting 0/5 words\nS","imgs":0})
+PASS  C: after more play (battle still running, no result screen yet) nothing was injected  ({"imgs":0})
+PASS  C: no stack trace or internal path anywhere in the visible DOM
+PASS  C: window.__pwned is still undefined at the end
+PASS  no external requests (harness list)
+PASS  no page errors
+wall time 54.6 s
+privacy: 38 passed, 0 failed

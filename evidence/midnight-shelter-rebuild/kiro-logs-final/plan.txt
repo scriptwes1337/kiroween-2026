@@ -1,0 +1,136 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+I'll start by inspecting the repo state and the existing docs.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Phase 1 is finished. I wrote the planning docs, steering and a media hash manifest, and no runtime code. `midnight-shelter-kiro/` does not exist yet, and nothing has been built, installed, tested or committed. I did not run Codex. I did not modify the legacy app, which is still serving on 4181.
+
+## Files written
+- `.kiro/specs/midnight-shelter-rebuild/requirements.md` has stable REQ IDs, covering provenance, flow, instruction, battle rules, challenges, feedback, cinematics, wizard, input, audio, layout, duel and quality. It also has the detailed user journey and the battle phase transitions. It states that it was written before implementation.
+- `design.md` covers the baseline assessment, stack, module and state ownership, engine invariants, app flow machine, input and focus, audio lifecycle, layout budget, duel protocol, risks and the media reuse map.
+- `tasks.md` has T00–T18 with every box unchecked. Each task lists its acceptance and testing commands.
+- `.kiro/steering/midnight-shelter-rebuild.md` is the new steering file. `.kiro/README.md` now has a rebuild section, and the old specs sit under a "Legacy baseline" heading.
+- `evidence/midnight-shelter-rebuild/activity.md` records the actions, inputs, baseline (branch `kiro/ux-v2`, commit `0f3ffa3`), output files and what remains.
+- `evidence/midnight-shelter-rebuild/media-manifest.sha256` has SHA-256 hashes for the 101 media files: 22 assets, 54 audio (39 of them voices), 20 video and 5 font files. It matches the baseline with 0 failures.
+
+## Findings from the legacy app (Chrome at 1280×720 and 390×844)
+- Everything is crammed into one 36 KB `Game.tsx` and a 142 KB `globals.css`.
+- The battle screen has overlapping regions: actors are cropped behind the lane and spellbook, and the lane is a thin strip.
+- The tutorial shows the same sentence twice, still says "Miso's tip", blurs the whole screen, and runs to 12 lessons. On a phone that page is 2560 px tall.
+- Four Enter presses went from the prologue straight into the tutorial.
+- I looked at the title, prologue, tutorial lesson 1, practice selection and a practice battle once each. This is my own judgement, not a usability study. I read excerpts of the legacy sources rather than every file.
+
+## Chosen architecture
+- **Client:** Vite, React 19 and strict TypeScript. I dropped Next.js because a game doesn't need server rendering.
+- **Server:** Node `http` and `ws` serve the app and `/ws` from one same-origin server on port 4182.
+- **Engine:** one pure engine in `src/shared`, with no DOM, timers or randomness. It runs Story, Practice and Training in the browser, and the server runs the same engine for duels.
+- **Duel:** a real card duel with server-held state and no client-side prediction, replacing the old passage race.
+- **Tests:** `node:test` for engine, content, protocol and server, and Playwright on installed Chrome for `qa/`.
+
+## Key UX changes
+- A flow state machine with a 400 ms guard on every transition that also ignores held keys. Retry goes to the Briefing instead of replaying cinematics, and the only defeat cinematic is an optional one on the Devil chapter.
+- A 5-step Training Hall plus one-time hints the first time memory, a curse or a counter appears. This replaces the 12 lessons.
+- The battle is a non-overlapping grid. The 720 px height splits into 48 top bar, 72 HUD, 256 stage, 232 primary panel, 84 typing and event strip, and 28 footer hint.
+- One blocking overlay at a time. Selected card, target, defence and incoming projectile each get an icon and a label.
+- A 1.0 s telegraph before every curse, and rival projectiles hold while an overlay is open.
+- The wizard screen uses the same compact 1280×720 layout.
+
+## Dropped from the legacy app
+I dropped word jinx and the 12-lesson tutorial because the brief doesn't list them. The design flags this and the activity record logs it.
+
+## Next tasks (no owner confirmation needed)
+- **T01:** scaffold `midnight-shelter-kiro/`, copy the media byte-for-byte, and add `verify:media`.
+- **T02:** extract the content data once into `content/*.json`, with a snapshot test.
+- **T03:** build the pure engine with at least 60 tests.
+- **T04:** full-battle bot simulations, followed by T05 for flow, storage and input.
+
+I need to read the legacy numbers I haven't seen (rival cast cadence, per-boss packet damage, ultimate gains) when I do T03, and record them in a balance file with tests.

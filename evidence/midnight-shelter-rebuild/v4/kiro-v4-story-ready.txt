@@ -1,0 +1,80 @@
+# ARCHIVED COPY. Completed stdout log of the v4 story-ready session (copied exactly as found below this line). Correction: its summary says the Devil taunt text was not built; the built bundle already contains the new taunt (checked, see v5 notes). Only the story-intro narrator line changed after the last build.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the evidence record and the readiness/handoff note.
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The narrator fix is done and v4 is ready except for audio, so this is not the final run. I didn't build, restart or run any browser suite this turn.
+
+**Narrator fix.** In `content/story.json`, the unvoiced `story-intro` narrator line now reads: "The notice Rowan carries is a copy of the First Contract. The Devil keeps the original in the clock tower. Every signature on it locks the tower, and every promise burns in a lantern above his throne." No voiced line or voice key changed, so all 25 new recordings still match their text.
+- I re-baselined the story digest in `content/snapshot.json` by hand, without the legacy extractor: `a8387f6cc5d2fb4b` → `e1e3bbc7b934e1ed`. The previous digests are kept under `previousDigests.v4-taunt`; the spell and chapter digests are unchanged.
+- Before-copies are in `v4/content-before/` and the record is `v4/story-narrator-fix.md`.
+- Focused tests pass: content 11/11 and audio-director 16/16.
+- The running preview (`index-DAcjtnMp.js`, PID 89534) still shows the old line until the next build.
+
+**Latest completed checks** (all on interim builds; listed with their raws in `v4/root-readiness.md`):
+
+| Check | Result | Build |
+|---|---|---|
+| `npm test` | 458/458 | before the last runtime fixes; focused re-runs since then: storage 16/16, server 59/59 |
+| Typecheck and build | pass | latest `index-DAcjtnMp.js` |
+| Media hashes, public and dist | original 101/101, v3 22/22, v4 video 12/12 | latest |
+| v4-cinematics | 38/0 | current |
+| wizard, battle-cards, feedback, layout | 29, 16, 140, 102 passed, 0 failed | `index-Bgik60dt.js` |
+| Duel core, lockout, recast, phone | 59, 24, 30, 17 passed, 0 failed | `index-Bgik60dt.js` |
+| story-wins | 22/0 | `index-Bgik60dt.js` |
+| loss-retry | 51 pass, 1 fail | `index-Bgik60dt.js` |
+
+- v4-cinematics now checks that the clown, death and ultimate clips actually play in the game. It also plays all 6 clips directly in normal Chrome with no autoplay override, pauses the ultimate cut-in in sync with the engine, and blocks a video download to check the still-image fallback.
+- Duel endings show the right finale on each side, and no finale after a leave or disconnect.
+- story-wins reached all 4 victories, each with its own finisher.
+- The one loss-retry failure is the 404s for reaction files that aren't delivered yet. It is an expected audio gap, and I haven't muted or weakened the check.
+
+**Changes since my last report:**
+- Training now shows the pause dialog during the Soulfire cut-in, and the clip pauses with it.
+- Dealt cards now scale in instead of sliding, so they no longer overflow the duel hand panel.
+- The drawn soul shape no longer sits on top of delivered posters.
+- I fixed my own storage test. It had been passing the whole profile instead of the wizard, which was a type error that still passed on default values.
+- Failed and interrupted raws are kept. This session's interrupted transcript is archived as `kiro-v4-visual-integration-continue-interrupted.txt`.
+
+**Remaining, once media hands over the final 79 files and `qa/v4-audio.mjs`:**
+1. Add the audio manifest to the media-hash check.
+2. Add `v4-audio` to the runner with a 425 s cap (430 s hard kill), making 23 entries.
+3. Update the voice snapshot and the 39-voice test from the real mapping.
+4. Run the full typecheck, tests and build, then check every manifest in public and dist, and provenance.
+5. Restart the 4182 job and smoke-test it.
+6. Run all 23 suites on one stable build.
+7. Inspect the screenshots, then write `v4/FINAL-VERIFICATION.md`, README, CREDITS and the specs.
+
+Still unverified: the hidden-tab check, Safari/Firefox and real devices, human listening, a physical second player on a LAN, and Docker or a real Coolify setup. A countered seal can't happen in Story, so that case is covered only by the duel recast suite.
+
+Nothing is staged. No QA process is running, and the 4182 job is alive.

@@ -1,0 +1,27 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+OWNED SOURCE FROZEN. The story-wins cap in `qa/run-all.mjs` now matches the UI owner's 360 s watchdog plus 15 s, and `node --check qa/run-all.mjs` passes.
+
+**story-wins timing:**
+- **360 s journey watchdog:** the runner now passes `MS_QA_TIMEOUT_MS=360000` to the script.
+- **375 s `Checks` cap:** the runner passes `QA_MAX_MS=375000`, matching `LIMIT_MS + 15000`.
+- **380 s hard kill:** the runner kills the process group 5 s after the `Checks` cap. That is SIGTERM, then SIGKILL 3 s later.
+
+The other scripts keep their caps:
+
+| Script | Cap | Runner hard kill |
+|---|---|---|
+| keyboard-focus | 240 s | 245 s |
+| layout, feedback, privacy | 180 s | 185 s |
+| everything else | 180 s | 185 s |
+
+Scripts still run strictly one at a time, and only results written during that run count. A script killed without saving a result gets a failed timeout result. Chrome still uses its default autoplay policy.
+
+I updated the story-wins cap row in `evidence/midnight-shelter-rebuild/qa-completion.md` and changed no other file. All six `/tmp/midnight-kiro-rebuild-qa*.log` files are copied to that folder as `kiro-*-caps-turn-20261203T2000.txt`.
+
+Test results are unchanged from my last report. The browser re-runs and the full `npm run qa` are still waiting on root's browser token and a fresh production build.

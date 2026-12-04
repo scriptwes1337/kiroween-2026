@@ -1,0 +1,10 @@
+/* v7 batch 4: a reserved two-line row in the actor column (never over the figure). Fixed height, so nothing moves. */
+.slot { flex: none; box-sizing: border-box; width: 100%; max-width: 100%; height: 40px; margin: 0; padding: 1px 6px; pointer-events: none; }
+.note { display: flex; flex-direction: column; justify-content: center; border-radius: 3px; border: 2px solid var(--line); background: var(--bg);
+  color: var(--ink); font-family: var(--font-mono); font-size: 14px; font-weight: 700; line-height: 17px; text-align: center; animation: pop 0.18s ease-out both; }
+.verb, .spell { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.prepare { border-color: var(--gold); }
+.release { border-color: #e8a54b; color: #f1e6c8; background: #2a1a0c; }
+.verb { color: var(--gold); }
+@keyframes pop { from { scale: 0.96; } to { scale: 1; } }
+:global([data-motion='reduce']) .note { animation: none; }

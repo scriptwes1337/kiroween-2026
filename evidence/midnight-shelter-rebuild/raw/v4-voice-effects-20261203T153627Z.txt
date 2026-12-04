@@ -1,0 +1,228 @@
+# v4 voice effects run 20261203T153627Z (cwd midnight-shelter-kiro)
+## earlier iteration log (/tmp copy)
+$ npx tsc --noEmit
+tests/audio-voice-fx.test.ts(17,27): error TS4114: This member must have an 'override' modifier because it overrides a member in the base class 'Node'.
+tests/audio-voice-fx.test.ts(18,26): error TS4114: This member must have an 'override' modifier because it overrides a member in the base class 'Node'.
+tests/audio-voice-fx.test.ts(19,27): error TS4114: This member must have an 'override' modifier because it overrides a member in the base class 'Node'.
+tests/audio-voice-fx.test.ts(20,29): error TS4114: This member must have an 'override' modifier because it overrides a member in the base class 'Node'.
+tests/audio-voice-fx.test.ts(21,28): error TS4114: This member must have an 'override' modifier because it overrides a member in the base class 'Node'.
+tests/audio-voice-fx.test.ts(35,28): error TS4114: This member must have an 'override' modifier because it overrides a member in the base class 'Ctx'.
+exit 1
+$ node --experimental-strip-types --test --test-reporter=spec tests/audio-voice-fx.test.ts tests/audio.test.ts tests/audio-director.test.ts
+  ✖ a story line keeps its dry path to the voice bus and adds a parallel wet send with the Warden profile (17.840167ms)
+  ✖ an enemy reaction uses the darker, longer enemy profile; a player reaction the short chamber (14.275333ms)
+  ✖ music and effect cues are never routed through a voice effect (5.07775ms)
+✖ graph routing (37.892917ms)
+  ✖ a context without a convolver plays the line dry, and then() still runs once (2.039959ms)
+  ✖ a node that throws while building falls back to dry without an error (6.964042ms)
+  ✖ voiceEffects = false plays every line dry (2.118042ms)
+✖ dry fallback (11.991834ms)
+  ✖ cancelVoice cuts the dry line and its wet tail at once (nodes disconnected, wet gain 0) (7.412125ms)
+  ✖ mute cuts the dry line and its wet tail at once (nodes disconnected, wet gain 0) (6.589708ms)
+  ✖ pause cuts the dry line and its wet tail at once (nodes disconnected, wet gain 0) (7.222667ms)
+  ✖ sound off cuts the dry line and its wet tail at once (nodes disconnected, wet gain 0) (6.070333ms)
+  ✖ a natural end calls then() once, lets the tail ring out briefly, then frees it (4.116708ms)
+  ✖ a ringing tail is cleared at once by cancel, mute or pause (6.394084ms)
+  ✖ no stacked tails: the next line fades the previous tail out (15 ms) and frees it (3.756042ms)
+  ✖ a sequence (death -> laugh via playVoiceSequence) gives each line its own chain (8.63925ms)
+✖ tail lifecycle (51.387375ms)
+  ✖ a higher-priority reaction kills the lower one's tail; a story line kills a reaction's tail (6.524584ms)
+✖ priority and duck composition with effects (18.5775ms)
+ℹ tests 98
+ℹ pass 83
+ℹ fail 15
+ℹ skipped 0
+✖ failing tests:
+✖ a story line keeps its dry path to the voice bus and adds a parallel wet send with the Warden profile (17.840167ms)
+  TypeError: Cannot read properties of undefined (reading 'value')
+✖ an enemy reaction uses the darker, longer enemy profile; a player reaction the short chamber (14.275333ms)
+  TypeError: Cannot read properties of undefined (reading 'gain')
+✖ music and effect cues are never routed through a voice effect (5.07775ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+--- after test-file fixes (override modifiers; chainOf picked the bus as the send)
+$ npx tsc --noEmit
+exit 0
+$ node --experimental-strip-types --test --test-reporter=spec tests/audio-voice-fx.test.ts tests/audio.test.ts tests/audio-director.test.ts
+  ✖ no stacked tails: the next line fades the previous tail out (15 ms) and frees it (107.42025ms)
+✖ tail lifecycle (1010.080917ms)
+ℹ tests 98
+ℹ pass 97
+ℹ fail 1
+ℹ skipped 0
+✖ failing tests:
+✖ no stacked tails: the next line fades the previous tail out (15 ms) and frees it (107.42025ms)
+  AssertionError [ERR_ASSERTION]: old tail fading to 0
+    actual: false,
+    expected: true,
+--- after playVoice fades ringing tails before its internal cancel
+$ npx tsc --noEmit
+exit 0
+$ node --experimental-strip-types --test --test-reporter=spec tests/audio-voice-fx.test.ts tests/audio.test.ts tests/audio-director.test.ts tests/media-voices-v4.test.ts
+ℹ tests 104
+ℹ pass 104
+ℹ fail 0
+ℹ skipped 0
+
+## final rerun
+$ npx tsc --noEmit
+exit 0
+$ node --experimental-strip-types --test --test-reporter=spec tests/audio-voice-fx.test.ts tests/audio.test.ts tests/audio-director.test.ts tests/media-voices-v4.test.ts
+▶ audio director v4: effects and nonverbal reactions
+  ✔ your launch: player attack effect plus a sparse player cast reaction in YOUR profile voice (1.590792ms)
+  ✔ each boss launch: that boss's attack effect plus its own cast reaction (no spoken attack line) (0.235916ms)
+  ✔ a real hit (amount > 0, on arrival) plays the target's hit effect and the target's pain reaction (0.107417ms)
+  ✔ countered, blocked or zero-damage arrivals are completely silent, for every context (0.357209ms)
+  ✔ no spoken battle line is ever emitted: every bark is a nonverbal reaction key, and there is no voice action (2.737667ms)
+  ✔ typing stays silent; a typo can only make the boss laugh (sparse), and the old memory/defy/cast barks are gone (0.187625ms)
+  ✔ curses: the cue for curse and jinx; a failed curse is a hit plus a boss laugh; a broken curse is your defiant laugh (0.128584ms)
+  ✔ boss phase change laughs, a stagger hurts, and a won battle (side a) plays the boss death cry; a lost one is left to the Result screen (0.304458ms)
+  ✔ Soulfire: yours plays the cue and your exertion cry; anyone else's is the cue only (0.201917ms)
+  ✔ unknown duel opponent: effects only, never a reaction of theirs and never your voice for them (0.602333ms)
+  ✔ playerActor maps the profile voice (0.117792ms)
+  ✔ there are exactly 10 effect keys, all files exist, and every emitted effect has a generic fallback (0.474083ms)
+✔ audio director v4: effects and nonverbal reactions (8.138125ms)
+▶ story voices
+  ✔ resolveVoice substitutes the wizard voice and passes through nothing (0.0805ms)
+  ✔ there are 25 story voice keys (both wizard voices), each with a baseline file for fallback (0.137458ms)
+  ✔ the 39-file baseline voice catalog is unchanged (0.113208ms)
+  ✔ screen music: battle uses the boss score, cinematics use the menu theme with ambience, the defeat scene has none (0.099459ms)
+✔ story voices (0.508708ms)
+▶ voice effect profiles
+  ✔ maps players, the Warden and the four enemies; cues and others get none (0.975417ms)
+  ✔ profiles are conservative: wet <= 0.2, player shortest and brightest, enemy darkest and longest (0.176959ms)
+✔ voice effect profiles (2.284125ms)
+▶ graph routing
+  ✔ a story line keeps its dry path to the voice bus and adds a parallel wet send with the Warden profile (25.139417ms)
+  ✔ an enemy reaction uses the darker, longer enemy profile; a player reaction the short chamber (23.550666ms)
+  ✔ music and effect cues are never routed through a voice effect (0.95775ms)
+✔ graph routing (49.978042ms)
+▶ dry fallback
+  ✔ a context without a convolver plays the line dry, and then() still runs once (2.325ms)
+  ✔ a node that throws while building falls back to dry without an error (6.850791ms)
+  ✔ voiceEffects = false plays every line dry (1.737958ms)
+✔ dry fallback (11.304583ms)
+▶ tail lifecycle
+  ✔ cancelVoice cuts the dry line and its wet tail at once (nodes disconnected, wet gain 0) (8.238625ms)
+  ✔ mute cuts the dry line and its wet tail at once (nodes disconnected, wet gain 0) (9.196834ms)
+  ✔ pause cuts the dry line and its wet tail at once (nodes disconnected, wet gain 0) (9.900166ms)
+  ✔ sound off cuts the dry line and its wet tail at once (nodes disconnected, wet gain 0) (6.673666ms)
+  ✔ a natural end calls then() once, lets the tail ring out briefly, then frees it (772.290875ms)
+  ✔ a ringing tail is cleared at once by cancel, mute or pause (5.838667ms)
+  ✔ no stacked tails: the next line fades the previous tail out (15 ms) and frees it (145.255042ms)
+  ✔ no stale async effect: a line cancelled while loading never builds a chain (0.586167ms)
+  ✔ a sequence (death -> laugh via playVoiceSequence) gives each line its own chain (8.297666ms)
+✔ tail lifecycle (966.772209ms)
+▶ priority and duck composition with effects
+  ✔ a higher-priority reaction kills the lower one's tail; a story line kills a reaction's tail (7.540917ms)
+  ✔ story dialogue still blocks reactions while it speaks (with effects on) (3.243917ms)
+  ✔ the cinematic duck and the dialogue duck still compose to one duck with effects active (7.011917ms)
+✔ priority and duck composition with effects (18.022375ms)
+▶ sound is off until the player turns it on (REQ-AUD-01)
+  ✔ nothing loads or plays before enable() (5.411792ms)
+  ✔ enable() builds buses -> master -> limiter -> destination and resumes the context (0.338584ms)
+  ✔ a context that cannot be created leaves sound off and does not throw (0.163584ms)
+  ✔ disable() stops everything, closes the context and drops the cache (2.182292ms)
+✔ sound is off until the player turns it on (REQ-AUD-01) (9.991875ms)
+▶ master, mute and per-bus levels (REQ-AUD-01)
+  ✔ four levels map to gains 0..1 and clamp (0.166292ms)
+  ✔ master 0 silences the master gain while the buses keep their own levels (0.14525ms)
+  ✔ mute sets master to 0, cancels the voice, and unmute restores the master level (1.738042ms)
+  ✔ a voice asked for while muted never starts and does not duck (2.040833ms)
+✔ master, mute and per-bus levels (REQ-AUD-01) (4.4355ms)
+▶ dialogue is exclusive, ducks music and cancels cleanly (REQ-AUD-02)
+  ✔ duck on start, restore when the line ends, then() runs once (1.054584ms)
+  ✔ a new line stops the previous one, and the old line never calls then() (3.415875ms)
+  ✔ late-start guard: a line cancelled while still loading never starts (1.10825ms)
+  ✔ late-start guard: a second line replaces a still-loading first line (0.763833ms)
+  ✔ leaving (cancelVoice) mid-line stops the source and releases the duck (0.971792ms)
+  ✔ a missing or undecodable voice file fails silent and releases the duck (0.629583ms)
+  ✔ a sequence plays in order; a cancel in the middle ends the chain (0.773416ms)
+  ✔ a complete sequence ends with the duck released (1.158208ms)
+  ✔ barks respect their cooldown and never interrupt a playing voice (0.384708ms)
+✔ dialogue is exclusive, ducks music and cancels cleanly (REQ-AUD-02) (10.720333ms)
+▶ cues (REQ-AUD-02 late guard, REQ-AUD-03 silent failure)
+  ✔ plays on the effects bus (0.496333ms)
+  ✔ is dropped if it could only start more than 450 ms after it was asked for (0.384125ms)
+  ✔ is kept at exactly the limit (0.287334ms)
+  ✔ a failed file is remembered, not retried, and never throws (0.309875ms)
+  ✔ is dropped while paused and after disable (0.361041ms)
+✔ cues (REQ-AUD-02 late guard, REQ-AUD-03 silent failure) (1.958542ms)
+▶ specific attack/hit effects fall back to the generic cue
+  ✔ maps sfx/<who>-attack to cast and sfx/<who>-hit to hit; other keys have no fallback (0.060125ms)
+  ✔ a present effect file plays itself, with no fallback fetch (1.013417ms)
+  ✔ a missing effect file plays the generic cue instead, on the effects bus (1.053917ms)
+  ✔ the fallback obeys the late-cue guard too (0.828875ms)
+  ✔ when both the effect and the generic cue are missing, nothing plays and nothing throws (0.310917ms)
+✔ specific attack/hit effects fall back to the generic cue (3.3855ms)
+▶ loading is bounded and deduplicated (REQ-AUD-03)
+  ✔ never more than 3 fetches at once, and all complete (0.701375ms)
+  ✔ the same key asked twice is one fetch (0.985458ms)
+  ✔ cues use /audio/<key>.m4a and voices /audio/voices/<key>.m4a (0.151083ms)
+✔ loading is bounded and deduplicated (REQ-AUD-03) (1.936917ms)
+▶ pause and resume (REQ-AUD-02, REQ-AUD-05)
+  ✔ pause cancels dialogue, suspends the context, and resume resumes it (not mid-line) (0.989208ms)
+  ✔ pause twice suspends once; resume without pause does nothing (0.111959ms)
+  ✔ a voice asked for while paused does not start (0.997959ms)
+  ✔ music that finishes loading during a pause starts when play resumes (0.472459ms)
+  ✔ music chosen while paused starts on resume, and a later choice wins (0.714167ms)
+✔ pause and resume (REQ-AUD-02, REQ-AUD-05) (3.439625ms)
+▶ music and ambience
+  ✔ loops, is a no-op for the same key, and crossfades on a new key (2.107875ms)
+  ✔ a stale music load never replaces a newer choice (0.546042ms)
+  ✔ stopMusic clears it; ambience is independent (0.345583ms)
+  ✔ music is ducked to 35% of its level while a voice plays (0.298292ms)
+  ✔ subscribers are told about changes and can unsubscribe (0.108792ms)
+✔ music and ambience (3.601625ms)
+▶ v4 nonverbal reactions
+  ✔ play one take on the voice bus from /audio/reactions-v4, and then() runs once at the natural end (2.291166ms)
+  ✔ anti-repeat: the same actor and kind never plays the same take twice in a row (0.610542ms)
+  ✔ priority: pain/ultimate/death pre-empt a cast, a cast pre-empts a laugh, and equal or lower never stacks (0.584292ms)
+  ✔ priority also applies while the current reaction is still loading (0.23825ms)
+  ✔ story dialogue always wins: no reaction while a story line is loading or playing, and a story line stops a reaction (0.519125ms)
+  ✔ sparse cooldown through the director bark path (nv:<actor>:<kind>), per actor and kind (1.758875ms)
+  ✔ a missing reaction take is skipped silently: no speech fallback, no generic cue, nothing plays (0.966958ms)
+  ✔ muted, paused or sound off: no reaction; pause, mute and cancelVoice stop a playing one (0.382541ms)
+  ✔ a late reaction is dropped (same 450 ms guard as cues) (0.195834ms)
+  ✔ Result chain: death then the boss laugh via then(); leaving cancels the chain (0.22725ms)
+✔ v4 nonverbal reactions (7.994375ms)
+▶ cancelCues()
+  ✔ stops playing one-shot effects only; music, ambience and the story voice keep playing (0.520833ms)
+  ✔ race: an effect still loading when cancelCues() is called never starts; a new cue afterwards does (0.238ms)
+  ✔ a cue that already ended is forgotten (no stop on a finished source) (0.239208ms)
+✔ cancelCues() (1.085625ms)
+▶ v4 story voice paths
+  ✔ a story key loads /audio/voices-v4/<key> first (0.357083ms)
+  ✔ a missing v4 story file falls back to the baseline file of the same key, once (0.251292ms)
+  ✔ non-story voice keys (old battle barks, laughs) never use the v4 folder (0.151333ms)
+✔ v4 story voice paths (0.817375ms)
+▶ setCinematicDuck()
+  ✔ true holds the music at 35% of its configured level; false restores it; music is never stopped (0.567083ms)
+  ✔ overlapping with dialogue: one duck, not 35% of 35%; ending either keeps the duck while the other still holds it (0.737791ms)
+  ✔ changing the music volume while ducked keeps 35% of the new level; master and mute stay independent (0.104875ms)
+  ✔ pause and resume keep the duck state and do not stop the music (0.403042ms)
+  ✔ sound off clears it; a request made while sound is off applies when sound is turned on (0.107917ms)
+  ✔ reactions and cancelCues do not change it (0.431167ms)
+✔ setCinematicDuck() (2.499833ms)
+▶ v4 voice media (79 files)
+  ✔ the manifest lists exactly the 25 story and 54 reaction paths, none of them a baseline or v3 path (1.451875ms)
+  ✔ every file exists and matches its manifest hash; all 79 hashes are distinct (33.163041ms)
+  ✔ every file is an MP4 (AAC) container (3.192666ms)
+  ✔ provenance is finalized, covers the same 79 files with the same hashes, and every file has its own source version (0.51ms)
+  ✔ reaction pools are complete: 6 actors x (3 cast, 2 hurt, 2 laugh, 1 ultimate, 1 death) (0.714167ms)
+  ✔ recorded durations are sane: story 1-20 s, reactions 0.15-5.0 s (natural whole performances) (0.264042ms)
+✔ v4 voice media (79 files) (42.703667ms)
+ℹ tests 104
+ℹ suites 20
+ℹ pass 104
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3302.235417
+exit 0
+$ node --check qa/v4-audio.mjs
+exit 0
+$ (cd public && shasum -a 256 -c <manifest>) | count OK
+media-manifest: 101 OK, 0 not OK
+media-additions: 22 OK, 0 not OK
+media-voices-v4: 79 OK, 0 not OK

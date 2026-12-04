@@ -1,0 +1,99 @@
+{
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T16:11:15.207Z",
+  "scripts": 6,
+  "passed": 3,
+  "notPassed": 3,
+  "rows": [
+    {
+      "name": "feedback",
+      "file": "qa/feedback.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 17,
+      "passed": 140,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "practice",
+      "file": "qa/practice.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 17.5,
+      "passed": 16,
+      "failed": 3,
+      "failedChecks": [
+        "at 150 WPM the rival launches after about 2 s (5 words at 2.5 words/s)",
+        "at 120 WPM the rival launches after about 2.5 s",
+        "at 10 WPM the rival launches after about 30 s"
+      ],
+      "skipped": []
+    },
+    {
+      "name": "v4-cinematics",
+      "file": "qa/v4-cinematics.mjs",
+      "args": [],
+      "capMs": 375000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 164,
+      "passed": 56,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "v4-audio",
+      "file": "qa/v4-audio.mjs",
+      "args": [],
+      "capMs": 425000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 80,
+      "passed": 127,
+      "failed": 2,
+      "failedChecks": [
+        "ember/undertaker: my spell's arrival plays sfx/undertaker-hit and a undertaker-hurt-NN reaction",
+        "result: my death reaction plays, then the boss laugh starts only after it really ended"
+      ],
+      "skipped": []
+    },
+    {
+      "name": "v5-map",
+      "file": "qa/v5-map.mjs",
+      "args": [],
+      "capMs": 300000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 86.9,
+      "passed": 15,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "duel",
+      "file": "qa/duel.mjs",
+      "args": [
+        "core"
+      ],
+      "capMs": 170000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 32.6,
+      "passed": 59,
+      "failed": 2,
+      "failedChecks": [
+        "B was cursed while defending and could answer from the screen",
+        "intents carry only seq, kind and key/choice (no side, damage, Spirit or time)"
+      ],
+      "skipped": []
+    }
+  ]
+}

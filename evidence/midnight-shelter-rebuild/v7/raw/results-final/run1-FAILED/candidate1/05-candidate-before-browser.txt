@@ -1,0 +1,12 @@
+release candidate record (after build, before browser), 2026-12-03T22:20:05Z
+source tree: f36cf0984f482951bd0c2ce1cb460480f0714cca9e831ecf52a77f7292973f77
+tests: a5841a5b39524600e0c0c28c46567745965c5e5151defc9391bb1747c76d8dd4
+qa scripts: a4a1b3f2ffdd99fa74754b44ed92632246c776874a7012b1ec8b463d85e1daa0
+bb4bf6c4cd186e0618c516e796b079175f912a17cf6a32a74565235e70657681  dist/index.html
+bc364e313a3058231b0194a711411ef8c9f375e8bb7003f1b84c7e389ac83f2d  dist/assets/index-Cl7Lgv7I.css
+19cf842ebd419039a35ccfeb2cfdfdd737c149b9c4e67066313ec0327c7e956c  dist/assets/index-o3Uj9Zmt.js
+listeners on 4182: node 2773 127.0.0.1:4182
+4182 index references: index-o3Uj9Zmt.js index-Cl7Lgv7I.css 
+served index.html bb4bf6c4cd186e0618c516e796b079175f912a17cf6a32a74565235e70657681
+served /assets/index-o3Uj9Zmt.js 19cf842ebd419039a35ccfeb2cfdfdd737c149b9c4e67066313ec0327c7e956c
+served /assets/index-Cl7Lgv7I.css bc364e313a3058231b0194a711411ef8c9f375e8bb7003f1b84c7e389ac83f2d

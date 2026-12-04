@@ -1,0 +1,123 @@
+
+> midnight-shelter-launcher@0.1.0 test:launcher
+> node --test test/midnight-shelter-hook.test.mjs test/launcher.test.mjs
+
+TAP version 13
+# Subtest: install runs npm ci inside the game folder only
+ok 1 - install runs npm ci inside the game folder only
+  ---
+  duration_ms: 1.430875
+  type: 'test'
+  ...
+# Subtest: user arguments are passed as separate argv items (no shell)
+ok 2 - user arguments are passed as separate argv items (no shell)
+  ---
+  duration_ms: 0.087
+  type: 'test'
+  ...
+# Subtest: unknown task and missing dependencies give a clear message
+ok 3 - unknown task and missing dependencies give a clear message
+  ---
+  duration_ms: 2.152167
+  type: 'test'
+  ...
+# Subtest: every task maps to a game script that exists
+ok 4 - every task maps to a game script that exists
+  ---
+  duration_ms: 0.496583
+  type: 'test'
+  ...
+# Subtest: definition: v1 Stop command hook that runs the runner, with a timeout, and no Chrome QA
+ok 5 - definition: v1 Stop command hook that runs the runner, with a timeout, and no Chrome QA
+  ---
+  duration_ms: 1.629333
+  type: 'test'
+  ...
+# Subtest: focused tests are few, exist in the game, and are never the Chrome suites
+ok 6 - focused tests are few, exist in the game, and are never the Chrome suites
+  ---
+  duration_ms: 0.323292
+  type: 'test'
+  ...
+# Subtest: event names are allow-listed; counts parse from tap and spec output
+ok 7 - event names are allow-listed; counts parse from tap and spec output
+  ---
+  duration_ms: 0.317541
+  type: 'test'
+  ...
+# Subtest: success probe: typecheck and tests pass, one minimal line is written, exit 0
+ok 8 - success probe: typecheck and tests pass, one minimal line is written, exit 0
+  ---
+  duration_ms: 570.773166
+  type: 'test'
+  ...
+# Subtest: failure probe (typecheck): reported as failed with the exit code, still exit 0, tests still run once
+ok 9 - failure probe (typecheck): reported as failed with the exit code, still exit 0, tests still run once
+  ---
+  duration_ms: 486.472958
+  type: 'test'
+  ...
+# Subtest: failure probe (test): a failing test is counted and reported honestly
+ok 10 - failure probe (test): a failing test is counted and reported honestly
+  ---
+  duration_ms: 495.718208
+  type: 'test'
+  ...
+# Subtest: a focused test file that is missing makes the run fail, not pass quietly
+ok 11 - a focused test file that is missing makes the run fail, not pass quietly
+  ---
+  duration_ms: 271.39025
+  type: 'test'
+  ...
+# Subtest: regression: all focused files missing and an unrelated suite present: no test child is started, no counts invented
+ok 12 - regression: all focused files missing and an unrelated suite present: no test child is started, no counts invented
+  ---
+  duration_ms: 273.525084
+  type: 'test'
+  ...
+# Subtest: zero or unreadable test counts are not a pass
+ok 13 - zero or unreadable test counts are not a pass
+  ---
+  duration_ms: 0.408375
+  type: 'test'
+  ...
+# Subtest: timeout probe: a hung step is killed and reported as timeout
+ok 14 - timeout probe: a hung step is killed and reported as timeout
+  ---
+  duration_ms: 523.47225
+  type: 'test'
+  ...
+# Subtest: dependencies not installed: skipped with a reason, nothing guessed
+ok 15 - dependencies not installed: skipped with a reason, nothing guessed
+  ---
+  duration_ms: 0.382417
+  type: 'test'
+  ...
+# Subtest: recursion guard: with the guard variable set nothing runs and nothing is written
+ok 16 - recursion guard: with the guard variable set nothing runs and nothing is written
+  ---
+  duration_ms: 2.657708
+  type: 'test'
+  ...
+# Subtest: pause marker and MS_HOOK_DISABLE skip the run and record why
+ok 17 - pause marker and MS_HOOK_DISABLE skip the run and record why
+  ---
+  duration_ms: 3.44225
+  type: 'test'
+  ...
+# Subtest: as a process from another working directory: resolves paths itself, exits 0 even when checks fail
+ok 18 - as a process from another working directory: resolves paths itself, exits 0 even when checks fail
+  ---
+  duration_ms: 574.965667
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3324.456292
+exit 0

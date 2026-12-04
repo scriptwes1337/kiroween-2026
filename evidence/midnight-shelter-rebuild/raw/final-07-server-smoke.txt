@@ -1,0 +1,14 @@
+server PID(listening)=19027
+  PID  PPID COMMAND
+19027 18994 node --experimental-strip-types server/index.ts
+cwd=/Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro
+--- smoke
+index 200 text/html; charset=utf-8
+mp4 200 video/mp4 1583203
+m4a 200 audio/mp4 100294
+font 200
+traversal 400
+missing 404
+ws same-origin: open
+ws: closed cleanly
+ws foreign origin refused: HTTP 403

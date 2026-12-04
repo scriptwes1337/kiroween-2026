@@ -1,0 +1,708 @@
+[
+ {
+  "key": "devil-death-01",
+  "floor": -96.64726804150564,
+  "thr": -58.189232894069164,
+  "pk": -13.189232894069162,
+  "on": 0,
+  "end": 1.5,
+  "span": 1.5,
+  "maxgap": 0.31,
+  "reasons": [
+   "starts mid-sound (active at first 10 ms window, no lead-in; onset clipped)",
+   "ends mid-sound (active at last 10 ms window; tail truncated)"
+  ]
+ },
+ {
+  "key": "devil-ultimate-01",
+  "floor": -93.93229737742371,
+  "thr": -53.27848931415469,
+  "pk": -8.278489314154688,
+  "on": 0.35,
+  "end": 1.78,
+  "span": 1.43,
+  "maxgap": 0,
+  "reasons": [
+   "ends mid-sound (active at last 10 ms window; tail truncated)"
+  ]
+ },
+ {
+  "key": "devil-hurt-01",
+  "floor": -95.06624412548142,
+  "thr": -59.74679798892363,
+  "pk": -14.746797988923632,
+  "on": 0.3,
+  "end": 2.76,
+  "span": 2.46,
+  "maxgap": 1.39,
+  "reasons": [
+   "active vocal span 2.46 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)",
+   "internal silent gap 1.39 s suggests a sequence/second event"
+  ]
+ },
+ {
+  "key": "devil-hurt-02",
+  "floor": -95.4348404372675,
+  "thr": -48.24433974597357,
+  "pk": -3.244339745973568,
+  "on": 0,
+  "end": 1.5,
+  "span": 1.5,
+  "maxgap": 0.74,
+  "reasons": [
+   "ends mid-sound (active at last 10 ms window; tail truncated)"
+  ]
+ },
+ {
+  "key": "devil-laugh-01",
+  "floor": -29.282785900937856,
+  "thr": -45,
+  "pk": -8.74320273403521,
+  "on": 0,
+  "end": 3.08,
+  "span": 3.08,
+  "maxgap": 0,
+  "reasons": [
+   "active vocal span 3.08 s exceeds 3 s limit (noise/second event or overlong; silence-only trim cannot fit)"
+  ]
+ },
+ {
+  "key": "devil-laugh-02",
+  "floor": -94.46236609081552,
+  "thr": -54.294092944092796,
+  "pk": -9.294092944092796,
+  "on": 0,
+  "end": 2.68,
+  "span": 2.68,
+  "maxgap": 0.98,
+  "reasons": [
+   "internal silent gap 0.98 s suggests a sequence/second event"
+  ]
+ },
+ {
+  "key": "devil-cast-01",
+  "floor": -94.14138609167696,
+  "thr": -62,
+  "pk": -17.34028018953254,
+  "on": 0.4,
+  "end": 1.49,
+  "span": 1.09,
+  "maxgap": 0.02,
+  "reasons": []
+ },
+ {
+  "key": "devil-cast-02",
+  "floor": -95.15550204744576,
+  "thr": -62,
+  "pk": -25.820798815618314,
+  "on": 0,
+  "end": 1.28,
+  "span": 1.28,
+  "maxgap": 0.84,
+  "reasons": [
+   "starts mid-sound (active at first 10 ms window, no lead-in; onset clipped)",
+   "ends mid-sound (active at last 10 ms window; tail truncated)",
+   "internal silent gap 0.84 s suggests a sequence/second event"
+  ]
+ },
+ {
+  "key": "devil-cast-03",
+  "floor": -94.00088117381252,
+  "thr": -50.192559766832254,
+  "pk": -5.192559766832254,
+  "on": 0.44,
+  "end": 1.5,
+  "span": 1.06,
+  "maxgap": 0,
+  "reasons": [
+   "ends mid-sound (active at last 10 ms window; tail truncated)"
+  ]
+ },
+ {
+  "key": "revenant-death-01",
+  "floor": -61.064535836204776,
+  "thr": -49.064535836204776,
+  "pk": -22.712941857307705,
+  "on": 0.04,
+  "end": 1.29,
+  "span": 1.25,
+  "maxgap": 0.62,
+  "reasons": []
+ },
+ {
+  "key": "revenant-ultimate-01",
+  "floor": -63.387457086623996,
+  "thr": -51.387457086623996,
+  "pk": -15.697813933221692,
+  "on": 0,
+  "end": 1.77,
+  "span": 1.77,
+  "maxgap": 0.65,
+  "reasons": [
+   "starts mid-sound (active at first 10 ms window, no lead-in; onset clipped)",
+   "active vocal span 1.77 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)"
+  ]
+ },
+ {
+  "key": "revenant-hurt-01",
+  "floor": -65.41549030516273,
+  "thr": -53.415490305162734,
+  "pk": -24.178187860703375,
+  "on": 0.49,
+  "end": 1.33,
+  "span": 0.84,
+  "maxgap": 0,
+  "reasons": []
+ },
+ {
+  "key": "revenant-hurt-02",
+  "floor": -66.01175144835018,
+  "thr": -54.01175144835018,
+  "pk": -17.6678278700105,
+  "on": 0,
+  "end": 2.75,
+  "span": 2.75,
+  "maxgap": 1.25,
+  "reasons": [
+   "starts mid-sound (active at first 10 ms window, no lead-in; onset clipped)",
+   "active vocal span 2.75 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)",
+   "internal silent gap 1.25 s suggests a sequence/second event"
+  ]
+ },
+ {
+  "key": "revenant-laugh-01",
+  "floor": -66.08236070613147,
+  "thr": -54.08236070613147,
+  "pk": -19.784574498372713,
+  "on": 0,
+  "end": 2.37,
+  "span": 2.37,
+  "maxgap": 1.75,
+  "reasons": [
+   "starts mid-sound (active at first 10 ms window, no lead-in; onset clipped)",
+   "internal silent gap 1.75 s suggests a sequence/second event"
+  ]
+ },
+ {
+  "key": "revenant-laugh-02",
+  "floor": -62.33681848836291,
+  "thr": -50.33681848836291,
+  "pk": -17.090787768541006,
+  "on": 0.39,
+  "end": 2.48,
+  "span": 2.09,
+  "maxgap": 0.02,
+  "reasons": []
+ },
+ {
+  "key": "undertaker-death-01",
+  "floor": -61.832761925654026,
+  "thr": -49.832761925654026,
+  "pk": -20.614473202584588,
+  "on": 0,
+  "end": 1.87,
+  "span": 1.87,
+  "maxgap": 0.85,
+  "reasons": [
+   "starts mid-sound (active at first 10 ms window, no lead-in; onset clipped)",
+   "active vocal span 1.87 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)",
+   "internal silent gap 0.85 s suggests a sequence/second event"
+  ]
+ },
+ {
+  "key": "undertaker-laugh-01",
+  "floor": -67.23770381132913,
+  "thr": -55.237703811329126,
+  "pk": -30.4077329986606,
+  "on": 0.01,
+  "end": 2.5,
+  "span": 2.49,
+  "maxgap": 1.63,
+  "reasons": [
+   "ends mid-sound (active at last 10 ms window; tail truncated)",
+   "internal silent gap 1.63 s suggests a sequence/second event"
+  ]
+ },
+ {
+  "key": "undertaker-laugh-02",
+  "floor": -94.23764669797643,
+  "thr": -53.15203655204085,
+  "pk": -8.152036552040848,
+  "on": 0.13,
+  "end": 2.39,
+  "span": 2.26,
+  "maxgap": 0.51,
+  "reasons": [
+   "processing attempt failed: the body of the laugh peaks at about -33 dB (10 ms RMS) while one 50 ms transient at 2.34 s is about -8 dB. Reaching -22 LUFS needs ~19 dB of gain, and that transient would then need ~19 dB of limiting (heavy crush, not a brief pop). Five encode attempts ended at -27.5, -27.2, -27.1, -24.8, -23.0 LUFS with peak -3.1 dBFS, so the file was rejected and its output deleted"
+  ]
+ },
+ {
+  "key": "revenant-cast-01",
+  "floor": -58.704909113844934,
+  "thr": -46.704909113844934,
+  "pk": -22.250097347120935,
+  "on": 0.47,
+  "end": 1.09,
+  "span": 0.62,
+  "maxgap": 0.02,
+  "reasons": []
+ },
+ {
+  "key": "revenant-cast-02",
+  "floor": -65.39454084280261,
+  "thr": -53.39454084280261,
+  "pk": -17.370643669467643,
+  "on": 0,
+  "end": 2.99,
+  "span": 2.99,
+  "maxgap": 0.7,
+  "reasons": [
+   "starts mid-sound (active at first 10 ms window, no lead-in; onset clipped)",
+   "active vocal span 2.99 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)"
+  ]
+ },
+ {
+  "key": "revenant-cast-03",
+  "floor": -63.901425222618904,
+  "thr": -51.901425222618904,
+  "pk": -23.244571149316457,
+  "on": 0.48,
+  "end": 1.42,
+  "span": 0.94,
+  "maxgap": 0,
+  "reasons": []
+ },
+ {
+  "key": "undertaker-ultimate-01",
+  "floor": -58.480541964750415,
+  "thr": -46.480541964750415,
+  "pk": -20.134818866387505,
+  "on": 0.05,
+  "end": 3.68,
+  "span": 3.63,
+  "maxgap": 1.71,
+  "reasons": [
+   "active vocal span 3.63 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)",
+   "internal silent gap 1.71 s suggests a sequence/second event"
+  ]
+ },
+ {
+  "key": "undertaker-hurt-01",
+  "floor": -94.41141395901079,
+  "thr": -62,
+  "pk": -27.7832090163447,
+  "on": 0.01,
+  "end": 2.99,
+  "span": 2.98,
+  "maxgap": 0.03,
+  "reasons": [
+   "active vocal span 2.98 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)"
+  ]
+ },
+ {
+  "key": "undertaker-hurt-02",
+  "floor": -56.05208024545368,
+  "thr": -45,
+  "pk": -18.48027776257275,
+  "on": 0.04,
+  "end": 1.78,
+  "span": 1.74,
+  "maxgap": 0.94,
+  "reasons": [
+   "ends mid-sound (active at last 10 ms window; tail truncated)",
+   "active vocal span 1.74 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)",
+   "internal silent gap 0.94 s suggests a sequence/second event"
+  ]
+ },
+ {
+  "key": "undertaker-cast-01",
+  "floor": -46.96084381396692,
+  "thr": -45,
+  "pk": -7.699932834381591,
+  "on": 0.13,
+  "end": 2,
+  "span": 1.87,
+  "maxgap": 0.09,
+  "reasons": [
+   "ends mid-sound (active at last 10 ms window; tail truncated)",
+   "active vocal span 1.87 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)"
+  ]
+ },
+ {
+  "key": "undertaker-cast-02",
+  "floor": -57.964942375027405,
+  "thr": -45.964942375027405,
+  "pk": -21.902122771196684,
+  "on": 0,
+  "end": 2.57,
+  "span": 2.57,
+  "maxgap": 1.27,
+  "reasons": [
+   "starts mid-sound (active at first 10 ms window, no lead-in; onset clipped)",
+   "active vocal span 2.57 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)",
+   "internal silent gap 1.27 s suggests a sequence/second event"
+  ]
+ },
+ {
+  "key": "undertaker-cast-03",
+  "floor": -94.28658910671503,
+  "thr": -62,
+  "pk": -20.078896677613407,
+  "on": 0,
+  "end": 3.47,
+  "span": 3.47,
+  "maxgap": 0.53,
+  "reasons": [
+   "active vocal span 3.47 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)"
+  ]
+ },
+ {
+  "key": "clown-ultimate-01",
+  "floor": -64.17109630581518,
+  "thr": -52.17109630581518,
+  "pk": -18.662570246752892,
+  "on": 0.48,
+  "end": 1.6,
+  "span": 1.12,
+  "maxgap": 0,
+  "reasons": []
+ },
+ {
+  "key": "clown-death-01",
+  "floor": -94.53993296438307,
+  "thr": -62,
+  "pk": -26.221081233867313,
+  "on": 0,
+  "end": 1.31,
+  "span": 1.31,
+  "maxgap": 0.02,
+  "reasons": [
+   "starts mid-sound (active at first 10 ms window, no lead-in; onset clipped)"
+  ]
+ },
+ {
+  "key": "clown-laugh-01",
+  "floor": -62.298658509010565,
+  "thr": -50.298658509010565,
+  "pk": -22.35215072131883,
+  "on": 0.09,
+  "end": 3.73,
+  "span": 3.64,
+  "maxgap": 0.66,
+  "reasons": [
+   "active vocal span 3.64 s exceeds 3 s limit (noise/second event or overlong; silence-only trim cannot fit)"
+  ]
+ },
+ {
+  "key": "clown-laugh-02",
+  "floor": -62.06220020184679,
+  "thr": -50.06220020184679,
+  "pk": -20.776303135320397,
+  "on": 0.42,
+  "end": 2.55,
+  "span": 2.13,
+  "maxgap": 0.78,
+  "reasons": []
+ },
+ {
+  "key": "player-ash-ultimate-01",
+  "floor": -64.72228098752649,
+  "thr": -52.72228098752649,
+  "pk": -11.229217530019334,
+  "on": 0.87,
+  "end": 2.7,
+  "span": 1.83,
+  "maxgap": 0.6,
+  "reasons": [
+   "ends mid-sound (active at last 10 ms window; tail truncated)",
+   "active vocal span 1.83 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)"
+  ]
+ },
+ {
+  "key": "player-ash-hurt-01",
+  "floor": -63.69388791786267,
+  "thr": -50.32716418191669,
+  "pk": -5.327164181916695,
+  "on": 1.25,
+  "end": 3.77,
+  "span": 2.52,
+  "maxgap": 0.64,
+  "reasons": [
+   "active vocal span 2.52 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)"
+  ]
+ },
+ {
+  "key": "player-ash-hurt-02",
+  "floor": -66.0032658078132,
+  "thr": -54.00326580781319,
+  "pk": -21.8757502532468,
+  "on": 0.48,
+  "end": 2.5,
+  "span": 2.02,
+  "maxgap": 0.9,
+  "reasons": [
+   "ends mid-sound (active at last 10 ms window; tail truncated)",
+   "active vocal span 2.02 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)",
+   "internal silent gap 0.90 s suggests a sequence/second event"
+  ]
+ },
+ {
+  "key": "player-ash-laugh-01",
+  "floor": -94.80897606502839,
+  "thr": -62,
+  "pk": -31.126672733403424,
+  "on": 0.43,
+  "end": 2.72,
+  "span": 2.29,
+  "maxgap": 0.26,
+  "reasons": []
+ },
+ {
+  "key": "player-ash-laugh-02",
+  "floor": -62.571524313257314,
+  "thr": -50.571524313257314,
+  "pk": -24.672672269872955,
+  "on": 0.05,
+  "end": 2.4,
+  "span": 2.35,
+  "maxgap": 1.22,
+  "reasons": [
+   "ends mid-sound (active at last 10 ms window; tail truncated)",
+   "internal silent gap 1.22 s suggests a sequence/second event"
+  ]
+ },
+ {
+  "key": "clown-hurt-01",
+  "floor": -94.83682027660754,
+  "thr": -62,
+  "pk": -24.086216556605933,
+  "on": 0,
+  "end": 2.24,
+  "span": 2.24,
+  "maxgap": 0.22,
+  "reasons": [
+   "starts mid-sound (active at first 10 ms window, no lead-in; onset clipped)",
+   "active vocal span 2.24 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)"
+  ]
+ },
+ {
+  "key": "clown-hurt-02",
+  "floor": -73.23050304364617,
+  "thr": -61.230503043646166,
+  "pk": -17.99004601522366,
+  "on": 0.36,
+  "end": 1.5,
+  "span": 1.14,
+  "maxgap": 0.06,
+  "reasons": []
+ },
+ {
+  "key": "clown-cast-01",
+  "floor": -67.06316603260626,
+  "thr": -55.06316603260626,
+  "pk": -18.33619169891262,
+  "on": 0.04,
+  "end": 1.49,
+  "span": 1.45,
+  "maxgap": 0.37,
+  "reasons": []
+ },
+ {
+  "key": "clown-cast-02",
+  "floor": -66.49739857376153,
+  "thr": -54.49739857376153,
+  "pk": -17.324332799455842,
+  "on": 0.8,
+  "end": 1.2,
+  "span": 0.4,
+  "maxgap": 0.01,
+  "reasons": [
+   "ends mid-sound (active at last 10 ms window; tail truncated)"
+  ]
+ },
+ {
+  "key": "clown-cast-03",
+  "floor": -71.58123110758355,
+  "thr": -59.58123110758355,
+  "pk": -14.936312419327143,
+  "on": 0,
+  "end": 3.48,
+  "span": 3.48,
+  "maxgap": 0.32,
+  "reasons": [
+   "active vocal span 3.48 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)"
+  ]
+ },
+ {
+  "key": "player-ash-death-01",
+  "floor": -63.3038947938238,
+  "thr": -51.3038947938238,
+  "pk": -26.556499388043413,
+  "on": 0.22,
+  "end": 1.7,
+  "span": 1.48,
+  "maxgap": 0.61,
+  "reasons": [
+   "ends mid-sound (active at last 10 ms window; tail truncated)"
+  ]
+ },
+ {
+  "key": "player-ash-cast-01",
+  "floor": -61.0792919606963,
+  "thr": -49.0792919606963,
+  "pk": -13.907023639261503,
+  "on": 0.55,
+  "end": 2.9,
+  "span": 2.35,
+  "maxgap": 0.19,
+  "reasons": [
+   "ends mid-sound (active at last 10 ms window; tail truncated)",
+   "active vocal span 2.35 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)"
+  ]
+ },
+ {
+  "key": "player-ash-cast-02",
+  "floor": -94.0705654476808,
+  "thr": -62,
+  "pk": -17.374118089272322,
+  "on": 0.46,
+  "end": 2.9,
+  "span": 2.44,
+  "maxgap": 0.22,
+  "reasons": [
+   "ends mid-sound (active at last 10 ms window; tail truncated)",
+   "active vocal span 2.44 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)"
+  ]
+ },
+ {
+  "key": "player-ash-cast-03",
+  "floor": -61.51421073445823,
+  "thr": -49.51421073445823,
+  "pk": -7.001250651157647,
+  "on": 0.46,
+  "end": 1.49,
+  "span": 1.03,
+  "maxgap": 0.23,
+  "reasons": []
+ },
+ {
+  "key": "player-ember-death-01",
+  "floor": -58.10373461354302,
+  "thr": -46.10373461354302,
+  "pk": -23.804600254108298,
+  "on": 0.8,
+  "end": 2.87,
+  "span": 2.07,
+  "maxgap": 0.51,
+  "reasons": [
+   "active vocal span 2.07 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)"
+  ]
+ },
+ {
+  "key": "player-ember-hurt-01",
+  "floor": -57.418595368394215,
+  "thr": -45.418595368394215,
+  "pk": -20.256778672826236,
+  "on": 0.53,
+  "end": 2.02,
+  "span": 1.49,
+  "maxgap": 0.26,
+  "reasons": []
+ },
+ {
+  "key": "player-ember-hurt-02",
+  "floor": -62.496209193672826,
+  "thr": -50.496209193672826,
+  "pk": -15.00139102916446,
+  "on": 0.46,
+  "end": 5,
+  "span": 4.54,
+  "maxgap": 0.9,
+  "reasons": [
+   "ends mid-sound (active at last 10 ms window; tail truncated)",
+   "active vocal span 4.54 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)",
+   "internal silent gap 0.90 s suggests a sequence/second event"
+  ]
+ },
+ {
+  "key": "player-ember-ultimate-01",
+  "floor": -55.55767697516402,
+  "thr": -45,
+  "pk": -20.6980339481693,
+  "on": 0.5,
+  "end": 2.61,
+  "span": 2.11,
+  "maxgap": 0.38,
+  "reasons": [
+   "active vocal span 2.11 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)"
+  ]
+ },
+ {
+  "key": "player-ember-laugh-01",
+  "floor": -57.99607466841592,
+  "thr": -45.99607466841592,
+  "pk": -14.651845033880386,
+  "on": 0.13,
+  "end": 2.64,
+  "span": 2.51,
+  "maxgap": 0.84,
+  "reasons": [
+   "internal silent gap 0.84 s suggests a sequence/second event"
+  ]
+ },
+ {
+  "key": "player-ember-laugh-02",
+  "floor": -55.124472681295956,
+  "thr": -45,
+  "pk": -17.55219068152619,
+  "on": 0,
+  "end": 2.4,
+  "span": 2.4,
+  "maxgap": 0.51,
+  "reasons": [
+   "starts mid-sound (active at first 10 ms window, no lead-in; onset clipped)",
+   "ends mid-sound (active at last 10 ms window; tail truncated)"
+  ]
+ },
+ {
+  "key": "player-ember-cast-01",
+  "floor": -57.33967935176658,
+  "thr": -45.33967935176658,
+  "pk": -11.809769151870332,
+  "on": 0.52,
+  "end": 1.6,
+  "span": 1.08,
+  "maxgap": 0.55,
+  "reasons": [
+   "ends mid-sound (active at last 10 ms window; tail truncated)"
+  ]
+ },
+ {
+  "key": "player-ember-cast-02",
+  "floor": -59.50038311734497,
+  "thr": -47.50038311734497,
+  "pk": -18.513437587395387,
+  "on": 0,
+  "end": 2.49,
+  "span": 2.49,
+  "maxgap": 1.34,
+  "reasons": [
+   "starts mid-sound (active at first 10 ms window, no lead-in; onset clipped)",
+   "active vocal span 2.49 s exceeds 1.5 s limit (noise/second event or overlong; silence-only trim cannot fit)",
+   "internal silent gap 1.34 s suggests a sequence/second event"
+  ]
+ },
+ {
+  "key": "player-ember-cast-03",
+  "floor": -55.86463644512524,
+  "thr": -45,
+  "pk": -18.797313681515263,
+  "on": 0,
+  "end": 0.93,
+  "span": 0.93,
+  "maxgap": 0.35,
+  "reasons": [
+   "starts mid-sound (active at first 10 ms window, no lead-in; onset clipped)"
+  ]
+ }
+]

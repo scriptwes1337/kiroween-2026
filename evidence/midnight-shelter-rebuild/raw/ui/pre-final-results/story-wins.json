@@ -1,0 +1,125 @@
+{
+  "name": "story-wins",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T10:33:02.039Z",
+  "passed": 10,
+  "failed": 0,
+  "items": [
+    {
+      "label": "chapter 1 won by the bot",
+      "pass": true,
+      "detail": "{\"chapter\":1,\"bot\":{\"wpm\":60,\"err\":0.03},\"outcome\":\"won\",\"seconds\":46,\"keys\":179,\"wrongKeys\":3,\"hints\":3,\"curses\":[],\"ults\":0,\"memories\":1}"
+    },
+    {
+      "label": "after chapter 1 the player lands on the map",
+      "pass": true,
+      "detail": "map"
+    },
+    {
+      "label": "chapter 2 won by the bot",
+      "pass": true,
+      "detail": "{\"chapter\":2,\"bot\":{\"wpm\":75,\"err\":0.02},\"outcome\":\"won\",\"seconds\":50,\"keys\":256,\"wrongKeys\":5,\"hints\":0,\"curses\":[],\"ults\":0,\"memories\":1}"
+    },
+    {
+      "label": "after chapter 2 the player lands on the map",
+      "pass": true,
+      "detail": "map"
+    },
+    {
+      "label": "chapter 3 won by the bot",
+      "pass": true,
+      "detail": "{\"chapter\":3,\"bot\":{\"wpm\":90,\"err\":0.015},\"outcome\":\"won\",\"seconds\":62,\"keys\":378,\"wrongKeys\":2,\"hints\":2,\"curses\":[\"swarm\"],\"ults\":0,\"memories\":1}"
+    },
+    {
+      "label": "after chapter 3 the player lands on the map",
+      "pass": true,
+      "detail": "map"
+    },
+    {
+      "label": "chapter 4 won by the bot",
+      "pass": true,
+      "detail": "{\"chapter\":4,\"bot\":{\"wpm\":160,\"err\":0.01},\"outcome\":\"won\",\"seconds\":75,\"keys\":625,\"wrongKeys\":3,\"hints\":1,\"curses\":[\"ink\"],\"ults\":1,\"memories\":2}"
+    },
+    {
+      "label": "after chapter 4 the player lands on credits",
+      "pass": true,
+      "detail": "credits"
+    },
+    {
+      "label": "no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "log": [
+    {
+      "chapter": 1,
+      "bot": {
+        "wpm": 60,
+        "err": 0.03
+      },
+      "outcome": "won",
+      "seconds": 46,
+      "keys": 179,
+      "wrongKeys": 3,
+      "hints": 3,
+      "curses": [],
+      "ults": 0,
+      "memories": 1
+    },
+    {
+      "chapter": 2,
+      "bot": {
+        "wpm": 75,
+        "err": 0.02
+      },
+      "outcome": "won",
+      "seconds": 50,
+      "keys": 256,
+      "wrongKeys": 5,
+      "hints": 0,
+      "curses": [],
+      "ults": 0,
+      "memories": 1
+    },
+    {
+      "chapter": 3,
+      "bot": {
+        "wpm": 90,
+        "err": 0.015
+      },
+      "outcome": "won",
+      "seconds": 62,
+      "keys": 378,
+      "wrongKeys": 2,
+      "hints": 2,
+      "curses": [
+        "swarm"
+      ],
+      "ults": 0,
+      "memories": 1
+    },
+    {
+      "chapter": 4,
+      "bot": {
+        "wpm": 160,
+        "err": 0.01
+      },
+      "outcome": "won",
+      "seconds": 75,
+      "keys": 625,
+      "wrongKeys": 3,
+      "hints": 1,
+      "curses": [
+        "ink"
+      ],
+      "ults": 1,
+      "memories": 2
+    }
+  ]
+}

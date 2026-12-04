@@ -1,0 +1,56 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+I've written the plan to `evidence/midnight-shelter-rebuild/v5/memory-seal-plan.md` and changed nothing else. There is no `AGENTS.md` in the workspace root or in `midnight-shelter-kiro/`.
+
+**What the engine does today**
+- **The final seal is the only accuracy gate.** `arrive()` in `battle.ts` (around line 419) checks lifetime accuracy against `config.gate` when the seal lands. Below it, the engine emits `final-failed` ("Cast it again") and reopens the seal. The gate is 90/94/97/97 in Story (`CHAPTER_BALANCE.gate`), 94 in Duel, and 0 in Practice and Training.
+- **Ordinary spells have no accuracy gate at all.** They launch once the exact text is typed. Each wrong key costs Spirit, gives the bot 2 windup characters (or the duel opponent 4 Soulfire), and needs a Backspace. So "ordinary gates unchanged" means keeping exact typing and those penalties.
+- **The memory ward always uses one word per chapter** (`lantern`, `roads`, `ledger`, `midnight` from `content/chapters.json`). The word is shown for 3 s and a peek shows it for 2 s. A peek costs 4 Spirit in Story and nothing in Practice, and Enter still peeks.
+
+**Proposal**
+- **Remove the seal gate.** Delete the gate branch in `arrive()` and set `gate: 0` for Story and Duel. I'd keep the `Config.gate` and `CHAPTER_BALANCE.gate` fields at 0 so the UI still compiles and hides its gate text through its existing `gate > 0` checks. Exact typing of the seal, its typo penalties and assist, the jinx resistance, counters, recasts, the living caster's hand, the duel own-ward lockout and the bot clock all stay as they are.
+- **Memory words.** A new pure module, `src/shared/engine/memory.ts`, would hold per-chapter banks of lowercase letters only. The chapter's authored word is always the first memory word of a battle. Later ones are drawn with a seed and are never one of the last two used. Banks:
+  - Grinwick, 6–7 letters: candle, ribbon, puppet, ticket, circus, juggler, sawdust
+  - Pallbearer, 6–8 letters: coffin, shovel, shroud, hearse, casket, epitaph, mourner, tolling
+  - Black Veil, 7–10 letters: inkwell, archive, lectern, vellum, parchment, catalogue, whisperer, manuscript
+  - Devil, 8–12 letters: covenant, brimstone, sacrament, perdition, signature, reckoning, hellfire, pendulum, sepulchre
+- **Shorter exposure for harder rivals.** Reveal and peek times (seconds), via a new `memoryExposure(chapter)` export:
+
+  | Chapter | Reveal | Peek |
+  |---|---|---|
+  | Grinwick | 3.0 | 2.0 |
+  | Pallbearer | 2.6 | 1.7 |
+  | Black Veil | 2.2 | 1.5 |
+  | Devil | 1.8 | 1.2 |
+
+  The floor is at least 0.15 s per letter and never below 1.2 s for a peek. Practice uses the chosen rival's values, and peek cost stays the same. `SideState` would gain an optional `memoryHistory` field to track recent words.
+
+**Files I'd own for the implementation**
+- `src/shared/engine/memory.ts` (new), plus `battle.ts`, `balance.ts`, `modes.ts`, `types.ts` and `index.ts` in the same folder.
+- `tests/engine-memory.test.ts`, a new `tests/engine-memory-banks.test.ts`, `tests/engine-final.test.ts` (the gate tests get replaced), `tests/engine-modes.test.ts` (the gate table line), and `tests/simulation.test.ts` (drop the gate assertion and the "85% cannot pass 97%" test, replaced by a Spirit-cost check).
+- I would not touch `content/`, the UI, audio, flow, the server, `tests/server.test.ts`, QA, docs or the spec.
+
+**Follow-ups for other owners once this lands**
+- **UI:** `Briefing.tsx:21` would read "you need 0% accuracy for the seal" and must change. The gate notes in `Stage.tsx`, `format.ts` and `Result.tsx` become dead code. `MemoryPanel.tsx:26` should show `memoryExposure(...).reveal` instead of the fixed 3 seconds.
+- **Root:** the spec and steering lines stating 90/94/97/97 need updating. The duel assertion near line 870 of `tests/server.test.ts` still passes but no longer tests a rule.
+- **Balance:** Story gets easier at low accuracy, since there are no more seal retries for accuracy; typos still hurt through Spirit and rival assist.

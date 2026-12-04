@@ -1,0 +1,113 @@
+# ARCHIVED COPY. Completed stdout log of the v4 root coordination session (copied exactly as found below this line).
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+Now the QA-prep notes in the addendum (finisher contract observed, audio expectations to adapt, the death-finale conflict).
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+READY. The taunt text and the QA prep notes are done. I ran no Chrome, build, full suite or server restart.
+
+**New Devil taunt** (voice key `devil-taunt` unchanged, 20 words), for Codex to relay to the audio generator:
+
+> "You call them curses. I call them agreements. You freed three names from my ledger. Now I will write yours."
+
+- **Old line:** "You call them curses. I call them agreements. At one hundred and twenty words a minute, let us see what your soul is worth."
+- **Why:** the spoken game metric broke the tone. "Ledger" ties the threat to the story: the three names were in Mara's ledger, and the loss ending already says the Devil adds your name to it. The honest 120 WPM pace stays in the scene header, the briefing, Practice and the HUD.
+- **Scope:** the only file changed is `content/story.json`, in scene `devil-intro`.
+- **Voice is PENDING.** The original `devil-taunt.m4a` still speaks the old line and is untouched, so text and speech don't match until the media owner delivers the new clip. The completed Devil preview, recorded with the old line, stays a tone reference only and is not used in the game.
+
+**Snapshot:** I re-baselined `content/snapshot.json` by hand, without the legacy extractor.
+- The story digest changes from `b1e8dd45e4ad9551` to `a8387f6cc5d2fb4b`. The old digests are kept under `previousDigests.v3`.
+- Spells and chapters are unchanged.
+- Before-copies of both files are in `evidence/midnight-shelter-rebuild/v4/content-before/`.
+- `tests/content.test.ts` passes 11/11.
+- The full record is in `evidence/midnight-shelter-rebuild/v4/story-taunt-change.md`.
+- The 39-voice test update and the voice manifest checksum stay pending until the media owner freezes.
+
+**QA prep, recorded in the v4 addendum:**
+- **Finisher contract:** I read the in-progress UI source but treated nothing in it as final. It has a `finale` screen for wins and deaths, a 400 ms key guard, and Escape to skip. The UI owner hasn't published the stable contract, so `qa/lib/finisher.mjs` stays pending and isn't used by any suite.
+- **Conflict with existing rules:** the in-progress flow plays a death finale after every story loss. The steering file and the current `loss-retry`, `keyboard-focus` and `story-wins` scripts expect no forced cinematic after a defeat, except the first Devil defeat. One side has to change before the full run, and that needs a decision from you or Codex. I've edited neither.
+- **Spoken audio checks that must adapt:**
+  - `v3-media.mjs` checks the spoken boss attack barks and the bark-cooldown section.
+  - `loss-retry.mjs` checks the death cry followed by the boss laugh.
+  - `media.mjs` decodes the voice files.
+
+  I'll change these only after the media owner publishes the nonverbal pool manifest and API, keeping the cooldown and busy-voice checks just as strict.
+
+**Housekeeping:** the completed plan-prep log is archived as `v4/kiro-v4-root-plan-prep.txt`. Nothing is staged, and the 4182 job is still running as PID 34071.

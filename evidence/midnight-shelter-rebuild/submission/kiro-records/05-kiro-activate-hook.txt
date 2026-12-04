@@ -1,0 +1,47 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+I removed `evidence/midnight-shelter-rebuild/submission/HOOK_PAUSED`, so the live hook is now active. I haven't seen it fire since then, and I didn't create a manual event.
+
+**Hook events:** `hook-events.jsonl` has three lines so far, all `Stop`, `skipped: paused`, at 16:30:53Z, 16:32:47Z and 16:36:58Z. The last one is from the previous turn, before the marker was removed. The first real checks will only show up on the Stop at the end of this turn, and I'll read that line afterwards if you want. The live-workspace probe is still to be done by root.
+
+**Checklist** (`SUBMISSION_CHECKLIST.md`):
+- **GitHub:** the public repository item now names GitHub, not GitLab or Bitbucket. It requires all source, assets and run instructions, the root `LICENSE` detected in the GitHub About panel, and root `.kiro/` tracked with `specs/`, `steering/` and `hooks/`.
+- **Ignore rules:** `git check-ignore` found no rule matching `.kiro` or its subfolders.
+- **Not committed:** it says nothing is committed or pushed yet, and that this is the owner's step. The repository URL stays blank.
+- **Video review:** I added a check that the public YouTube demo contains no third-party trademarks, music or other material you lack permission to show. It claims no clearance beyond the existing notices.
+- **Main game report:** it records that the main owner reported 23/24 with one counters HUD assertion pending. It says the final report has not arrived and no aggregate is claimed.
+- **Hook probe:** the item is `[x]` with the source-copy observation, plus a note that the live-workspace probe is pending.
+
+**Hook docs:**
+- **Pause removal:** `docs/MIDNIGHT_SHELTER_HOOK.md`, `.kiro/README.md`, `KIRO_USAGE.md` and `submission/README.md` now say the pause marker was removed and the hook is active.
+- **Historical record:** `hook-verification.md` keeps the observed facts and gets a dated release-status note. I changed one stale "stays paused" clause there to past tense.
+
+**Controls:** the README now says Enter confirms a prompt, or peeks again while a memory word is hidden (costs Spirit in Story, free in Practice). Esc pauses or leaves during a fight and skips a film or cutscene after a short input guard. It states that a physical keyboard is intended and phones are unsupported.
+
+**Checks:**
+- **Stale phrases:** none of "pause remains", "new hook not observed" or "criteria not fetched" are left in the current docs.
+- **Links:** 155 relative links checked on 2026-12-04, 0 broken, recorded in `local-preparation-verification.md`.
+- **Root tests:** I didn't repeat the root tests, since the runner and tests were unchanged; the saved 18/18 and 79/79 stand.
+
+I ran no game tests, build or browser, and edited no app files.

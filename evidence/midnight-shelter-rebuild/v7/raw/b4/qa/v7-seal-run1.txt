@@ -1,0 +1,6 @@
+PASS  S: the story seal wins at low accuracy (no gate)  (ended=stopWhen accuracy=88)
+PASS  S: the recitation file is requested once (preloaded at the seal start), decoded and started once per real launch  ({"net":["/v7/audio/seal-miso.m4a"],"starts":[{"id":117,"loop":false,"dur":5,"at":40607.40000003576,"bus":"voice","stopped":false}],"countered":false})
+PASS  S: the recitation carries into the finisher; Skip stops it at once and nothing speaks late; impact did not replay it  ({"launches":0,"seen":[],"atFinale":"seal-miso","afterSkip":"","starts":[{"id":117,"loop":false,"dur":5,"at":40607.40000003576,"bus":"voice","stopped":false}],"countered":false,"late":1})
+PASS  S: no page errors
+PASS  S: Esc (pause) after the seal launch cancels the recitation; resume never restarts it (no late speech)  ({"at":"seal-miso","during":"","afterResume":""})
+v7-seal: 5 passed, 0 failed

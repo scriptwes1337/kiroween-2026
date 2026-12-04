@@ -1,0 +1,8 @@
+.credits { height: 100%; display: flex; flex-direction: column; gap: 8px; padding: 10px 24px; min-height: 0; }
+.head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.h1 { font-size: 30px; font-weight: 400; color: var(--gold); line-height: 1.1; }
+.tag { font-size: 16px; color: var(--muted); }
+.cols { columns: 3 380px; column-gap: 20px; font-size: 15px; line-height: 1.3; flex: 1; min-height: 0; overflow: hidden; }
+.sec { break-inside: avoid; margin-bottom: 8px; }
+.h2 { font-size: 18px; font-weight: 400; color: var(--gold); margin-bottom: 1px; }
+@media (max-width: 760px) { .credits { height: auto; padding: 12px; } .cols { columns: 1; font-size: 16px; overflow: visible; } }

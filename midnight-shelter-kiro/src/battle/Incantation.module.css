@@ -1,0 +1,10 @@
+/* The incantation is written on the parchment strip of the casting panel: dark inks on vellum (#e2d4b1).
+   Typed text is moss-dark, the rest iron-gall ink, the next letter reversed out on soot, a wrong letter on dried blood. */
+.text { font-family: var(--font-mono); font-size: 26px; line-height: 1.25; white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; color: #2b2015; }
+.small { font-size: 22px; }
+.typed { color: #2c4a24; font-weight: 700; }
+.wrong { color: #fff6ea; background: #8a2a1f; text-decoration: underline wavy; }
+.next { color: #f1e6c8; background: #1f160d; border-radius: 2px; }
+.dim { background: transparent; color: #1f160d; outline: 2px dashed #1f160d; outline-offset: -2px; }
+.rest { color: #3a2c1c; }
+.assist { font-family: var(--font-mono); font-size: 18px; color: #8a2a1f; font-weight: 700; }

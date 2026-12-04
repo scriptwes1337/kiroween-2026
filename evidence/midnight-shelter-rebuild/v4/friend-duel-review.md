@@ -1,0 +1,22 @@
+# Friend duel review (read only, Kiro CLI)
+
+Read: `src/screens/DuelSlot.tsx`, `src/cinematics/DuelFinale.tsx`, `src/cinematics/manifest.ts` (clip URLs), `src/shared/protocol.ts`, `server/{duels,http,config}.ts`. Nothing was run or changed.
+
+## Terminal reason: exact values
+
+- Wire: `protocol.ts:117` `export type EndReason = 'seal' | 'opponent-left' | 'idle'`. The value is **`'seal'`** (not `sealed`). `end` is `{ t: 'end'; you; winner: Side | null; reason; text; stats; seconds }`; `winner` is `null` only for `'idle'`.
+- `closed` (room gone without a match result): `'opponent-left' | 'idle' | 'server-closing' | 'host-left'`.
+- Server sources: `finishByEngine` sends `reason: 'seal'` only when the engine battle is `phase 'won'` with `result` set, which in a duel happens only on a final seal arrival (`arrive()`; `lose()` is bot-only, so Spirit 0 never ends a PvP match). Leave, disconnect or heartbeat drop during countdown or play: `'opponent-left'`, winner = the one who stayed. Idle expiry or the 2 h lifetime during a match: `'idle'`, winner `null`.
+- So there is **no PvP Spirit "fatality"**; a broken ward only opens the seal. UI selectors: `end.reason === 'seal'` (true result), `end.winner === end.you`, `snap.phase === 'won'` (last snapshot before `end`), `snap.foe.wardBroken` / `snap.me.wardBroken` (seal opened). DuelSlot already uses `end.reason === 'seal'` for stats and rematch (lines 324, 333).
+
+## Gaps (high confidence) and minimal fixes
+
+1. **The duel finale plays for a walk-over.** `DuelSlot.tsx:330` renders `<DuelFinale won={won} />` whenever `end.winner !== null`, which includes `'opponent-left'`. A player whose opponent closed the tab gets the "won" finale as if a seal landed. Fix: `{end.reason === 'seal' ? <DuelFinale won={won} /> : null}`.
+2. **Room-code copy on a LAN.** DuelSlot has no copy button today (the code is shown in `[data-room-code]`, line 263). If one is added with `navigator.clipboard.writeText`, it is **undefined or rejects on a LAN address over plain http** (not a secure context; only `localhost`/`127.0.0.1` and https count). On Coolify https it works. Fix for the button: `if (window.isSecureContext && navigator.clipboard) await navigator.clipboard.writeText(code)`, else select the code (put it in a `readonly` input or use a `Range` on the span) and show "Selected. Press Ctrl+C / Cmd+C"; report either result in a `role="status"` line ("Copied" / "Selected, copy it now"); on a rejected promise fall back to the same selection path. Do not use `document.execCommand('copy')` as the only path (deprecated). The code is 6 characters, so "read it out" remains a valid fallback.
+3. **Refused socket looks like a dead server.** When a LAN friend types an address that is not in `MS_ALLOWED_HOSTS`, the upgrade is refused with 403 and the browser only reports a close before open; the reducer shows "Could not reach the duel server. Is it running on this address?" (`reduce`, `'lost'` with `wasOpen: false`). The page itself loaded, so the server is running. Fix (text only): "Could not open the duel connection. If the page loaded, ask the host to add this address to MS_ALLOWED_HOSTS (see DUELS.md)." No server change needed.
+
+## Checked, no gap
+
+- **Socket URL**: `DuelTransport.defaultUrl` uses `wss` on `https:` and `ws` otherwise, same `location.host`, path `/ws`. Correct for LAN http and for Coolify https (Traefik forwards the upgrade on the same domain; `MS_PUBLIC_ORIGIN` makes Host and Origin match).
+- **CSP vs. current media**: the finisher, death and ultimate clips are same-origin `/v4/video/*.mp4` with `/v4/video/*.webp` posters, and `<video src=...>` in `Finale.tsx`; `media-src 'self'` and `img-src 'self' data:` allow them; the duel finale is inline SVG (no media). No `blob:` or external URL is used in these files. Byte ranges for video are served (206), unhashed media get `no-cache` with ETag revalidation. Whether the built bundle uses anything else (for example `blob:` audio) was not checked here; root's Chrome run will show CSP violations in the console.
+- **Ready and result flow**: `start` then `snap`s; on a seal the server sends a final `snap` (`phase 'won'`), then `end`, then `room` with phase `ended`; the reducer keeps `screen 'ended'` on that `room` (and on any late `snap`), and the key handler ignores input once `phase === 'won'` (line 421). Rematch: both send `ready{on:true}` from the result screen; only offered for `'seal'`, which matches the server (after `'opponent-left'` the room is gone).

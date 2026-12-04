@@ -1,0 +1,107 @@
+// Chrome QA runner. Runs every QA script ONE AT A TIME (never in parallel: parallel browsers caused false timing failures),
+// each in its own Node process with a hard wall-clock cap, against a server that must already be running at MS_BASE
+// (default http://127.0.0.1:4182, the production server from `npm start`). It never builds or starts a server.
+// Only qa/duel.mjs opens two browser contexts, because a duel needs two players.
+//
+// Usage: node qa/run-all.mjs [--only a,b] [--from id]   (ids: script names, plus duel, duel-lockout, duel-recast, duel-phone)
+//   (every listed script always runs; a failure never stops the run)
+// Exit code 0 only if every listed script exists, ran, saved a result, and reported 0 failures.
+// A summary goes to qa/results/run-all.json; each script's raw output to qa/results/logs/<name>.txt.
+import { spawn } from 'node:child_process';
+import { existsSync, mkdirSync, readFileSync, writeFileSync, statSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const QA = dirname(fileURLToPath(import.meta.url));
+const RESULTS = join(QA, 'results');
+const LOGS = join(RESULTS, 'logs');
+mkdirSync(LOGS, { recursive: true });
+const BASE = process.env.MS_BASE ?? 'http://127.0.0.1:4182';
+
+// Order: cheap and foundational first, long journeys last. Value = the script's watchdog cap in ms, passed to the child as
+// QA_MAX_MS (the helper's Checks uses the larger of this and the script's own explicit cap). The runner's hard kill is the
+// cap plus GRACE_MS, so the script's own watchdog always fires first and saves its partial result.
+const DEFAULT_CAP_MS = 180000;
+const GRACE_MS = 5000;
+// story-wins: the script's journey limit is QA_MAX_MS ?? MS_QA_TIMEOUT_MS ?? 360000 and its Checks cap is that limit + 15 s. Both env vars
+// are set to 360000 here so the limit is exactly 360 s (the child's QA_MAX_MS would otherwise be the 375 s cap). Checks 375 s; the runner's
+// hard kill is cap 375 s + 5 s grace = 380 s, so the script's own watchdog and result save always come first.
+const EXTRA_ENV = { 'story-wins': { QA_MAX_MS: '360000', MS_QA_TIMEOUT_MS: '360000' } };
+const CAPS = { 'story-wins': 375000, 'keyboard-focus': 240000, layout: 180000, feedback: 180000, privacy: 180000 };
+const SCRIPTS = ['media', 'wizard', 'cinematic', 'first-use', 'tutorial', 'battle-cards', 'feedback', 'memory-curses', 'counters', 'practice',
+  'layout', 'keyboard-focus', 'privacy', 'loss-retry', 'story-wins'].map(n => ({ id: n, file: n, args: [], result: n, cap: CAPS[n] ?? DEFAULT_CAP_MS }))
+  // qa/duel.mjs takes a mode argument; each mode is its own child process with its own result file and budget
+  // (the script's own mode budget; the child gets the same value as QA_MAX_MS, hard kill 5 s later).
+  .concat([['core', 'duel', 170000], ['lockout', 'duel-lockout', 120000], ['recast', 'duel-recast', 90000], ['phone', 'duel-phone', 60000]]
+    .map(([mode, result, cap]) => ({ id: result, file: 'duel', args: [mode], result, cap })));
+
+const args = process.argv.slice(2);
+const arg = k => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : null; };
+let list = SCRIPTS;
+if (arg('--only')) { const want = arg('--only').split(','); list = SCRIPTS.filter(e => want.includes(e.id)); const unknown = want.filter(w => !SCRIPTS.some(e => e.id === w)); if (unknown.length) { console.error(`unknown script(s): ${unknown.join(',')}`); process.exit(2); } }
+if (arg('--from')) { const i = list.findIndex(e => e.id === arg('--from')); if (i < 0) { console.error('unknown --from'); process.exit(2); } list = list.slice(i); }
+
+// The server must be up already. Refuse to run against nothing rather than report a pile of timeouts.
+try {
+  const r = await fetch(BASE + '/', { signal: AbortSignal.timeout(3000) });
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+} catch (e) {
+  console.error(`No app at ${BASE} (${e.message}). Start it first (npm run build && npm start), or set MS_BASE. Nothing was run.`);
+  process.exit(3);
+}
+
+function runOne(entry) {
+  const { id: name, cap: capMs } = entry;
+  return new Promise(resolve => {
+    const file = join(QA, `${entry.file}.mjs`);
+    if (!existsSync(file)) { resolve({ name, status: 'missing', code: null, seconds: 0 }); return; }
+    const t0 = Date.now();
+    // detached: the script and every Chrome it launches share a new process group, so the cap kills them all at once.
+    const child = spawn(process.execPath, [file, ...entry.args], { env: { ...process.env, MS_BASE: BASE, QA_MAX_MS: String(capMs), ...(EXTRA_ENV[name] ?? {}) }, stdio: ['ignore', 'pipe', 'pipe'], detached: true });
+    const killGroup = sig => { try { process.kill(-child.pid, sig); } catch { /* group already gone */ } };
+    let out = '';
+    child.stdout.on('data', d => { out += d; process.stdout.write(d); });
+    child.stderr.on('data', d => { out += d; process.stderr.write(d); });
+    let killed = false;
+    const timer = setTimeout(() => { killed = true; killGroup('SIGTERM'); setTimeout(() => killGroup('SIGKILL'), 3000).unref(); }, capMs + GRACE_MS);
+    child.on('close', code => {
+      clearTimeout(timer);
+      killGroup('SIGKILL'); // a Chrome left behind by a crashed script never overlaps the next script
+      writeFileSync(join(LOGS, `${name}.txt`), out);
+      resolve({ name, code, killed, seconds: Math.round((Date.now() - t0) / 100) / 10, t0 });
+    });
+  });
+}
+
+const rows = [];
+console.log(`QA against ${BASE}, ${list.length} scripts, sequential.`);
+for (const entry of list) {
+  const { id: name, cap } = entry;
+  console.log(`\n=== ${name} (watchdog ${cap / 1000} s, hard kill ${(cap + GRACE_MS) / 1000} s) ===`);
+  const r = await runOne(entry);
+  // A result counts only if the script wrote it during this run.
+  const resFile = join(RESULTS, `${entry.result}.json`);
+  let res = null;
+  if (existsSync(resFile) && r.t0 && statSync(resFile).mtimeMs >= r.t0) { try { res = JSON.parse(readFileSync(resFile, 'utf8')); } catch { res = null; } }
+  // Killed at the hard cap without a fresh result: record the timeout as a failed result so it can never read as a pass.
+  if (r.killed && !res) {
+    res = { name, base: BASE, at: new Date().toISOString(), passed: 0, failed: 1, timedOut: true, items: [{ label: `killed by qa/run-all.mjs at ${(cap + GRACE_MS) / 1000} s`, pass: false, detail: 'no result saved by the script' }] };
+    writeFileSync(resFile, JSON.stringify(res, null, 2));
+  }
+  const status = r.status === 'missing' ? 'missing'
+    : r.killed ? 'killed-at-cap'
+    : !res ? 'no-result'
+    : res.timedOut ? 'timed-out'
+    : res.failed > 0 || r.code !== 0 ? 'failed' : 'passed';
+  rows.push({ name, file: `qa/${entry.file}.mjs`, args: entry.args, capMs: cap, status, exit: r.code, seconds: r.seconds, passed: res?.passed ?? null, failed: res?.failed ?? null, failedChecks: res ? res.items.filter(i => !i.pass).map(i => i.label) : [], skipped: res?.skipped ?? res?.notReached ?? [] });
+  console.log(`=== ${name}: ${status} (${r.seconds} s)`);
+}
+
+const bad = rows.filter(r => r.status !== 'passed');
+const summary = { base: BASE, at: new Date().toISOString(), scripts: rows.length, passed: rows.length - bad.length, notPassed: bad.length, rows };
+writeFileSync(join(RESULTS, 'run-all.json'), JSON.stringify(summary, null, 2));
+console.log('\nSummary');
+for (const r of rows) console.log(`${r.status.padEnd(14)} ${r.name.padEnd(15)} ${String(r.passed ?? '-').padStart(4)} pass ${String(r.failed ?? '-').padStart(3)} fail  ${r.seconds} s`);
+console.log(`${summary.passed}/${rows.length} scripts passed.`);
+process.exit(bad.length ? 1 : 0);
+

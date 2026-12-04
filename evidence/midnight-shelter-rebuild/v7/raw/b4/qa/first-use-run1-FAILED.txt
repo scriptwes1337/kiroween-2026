@@ -1,0 +1,7 @@
+first-use run 1 (v7 batch 4 preflight, against 127.0.0.1:4182, bundle index-o3Uj9Zmt.js): 3 passed, 2 failed.
+FAIL  Back: opening -> title  (opening)
+FAIL  script ran without an exception  (locator.click [data-action=begin] timed out: the page was still on the opening)
+Cause: the adapted script assumed Back on the opening returns to the title, as Back on the removed wizard did.
+src/app/flow.ts refuses 'open' from the opening, so Back stays on the same passage. The assertion was changed to the
+actual behaviour (stays on passage opening-1, nothing skipped, same origin); no app code changed. Run 2: 25 passed, 0 failed.
+(The run-1 JSON was overwritten by run 2 before it was copied; this note records its console output.)

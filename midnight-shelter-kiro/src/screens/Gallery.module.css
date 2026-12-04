@@ -1,0 +1,9 @@
+.gallery { height: 100%; display: flex; flex-direction: column; gap: 10px; padding: 12px 24px; min-height: 0; }
+.head { display: flex; justify-content: space-between; align-items: center; }
+.h1 { font-size: 36px; font-weight: 400; color: var(--gold); }
+.grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; flex: 1; min-height: 0; grid-auto-rows: minmax(0, 1fr); }
+.card { display: flex; flex-direction: column; gap: 2px; padding: 8px; border: 2px solid var(--line); border-radius: 8px; background: var(--panel); min-width: 0; min-height: 0; }
+.thumb { width: 100%; aspect-ratio: 16 / 9; height: auto; object-fit: cover; border-radius: 4px; flex: none; min-height: 0; max-height: 120px; }
+.name { font-size: 17px; line-height: 20px; height: 40px; overflow: hidden; }
+.card .label { font-size: 14px; line-height: 16px; height: 32px; overflow: hidden; }
+@media (max-width: 760px) { .gallery { height: auto; padding: 12px; } .grid { grid-template-columns: 1fr 1fr; } .name { height: auto; } .card .label { height: auto; } }

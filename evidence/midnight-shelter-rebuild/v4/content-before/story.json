@@ -1,0 +1,235 @@
+{
+  "scenes": {
+    "story-intro": {
+      "title": "The town that forgot dawn",
+      "chapter": "Kiro Town · Prologue",
+      "video": "town-night",
+      "lines": [
+        {
+          "speaker": "warden",
+          "text": "Kiro Town has not seen dawn in seven nights. We called for our finest wizard. Thank you for coming.",
+          "voice": "warden-warning"
+        },
+        {
+          "speaker": "warden",
+          "text": "Those creatures were our neighbours. The Devil offered to save the people they loved. He took their souls instead.",
+          "voice": "warden-curse"
+        },
+        {
+          "speaker": "narrator",
+          "text": "The notice Rowan carries is the First Contract. Every signature on it locks the clock tower, and every promise burns in a lantern above the Devil's throne."
+        },
+        {
+          "speaker": "player",
+          "text": "Then I will break his contracts. No soul left behind.",
+          "voice": "player-{voice}-promise"
+        }
+      ]
+    },
+    "miso-intro": {
+      "title": "The laughter that would not stop",
+      "chapter": "Chapter I · The cursed carnival",
+      "video": "clown-intro",
+      "lines": [
+        {
+          "speaker": "clown",
+          "text": "A wizard! Do a trick for me. Make the screaming stop.",
+          "voice": "clown-taunt"
+        },
+        {
+          "speaker": "clown",
+          "text": "I only wanted the children to laugh again. He promised they would never be afraid.",
+          "voice": "clown-memory"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elias signed so the children would never be afraid. Write his true name back, and his signature breaks the first lock."
+        }
+      ]
+    },
+    "miso-release": {
+      "title": "A name beneath the paint",
+      "chapter": "First contract broken",
+      "video": "clown-release",
+      "lines": [
+        {
+          "speaker": "clown",
+          "text": "My name was Elias. I remember their laughter now. Please, do not let him take it again.",
+          "voice": "clown-release"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Elias's signature fades from the notice. The first lock breaks, and a lamp relights in the Shelter."
+        },
+        {
+          "speaker": "warden",
+          "text": "Elias is free. The funeral bell is still ringing. Follow it to the graveyard.",
+          "voice": "warden-clown"
+        }
+      ]
+    },
+    "rattle-intro": {
+      "title": "A father at the last grave",
+      "chapter": "Chapter II · The funeral bell",
+      "video": "undertaker-intro",
+      "lines": [
+        {
+          "speaker": "undertaker",
+          "text": "I dug a grave for every neighbour. There is one left. It has your name.",
+          "voice": "undertaker-taunt"
+        },
+        {
+          "speaker": "undertaker",
+          "text": "When the fever came, I stayed. He said he could bring my daughter home.",
+          "voice": "undertaker-memory"
+        },
+        {
+          "speaker": "player",
+          "text": "You preyed on their kindness. Their debts end with me.",
+          "voice": "player-{voice}-defy"
+        }
+      ]
+    },
+    "rattle-release": {
+      "title": "The bell falls silent",
+      "chapter": "Second contract broken",
+      "video": "undertaker-release",
+      "lines": [
+        {
+          "speaker": "undertaker",
+          "text": "I am Tomas. I was afraid she would be alone. Tell her I never stopped looking.",
+          "voice": "undertaker-release"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Two locks broken. The last of the three signatures is in the library, in Mara's ledger."
+        },
+        {
+          "speaker": "warden",
+          "text": "You brought Tomas back. The last contract is hidden in the town library.",
+          "voice": "warden-undertaker"
+        }
+      ]
+    },
+    "moth-intro": {
+      "title": "Every name was someone",
+      "chapter": "Chapter III · The forbidden library",
+      "video": "revenant-intro",
+      "lines": [
+        {
+          "speaker": "revenant",
+          "text": "Every name in this book is a person I could not save. Shall I write yours next?",
+          "voice": "revenant-taunt"
+        },
+        {
+          "speaker": "revenant",
+          "text": "I hid them between the shelves. He promised the fire would never reach them. Then he locked the doors.",
+          "voice": "revenant-memory"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Mara signed so the fire would never reach the families she hid. Write her name back, and the last lock breaks."
+        }
+      ]
+    },
+    "moth-release": {
+      "title": "The promise and the person",
+      "chapter": "Third contract broken",
+      "video": "revenant-release",
+      "lines": [
+        {
+          "speaker": "revenant",
+          "text": "My name is Mara. He owns the promises, not the people. Destroy the first contract in the clock tower.",
+          "voice": "revenant-release"
+        },
+        {
+          "speaker": "narrator",
+          "text": "The library doors unlock. Among the names Mara hid is a girl called Nell, missing since the fever."
+        },
+        {
+          "speaker": "warden",
+          "text": "The three souls are free. But the Devil can bind them again. End this in the clock tower.",
+          "voice": "warden-revenant"
+        }
+      ]
+    },
+    "devil-intro": {
+      "title": "The first contract",
+      "chapter": "Final chapter · The clock tower · Rival 120 WPM",
+      "video": "devil-intro",
+      "lines": [
+        {
+          "speaker": "devil",
+          "text": "You call them curses. I call them agreements. At one hundred and twenty words a minute, let us see what your soul is worth.",
+          "voice": "devil-taunt"
+        },
+        {
+          "speaker": "narrator",
+          "text": "All three locks are broken. Above the throne their three promises still burn, and the Devil holds them close. Burn the First Contract to free them."
+        }
+      ]
+    },
+    "victory": {
+      "title": "No soul left behind",
+      "chapter": "Ending · The first dawn",
+      "video": "town-dawn",
+      "lines": [
+        {
+          "speaker": "devil",
+          "text": "No. Their names belong to me!",
+          "voice": "devil-break"
+        },
+        {
+          "speaker": "narrator",
+          "text": "The First Contract burns and the three lanterns fly free. Tomas finds Nell in the square. Elias hands out paper flowers. Mara reads the ledger aloud, and every name answers.",
+          "note": "The curse is broken."
+        },
+        {
+          "speaker": "warden",
+          "text": "Look! The sun. Elias, Tomas, Mara. You are all here. Kiro Town is alive again!",
+          "voice": "warden-dawn"
+        }
+      ]
+    },
+    "defeat": {
+      "title": "Another soul in the collection",
+      "chapter": "Ending · The town falls",
+      "video": "soul-taken",
+      "lines": [
+        {
+          "speaker": "player",
+          "text": "No! My soul!",
+          "voice": "player-{voice}-death"
+        },
+        {
+          "speaker": "devil",
+          "text": "Such a gifted wizard. Such a generous soul. Welcome to my collection.",
+          "voice": "devil-soul"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Your body falls. The Devil adds your name to the ledger and, with your soul, relights their three promises. Elias, Tomas and Mara are dragged back into their monstrous forms.",
+          "note": "Your soul has been taken."
+        },
+        {
+          "speaker": "devil",
+          "text": "Rise, my faithful. Kiro Town is ours.",
+          "voice": "devil-march"
+        },
+        {
+          "speaker": "narrator",
+          "text": "The Devil leads his restored servants into town. You walk among them. Neighbours scatter into the streets as the screaming begins."
+        }
+      ]
+    }
+  },
+  "speakers": {
+    "warden": "Warden Rowan",
+    "player": "The Wayfarer",
+    "clown": "Grinwick · Elias",
+    "undertaker": "The Pallbearer · Tomas",
+    "revenant": "The Black Veil · Mara",
+    "devil": "The Devil",
+    "narrator": "Kiro Town"
+  }
+}

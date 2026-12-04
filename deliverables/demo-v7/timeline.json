@@ -1,0 +1,413 @@
+[
+  {
+    "id": 0,
+    "name": "origin-elias",
+    "kind": "film",
+    "source": "films/elias-origin.mp4",
+    "sourceStart": 0,
+    "duration": 6.0,
+    "frames": 180,
+    "timelineStart": 0.0,
+    "editorial": "MiniMax-generated story visualization, not a recording of a shipped game scene."
+  },
+  {
+    "id": 1,
+    "name": "origin-tomas",
+    "kind": "film",
+    "source": "films/tomas-origin.mp4",
+    "sourceStart": 0,
+    "duration": 6.0,
+    "frames": 180,
+    "timelineStart": 6.0,
+    "editorial": "MiniMax-generated story visualization, not a recording of a shipped game scene."
+  },
+  {
+    "id": 2,
+    "name": "origin-mara",
+    "kind": "film",
+    "source": "films/mara-origin.mp4",
+    "sourceStart": 0,
+    "duration": 6.0,
+    "frames": 180,
+    "timelineStart": 12.0,
+    "editorial": "MiniMax-generated story visualization, not a recording of a shipped game scene."
+  },
+  {
+    "id": 3,
+    "name": "opening-title",
+    "source": "graphics/opening-title.png",
+    "sourceStart": 0,
+    "duration": 1.5,
+    "frames": 45,
+    "timelineStart": 18.0,
+    "kind": "still",
+    "mode": ""
+  },
+  {
+    "id": 4,
+    "name": "elias-intro",
+    "source": "assets/ember-miso-intro.mp4",
+    "sourceStart": 0,
+    "duration": 7.1,
+    "frames": 213,
+    "timelineStart": 19.5,
+    "kind": "film",
+    "mode": "Game cinematic",
+    "holdLastFrameSeconds": 0.516667
+  },
+  {
+    "id": 5,
+    "name": "how-to",
+    "source": "capture/ordinary.webm",
+    "sourceStart": 31.5755,
+    "duration": 23,
+    "frames": 690,
+    "timelineStart": 26.6,
+    "kind": "game",
+    "mode": "Practice",
+    "performanceStart": 31.6224,
+    "frameCalibration": {
+      "video": 31.5755,
+      "performance": 31.607,
+      "error": 0.0154
+    }
+  },
+  {
+    "id": 6,
+    "name": "enemy-attack",
+    "source": "capture/mechanics.webm",
+    "sourceStart": 60.9,
+    "duration": 3.2,
+    "frames": 96,
+    "timelineStart": 49.6,
+    "kind": "game",
+    "mode": "Practice \u00b7 incoming ultimate",
+    "performanceStart": 60.9,
+    "frameCalibration": {
+      "video": 60.9,
+      "performance": 60.906,
+      "error": 0.006
+    }
+  },
+  {
+    "id": 7,
+    "name": "enemy-impact",
+    "source": "assets/ultimate-clown.mp4",
+    "sourceStart": 2.3,
+    "duration": 3.5,
+    "frames": 105,
+    "timelineStart": 52.8,
+    "kind": "film",
+    "mode": "Game cinematic"
+  },
+  {
+    "id": 8,
+    "name": "enemy-aftermath",
+    "source": "capture/mechanics.webm",
+    "sourceStart": 70.08,
+    "duration": 0.8,
+    "frames": 24,
+    "timelineStart": 56.3,
+    "kind": "game",
+    "mode": "Practice \u00b7 damage + ink curse",
+    "performanceStart": 70.08,
+    "frameCalibration": {
+      "video": 70.08,
+      "performance": 70.072,
+      "error": 0.008
+    }
+  },
+  {
+    "id": 9,
+    "name": "soulfire",
+    "source": "capture/soulfire-training.webm",
+    "sourceStart": 3.95,
+    "duration": 8.0,
+    "frames": 240,
+    "timelineStart": 57.1,
+    "kind": "game",
+    "mode": "Training \u00b7 Soulfire",
+    "performanceStart": 4.0
+  },
+  {
+    "id": 10,
+    "name": "elias-seal",
+    "source": "capture/campaign.webm",
+    "sourceStart": 75.9469,
+    "duration": 9.033333333333333,
+    "frames": 271,
+    "timelineStart": 65.1,
+    "kind": "game",
+    "mode": "Story",
+    "performanceStart": 75.9
+  },
+  {
+    "id": 11,
+    "name": "elias-finish",
+    "source": "assets/finisher-clown.mp4",
+    "sourceStart": 0,
+    "duration": 3.8,
+    "frames": 114,
+    "timelineStart": 74.13333333333334,
+    "kind": "film",
+    "mode": "Game cinematic"
+  },
+  {
+    "id": 12,
+    "name": "elias-free",
+    "source": "assets/ember-miso-release.mp4",
+    "sourceStart": 3,
+    "duration": 2.0,
+    "frames": 60,
+    "timelineStart": 77.93333333333334,
+    "kind": "film",
+    "mode": "In-game cinematic \u00b7 selected excerpt"
+  },
+  {
+    "id": 13,
+    "name": "tomas-intro",
+    "source": "assets/ember-rattle-intro.mp4",
+    "sourceStart": 0,
+    "duration": 7.1,
+    "frames": 213,
+    "timelineStart": 79.93333333333334,
+    "kind": "film",
+    "mode": "Game cinematic",
+    "holdLastFrameSeconds": 0.516667
+  },
+  {
+    "id": 14,
+    "name": "tomas-battle",
+    "source": "capture/campaign.webm",
+    "sourceStart": 129.6234,
+    "duration": 9.9,
+    "frames": 297,
+    "timelineStart": 87.03333333333333,
+    "kind": "game",
+    "mode": "Story \u00b7 condensed campaign",
+    "performanceStart": 129.6,
+    "frameCalibration": {
+      "video": 129.6234,
+      "performance": 129.616,
+      "error": 0.016
+    }
+  },
+  {
+    "id": 15,
+    "name": "tomas-finish",
+    "source": "assets/finisher-undertaker.mp4",
+    "sourceStart": 0,
+    "duration": 3.8,
+    "frames": 114,
+    "timelineStart": 96.93333333333334,
+    "kind": "film",
+    "mode": "Game cinematic"
+  },
+  {
+    "id": 16,
+    "name": "tomas-free",
+    "source": "assets/ember-rattle-release.mp4",
+    "sourceStart": 2.9,
+    "duration": 2.0,
+    "frames": 60,
+    "timelineStart": 100.73333333333333,
+    "kind": "film",
+    "mode": "In-game cinematic \u00b7 selected excerpt"
+  },
+  {
+    "id": 17,
+    "name": "mara-intro",
+    "source": "assets/ember-moth-intro.mp4",
+    "sourceStart": 0,
+    "duration": 7.3,
+    "frames": 219,
+    "timelineStart": 102.73333333333333,
+    "kind": "film",
+    "mode": "Game cinematic",
+    "holdLastFrameSeconds": 0.7166666666666668
+  },
+  {
+    "id": 18,
+    "name": "mara-seal",
+    "source": "capture/campaign.webm",
+    "sourceStart": 188.9,
+    "duration": 6.9,
+    "frames": 207,
+    "timelineStart": 110.03333333333333,
+    "kind": "game",
+    "mode": "Story \u00b7 condensed campaign",
+    "performanceStart": 188.9,
+    "frameCalibration": {
+      "video": 188.9,
+      "performance": 188.898,
+      "error": 0.002
+    }
+  },
+  {
+    "id": 19,
+    "name": "mara-finish",
+    "source": "assets/finisher-revenant.mp4",
+    "sourceStart": 0,
+    "duration": 3.8,
+    "frames": 114,
+    "timelineStart": 116.93333333333334,
+    "kind": "film",
+    "mode": "Game cinematic"
+  },
+  {
+    "id": 20,
+    "name": "mara-free",
+    "source": "assets/ember-moth-release.mp4",
+    "sourceStart": 2.9,
+    "duration": 2.0,
+    "frames": 60,
+    "timelineStart": 120.73333333333333,
+    "kind": "film",
+    "mode": "In-game cinematic \u00b7 selected excerpt"
+  },
+  {
+    "id": 21,
+    "name": "devil-intro",
+    "source": "assets/ember-devil-intro.mp4",
+    "sourceStart": 0,
+    "duration": 7.8,
+    "frames": 234,
+    "timelineStart": 122.73333333333333,
+    "kind": "film",
+    "mode": "Game cinematic",
+    "holdLastFrameSeconds": 1.2166670000000002
+  },
+  {
+    "id": 22,
+    "name": "devil-battle",
+    "source": "capture/campaign.webm",
+    "sourceStart": 256.3,
+    "duration": 8.7,
+    "frames": 261,
+    "timelineStart": 130.53333333333333,
+    "kind": "game",
+    "mode": "Story \u00b7 final boss \u00b7 rival 120 WPM",
+    "performanceStart": 256.3,
+    "frameCalibration": {
+      "video": 254.7,
+      "performance": 254.711,
+      "error": 0.011
+    },
+    "v6Edit": "Begins in the arena after the full-screen Soulfire cut-in; continues through ward break, seal and winning impact."
+  },
+  {
+    "id": 23,
+    "name": "devil-finish",
+    "source": "assets/finisher-devil.mp4",
+    "sourceStart": 0,
+    "duration": 4.0,
+    "frames": 120,
+    "timelineStart": 139.23333333333332,
+    "kind": "film",
+    "mode": "Game cinematic"
+  },
+  {
+    "id": 24,
+    "name": "dawn",
+    "source": "assets/ember-victory.mp4",
+    "sourceStart": 0,
+    "duration": 7.8,
+    "frames": 234,
+    "timelineStart": 143.23333333333332,
+    "kind": "film",
+    "mode": "In-game cinematic \u00b7 selected excerpt"
+  },
+  {
+    "id": 25,
+    "name": "reunion",
+    "source": "films/dawn-reunion.mp4",
+    "sourceStart": 1,
+    "duration": 1.3,
+    "frames": 39,
+    "timelineStart": 151.03333333333333,
+    "kind": "film",
+    "mode": "Story ending",
+    "editorial": "MiniMax-animated reunion replacing the previous still; demo-only visualization."
+  },
+  {
+    "id": 26,
+    "name": "friends-lobby",
+    "source": "capture/duel-host.webm",
+    "sourceStart": 2.2344,
+    "duration": 2.0,
+    "frames": 60,
+    "timelineStart": 152.33333333333334,
+    "kind": "duel",
+    "mode": "Friend battle \u00b7 edited",
+    "guestSource": "capture/duel-guest.webm",
+    "guestStart": 2.0225
+  },
+  {
+    "id": 27,
+    "name": "friends-battle",
+    "source": "capture/duel-host.webm",
+    "sourceStart": 8.9344,
+    "duration": 7.0,
+    "frames": 210,
+    "timelineStart": 154.33333333333334,
+    "kind": "duel",
+    "mode": "Friend battle \u00b7 edited",
+    "guestSource": "capture/duel-guest.webm",
+    "guestStart": 8.7225
+  },
+  {
+    "id": 28,
+    "name": "build-features",
+    "source": "graphics/build-features.png",
+    "sourceStart": 0,
+    "duration": 5.8,
+    "frames": 174,
+    "timelineStart": 161.33333333333334,
+    "kind": "still",
+    "mode": "Saved project evidence"
+  },
+  {
+    "id": 29,
+    "name": "build-spec",
+    "source": "graphics/build-spec.png",
+    "sourceStart": 0,
+    "duration": 2.8,
+    "frames": 84,
+    "timelineStart": 167.13333333333333,
+    "kind": "still",
+    "mode": "Saved project evidence"
+  },
+  {
+    "id": 30,
+    "name": "build-steering",
+    "source": "graphics/build-steering.png",
+    "sourceStart": 0,
+    "duration": 2.4,
+    "frames": 72,
+    "timelineStart": 169.93333333333334,
+    "kind": "still",
+    "mode": "Saved project evidence"
+  },
+  {
+    "id": 31,
+    "name": "build-hook",
+    "source": "graphics/build-hook.png",
+    "sourceStart": 0,
+    "duration": 4.0,
+    "frames": 120,
+    "timelineStart": 172.33333333333334,
+    "kind": "still",
+    "mode": "Saved project evidence"
+  },
+  {
+    "id": 32,
+    "name": "closing",
+    "source": "graphics/endcard.png",
+    "sourceStart": 0,
+    "duration": 3.2,
+    "frames": 96,
+    "timelineStart": 176.33333333333334,
+    "kind": "still",
+    "mode": ""
+  }
+]

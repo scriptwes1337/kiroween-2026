@@ -1,0 +1,10 @@
+.dialog {
+  background: var(--panel); color: var(--ink); border: 2px solid var(--gold); border-radius: 10px; padding: 24px 28px;
+  width: min(560px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); overflow: auto; font-size: var(--fs-body);
+}
+.dialog::backdrop { background: rgb(5 3 6 / 0.72); }
+.title { font-size: 30px; font-weight: 400; margin-bottom: 12px; color: var(--gold); }
+.hint { border-color: var(--teal); }
+.hint .title { color: var(--teal); }
+.dialog p { font-size: var(--fs-lead); margin-bottom: 18px; }
+.dialog :global(.dlg-actions) { display: flex; gap: 12px; flex-wrap: wrap; }

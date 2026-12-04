@@ -1,0 +1,37 @@
+{
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T15:16:20.854Z",
+  "scripts": 2,
+  "passed": 1,
+  "notPassed": 1,
+  "rows": [
+    {
+      "name": "loss-retry",
+      "file": "qa/loss-retry.mjs",
+      "args": [],
+      "capMs": 180000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 32.7,
+      "passed": 51,
+      "failed": 1,
+      "failedChecks": [
+        "no page errors"
+      ],
+      "skipped": []
+    },
+    {
+      "name": "story-wins",
+      "file": "qa/story-wins.mjs",
+      "args": [],
+      "capMs": 375000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 239.6,
+      "passed": 22,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    }
+  ]
+}

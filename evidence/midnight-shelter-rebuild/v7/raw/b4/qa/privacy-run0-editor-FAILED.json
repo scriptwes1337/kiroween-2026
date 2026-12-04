@@ -1,0 +1,16 @@
+{
+  "name": "privacy",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T21:23:50.517Z",
+  "passed": 0,
+  "failed": 1,
+  "items": [
+    {
+      "label": "the privacy run completed without an exception",
+      "pass": false,
+      "detail": "page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-screen-name=wizard]') to be visible\u001b[22m\n\n    at /Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro/qa/privacy.mjs:105:11"
+    }
+  ],
+  "deferred": null,
+  "wallSeconds": 11.1
+}

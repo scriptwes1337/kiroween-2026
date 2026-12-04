@@ -1,0 +1,116 @@
+{
+  "name": "privacy",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T11:55:36.893Z",
+  "passed": 20,
+  "failed": 1,
+  "items": [
+    {
+      "label": "solo: wizard, prologue and training lesson 1 played with real keys",
+      "pass": true,
+      "detail": "25 keys, ended stopWhen"
+    },
+    {
+      "label": "solo: practice battle played with real typing",
+      "pass": true,
+      "detail": "103 keys, ended timeout, 7 distinct card/cast texts"
+    },
+    {
+      "label": "A: every HTTP(S) request goes to the app origin only",
+      "pass": true,
+      "detail": "origins: http://127.0.0.1:4182; 80 requests (Playwright 40, CDP 40); other schemes: none"
+    },
+    {
+      "label": "A: request path categories are only static app assets (+vite dev modules)",
+      "pass": true,
+      "detail": "{\"document\":6,\"assets\":24,\"video\":32,\"fonts\":18}"
+    },
+    {
+      "label": "A: every request is GET (no POST/PUT/beacon)",
+      "pass": true,
+      "detail": "{\"GET\":80}"
+    },
+    {
+      "label": "A: no request carries a body",
+      "pass": true,
+      "detail": "80 checked"
+    },
+    {
+      "label": "A: no Ping/beacon, Fetch-to-elsewhere or Preflight request types",
+      "pass": true,
+      "detail": "{\"Document\":3,\"Script\":3,\"Stylesheet\":3,\"Image\":20,\"Font\":9,\"Media\":2}"
+    },
+    {
+      "label": "A: no service worker registered or used",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "A: no request URL, body or header contains the markers (name, pronouns, bio)",
+      "pass": true,
+      "detail": "80 requests scanned"
+    },
+    {
+      "label": "A: no request contains any typed battle sentence",
+      "pass": true,
+      "detail": "7 texts checked"
+    },
+    {
+      "label": "A: solo play opens no game WebSocket (/ws)",
+      "pass": true,
+      "detail": "game sockets 0; other sockets: none"
+    },
+    {
+      "label": "A: any other socket is only the same-origin Vite HMR channel and carries no marker or typed text",
+      "pass": true,
+      "detail": "no sockets at all"
+    },
+    {
+      "label": "B: profile key holds the wizard name, pronouns and bio markers (local-only by design)",
+      "pass": true,
+      "detail": "{\"name\":\"PRIVMARK_NAME_7q\",\"pronouns\":\"PRIVMARK_PRONOUN_7q\",\"bio\":\"PRIVMARK_BIO_7q lamp-keeper of nowhere\",\"skin\":\"sand\",\"hairStyle\":\"short\",\"hairColor\":\"brown\""
+    },
+    {
+      "label": "B: documented shape: top keys v,wizard,settings,progress",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "B: wizard keys = name, pronouns, bio, voice + 8 look enums",
+      "pass": true,
+      "detail": "[\"bio\",\"build\",\"gear\",\"hairColor\",\"hairStyle\",\"height\",\"name\",\"pronouns\",\"robe\",\"skin\",\"staff\",\"voice\"]"
+    },
+    {
+      "label": "B: settings keys",
+      "pass": true,
+      "detail": "[\"effects\",\"master\",\"music\",\"muted\",\"reducedMotion\",\"typoAssist\",\"voice\"]"
+    },
+    {
+      "label": "B: progress keys",
+      "pass": true,
+      "detail": "[\"completed\",\"seenHints\",\"seenScenes\",\"trainingDone\",\"wizardSaved\"]"
+    },
+    {
+      "label": "B: localStorage has exactly the one profile key; nothing in sessionStorage, cookies, IndexedDB, CacheStorage or service workers",
+      "pass": true,
+      "detail": "{\"ls\":[\"midnightShelterKiro.profile.v1\"],\"ss\":[],\"cookies\":0,\"idb\":[],\"caches\":[],\"sw\":[]}"
+    },
+    {
+      "label": "B: no typed battle sentence or typed word (>= 4 chars) is stored anywhere",
+      "pass": true,
+      "detail": "7 texts, 13 distinct words checked; words equal to profile vocabulary (not typed text): none"
+    },
+    {
+      "label": "B: after a reload the saved profile is restored in the wizard",
+      "pass": true,
+      "detail": "[\"PRIVMARK_NAME_7q\",\"PRIVMARK_PRONOUN_7q\",\"PRIVMARK_BIO_7q lamp-keeper of nowhere\"]"
+    },
+    {
+      "label": "the privacy run completed without an exception",
+      "pass": false,
+      "detail": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-action=duel-join]')\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"submit\" data-action=\"duel-join\" class=\"_btn_285h4_1 _ghost_285h4_13\">Join</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to "
+    }
+  ],
+  "deferred": null,
+  "wallSeconds": 73
+}

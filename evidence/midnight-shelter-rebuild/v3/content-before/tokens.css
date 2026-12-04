@@ -1,0 +1,35 @@
+/* Design tokens. Every colour pair used for text is at least 4.5:1 on its background (checked in qa/layout.mjs). */
+@font-face { font-family: 'IM Fell English'; src: url('/fonts/im-fell-english/IMFeENrm28P.ttf') format('truetype'); font-display: swap; }
+@font-face { font-family: 'Courier Prime'; src: url('/fonts/courier-prime/CourierPrime-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Courier Prime'; src: url('/fonts/courier-prime/CourierPrime-Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+
+:root {
+  --bg: #0a0709;
+  --bg-2: #120c10;
+  --panel: #1a1118;
+  --panel-2: #26192a;
+  --line: #5a3d4c;
+  --ink: #f3ebdd;
+  --muted: #c4b6a7;
+  --gold: #e6b655;
+  --gold-ink: #1b1206;
+  --blood: #c63a2c;
+  --blood-text: #ff8f7d;
+  --teal: #4fd1c1;
+  --violet: #c1abff;
+  --good: #8fe0a0;
+
+  --font-display: 'IM Fell English', Georgia, 'Times New Roman', serif;
+  --font-mono: 'Courier Prime', 'Courier New', monospace;
+
+  --fs-label: 14px;
+  --fs-body: 18px;
+  --fs-type: 22px;
+  --fs-lead: 24px;
+  --fs-title: 52px;
+
+  --target: 44px;
+  --gap: 12px;
+  --radius: 6px;
+  --focus-ring: 0 0 0 3px var(--bg), 0 0 0 6px var(--gold);
+}

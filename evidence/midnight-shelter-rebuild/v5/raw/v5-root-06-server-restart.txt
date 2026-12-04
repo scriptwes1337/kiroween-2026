@@ -1,0 +1,22 @@
+2026-12-03T16:04:25Z
+old pid 89534
+new pid 23010
+23010     1 /opt/homebrew/opt/node@22/bin/node --experimental-strip-types server/index.ts
+n/Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro
+node    23010 wellesley   14u  IPv4 0xee12d78a8579e001      0t0  TCP 127.0.0.1:4182 (LISTEN)
+index-DfABliJ5.js
+index-zT6_a0M0.css
+content-security-policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' ws://127.0.0.1:4182 wss://127.0.0.1:4182; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
+x-content-type-options: nosniff
+/v5/npc/warden-rowan.webp 200 image/webp 127724
+/v5/scenes/journey-map.webp 200 image/webp 290694
+/v5/scenes/dawn-reunion.webp 200 image/webp 389332
+/v5/video/ember-seal.mp4 200 video/mp4 1398035
+/v5/video/ember-seal.webp 200 image/webp 72050
+/audio/reactions-v4/clown-cast-01.m4a 200 audio/mp4 25469
+/audio/voices-v4/devil-taunt.m4a 200 audio/mp4 175416
+/v4/video/clown.mp4 200 video/mp4 2846414
+HTTP/1.1 206 Partial Content
+content-range: bytes 0-99/1647031
+ok
+WS first message t=room code length 6

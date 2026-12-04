@@ -1,0 +1,7 @@
+# first attempt failed the CSP check because Node fetch drops a Host header; the check now uses http.request
+Midnight Shelter (rebuild) on http://127.0.0.1:4193/  duel hosts: localhost, 127.0.0.1, [::1], duel.example.test  public origin: https://duel.example.test  trusted proxies: 1
+PASS  proxy-forwarded upgrade for the public origin (Host + Origin as Traefik passes them): open
+PASS  same, foreign Origin: 403
+PASS  unknown Host: 403
+PASS  CSP names wss://duel.example.test for the public host
+exit 0

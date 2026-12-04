@@ -1,0 +1,198 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+`toBattle` already flips duel events so that `a` is always the viewer. The hook only needs to play each new event id once through `actionsFor`, with `foe: 'wizard'`.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The only typecheck errors are in the engine owner's new `tests/engine-combat-v3.test.ts`, which they're still writing. `DuelSlot.tsx` compiles cleanly. I'll confirm that no file of mine has errors.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Sub-agent: general-task-execution
+[tool] status: InProgress
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] Run Command
+[tool] status: Pending
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+I'll confirm `v3-combat` has the watchdog at `QA_MAX_MS`, so it saves before run-all's hard kill. Then I'll make run-all copy any existing results aside before a run overwrites them.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Next is the story review against the media. I'll confirm `story.json` is still as I left it, the snapshot test is green, and the release-scene videos don't contradict the new narrator lines.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Integration prep is done on my side, with two blockers that need decisions. I ran no browser, build, full suite or server restart, and nothing is staged or committed.
+
+**Blockers:**
+- **B1 – duel rule conflict.** The engine owner's v3 tests say "a broken ward no longer stops a side from typing and casting". That reverses the broken-ward duel lockout in REQ-DUE-03, which `qa/duel.mjs lockout` still asserts. Someone needs to decide which rule stands; I'll then update the spec and rewrite that QA mode once the engine freezes.
+- **B2 – WizardScreen mode chooser.** The screen has no painted/custom chooser yet. I proposed the contract `fieldset[data-group=avatarMode]` with options `painted`/`custom`, following the screen's existing `data-group` pattern. `qa/wizard.mjs` fails explicitly until the UI owner adds it.
+
+**What changed:**
+- **Duel audio:** the duel screen played no sound at all before. Each new duel event now goes once through the media owner's sound director with `foe: 'wizard'`, so both sides use the player attack/hit sounds and no boss voice plays. Typecheck is clean.
+- **QA appearance checks (wizard, privacy, duel):**
+  - They now expect exactly the 10 whitelisted keys. Every value must be a plain word, so no URLs, and pronouns and bio are still asserted absent.
+  - `qa/wizard.mjs` used to write pronouns and bio straight into localStorage; it now types them into the real wizard fields. It also checks that a new wizard starts in painted mode, then picks Custom explicitly before testing appearance options.
+  - The core duel makes one player painted (Morrow) and keeps the other on an old save. It checks that both looks are sent and echoed back by the server correctly.
+- **`qa/v3-combat.mjs`** (written by a narrow Kiro sub-agent limited to that one file; syntax-checked, **not run**). It checks:
+  - you can keep choosing and casting while your final seal is in flight, and still win when it lands;
+  - typing still works with a lethal hit incoming;
+  - pause freezes the lane, the rival meter and the seal timer;
+  - reduced motion stops animations but keeps the information;
+  - the rival's windup, flight and recovery are visible;
+  - the rival really types at 120 WPM (10 characters a second, within 10%);
+  - no raw IDs, `undefined` or `NaN` appear on screen.
+
+  Anything the UI doesn't show yet fails as "PENDING UI CONTRACT", and unreached scenarios fail as "NOT REACHED"; neither ever passes.
+- **`qa/run-all.mjs`:**
+  - Adds `v3-combat` (180 s budget) and the media owner's `v3-media` (240 s), for 21 entries.
+  - Before each run it copies existing results to `qa/results/previous/<timestamp>/`.
+  - I added that folder to the app's `.gitignore`.
+- **Story review:** no rewrite needed. The release videos show the binding chain breaking, the night staying dark because the town isn't saved yet, and Tomas holding his daughter's ribbon, all consistent with the narration. The Devil is still 120 WPM in the engine, so his spoken taunt stays true.
+- **Focused checks:** content, profile and protocol tests 42/42, typecheck clean, and `node --check` passes on the five QA scripts I touched.
+
+**For other owners:**
+- **Media:** the director's `ultimate` case ignores which side cast it, so in a duel the opponent's Soulfire plays your own wizard's ultimate voice.
+- **UI and media:** old plum colours are still hard-coded in `Stage.module.css`, `Meter.module.css`, `WizardSvg.tsx` and `Portraits.tsx`.
+- **Battle UI:** the rival windup text may print unrounded decimals, which `v3-combat` checks for and may fail on.
+
+**Still to run once every owner freezes:**
+1. Full typecheck, tests and build.
+2. Media verification of the original 101 files plus the additive manifest.
+3. Provenance check.
+4. Restart the 4182 preview job, then the 21-entry QA aggregate.
+
+The root-implementation log is archived as `kiro-v3-root-implementation.txt`; this turn's log is still being written.
+
+Everything is in `evidence/midnight-shelter-rebuild/v3/`:
+- integration-prep.md
+- root-implementation.md

@@ -1,0 +1,89 @@
+# Final checks, verification reel and evidence updates for reaction policy v2. Temporary helper.
+import json, re, subprocess, hashlib, os
+ROOT = '/Users/wellesley/hackathons/last-bus-teletext-v2/'
+APP = ROOT + 'midnight-shelter-kiro/'
+EV = ROOT + 'evidence/midnight-shelter-rebuild/'
+LOG = open('/tmp/kiro-nv-v2.log', 'a')
+def log(s): print(s); LOG.write(s + '\n'); LOG.flush()
+def run(a): return subprocess.run(a, capture_output=True, text=True, errors='replace')
+sha = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
+log('--- final checks')
+# Baselines and story files unchanged.
+for man in ['media-manifest.sha256', 'media-additions.sha256']:
+    r = run(['shasum', '-a', '256', '-c', EV + man, '--quiet']) if False else subprocess.run(['shasum', '-a', '256', '-c', EV + man, '--quiet'], cwd=APP + 'public', capture_output=True, text=True)
+    log(f'{man}: ' + ('OK' if r.returncode == 0 else 'FAILED ' + r.stdout[:200]))
+story = json.load(open(EV + 'v4-story-source-jobs.json'))
+bad = [r['key'] for r in story['records'] if sha(APP + 'public/audio/voices-v4/' + r['key'] + '.m4a') != r['ingest']['sha256']]
+log(f'25 story files unchanged: {not bad} {bad}')
+before13 = dict((l.split()[1], l.split()[0]) for l in open('/tmp/kiro-nv-v2-before13.txt'))
+changed13 = [p for p, h in before13.items() if sha(APP + 'public/' + p) != h]
+log(f'13 earlier accepts unchanged: {not changed13}')
+# All accepted reaction files: format, decode, signal, uniqueness.
+files = sorted(f for f in os.listdir(APP + 'public/audio/reactions-v4') if f.endswith('.m4a'))
+hashes = {}
+for f in files:
+    p = APP + 'public/audio/reactions-v4/' + f
+    pr = run(['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_name,sample_rate,channels', '-of', 'csv=p=0', p]).stdout.strip()
+    derr = len(run(['ffmpeg', '-v', 'error', '-i', p, '-f', 'null', '-']).stderr.strip().splitlines())
+    st = run(['ffmpeg', '-hide_banner', '-i', p, '-af', 'astats=metadata=1:reset=0,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=-', '-f', 'null', '-']).stdout
+    rms = float(re.findall(r'RMS_level=(\S+)', st)[-1])
+    if pr != 'aac,44100,1' or derr or rms < -60: log(f'BAD {f} {pr} {derr} {rms}')
+    hashes[f] = sha(p)
+log(f'accepted reaction files: {len(files)}, distinct hashes {len(set(hashes.values()))}, all mono AAC 44.1 kHz with 0 decode errors and signal')
+# Verification reel: all 54 whole source performances (as generated), key order, 1 s gaps, mono 44.1 kHz PCM.
+jobs = json.load(open(EV + 'v4-reaction-source-jobs.json'))
+takes = sorted(((o['key'], o, r['kind']) for r in jobs['records'] for o in r['outputs']), key=lambda x: x[0])
+T = '/tmp/kiro-nv-reel/'; os.makedirs(T, exist_ok=True)
+run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', '1', '-c:a', 'pcm_s16le', T + '_s.wav'])
+lst = open(T + 'list.txt', 'w'); lst.write(f"file '{T}_s.wav'\n")
+offs = []; t = 44100
+for key, o, kind in takes:
+    w = T + key + '.wav'
+    run(['ffmpeg', '-v', 'error', '-y', '-i', o['path'], '-ac', '1', '-ar', '44100', '-c:a', 'pcm_s16le', w])
+    ns = int(run(['ffprobe', '-v', 'error', '-select_streams', 'a:0', '-show_entries', 'stream=duration_ts', '-of', 'csv=p=0', w]).stdout.strip())
+    offs.append({'key': key, 'kind': kind, 'versionId': o['versionId'], 'start': round(t / 44100, 3), 'end': round((t + ns) / 44100, 3), 'expected': 'wordless ' + kind})
+    t += ns + 44100
+    lst.write(f"file '{w}'\nfile '{T}_s.wav'\n")
+lst.close()
+REEL = '/Users/wellesley/Movies/Hub/Projects/Untitled Project/inputs/v4-reactions-verification.wav'
+os.makedirs(os.path.dirname(REEL), exist_ok=True)
+run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', T + 'list.txt', '-c:a', 'pcm_s16le', '-ar', '44100', '-ac', '1', REEL])
+reel = {'path': REEL, 'format': 'PCM 16-bit, 44.1 kHz, mono', 'durationSeconds': round(t / 44100, 3), 'sha256': sha(REEL),
+        'layout': '1 s silence, then each of the 54 whole source performances (as generated, unprocessed, including not-yet-accepted candidates) in key order, each followed by 1 s silence; no labels',
+        'offsets': offs}
+log(f"reaction verification reel: {REEL} {reel['durationSeconds']} s sha {reel['sha256'][:16]}")
+for x in offs: log(f"  {x['key']:26} {x['start']:8.3f} {x['end']:8.3f}")
+run(['rm', '-rf', T])
+# Evidence: policy v2 per take (earlier ingest kept as history).
+res = json.load(open('/tmp/kiro-nv-v2-results.json'))
+for r in jobs['records']:
+    for o in r['outputs']:
+        old = o.get('ingest') or {}
+        if old.get('status') == 'accepted':
+            o['ingestV2'] = {'policy': 'v2', 'status': 'accepted', 'note': 'accepted under policy v1; file bytes unchanged under v2', 'sha256': old.get('sha256')}
+            continue
+        v = res[o['key']]
+        o['ingestV2'] = {'policy': 'v2', **{k: v[k] for k in v if k not in ('probe',)}}
+        if v['status'] == 'accepted': o['ingestV2']['output'] = v['output']
+acc = [o['key'] for r in jobs['records'] for o in r['outputs'] if o['ingestV2']['status'] == 'accepted']
+flag = [o['key'] for r in jobs['records'] for o in r['outputs'] if o['ingestV2']['status'] != 'accepted']
+jobs['policyV2'] = {
+    'date': '2026-12-03', 'by': 'Kiro CLI', 'supersedes': 'v1 strict duration and relative edge guards (root decision: natural complete performances)',
+    'bounds': {'cast/hurt/ultimate/death': {'minSeconds': 0.2, 'maxSeconds': 3.0, 'reportAboveSeconds': 2.5}, 'laugh': {'minSeconds': 0.6, 'maxSeconds': 4.5, 'reportAboveSeconds': 4.0}},
+    'rules': [
+        'whole natural performance preferred; internal pauses, breath and quiet room tone are not defects',
+        'edge artefact = burst <= 0.2 s within 50 ms of the file start or end, isolated by >= 0.1 s from the voice; it lies outside the kept region (no filtering)',
+        'truncated = voice touching a file edge while that 10 ms edge window is > adaptive threshold + 6 dB (absolute level, not relative to the peak), or sustained non-decaying voice at the edge',
+        'if the whole is truncated or outside the bounds, one clearly complete event of the same category (quiet >= 50 ms before and >= 150 ms after inside the file, main event) may be used; otherwise flag',
+        'isolated spike > 30 dB over the active median lasting <= 20 ms: flag (beyond gentle cleanup)',
+        'processing: 50 ms lead and 150 ms tail (room tone from the source where available, else digital silence pad), fades only over that non-vocal lead/tail, mono, linear gain to -22 LUFS capped at -2.5 dBFS peak, no limiter, no pitch/speed/EQ, AAC 128k 44.1 kHz; quieter results are accepted and reported',
+    ],
+    'counts': {'takes': 54, 'accepted': len(acc), 'flaggedForRegeneration': len(flag), 'acceptedV1Unchanged': 13, 'newlyAcceptedV2': len(acc) - 13},
+    'flagged': flag, 'verificationReel': reel}
+jobs['summary'].update({'policy': 'v2', 'acceptedV2': len(acc), 'flaggedV2': len(flag), 'finalHashesDistinctV2': len(set(hashes.values()))})
+json.dump(jobs, open(EV + 'v4-reaction-source-jobs.json', 'w'), ensure_ascii=False, indent=1)
+prov = json.load(open(EV + 'media-voices-v4-provenance.json'))
+prov['policyV2'] = {'finalized': False, 'allSeventyNineReady': False, 'status': f'PENDING: {len(acc)} of 54 reactions accepted under policy v2; {len(flag)} flagged for regeneration; the 79-file manifest is not written',
+                    'acceptedReactionFiles': {f: hashes[f] for f in files}, 'flagged': flag}
+json.dump(prov, open(EV + 'media-voices-v4-provenance.json', 'w'), ensure_ascii=False, indent=1)
+log(f'evidence updated: accepted {len(acc)}, flagged {len(flag)}')

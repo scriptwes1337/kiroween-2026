@@ -1,0 +1,382 @@
+{
+ "accepted": 13,
+ "rejected": 41,
+ "accList": [
+  "devil-cast-01",
+  "revenant-death-01",
+  "revenant-hurt-01",
+  "revenant-laugh-02",
+  "revenant-cast-01",
+  "revenant-cast-03",
+  "clown-ultimate-01",
+  "clown-laugh-02",
+  "player-ash-laugh-01",
+  "clown-hurt-02",
+  "clown-cast-01",
+  "player-ash-cast-03",
+  "player-ember-hurt-01"
+ ],
+ "rejList": [
+  "devil-death-01",
+  "devil-ultimate-01",
+  "devil-hurt-01",
+  "devil-hurt-02",
+  "devil-laugh-01",
+  "devil-laugh-02",
+  "devil-cast-02",
+  "devil-cast-03",
+  "revenant-ultimate-01",
+  "revenant-hurt-02",
+  "revenant-laugh-01",
+  "undertaker-death-01",
+  "undertaker-laugh-01",
+  "undertaker-laugh-02",
+  "revenant-cast-02",
+  "undertaker-ultimate-01",
+  "undertaker-hurt-01",
+  "undertaker-hurt-02",
+  "undertaker-cast-01",
+  "undertaker-cast-02",
+  "undertaker-cast-03",
+  "clown-death-01",
+  "clown-laugh-01",
+  "player-ash-ultimate-01",
+  "player-ash-hurt-01",
+  "player-ash-hurt-02",
+  "player-ash-laugh-02",
+  "clown-hurt-01",
+  "clown-cast-02",
+  "clown-cast-03",
+  "player-ash-death-01",
+  "player-ash-cast-01",
+  "player-ash-cast-02",
+  "player-ember-death-01",
+  "player-ember-hurt-02",
+  "player-ember-ultimate-01",
+  "player-ember-laugh-01",
+  "player-ember-laugh-02",
+  "player-ember-cast-01",
+  "player-ember-cast-02",
+  "player-ember-cast-03"
+ ],
+ "pools": {
+  "devil": {
+   "death": {
+    "accepted": 0,
+    "required": 1,
+    "complete": false,
+    "acceptedKeys": [],
+    "rejectedKeys": [
+     "devil-death-01"
+    ]
+   },
+   "ultimate": {
+    "accepted": 0,
+    "required": 1,
+    "complete": false,
+    "acceptedKeys": [],
+    "rejectedKeys": [
+     "devil-ultimate-01"
+    ]
+   },
+   "hurt": {
+    "accepted": 0,
+    "required": 2,
+    "complete": false,
+    "acceptedKeys": [],
+    "rejectedKeys": [
+     "devil-hurt-01",
+     "devil-hurt-02"
+    ]
+   },
+   "laugh": {
+    "accepted": 0,
+    "required": 2,
+    "complete": false,
+    "acceptedKeys": [],
+    "rejectedKeys": [
+     "devil-laugh-01",
+     "devil-laugh-02"
+    ]
+   },
+   "cast": {
+    "accepted": 1,
+    "required": 3,
+    "complete": false,
+    "acceptedKeys": [
+     "devil-cast-01"
+    ],
+    "rejectedKeys": [
+     "devil-cast-02",
+     "devil-cast-03"
+    ]
+   }
+  },
+  "revenant": {
+   "death": {
+    "accepted": 1,
+    "required": 1,
+    "complete": true,
+    "acceptedKeys": [
+     "revenant-death-01"
+    ],
+    "rejectedKeys": []
+   },
+   "ultimate": {
+    "accepted": 0,
+    "required": 1,
+    "complete": false,
+    "acceptedKeys": [],
+    "rejectedKeys": [
+     "revenant-ultimate-01"
+    ]
+   },
+   "hurt": {
+    "accepted": 1,
+    "required": 2,
+    "complete": false,
+    "acceptedKeys": [
+     "revenant-hurt-01"
+    ],
+    "rejectedKeys": [
+     "revenant-hurt-02"
+    ]
+   },
+   "laugh": {
+    "accepted": 1,
+    "required": 2,
+    "complete": false,
+    "acceptedKeys": [
+     "revenant-laugh-02"
+    ],
+    "rejectedKeys": [
+     "revenant-laugh-01"
+    ]
+   },
+   "cast": {
+    "accepted": 2,
+    "required": 3,
+    "complete": false,
+    "acceptedKeys": [
+     "revenant-cast-01",
+     "revenant-cast-03"
+    ],
+    "rejectedKeys": [
+     "revenant-cast-02"
+    ]
+   }
+  },
+  "undertaker": {
+   "death": {
+    "accepted": 0,
+    "required": 1,
+    "complete": false,
+    "acceptedKeys": [],
+    "rejectedKeys": [
+     "undertaker-death-01"
+    ]
+   },
+   "laugh": {
+    "accepted": 0,
+    "required": 2,
+    "complete": false,
+    "acceptedKeys": [],
+    "rejectedKeys": [
+     "undertaker-laugh-01",
+     "undertaker-laugh-02"
+    ]
+   },
+   "ultimate": {
+    "accepted": 0,
+    "required": 1,
+    "complete": false,
+    "acceptedKeys": [],
+    "rejectedKeys": [
+     "undertaker-ultimate-01"
+    ]
+   },
+   "hurt": {
+    "accepted": 0,
+    "required": 2,
+    "complete": false,
+    "acceptedKeys": [],
+    "rejectedKeys": [
+     "undertaker-hurt-01",
+     "undertaker-hurt-02"
+    ]
+   },
+   "cast": {
+    "accepted": 0,
+    "required": 3,
+    "complete": false,
+    "acceptedKeys": [],
+    "rejectedKeys": [
+     "undertaker-cast-01",
+     "undertaker-cast-02",
+     "undertaker-cast-03"
+    ]
+   }
+  },
+  "clown": {
+   "ultimate": {
+    "accepted": 1,
+    "required": 1,
+    "complete": true,
+    "acceptedKeys": [
+     "clown-ultimate-01"
+    ],
+    "rejectedKeys": []
+   },
+   "death": {
+    "accepted": 0,
+    "required": 1,
+    "complete": false,
+    "acceptedKeys": [],
+    "rejectedKeys": [
+     "clown-death-01"
+    ]
+   },
+   "laugh": {
+    "accepted": 1,
+    "required": 2,
+    "complete": false,
+    "acceptedKeys": [
+     "clown-laugh-02"
+    ],
+    "rejectedKeys": [
+     "clown-laugh-01"
+    ]
+   },
+   "hurt": {
+    "accepted": 1,
+    "required": 2,
+    "complete": false,
+    "acceptedKeys": [
+     "clown-hurt-02"
+    ],
+    "rejectedKeys": [
+     "clown-hurt-01"
+    ]
+   },
+   "cast": {
+    "accepted": 1,
+    "required": 3,
+    "complete": false,
+    "acceptedKeys": [
+     "clown-cast-01"
+    ],
+    "rejectedKeys": [
+     "clown-cast-02",
+     "clown-cast-03"
+    ]
+   }
+  },
+  "player-ash": {
+   "ultimate": {
+    "accepted": 0,
+    "required": 1,
+    "complete": false,
+    "acceptedKeys": [],
+    "rejectedKeys": [
+     "player-ash-ultimate-01"
+    ]
+   },
+   "hurt": {
+    "accepted": 0,
+    "required": 2,
+    "complete": false,
+    "acceptedKeys": [],
+    "rejectedKeys": [
+     "player-ash-hurt-01",
+     "player-ash-hurt-02"
+    ]
+   },
+   "laugh": {
+    "accepted": 1,
+    "required": 2,
+    "complete": false,
+    "acceptedKeys": [
+     "player-ash-laugh-01"
+    ],
+    "rejectedKeys": [
+     "player-ash-laugh-02"
+    ]
+   },
+   "death": {
+    "accepted": 0,
+    "required": 1,
+    "complete": false,
+    "acceptedKeys": [],
+    "rejectedKeys": [
+     "player-ash-death-01"
+    ]
+   },
+   "cast": {
+    "accepted": 1,
+    "required": 3,
+    "complete": false,
+    "acceptedKeys": [
+     "player-ash-cast-03"
+    ],
+    "rejectedKeys": [
+     "player-ash-cast-01",
+     "player-ash-cast-02"
+    ]
+   }
+  },
+  "player-ember": {
+   "death": {
+    "accepted": 0,
+    "required": 1,
+    "complete": false,
+    "acceptedKeys": [],
+    "rejectedKeys": [
+     "player-ember-death-01"
+    ]
+   },
+   "hurt": {
+    "accepted": 1,
+    "required": 2,
+    "complete": false,
+    "acceptedKeys": [
+     "player-ember-hurt-01"
+    ],
+    "rejectedKeys": [
+     "player-ember-hurt-02"
+    ]
+   },
+   "ultimate": {
+    "accepted": 0,
+    "required": 1,
+    "complete": false,
+    "acceptedKeys": [],
+    "rejectedKeys": [
+     "player-ember-ultimate-01"
+    ]
+   },
+   "laugh": {
+    "accepted": 0,
+    "required": 2,
+    "complete": false,
+    "acceptedKeys": [],
+    "rejectedKeys": [
+     "player-ember-laugh-01",
+     "player-ember-laugh-02"
+    ]
+   },
+   "cast": {
+    "accepted": 0,
+    "required": 3,
+    "complete": false,
+    "acceptedKeys": [],
+    "rejectedKeys": [
+     "player-ember-cast-01",
+     "player-ember-cast-02",
+     "player-ember-cast-03"
+    ]
+   }
+  }
+ },
+ "src": 54,
+ "fin": 13
+}

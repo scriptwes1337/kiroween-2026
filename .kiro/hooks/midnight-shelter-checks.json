@@ -1,0 +1,12 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "midnight-shelter-checks",
+      "description": "After each agent turn, typecheck midnight-shelter-kiro and run a few focused engine and protocol tests, then append one minimal result line to evidence/midnight-shelter-rebuild/submission/hook-events.jsonl. Reporting only: it never blocks or retries, and never runs the Chrome QA suites.",
+      "trigger": "Stop",
+      "action": { "type": "command", "command": "node scripts/midnight-shelter-hook.mjs" },
+      "timeout": 180
+    }
+  ]
+}

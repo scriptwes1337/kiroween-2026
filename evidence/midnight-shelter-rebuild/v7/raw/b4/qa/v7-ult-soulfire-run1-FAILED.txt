@@ -1,0 +1,6 @@
+FAIL  soulfire: Soulfire fired with Contract Eclipse in the lane clears it (the event is shown)  (ended=timeout step=wait last=The Devil prepares Brand. || Contract Eclipse hits The Wayfarer: -18 Spirit. Your Soulfire loses 0 charge. || The Devil casts Brand (12 damage) at The Wayfarer. It lands in 2.8 seconds. || The Devil prepares Silver Tongue. || The Devil's spell lands on The Wayfarer: -12 Spirit.)
+FAIL  soulfire: no hit film, no -18 Spirit, no Soulfire drain (Soulfire spent itself; nothing more is taken)  ({"me":100,"foe":127,"soul":100,"cursed":false,"jinx":false} -> null)
+PASS  soulfire: the lane names the incoming packet CONTRACT ECLIPSE (not SOULFIRE)  (The Devil:
+CONTRACT ECLIPSE 18 dmg · 2.8s)
+PASS  soulfire: no page errors
+v7-ult-soulfire: 2 passed, 2 failed

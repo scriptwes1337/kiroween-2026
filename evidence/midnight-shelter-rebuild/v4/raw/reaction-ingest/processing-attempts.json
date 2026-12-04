@@ -1,0 +1,260 @@
+{
+ "devil-cast-01": {
+  "source": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_15f6ebed0806.wav",
+  "onset": 0.4,
+  "end": 1.49,
+  "start": 0.35,
+  "stop": 1.64,
+  "preI": -30.7,
+  "tries": [
+   {
+    "gain": 8.7,
+    "I": -22.3,
+    "P": -3.2
+   }
+  ],
+  "unlimPeak": 0,
+  "ok": true
+ },
+ "revenant-death-01": {
+  "source": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_ccf4dc521649.wav",
+  "onset": 0.04,
+  "end": 1.29,
+  "start": -0.01,
+  "stop": 1.44,
+  "preI": -29.9,
+  "tries": [
+   {
+    "gain": 7.9,
+    "I": -22,
+    "P": -6.2
+   }
+  ],
+  "unlimPeak": -6.27,
+  "ok": true
+ },
+ "revenant-hurt-01": {
+  "source": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_9ae3c5afea35.wav",
+  "onset": 0.49,
+  "end": 1.33,
+  "start": 0.44,
+  "stop": 1.48,
+  "preI": -30.6,
+  "tries": [
+   {
+    "gain": 8.6,
+    "I": -22,
+    "P": -3.7
+   }
+  ],
+  "unlimPeak": -3.67,
+  "ok": true
+ },
+ "revenant-laugh-02": {
+  "source": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_d89dead6caed.wav",
+  "onset": 0.39,
+  "end": 2.48,
+  "start": 0.34,
+  "stop": 2.63,
+  "preI": -29.7,
+  "tries": [
+   {
+    "gain": 7.7,
+    "I": -22,
+    "P": -3.6
+   }
+  ],
+  "unlimPeak": -3.62,
+  "ok": true
+ },
+ "undertaker-laugh-02": {
+  "source": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_35007dba046c.wav",
+  "onset": 0.13,
+  "end": 2.39,
+  "start": 0.08,
+  "stop": 2.54,
+  "preI": -27.4,
+  "tries": [
+   {
+    "gain": 5.4,
+    "I": -27.5,
+    "P": -3.2
+   },
+   {
+    "gain": 10.35,
+    "I": -27.2,
+    "P": -2.9
+   },
+   {
+    "gain": 15.03,
+    "I": -27.1,
+    "P": -3.1
+   },
+   {
+    "gain": 19.62,
+    "I": -24.8,
+    "P": -3.2
+   },
+   {
+    "gain": 22.14,
+    "I": -23,
+    "P": -3.1
+   }
+  ],
+  "unlimPeak": 19.77,
+  "ok": false
+ },
+ "revenant-cast-01": {
+  "source": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_92e9dd273872.wav",
+  "onset": 0.47,
+  "end": 1.09,
+  "start": 0.42,
+  "stop": 1.24,
+  "preI": -26.2,
+  "tries": [
+   {
+    "gain": 4.2,
+    "I": -22,
+    "P": -8.2
+   }
+  ],
+  "unlimPeak": -8.17,
+  "ok": true
+ },
+ "revenant-cast-03": {
+  "source": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_7fe3c40f3a6b.wav",
+  "onset": 0.48,
+  "end": 1.42,
+  "start": 0.43,
+  "stop": 1.57,
+  "preI": -26.1,
+  "tries": [
+   {
+    "gain": 4.1,
+    "I": -22,
+    "P": -8.7
+   }
+  ],
+  "unlimPeak": -8.64,
+  "ok": true
+ },
+ "clown-ultimate-01": {
+  "source": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_aa4d1e5e5028.wav",
+  "onset": 0.48,
+  "end": 1.6,
+  "start": 0.43,
+  "stop": 1.75,
+  "preI": -21.5,
+  "tries": [
+   {
+    "gain": -0.5,
+    "I": -22,
+    "P": -10.5
+   }
+  ],
+  "unlimPeak": -10.46,
+  "ok": true
+ },
+ "clown-laugh-02": {
+  "source": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_c0984c7389b0.wav",
+  "onset": 0.42,
+  "end": 2.55,
+  "start": 0.37,
+  "stop": 2.7,
+  "preI": -28.2,
+  "tries": [
+   {
+    "gain": 6.2,
+    "I": -22,
+    "P": -6.1
+   }
+  ],
+  "unlimPeak": -6.14,
+  "ok": true
+ },
+ "player-ash-laugh-01": {
+  "source": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_673934e76548.wav",
+  "onset": 0.43,
+  "end": 2.72,
+  "start": 0.38,
+  "stop": 2.87,
+  "preI": -38.2,
+  "tries": [
+   {
+    "gain": 16.2,
+    "I": -22.1,
+    "P": -5.7
+   }
+  ],
+  "unlimPeak": -5.64,
+  "ok": true
+ },
+ "clown-hurt-02": {
+  "source": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_60d095b1bbc0.wav",
+  "onset": 0.36,
+  "end": 1.5,
+  "start": 0.31,
+  "stop": 1.65,
+  "preI": -26.5,
+  "tries": [
+   {
+    "gain": 4.5,
+    "I": -22,
+    "P": -8.1
+   }
+  ],
+  "unlimPeak": -8.12,
+  "ok": true
+ },
+ "clown-cast-01": {
+  "source": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_1056a1909b0b.wav",
+  "onset": 0.04,
+  "end": 1.49,
+  "start": -0.01,
+  "stop": 1.64,
+  "preI": -22.5,
+  "tries": [
+   {
+    "gain": 0.5,
+    "I": -22,
+    "P": -10.1
+   }
+  ],
+  "unlimPeak": -10.11,
+  "ok": true
+ },
+ "player-ash-cast-03": {
+  "source": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_e7bf0a340d42.wav",
+  "onset": 0.46,
+  "end": 1.49,
+  "start": 0.41,
+  "stop": 1.64,
+  "preI": -14.2,
+  "tries": [
+   {
+    "gain": -7.8,
+    "I": -22.1,
+    "P": -8.2
+   }
+  ],
+  "unlimPeak": -8.25,
+  "ok": true
+ },
+ "player-ember-hurt-01": {
+  "source": "/Users/wellesley/Movies/Hub/Projects/Untitled Project/store/ver_77d83855690a.wav",
+  "onset": 0.53,
+  "end": 2.02,
+  "start": 0.48,
+  "stop": 2.17,
+  "preI": -27,
+  "tries": [
+   {
+    "gain": 5,
+    "I": -22,
+    "P": -7.2
+   }
+  ],
+  "unlimPeak": -7.05,
+  "ok": true
+ }
+}

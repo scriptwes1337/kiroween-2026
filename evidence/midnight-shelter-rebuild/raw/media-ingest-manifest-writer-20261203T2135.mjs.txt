@@ -1,0 +1,72 @@
+// Writes media-additions.sha256 and media-additions-provenance.json for the 22 new files. Temporary helper (removed after use).
+import { createHash } from 'node:crypto';
+import { readFileSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { join } from 'node:path';
+
+const APP = '/Users/wellesley/hackathons/last-bus-teletext-v2/midnight-shelter-kiro';
+const EV = '/Users/wellesley/hackathons/last-bus-teletext-v2/evidence/midnight-shelter-rebuild';
+const IMG = '/Users/wellesley/.codex/generated_images/01a23b8b-50c2-7d93-8a00-62d6860c132c';
+const SND = '/Users/wellesley/Movies/Hub/Projects/Untitled Project/store';
+const sha = p => createHash('sha256').update(readFileSync(p)).digest('hex');
+const probe = (p, entries) => execFileSync('ffprobe', ['-v', 'error', '-show_entries', entries, '-of', 'csv=p=0', p]).toString().trim().split('\n')[0];
+
+const NORMAL = { ember: 'exec-f7ab9dcd-fce4-4fd3-8d0d-8a29f616c3c6', rowan: 'exec-ffa97fb2-94fd-4d4c-b223-2737ee581bef', ash: 'exec-26b49906-a2b8-4088-b50a-54b4f684dea8', morrow: 'exec-41c70292-9079-4bb7-a318-f76e66f4c32a' };
+const STRESS = { ember: 'exec-4d94a1bb-2cec-4832-a6ec-417ec3496816', rowan: 'exec-6ca55f0d-3bdb-42e6-aad1-25bf90b2a5b8', ash: 'exec-8f0a87ac-8a09-48fd-be1c-fd90dea4fc73', morrow: 'exec-f71e5060-5f83-40f7-be8f-f0d75b5c608e' };
+const FACE = { ember: [0.44, 0.10], rowan: [0.47, 0.10], ash: [0.46, 0.12], morrow: [0.45, 0.115] };
+const SFX = {
+  'player-attack': ['ver_e3493adec635', 'tsk_829d460ee209', 'dry leather and wooden wand movement with an ember-glass shimmer', 0.05, 1.20, 0.25, -21],
+  'player-hit': ['ver_415a3fd9ebd6', 'tsk_180381d0a399', 'chest thump, glass ward crack, short expelled air', 0.11, 0.70, 0.15, -22],
+  'clown-attack': ['ver_7b918da7afa2', 'tsk_29095a174813', 'warped toy and piano clink with a ratchet-flutter whoosh', 0.01, 1.00, 0.20, -21],
+  'clown-hit': ['ver_18cdb0589a0e', 'tsk_71c50fea4474', 'porcelain mask clack, squeeze creak, fabric thud', 0.15, 1.00, 0.20, -22],
+  'undertaker-attack': ['ver_ce1b9f8a70c7', 'tsk_624aef2cd3fc', 'brass bell, coffin hinge, grave wind and chain', 0.10, 1.30, 0.25, -21],
+  'undertaker-hit': ['ver_9eac24bdfe51', 'tsk_95612b517520', 'coffin-wood thud, brittle clack, chain recoil', 0.01, 0.90, 0.20, -22],
+  'revenant-attack': ['ver_abfbf2d59b3c', 'tsk_c34b6cd85ad0', 'old paper, reversed air and a glass quill snap', 0.16, 1.10, 0.20, -21],
+  'revenant-hit': ['ver_a289da2f3145', 'tsk_3b54a712814c', 'parchment tear, glass fracture, icy falling air', 0.22, 0.90, 0.20, -22],
+  'devil-attack': ['ver_cec25ed806ca', 'tsk_4bf66ff29666', 'iron gate snap, volcanic stone and a fire-lance launch', 0.01, 1.50, 0.20, -21],
+  'devil-hit': ['ver_9775aac882ba', 'tsk_4c1cbf0edb1f', 'iron armour crack, volcanic rock and a smothered flame', 0.01, 1.20, 0.25, -22],
+};
+const COMMON_SFX_BRIEF = 'single isolated immediate transient with a tail to silence within 2 s; no melody, beat, rhythm, voice or background bed; controlled peaks; original horror; dark, gritty, weighty, not arcade';
+const DATE = '2026-12-03';
+const files = [];
+
+for (const id of Object.keys(NORMAL)) {
+  const kinds = [
+    ['', NORMAL[id], 'Polished Souls-like painted human wizard matching the illustrated Gothic bosses; dark desaturated cloth and metal; full figure, transparent background.', 'scale to 1024 px high (ffmpeg lanczos), cwebp -q 88 -alpha_q 100 -m 6; alpha kept'],
+    ['-stress', STRESS[id], 'Identity-preserving stressed variant: only widened eyes, tense brows and jaw; face identity, robe, hair, staff, pose and framing preserved; transparent background requested.', 'same scale and encode as the normal image (same output size, so the 1 s panic swap does not jump)'],
+    ['-thumb', NORMAL[id], 'Derived from the normal portrait (no new generation).', `square face crop (side 0.36 x width, centre ${FACE[id].join(', ')}) of the 1024 px image, scaled to 256x256, cwebp -q 88 -alpha_q 100`],
+  ];
+  for (const [suffix, src, brief, processing] of kinds) {
+    const path = `assets/wizard/${id}${suffix}.webp`;
+    const abs = join(APP, 'public', path);
+    const [w, h] = probe(abs, 'stream=width,height').split(',').map(Number);
+    files.push({
+      path, sha256: sha(abs), bytes: readFileSync(abs).length, width: w, height: h, kind: suffix === '-thumb' ? 'portrait-thumbnail' : suffix ? 'portrait-stress' : 'portrait',
+      source: { tool: 'built-in image generation (orchestrator, authorised)', file: `${IMG}/${src}.png`, sha256: sha(`${IMG}/${src}.png`), brief },
+      processing, generatedBy: 'authorised external image generation tool, operated by the orchestrator', copiedBy: 'Kiro CLI', date: DATE,
+    });
+  }
+}
+for (const [key, [ver, task, brief, st, len, fo, target]] of Object.entries(SFX)) {
+  const path = `audio/sfx/${key}.m4a`;
+  const abs = join(APP, 'public', path);
+  const srcAbs = `${SND}/${ver}.mp3`;
+  files.push({
+    path, sha256: sha(abs), bytes: readFileSync(abs).length, durationSeconds: Number(probe(abs, 'format=duration')), kind: key.endsWith('-attack') ? 'sfx-attack' : 'sfx-hit',
+    source: {
+      tool: 'MiniMax Design generate_music, model elevenlabs-music-v2, mode instrumental, length 3 s (3.024 s file)', note: 'a short generated instrumental adapted to a sound effect, not a purpose-built SFX model',
+      project: 'p_411d7fb9039494767da791b0', composition: 'cmp_7674b97b4c2a', task, version: ver, resourceName: `Midnight Shelter v3 — ${key.replace('-attack', '-cast')} one-shot`,
+      file: srcAbs, sha256: sha(srcAbs), sourceDurationSeconds: Number(probe(srcAbs, 'format=duration')), brief: `${brief}; ${COMMON_SFX_BRIEF}`,
+    },
+    processing: `atrim start ${st} s duration ${len} s, 5 ms fade-in, ${fo} s fade-out, linear gain to ${target} LUFS capped at -3 dBFS peak${key === 'player-hit' ? ', then +2 dB into alimiter at -3 dBFS (very transient source)' : ''}, AAC 128 kb/s 44.1 kHz stereo`,
+    generatedBy: 'authorised external generation tool (MiniMax Design), operated by the orchestrator', copiedBy: 'Kiro CLI', date: DATE,
+  });
+}
+files.sort((a, b) => a.path.localeCompare(b.path));
+writeFileSync(join(EV, 'media-additions.sha256'), files.map(f => `${f.sha256}  ${f.path}`).join('\n') + '\n');
+writeFileSync(join(EV, 'media-additions-provenance.json'), JSON.stringify({
+  description: '22 media files added to midnight-shelter-kiro/public after the 101-file baseline. The 101 baseline files are unchanged and stay in media-manifest.sha256.',
+  date: DATE, reviewed: 'not human-reviewed for listening, likeness or quality; decode verified with ffmpeg/ffprobe only; not decoded in Chrome yet',
+  count: files.length, files,
+}, null, 2) + '\n');
+console.log(`wrote ${files.length} entries; distinct hashes ${new Set(files.map(f => f.sha256)).size}`);

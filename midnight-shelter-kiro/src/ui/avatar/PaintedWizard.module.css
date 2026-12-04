@@ -1,0 +1,17 @@
+/* Painted wizard. No colour filter touches the portrait; reactions are movement and a glow around it only. */
+.full { position: relative; display: block; }
+.figure { width: 100%; height: 100%; object-fit: contain; display: block; }
+.bust { position: relative; display: block; overflow: hidden; background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line); }
+.img { position: absolute; max-width: none; height: auto; }
+
+/* Casting: a short lean and a warm glow behind the figure (drop-shadow on the transparent edge, not a repaint). */
+.full[data-pose='cast'] .figure { animation: cast 0.45s ease-out; filter: drop-shadow(0 0 10px color-mix(in srgb, var(--candle) 70%, transparent)); }
+/* v6 stance while the pose painting is pending (and on top of it once delivered): preparing gathers a steady candle glow;
+   release lunges toward the rival with a brighter flare. Movement and glow only, never a recolour of the painting. */
+.full[data-pose='prepare'] .figure { filter: drop-shadow(0 0 14px color-mix(in srgb, var(--candle) 80%, transparent)); }
+.full[data-pose='release'] .figure { animation: cast 0.45s ease-out; filter: drop-shadow(0 0 18px color-mix(in srgb, var(--candle) 95%, transparent)); }
+/* Hit or panic: a brief recoil. The stress image carries the expression once it exists. */
+.full[data-pose='hit'] .figure, .full[data-pose='panic'] .figure { animation: recoil 0.35s ease-out; }
+
+@keyframes cast { 0% { translate: 0 0; } 40% { translate: 6px -4px; } 100% { translate: 0 0; } }
+@keyframes recoil { 0% { translate: 0 0; } 30% { translate: -8px 0; } 60% { translate: 4px 0; } 100% { translate: 0 0; } }

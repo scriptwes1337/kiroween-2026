@@ -1,0 +1,699 @@
+{
+  "name": "media",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T16:19:08.578Z",
+  "passed": 20,
+  "failed": 0,
+  "items": [
+    {
+      "label": "manifest lists 54 audio, 10 video and 10 poster files",
+      "pass": true,
+      "detail": "54/10/10"
+    },
+    {
+      "label": "all 54 audio files decode natively (status 200, duration over 0.2 s)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "audio is served as audio/mp4",
+      "pass": true,
+      "detail": "audio/mp4"
+    },
+    {
+      "label": "music loops and ambience are longer than short cues (sanity of the files)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "39 voice files all decode",
+      "pass": true,
+      "detail": "39"
+    },
+    {
+      "label": "video video/clown-intro.mp4 decodes, plays muted and advances",
+      "pass": true,
+      "detail": "{\"src\":\"video/clown-intro.mp4\",\"w\":1280,\"h\":732,\"dur\":6.583333,\"muted\":true,\"currentTime\":0.5102,\"frames\":15,\"audioTracks\":null}"
+    },
+    {
+      "label": "video video/clown-release.mp4 decodes, plays muted and advances",
+      "pass": true,
+      "detail": "{\"src\":\"video/clown-release.mp4\",\"w\":1280,\"h\":732,\"dur\":5.166667,\"muted\":true,\"currentTime\":0.5096,\"frames\":15,\"audioTracks\":null}"
+    },
+    {
+      "label": "video video/devil-intro.mp4 decodes, plays muted and advances",
+      "pass": true,
+      "detail": "{\"src\":\"video/devil-intro.mp4\",\"w\":1280,\"h\":732,\"dur\":6.583333,\"muted\":true,\"currentTime\":0.5117,\"frames\":15,\"audioTracks\":null}"
+    },
+    {
+      "label": "video video/revenant-intro.mp4 decodes, plays muted and advances",
+      "pass": true,
+      "detail": "{\"src\":\"video/revenant-intro.mp4\",\"w\":1280,\"h\":732,\"dur\":6.583333,\"muted\":true,\"currentTime\":0.5117,\"frames\":15,\"audioTracks\":null}"
+    },
+    {
+      "label": "video video/revenant-release.mp4 decodes, plays muted and advances",
+      "pass": true,
+      "detail": "{\"src\":\"video/revenant-release.mp4\",\"w\":1280,\"h\":732,\"dur\":5.166667,\"muted\":true,\"currentTime\":0.5119,\"frames\":15,\"audioTracks\":null}"
+    },
+    {
+      "label": "video video/soul-taken.mp4 decodes, plays muted and advances",
+      "pass": true,
+      "detail": "{\"src\":\"video/soul-taken.mp4\",\"w\":1280,\"h\":732,\"dur\":10.125,\"muted\":true,\"currentTime\":0.51,\"frames\":15,\"audioTracks\":null}"
+    },
+    {
+      "label": "video video/town-dawn.mp4 decodes, plays muted and advances",
+      "pass": true,
+      "detail": "{\"src\":\"video/town-dawn.mp4\",\"w\":1280,\"h\":732,\"dur\":8,\"muted\":true,\"currentTime\":0.512,\"frames\":15,\"audioTracks\":null}"
+    },
+    {
+      "label": "video video/town-night.mp4 decodes, plays muted and advances",
+      "pass": true,
+      "detail": "{\"src\":\"video/town-night.mp4\",\"w\":1280,\"h\":732,\"dur\":8,\"muted\":true,\"currentTime\":0.5101,\"frames\":15,\"audioTracks\":null}"
+    },
+    {
+      "label": "video video/undertaker-intro.mp4 decodes, plays muted and advances",
+      "pass": true,
+      "detail": "{\"src\":\"video/undertaker-intro.mp4\",\"w\":1280,\"h\":732,\"dur\":6.583333,\"muted\":true,\"currentTime\":0.5109,\"frames\":15,\"audioTracks\":null}"
+    },
+    {
+      "label": "video video/undertaker-release.mp4 decodes, plays muted and advances",
+      "pass": true,
+      "detail": "{\"src\":\"video/undertaker-release.mp4\",\"w\":1280,\"h\":732,\"dur\":5.166667,\"muted\":true,\"currentTime\":0.5091,\"frames\":15,\"audioTracks\":null}"
+    },
+    {
+      "label": "all 10 videos decode natively",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the videos are silent files (no audio track)",
+      "pass": true,
+      "detail": ",,,,,,,,,"
+    },
+    {
+      "label": "all 10 video posters decode",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no external requests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "no page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "audio": [
+    {
+      "path": "audio/ambience.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 236045,
+      "dur": 19.29,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/cast.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 12091,
+      "dur": 0.9,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/celebration.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 104384,
+      "dur": 8.5,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/clown.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 474891,
+      "dur": 29.274,
+      "ch": 2,
+      "rate": 48000
+    },
+    {
+      "path": "audio/counter.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 15778,
+      "dur": 1.2,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/curse.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 21800,
+      "dur": 1.7,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/defeat.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 49768,
+      "dur": 4,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/devil.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 485409,
+      "dur": 30.024,
+      "ch": 2,
+      "rate": 48000
+    },
+    {
+      "path": "audio/hit.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 10237,
+      "dur": 0.75,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/menu.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 637316,
+      "dur": 39.281979166666666,
+      "ch": 2,
+      "rate": 48000
+    },
+    {
+      "path": "audio/revenant.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 475073,
+      "dur": 29.274,
+      "ch": 2,
+      "rate": 48000
+    },
+    {
+      "path": "audio/town-screams.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 86336,
+      "dur": 7,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/ultimate.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 43787,
+      "dur": 3.5,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/undertaker.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 474543,
+      "dur": 29.274,
+      "ch": 2,
+      "rate": 48000
+    },
+    {
+      "path": "audio/victory.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 49810,
+      "dur": 4,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/clown-attack.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 44620,
+      "dur": 3.6223541666666668,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/clown-laugh.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 49091,
+      "dur": 4,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/clown-memory.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 72145,
+      "dur": 5.886270833333334,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/clown-release.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 92793,
+      "dur": 7.627770833333333,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/clown-taunt.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 48172,
+      "dur": 3.9254583333333333,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/devil-attack.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 23122,
+      "dur": 1.8,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/devil-break.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 34897,
+      "dur": 2.7719791666666667,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/devil-laugh.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 49901,
+      "dur": 4,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/devil-march.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 56574,
+      "dur": 4.536,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/devil-soul.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 69617,
+      "dur": 5.616,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/devil-taunt.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 100294,
+      "dur": 8.136,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/player-ash-cast.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 21314,
+      "dur": 1.7066875,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/player-ash-death.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 30661,
+      "dur": 2.4729375,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/player-ash-defy.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 57032,
+      "dur": 4.644,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/player-ash-hurt.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 31237,
+      "dur": 2.5542083333333334,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/player-ash-promise.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 52342,
+      "dur": 4.3073125,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/player-ash-ultimate.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 30134,
+      "dur": 2.4729375,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/player-ember-cast.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 16113,
+      "dur": 1.2771041666666667,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/player-ember-death.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 27409,
+      "dur": 2.171104166666667,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/player-ember-defy.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 42557,
+      "dur": 3.4133541666666667,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/player-ember-hurt.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 23579,
+      "dur": 1.8692083333333334,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/player-ember-promise.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 45729,
+      "dur": 3.7036041666666666,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/player-ember-ultimate.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 23374,
+      "dur": 1.8692083333333334,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/revenant-attack.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 21515,
+      "dur": 1.7066875,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/revenant-laugh.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 49326,
+      "dur": 4,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/revenant-memory.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 77180,
+      "dur": 6.304208333333333,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/revenant-release.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 85724,
+      "dur": 6.989208333333333,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/revenant-taunt.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 55540,
+      "dur": 4.5162708333333335,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/undertaker-attack.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 24846,
+      "dur": 1.9969375,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/undertaker-laugh.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 49154,
+      "dur": 4,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/undertaker-memory.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 67609,
+      "dur": 5.503145833333333,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/undertaker-release.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 73621,
+      "dur": 6.013958333333333,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/undertaker-taunt.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 74703,
+      "dur": 6.09525,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/warden-clown.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 93787,
+      "dur": 7.627770833333333,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/warden-curse.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 129663,
+      "dur": 10.623145833333334,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/warden-dawn.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 102424,
+      "dur": 8.359166666666667,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/warden-revenant.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 87580,
+      "dur": 7.1169375,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/warden-undertaker.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 77409,
+      "dur": 6.304208333333333,
+      "ch": 1,
+      "rate": 48000
+    },
+    {
+      "path": "audio/voices/warden-warning.m4a",
+      "status": 200,
+      "type": "audio/mp4",
+      "size": 108182,
+      "dur": 8.823604166666666,
+      "ch": 1,
+      "rate": 48000
+    }
+  ],
+  "video": [
+    {
+      "src": "video/clown-intro.mp4",
+      "w": 1280,
+      "h": 732,
+      "dur": 6.583333,
+      "muted": true,
+      "currentTime": 0.5102,
+      "frames": 15,
+      "audioTracks": null
+    },
+    {
+      "src": "video/clown-release.mp4",
+      "w": 1280,
+      "h": 732,
+      "dur": 5.166667,
+      "muted": true,
+      "currentTime": 0.5096,
+      "frames": 15,
+      "audioTracks": null
+    },
+    {
+      "src": "video/devil-intro.mp4",
+      "w": 1280,
+      "h": 732,
+      "dur": 6.583333,
+      "muted": true,
+      "currentTime": 0.5117,
+      "frames": 15,
+      "audioTracks": null
+    },
+    {
+      "src": "video/revenant-intro.mp4",
+      "w": 1280,
+      "h": 732,
+      "dur": 6.583333,
+      "muted": true,
+      "currentTime": 0.5117,
+      "frames": 15,
+      "audioTracks": null
+    },
+    {
+      "src": "video/revenant-release.mp4",
+      "w": 1280,
+      "h": 732,
+      "dur": 5.166667,
+      "muted": true,
+      "currentTime": 0.5119,
+      "frames": 15,
+      "audioTracks": null
+    },
+    {
+      "src": "video/soul-taken.mp4",
+      "w": 1280,
+      "h": 732,
+      "dur": 10.125,
+      "muted": true,
+      "currentTime": 0.51,
+      "frames": 15,
+      "audioTracks": null
+    },
+    {
+      "src": "video/town-dawn.mp4",
+      "w": 1280,
+      "h": 732,
+      "dur": 8,
+      "muted": true,
+      "currentTime": 0.512,
+      "frames": 15,
+      "audioTracks": null
+    },
+    {
+      "src": "video/town-night.mp4",
+      "w": 1280,
+      "h": 732,
+      "dur": 8,
+      "muted": true,
+      "currentTime": 0.5101,
+      "frames": 15,
+      "audioTracks": null
+    },
+    {
+      "src": "video/undertaker-intro.mp4",
+      "w": 1280,
+      "h": 732,
+      "dur": 6.583333,
+      "muted": true,
+      "currentTime": 0.5109,
+      "frames": 15,
+      "audioTracks": null
+    },
+    {
+      "src": "video/undertaker-release.mp4",
+      "w": 1280,
+      "h": 732,
+      "dur": 5.166667,
+      "muted": true,
+      "currentTime": 0.5091,
+      "frames": 15,
+      "audioTracks": null
+    }
+  ]
+}

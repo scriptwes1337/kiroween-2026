@@ -1,0 +1,87 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Exact hash restored. Now media/provenance (read-only), restart the preview, and restore the QA results.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The verified build is restored exactly and the preview is serving it again.
+
+**What I stopped:** the extra second full run (npm 43033, runner 43052 and its 8 child processes, the last one in memory-curses). I checked each process's parent chain before stopping it. No test processes are left, and nothing else was touched (the preview service, your Chrome, the owner's processes, the hook and its `HOOK_PAUSED` marker). That run is marked canceled, not a result and not a failure: `evidence/midnight-shelter-rebuild/v5/raw/v5-root-22-qa-full-final2.CANCELED.md`.
+
+**What I reverted:** only my two edits made after the clean run 17, in `src/screens/Cinematic.tsx` and `src/screens/Cinematic.module.css`. Both were reversed exactly.
+- The rebuild reproduced `index-BmiIFo_r.js` with SHA-256 `c2aa787118f71a04948deeec1fdae77219537e0e9452f28e26a033e1cd4b76c3` (exact match), plus `index-zT6_a0M0.css` (SHA-256 `d301de2f…0dd5af`).
+- Media still matches: 7 manifests, 236 files, public and dist. The legacy-code check still passes. Both are read-only checks.
+- The preview (launchd job `local.midnight-shelter-kiro.preview`, Node 22) restarted as PID 44607 on 127.0.0.1:4182. It serves those exact JS and CSS bytes, and `/healthz` answers ok.
+- `qa/results/*.json` are restored from `v5/raw/results-final/`; `run-all.json` is byte-identical to the run-17 copy. The `qa/results/logs/*.txt` files were partly overwritten by the canceled run, so the run-17 stdout file is the authoritative per-suite output.
+
+**Authoritative results, all on that build:**
+- Chrome aggregate: 24 of 24 suites passed, 1179 checks, 0 failures, finished 16:57:17 UTC. Files: `v5/raw/v5-root-17-qa-full-final.txt`, `v5/raw/v5-root-17-run-all.json`, `v5/raw/results-final/`.
+- `npm test` 520 of 520, typecheck clean, build clean (`v5/raw/v5-root-11` to `-13`).
+
+**Report:** `evidence/midnight-shelter-rebuild/v5/FINAL-VERIFICATION.md`. Docs and specs updated:
+- app `README.md`, `CREDITS.md`, `DUELS.md` limits;
+- `.kiro/specs/midnight-shelter-rebuild/` v5 task statuses, v3/v4 final-status notes, baseline pointers, and the licence wording;
+- the steering file (the archived-rules link was already fixed);
+- `v5/event-asset-catalog.md`.
+
+I didn't change `content/credits.json`, `package.json`/`package-lock.json`, or any of the other writer's files.
+
+**Archived:**
+- `v5/kiro-v5-final-licensed-interrupted.txt`. It records truthfully that there is no 24/24 result on the BvB build.
+- Screenshots taken on that build are renamed `screenshots/v5-final-*-BvB-superseded.png`.
+
+**Limits:**
+- In the frozen build, on a 390 px phone, the dawn ending's scene title and note cover the tops of Elias's and Rowan's heads in the reunion painting. Laptop sizes are clear. The reverted edit was the fix.
+- Morrow's seal film shows a younger-looking face than the portrait, and Rowan's shows rune carving rather than a ground strike; the caption only says the seal is channelled and released.
+- Not verified: hidden-tab behaviour, Safari, Firefox, VoiceOver, real phones, human listening or comprehension, a duel between two physical machines, the Docker image, and a real Coolify/TLS deployment.
+- Nothing was staged, committed, pushed, deployed or recorded.

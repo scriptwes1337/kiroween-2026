@@ -1,0 +1,68 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Read current map screen and layout
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read app context and flow transitions
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read progress, wizard types, content and App map wiring
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check summary lifecycle, avatar APIs, content, tests, QA selectors
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check chapter ids, summary setter, avatar props, selector users
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read chapter content, deps, test style, tokens
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Find tests and QA depending on map DOM
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+I wrote the plan to `evidence/midnight-shelter-rebuild/v5/map-plan.md`. It is the only file I changed. I made no source edits and ran no tests, build, server or Chrome.
+
+**Visual layout:**
+- **Map board:** an original ink-on-parchment road drawn in SVG over the existing night-town background. There is no new raster art and nothing copied from Swords and Sandals 3.
+- **Route:** five stops on a zig-zag road from bottom left to top right: Kiro Town gate (the start, not a chapter), then Elias's Ink Fair, Tomas's graveyard gate, Mara's archive, and the clock tower with its three locks.
+- **Stops:** each chapter stop is a small card placed over the road. The cards keep today's markup, selectors, status wording and the single `chapter-<id>` button, so the existing QA scripts still match.
+- **State marks:** completed, next, open and locked stops each get a different frame plus a glyph and text, so colour isn't the only signal.
+- **Wizard:** the player's actual painted or custom wizard (from the existing face component) stands on the road at the newest completed stop, or at Kiro Town before any win.
+- **Destination panel:** a side panel says where you are, names the next destination and lists who has been freed. It adds no second button, so the next chapter's button stays the one clear call to action.
+- **Laptop (1280x720 and 1366x768):** everything fits on one screen with no scrolling.
+- **Phone (390):** the map becomes a vertical route rail with the panel on top. Vertical scroll is allowed; nothing is wider than the screen.
+
+**Travel only on new real progress:**
+- **Memory:** a small in-memory store remembers the last set of completed chapters the map showed. It is not saved and resets on page reload.
+- **When it travels:** only if that set has grown since the last map visit.
+  - Revisits and replays of won chapters never add a completion, so they never travel.
+  - On the first map visit of a session, the map travels only if the last battle was a story win for a chapter that is now completed. Replaying a chapter requires visiting the map first, so this rule can't fire for a replay.
+  - After a reload, the map shows your position without travelling.
+- **StrictMode:** the map decides whether to travel when it first renders, without writing anything, and records what it showed after mounting. React's double render and double effect in development therefore give the same answer both times.
+- **After the Devil:** the game goes to credits, so the short trip to the clock tower plays on the next map visit, once.
+- **The trip itself:** about 1.2 s along that road segment.
+  - Input is never blocked, and any key or tap skips to the end.
+  - One polite status message announces the result.
+  - With reduced motion there is no animation; the wizard is drawn at the destination and the same message is announced.
+
+**Files I'd own when implementing:**
+- `src/screens/MapScreen.tsx` and `MapScreen.module.css` (rewrites)
+- New: `src/screens/map/{journey.ts, RouteBoard.tsx, MapPanel.tsx, useJourney.ts}`
+- New: `tests/ui-map.test.ts`, pure-function tests in the same style as the existing `tests/ui-*.test.ts` files
+
+**API needs:**
+- No new prop or data is required. The map uses the existing progress, unlock and next-chapter checks, chapter content, wizard, reduced-motion setting and last battle summary from app context.
+- Root needs to confirm that the first-visit rule may read the last battle summary. If root would rather send an explicit signal, the minimal fallback is an optional `journey: { to: ChapterId; seq: number } | null` in app context, set when a chapter is added to completed progress.
+- A browser check written for the new map would be root's or Codex's to add. The checks it should make are listed in the plan.

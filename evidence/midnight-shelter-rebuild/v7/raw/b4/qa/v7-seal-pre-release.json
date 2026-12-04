@@ -1,0 +1,35 @@
+{
+  "name": "v7-seal",
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T21:02:25.116Z",
+  "passed": 5,
+  "failed": 0,
+  "items": [
+    {
+      "label": "S: the story seal wins at low accuracy (no gate)",
+      "pass": true,
+      "detail": "ended=stopWhen accuracy=88"
+    },
+    {
+      "label": "S: the recitation file is requested once (preloaded at the seal start), decoded and started once per real launch",
+      "pass": true,
+      "detail": "{\"net\":[\"/v7/audio/seal-miso.m4a\"],\"starts\":[{\"id\":117,\"loop\":false,\"dur\":5,\"at\":40607.40000003576,\"bus\":\"voice\",\"stopped\":false}],\"countered\":false}"
+    },
+    {
+      "label": "S: the recitation carries into the finisher; Skip stops it at once and nothing speaks late; impact did not replay it",
+      "pass": true,
+      "detail": "{\"launches\":0,\"seen\":[],\"atFinale\":\"seal-miso\",\"afterSkip\":\"\",\"starts\":[{\"id\":117,\"loop\":false,\"dur\":5,\"at\":40607.40000003576,\"bus\":\"voice\",\"stopped\":false}],\"countered\":false,\"late\":1}"
+    },
+    {
+      "label": "S: no page errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "S: Esc (pause) after the seal launch cancels the recitation; resume never restarts it (no late speech)",
+      "pass": true,
+      "detail": "{\"at\":\"seal-miso\",\"during\":\"\",\"afterResume\":\"\"}"
+    }
+  ],
+  "wallSeconds": 85
+}

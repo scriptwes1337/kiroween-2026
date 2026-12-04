@@ -1,0 +1,7 @@
+$ npm run verify:media (2026-12-03T11:48:15Z)
+
+> midnight-shelter-kiro@0.1.0 verify:media
+> node scripts/verify-media.mjs
+
+public: 101/101 files match
+exit=0

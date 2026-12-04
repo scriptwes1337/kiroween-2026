@@ -1,0 +1,188 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now writing the card motif system.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Sub-agent: general-task-execution
+[tool] status: InProgress
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The v3 battle visuals are in place in my files and ready for the engine and avatar contracts. None of it has been checked in a browser yet. Typecheck passes and the focused UI tests pass 9 of 9; I did not run the full `npm test`.
+
+**What changed:**
+- **Cards:** all 30 card ids map to one of 16 hand-drawn SVG motifs, with seeded rune ticks so cards that share a motif still differ. They have five rarity frames (iron, bronze, silver studs, gold filigree, ember gold with a slow glint), and wards get a teal rule with a WARD or SPIRIT FULL ribbon.
+  - Each card shows the name at 20 px, stars as glyphs plus a number, the exact incantation at 18 px, damage and heal chips at 18 px, five difficulty pips, and the real letter count, word count, risk and typo cost.
+  - Cards are sized by their content, with nothing hidden by overflow. The choose instruction moved into the 18 px route line above the lane.
+- **Choosing:** cards deal in when a hand is drawn. The chosen card turns over into the casting panel in 260 ms, starting from its slot. Typing works from the first frame.
+- **Effects:**
+  - A launch is a gold staff streak with sparks (red from the boss's hand for rival spells), plus a flare where it enters the lane.
+  - A clash is an eight-ray star at the point where the two packets actually met.
+  - An impact is shards and a recoil on the target. A heal is teal motes and a "+N".
+  - The health bars pulse red or teal, show a "−N" or "+N" chip, and leave a trailing segment so the size of a hit reads.
+  - Effects play once per event, stay local, and nothing flashes the full screen.
+  - Reduced motion removes all particles and movement and keeps the outlines and numbers.
+- **Soulfire cut-in:** a solid background with an ember ring that turns into place once. The footer hints are now 18 px.
+- **Compatibility:** every QA selector and the text the card checks look for are kept. `DuelSlot`'s imports and props still work, and the new Meter props are optional. Nothing blocks input because of a lethal spell in flight; a battle still ends only on the engine's won or lost phase.
+
+**Known risk:** by my calculation, the longest ordinary card (`inexorable-revenant`) needs about 197 px of the 198 px available at 1280×720. That needs the browser layout run to confirm.
+
+**Waiting on other agents (the UI degrades cleanly until then):**
+- **Card id on packets (`Packet.cardId`):** lane tokens show the real card motif once it exists; until then they show a strength-tier glyph.
+- **Lethal flag (`Packet.lethal`):** the LETHAL tag appears once the engine sets it. I wrote no lethal logic of my own.
+- **Clash position:** I derive it from the previous frame's packets. If the engine adds a position field to clash events, switching to it is a one-line change.
+- **Rival pace:** the HUD shows the engine's real cast progress ("Rival casting n/N words"). An effective-pace number goes into that label when the engine provides one; I invented none.
+- **Avatar anchors and pose:** the stage uses CSS properties for the staff tip, chest and boss hand, with defaults I measured from the artwork. Exact anchors or a `pose` prop from the media agent can drop in later.
+
+I used one read-only sub-agent to audit the source. It found seven problems, which I fixed:
+- The motif plate was inheriting the whole card style.
+- The card focus ring was lost.
+- The effects did not restart for back-to-back events.
+- The wizard figure remounted twice per hit.
+- The 5-star glint stayed visible as a static bar under reduced motion.
+- Some elements got an "undefined" class name.
+- On phone the incoming packet text could be cut off.
+
+I edited nothing outside my ownership and touched no media.
+
+The full record is in `evidence/midnight-shelter-rebuild/ui-v3-implementation.md`, raw outputs are in `raw/ui/ui-v3-*.txt`, and both logs are copied as `kiro-ui-v3-plan.txt` and `kiro-ui-v3-implementation.txt`. The next step is the browser runs: `battle-cards`, `layout` at 1280×720, 1366×768 and 390×844, `feedback`, a reduced-motion run, and screenshots.

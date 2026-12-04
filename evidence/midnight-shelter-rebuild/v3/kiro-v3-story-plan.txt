@@ -1,0 +1,133 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] Run Command
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+I'll ask a read-only Kiro sub-agent to critique the story plan. Meanwhile I'll write the v3 spec addendum, which is a different file.
+[tool] Sub-agent: general-task-execution
+[tool] status: InProgress
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The patch script broke on a quote clash: a triple-quoted string ended next to a `"`. Python ran nothing, so the file is unchanged. I'll redo it with `'''` delimiters.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the steering update. It only supersedes the old "no additional media" reading, and the original 101 files stay immutable. The addendum gets linked from the rebuild index.
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The v3 story plan and spec addendum are written. Nothing else changed: no content, runtime, QA or media files, and I ran no tests, builds, browsers or servers.
+
+**Recommended story: "The Shelter Ledger".**
+- **Setup:** the notice Rowan carries in the prologue video is the Devil's First Contract.
+  - Elias, Tomas and Mara each signed it to save someone. Each signature is a lock on the clock tower, and each promise burns in one of the three lit lanterns the Devil intro video already shows.
+  - Rowan refused to sign, kept the Shelter's lamps lit, and sent for you.
+- **Each battle** frees one named person: you type their true name back as the final seal. That erases their signature, breaks one lock and relights a Shelter lamp.
+- **Three locks broken** opens the tower. Burning the contract frees the lanterns and brings dawn.
+- **Defeat follows the same rule:** the Devil adds your name to the ledger and uses your soul to relight their promises. That fits the existing "dragged back into their monstrous forms" narration.
+- **Every mechanic gets one plain meaning:**
+  - strikes cross out clauses;
+  - wards are Rowan's lamplight;
+  - typos are ink blots;
+  - curses are the contract's fine print;
+  - the word jinx is forgery;
+  - memory can't be forged (it already resists the jinx);
+  - Spirit is the ink of your own name;
+  - Soulfire is every Shelter lamp at once.
+- **A new connecting thread:** Tomas's missing daughter, Nell, was hidden among the names in Mara's ledger, so they are reunited at dawn. This is told in non-voiced narration only.
+
+**The other two pitches:**
+- **"Seven Nights"** implies a time limit, which conflicts with the no-timer rule.
+- **"The Warden's Debt"**, where Rowan secretly signed, needs new Rowan lines and makes the game's guide untrustworthy.
+
+**Problems in the current story** (10 in total, G1–G10, all in the options file). The main ones:
+- **Repeated player lines:** the same "promise" line plays in three scenes, and the "defy" line in two.
+- **Undefined contract:** the contract and the spell mechanics are never explained.
+- **Tower unlock:** nothing says why three releases unlock the Devil, and Rowan calls the library "the last contract".
+- **Loose ends:**
+  - Rowan's role and the Midnight Shelter itself are unexplained.
+  - Tomas's daughter is never resolved.
+  - The bad ending has no rule.
+- **"120 words a minute" is spoken** in the Devil's taunt.
+- **Leftover memory word:** `whisker` comes from the old animal-shelter game.
+
+**Existing voice lines stay verbatim.** New explanation goes in short narrator lines, at most one per scene before a battle.
+
+**New voice lines needed** (both Ember and Ash, same MiniMax stock voices, added under new paths):
+
+| Key | Line | Replaces |
+|---|---|---|
+| `player-{voice}-vow-elias` | "Elias. Hold on to that laughter. I'm going to write your name back." | repeated promise, Chapter I |
+| `player-{voice}-vow-mara` | "Mara, they're still people. I'll read every name." | repeated promise, Chapter III |
+| `player-{voice}-tower` | "Three souls free. Now yours." | repeated defy, Devil intro |
+| `player-{voice}-dawn` | "Elias. Tomas. Mara. Go home." | new victory line |
+| `devil-taunt-v3` (only if 120 stops being the real pace) | "You call them curses. I call them agreements. Write quickly, wizard. Your soul is the ink." | `devil-taunt` |
+
+`undertaker-dawn` ("Nell? Nell! I never stopped looking.") is optional; narration can cover it.
+
+**Compatibility issues to settle before any content edit:**
+- **Content tests:** they pin the content digests and the count of 39 voices. Any story edit or new voice key fails them.
+- **Extractor:** the old extractor must not be re-run, because it would overwrite v3 text with the legacy version.
+- **Devil pace:** "120" appears in a voice line, the chapter label, the Briefing, the README and the specs. The recommendation is to keep 120 as the real rival pace and make the Devil harder through Spirit, cadence and damage.
+- **UI owner:** the Map and Briefing text lives in UI source, so I proposed moving it into content fields. It also needs to confirm whether the "The Wayfarer" speaker label shows the player's chosen name.
+- **Memory words:** replacing them touches engine tests.
+
+**An independent read-only sub-agent critique found real contradictions**, which I fixed:
+- the lanterns are lit in the video, not dark;
+- the defeat line now agrees with the existing narration;
+- an invented motive for Tomas is gone;
+- Mara's objective now matches her taunt;
+- the duplicate prologue lines are gone.
+
+**Spec, steering and index:**
+- **`v3-addendum.md`** holds requirements V3-BAT-01 (keep attacking while the seal flies), V3-BAL-01 (Devil balance with software-controller targets), V3-UI-01, V3-ART-01, V3-AUD-01, V3-STORY-01/02 and V3-MED-01, plus ordered tasks V3-T00 to V3-T11.
+- **Task status:** only V3-T00 (planning) is checked. V3-T01 waits for your approval of the story choice.
+- **Media policy:** the steering file now allows new media only additively, with its own manifest, and keeps the original 101 files immutable.
+- **Index:** `.kiro/README.md` links both new files.
+
+This turn's log is still being written and will be archived in a later turn.
+
+Files are in `.kiro/specs/midnight-shelter-rebuild/` and `evidence/midnight-shelter-rebuild/v3/`:
+- v3-addendum.md
+- story-v3-options.md

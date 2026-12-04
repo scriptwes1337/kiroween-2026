@@ -1,0 +1,89 @@
+{
+  "base": "http://127.0.0.1:4182",
+  "at": "2026-12-03T14:55:33.447Z",
+  "scripts": 5,
+  "passed": 2,
+  "notPassed": 3,
+  "rows": [
+    {
+      "name": "v4-cinematics",
+      "file": "qa/v4-cinematics.mjs",
+      "args": [],
+      "capMs": 255000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 112.3,
+      "passed": 24,
+      "failed": 1,
+      "failedChecks": [
+        "C: pausing during the cut-in holds its clock (engine and clip together)"
+      ],
+      "skipped": []
+    },
+    {
+      "name": "duel",
+      "file": "qa/duel.mjs",
+      "args": [
+        "core"
+      ],
+      "capMs": 170000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 36.9,
+      "passed": 57,
+      "failed": 2,
+      "failedChecks": [
+        "A: 1280x720 hand view: no region overlaps, nothing clipped, event strip and typing field not covered",
+        "B: 1280x720 hand view: no region overlaps, nothing clipped, event strip and typing field not covered"
+      ],
+      "skipped": []
+    },
+    {
+      "name": "duel-lockout",
+      "file": "qa/duel.mjs",
+      "args": [
+        "lockout"
+      ],
+      "capMs": 120000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 24.9,
+      "passed": 24,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "duel-recast",
+      "file": "qa/duel.mjs",
+      "args": [
+        "recast"
+      ],
+      "capMs": 90000,
+      "status": "passed",
+      "exit": 0,
+      "seconds": 19.8,
+      "passed": 30,
+      "failed": 0,
+      "failedChecks": [],
+      "skipped": []
+    },
+    {
+      "name": "duel-phone",
+      "file": "qa/duel.mjs",
+      "args": [
+        "phone"
+      ],
+      "capMs": 60000,
+      "status": "failed",
+      "exit": 1,
+      "seconds": 6.6,
+      "passed": 16,
+      "failed": 1,
+      "failedChecks": [
+        "phone 390x844, battle (casting): no horizontal overflow, no overlap, nothing clipped or covered"
+      ],
+      "skipped": []
+    }
+  ]
+}

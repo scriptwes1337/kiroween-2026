@@ -1,0 +1,50 @@
+{
+  "points": [
+    [
+      0,
+      1,
+      800,
+      450
+    ],
+    [
+      1.35,
+      1.46,
+      1330,
+      100
+    ],
+    [
+      2.15,
+      1.46,
+      1330,
+      100
+    ],
+    [
+      3.95,
+      1.38,
+      440,
+      690
+    ],
+    [
+      4.7,
+      1.38,
+      440,
+      690
+    ],
+    [
+      6.2,
+      1,
+      800,
+      450
+    ],
+    [
+      9.033333,
+      1,
+      800,
+      450
+    ]
+  ],
+  "purpose": "Enemy Spirit reaches zero \u2192 type the final seal \u2192 return to full battle for the character recitation and arrival.",
+  "interpolation": "quintic smootherstep",
+  "supersample": 3,
+  "interpolationSpace": "Valid normalized crop positions, not unclamped focal centers. This avoids a velocity kink when a pan reaches a source boundary."
+}
